@@ -76,6 +76,9 @@ fun StatsBar() {
     }
 }
 
+/** Left/right wobble that gives the map its winding shape (index = day in unit, 1..10). */
+private val wobble = listOf(0, 44, 70, 44, 0, -44, -70, -44, 0, 0)
+
 @Composable
 fun PathScreen(onStart: (LessonDef) -> Unit) {
     val colors = MaterialTheme.colorScheme
@@ -84,11 +87,18 @@ fun PathScreen(onStart: (LessonDef) -> Unit) {
     val current = Course.currentLesson()
     val listState = rememberLazyListState()
 
-    // Open the path at the lesson the learner is up to.
+    // Open the map at the day the learner is up to.
     LaunchedEffect(Unit) {
         if (current != null) {
-            val idx = Course.lessons.indexOfFirst { it.key == current.key }
-            if (idx > 0) listState.scrollToItem(idx + current.unit - 1)
+            var idx = 0
+            for (u in Course.units) {
+                if (u.n == current.unit) {
+                    idx += 1 + u.days.indexOfFirst { it.key == current.key }
+                    break
+                }
+                idx += 1 + u.days.size
+            }
+            listState.scrollToItem(maxOf(0, idx - 1))
         }
     }
 
@@ -103,32 +113,33 @@ fun PathScreen(onStart: (LessonDef) -> Unit) {
             Course.units.forEach { u ->
                 val color = UnitColors[(u.n - 1) % UnitColors.size]
                 item(key = "header${u.n}") { UnitHeader(u, color) }
-                items(Course.lessonsOf(u.n), key = { it.key }) { def ->
+                items(u.days, key = { it.key }) { def ->
+                    // 0 locked, 1 available, 2 finished, 3 waits for tomorrow
                     val state = when {
                         def.key in Progress.done -> 2
-                        Course.isUnlocked(def) -> 1
-                        else -> 0
-                    }
-                    val dx = when (def.index) {
-                        1 -> 56
-                        2 -> -20
-                        else -> 0
+                        !Course.isUnlocked(def) -> 0
+                        Progress.waitsForTomorrow(def) -> 3
+                        else -> 1
                     }
                     LessonNode(
                         def = def,
                         color = color,
                         state = state,
                         isCurrent = current?.key == def.key,
-                        modifier = Modifier.offset(x = dx.dp),
+                        modifier = Modifier.offset(x = wobble[(def.dayInUnit - 1).coerceIn(0, 9)].dp),
                         onClick = {
-                            if (state == 0) toast(ctx, "اول درس قبلی را تمام کن 🔒") else selected = def
+                            when (state) {
+                                0 -> toast(ctx, "اول روز قبلی را تمام کن 🔒")
+                                3 -> toast(ctx, "امروز درس جدیدت را خواندی؛ این بخش فردا باز می‌شود 🌙")
+                                else -> selected = def
+                            }
                         }
                     )
                 }
             }
             item(key = "end") {
                 Text(
-                    "بخش‌های بیشتر به‌زودی…",
+                    "پایان مسیر: ${Course.lessons.size.fa()} روز 🏁",
                     color = colors.onSurfaceVariant,
                     modifier = Modifier.padding(24.dp)
                 )
@@ -137,29 +148,27 @@ fun PathScreen(onStart: (LessonDef) -> Unit) {
     }
 
     selected?.let { def ->
-        val unit = Course.units[def.unit - 1]
         val done = def.key in Progress.done
         AlertDialog(
             onDismissRequest = { selected = null },
-            title = { Text("${unit.emoji} ${unit.title}") },
+            title = { Text("روز ${def.day.fa()} — ${def.title}") },
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    if (def.review) {
+                        Text("مرور همه‌ی واژه‌ها و جمله‌های این بخش.", color = colors.onSurfaceVariant)
+                    } else {
+                        if (def.note.isNotBlank()) {
+                            Text(def.note, style = MaterialTheme.typography.bodyMedium)
+                        }
+                        Text(
+                            def.words.joinToString(" · ") { it.fr },
+                            style = MaterialTheme.typography.bodyMedium.auto(),
+                            color = colors.onSurfaceVariant
+                        )
+                    }
                     Text(
-                        when (def.index) {
-                            0 -> "درس ${1.fa()} — واژه‌های تازه"
-                            1 -> "درس ${2.fa()} — واژه‌های بیشتر"
-                            else -> "درس ${3.fa()} — جمله‌ها"
-                        },
-                        fontWeight = FontWeight.SemiBold
-                    )
-                    Text(
-                        def.items.joinToString(" · ") { it.fr },
-                        style = MaterialTheme.typography.bodyMedium.auto(),
-                        color = colors.onSurfaceVariant
-                    )
-                    Text(
-                        if (done) "این درس را قبلاً تمام کرده‌ای. دوباره مرورش کن! (+${15.fa()} امتیاز)"
-                        else "حدود ${13.fa()} تمرین · تا +${15.fa()} امتیاز",
+                        if (done) "این روز را قبلاً تمام کرده‌ای. دوباره مرورش کن! (+${5.fa()} تا ${15.fa()} امتیاز)"
+                        else "حدود ${20.fa()} تمرین · تا +${15.fa()} امتیاز",
                         style = MaterialTheme.typography.bodySmall,
                         color = colors.onSurfaceVariant
                     )
@@ -187,7 +196,11 @@ private fun UnitHeader(u: CourseUnit, color: Color) {
         verticalAlignment = Alignment.CenterVertically
     ) {
         Column(Modifier.weight(1f)) {
-            Text("بخش ${u.n.fa()}", color = Color.White.copy(alpha = 0.8f), fontSize = 12.sp)
+            Text(
+                "بخش ${u.n.fa()} · سطح ${u.level} · روز ${u.firstDay.fa()} تا ${u.lastDay.fa()}",
+                color = Color.White.copy(alpha = 0.85f),
+                fontSize = 12.sp
+            )
             Text(u.title, color = Color.White, fontWeight = FontWeight.Bold, fontSize = 19.sp)
             Text(u.sub, color = Color.White.copy(alpha = 0.9f), fontSize = 13.sp)
         }
@@ -195,7 +208,7 @@ private fun UnitHeader(u: CourseUnit, color: Color) {
     }
 }
 
-/** state: 0 = locked, 1 = available, 2 = finished */
+/** state: 0 = locked, 1 = available, 2 = finished, 3 = waits for tomorrow */
 @Composable
 private fun LessonNode(
     def: LessonDef,
@@ -209,15 +222,16 @@ private fun LessonNode(
     val fill = when (state) {
         0 -> colors.surfaceVariant
         2 -> GoldColor
+        3 -> colors.primaryContainer
         else -> color
     }
     Column(
-        modifier.padding(vertical = 10.dp),
+        modifier.padding(vertical = 8.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Box(
             Modifier
-                .size(if (isCurrent) 86.dp else 76.dp)
+                .size(if (isCurrent) 82.dp else 70.dp)
                 .then(
                     if (isCurrent) Modifier.border(5.dp, color.copy(alpha = 0.35f), CircleShape) else Modifier
                 )
@@ -230,21 +244,18 @@ private fun LessonNode(
             Text(
                 when (state) {
                     0 -> "🔒"
-                    2 -> "✓"
-                    else -> if (isCurrent) "▶" else "★"
+                    2 -> if (def.review) "🏆" else "✓"
+                    3 -> "🌙"
+                    else -> if (def.review) "🏆" else if (isCurrent) "▶" else "★"
                 },
-                fontSize = if (state == 0) 26.sp else 30.sp,
+                fontSize = if (state == 0 || state == 3 || def.review) 26.sp else 28.sp,
                 color = if (state == 0) colors.onSurfaceVariant else Color.White,
                 fontWeight = FontWeight.Bold
             )
         }
         Spacer(Modifier.height(4.dp))
         Text(
-            when (def.index) {
-                0 -> "واژه‌ها ${1.fa()}"
-                1 -> "واژه‌ها ${2.fa()}"
-                else -> "جمله‌ها"
-            },
+            if (def.review) "مرور · روز ${def.day.fa()}" else "روز ${def.day.fa()}",
             fontSize = 12.sp,
             color = colors.onSurfaceVariant
         )

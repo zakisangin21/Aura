@@ -1,0 +1,109 @@
+@unit|17|هتل و گردشگری|از رزرو اتاق تا بازدید از موزه و شکایت مؤدبانه|🏨|A2
+@day|ورود به هتل
+N|وقتی وارد هتل می‌شوی بگو «J'ai une réservation au nom de ...» یعنی «من به نام ... رزرو دارم». کلمهٔ «réceptionniste» برای مرد و زن یکی است و فقط حرف تعریف عوض می‌شود: le réceptionniste، la réceptionniste.
+W|la réception|پذیرش
+W|le réceptionniste|مسئول پذیرش
+W|l'arrivée|ورود
+W|la pièce d'identité|مدرک شناسایی
+W|le séjour|اقامت
+W|le formulaire|فرم
+W|le hall|لابی
+P|Bonjour j'ai une réservation au nom de Paul|سلام، من یک رزرو به نام پل دارم
+P|Voici ma pièce d'identité et le formulaire|این هم مدرک شناسایی من و فرم
+P|Mon séjour commence demain matin|اقامت من فردا صبح شروع می‌شود
+@day|اتاق و امکانات
+N|در فرانسه «chambre simple» یک تخت یک‌نفره دارد و «chambre double» یک تخت دونفره. اگر دو تخت جدا می‌خواهی بگو «chambre twin». «Chambre» مؤنث است: une chambre double.
+W|la chambre simple|اتاق یک‌نفره
+W|la chambre double|اتاق دونفره
+W|la vue|منظره
+W|la climatisation|تهویهٔ مطبوع
+W|le drap|ملافه
+W|l'oreiller|بالش
+W|le sèche-cheveux|سشوار
+P|Une chambre simple pour deux nuits|یک اتاق یک‌نفره برای دو شب
+P|Je voudrais une chambre double avec vue|می‌خواهم یک اتاق دونفره با منظره
+P|Est-ce qu'il y a un sèche-cheveux dans la chambre|آیا در اتاق سشوار هست؟
+@day|رزرو و تغییر آن
+N|فعل‌های «annuler»، «confirmer» و «modifier» همه با -er تمام می‌شوند: j'annule، je confirme، je modifie. بعد از «je voudrais» فعل همیشه مصدر می‌ماند: je voudrais annuler.
+W|annuler|لغو کردن
+W|confirmer|تأیید کردن
+W|modifier|تغییر دادن
+W|le tarif|نرخ
+W|la disponibilité|اتاق خالی (موجودی)
+W|complet|پر (بدون جای خالی)
+W|l'acompte|پیش‌پرداخت
+P|Je voudrais annuler ma réservation|می‌خواهم رزروم را لغو کنم
+P|Je voudrais modifier la date de mon séjour|می‌خواهم تاریخ اقامتم را تغییر دهم
+P|Pouvez-vous confirmer le tarif de la chambre|آیا می‌توانید نرخ اتاق را تأیید کنید؟ (رسمی)
+@day|خدمات هتل
+N|واژه‌های «le parking» و «le minibar» از انگلیسی آمده‌اند و مذکرند. «Gratuit» یعنی رایگان و «payant» یعنی پولی؛ در هتل‌ها این دو را زیاد می‌شنوی.
+W|la piscine|استخر
+W|le parking|پارکینگ
+W|la salle de sport|باشگاه ورزشی
+W|le ménage|نظافت اتاق
+W|la blanchisserie|لباس‌شویی
+W|le coffre-fort|گاوصندوق
+W|le minibar|مینی‌بار
+P|La piscine est ouverte jusqu'à vingt heures|استخر تا ساعت ۲۰ باز است
+P|Il y a un parking gratuit à l'hôtel|هتل پارکینگ رایگان دارد
+P|Mon passeport est dans le coffre-fort|پاسپورتم در گاوصندوق است
+@day|گرفتن اطلاعات
+N|معمولاً می‌گویند «des renseignements» به صورت جمع: «Je voudrais des renseignements». در بیشتر شهرهای فرانسه یک «office de tourisme» هست که نقشه و بروشور می‌دهد.
+W|le renseignement|اطلاعات (راهنمایی)
+W|l'office de tourisme|دفتر گردشگری
+W|la brochure|بروشور
+W|le guide|راهنمای گردشگری
+W|la visite|بازدید
+W|l'excursion|گشت یک‌روزه
+W|le touriste|گردشگر
+P|Où est l'office de tourisme s'il vous plaît|لطفاً دفتر گردشگری کجاست؟
+P|Je voudrais des renseignements sur la ville|اطلاعاتی دربارهٔ شهر می‌خواهم
+P|Avez-vous une brochure en anglais|آیا بروشور به انگلیسی دارید؟ (رسمی)
+@day|در موزه
+N|«Un tableau» هم یعنی تابلوی نقاشی و هم تختهٔ کلاس. «Le château» با ^ نوشته می‌شود. «Un audioguide» دستگاهی است که توضیحات را به چند زبان می‌دهد.
+W|l'exposition|نمایشگاه
+W|le tableau|تابلوی نقاشی
+W|la statue|مجسمه
+W|le château|قصر
+W|le monument|بنای تاریخی
+W|l'audioguide|راهنمای صوتی
+W|la collection|مجموعه
+P|Le musée ferme à six heures du soir|موزه ساعت شش عصر بسته می‌شود
+P|Il y a une belle exposition ce mois-ci|این ماه یک نمایشگاه قشنگ هست
+P|Je prends un audioguide pour la visite|برای بازدید یک راهنمای صوتی می‌گیرم
+@day|گشت در شهر
+N|«Le quartier» یعنی محله؛ مثلاً «le quartier Latin» در پاریس. «La vieille ville» بخش قدیمی شهر است و «vieille» مؤنثِ «vieux» است چون «ville» مؤنث است.
+W|la cathédrale|کلیسای جامع
+W|le quartier|محله
+W|la vieille ville|بخش قدیمی شهر
+W|le centre historique|مرکز تاریخی
+W|la fontaine|فواره
+W|la balade|گردش پیاده
+W|le souvenir|سوغاتی
+P|On visite la vieille ville à pied|بخش قدیمی شهر را پیاده بازدید می‌کنیم
+P|Je cherche un souvenir pour ma mère|دنبال سوغاتی برای مادرم می‌گردم
+P|Cette cathédrale est très ancienne|این کلیسای جامع خیلی قدیمی است
+@day|شکایت مؤدبانه
+N|برای شکایت مؤدبانه با «Excusez-moi» شروع کن و بعد مشکل را بگو. صفت «cassé» با اسم مطابقت می‌کند: le lit est cassé، la fenêtre est cassée. «Sale» برای مذکر و مؤنث یکی است.
+W|la panne|خرابی
+W|en panne|از کار افتاده
+W|sale|کثیف
+W|bruyant|پرسروصدا
+W|cassé|شکسته
+W|le bruit|سروصدا
+W|déranger|مزاحم شدن
+P|Excusez-moi la douche est en panne|ببخشید، دوش از کار افتاده است
+P|Excusez-moi mais la chambre est sale|ببخشید، اما اتاق کثیف است
+P|Il y a trop de bruit la nuit|شب‌ها سروصدای زیادی هست
+@day|پایان اقامت
+N|در فرانسه خدمات معمولاً در قیمت حساب شده است و «le pourboire» اجباری نیست؛ فقط اگر راضی بودی کمی می‌دهی. هتل‌ها را با «étoiles» درجه‌بندی می‌کنند: un hôtel trois étoiles.
+W|la facture|صورت‌حساب
+W|régler|تسویه کردن
+W|le pourboire|انعام
+W|l'étoile|ستاره
+W|recommander|توصیه کردن
+W|libérer|تخلیه کردن
+W|prolonger|تمدید کردن
+P|Je voudrais régler la facture s'il vous plaît|لطفاً می‌خواهم صورت‌حساب را تسویه کنم
+P|Peut-on prolonger notre séjour d'une nuit|می‌شود اقامتمان را یک شب تمدید کنیم؟
+P|Nous recommandons cet hôtel quatre étoiles|این هتل چهارستاره را توصیه می‌کنیم

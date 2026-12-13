@@ -25,6 +25,7 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -94,6 +95,23 @@ fun ProfileScreen() {
                 color = colors.onSurfaceVariant,
                 fontSize = 13.sp
             )
+        }
+
+        Card("برنامه‌ی روزانه") {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text("هر روز فقط یک روز جدید", fontWeight = FontWeight.SemiBold)
+                    Text(
+                        "اگر روشن باشد، بعد از تمام‌کردن درس جدید امروز، روز بعدی از فردا باز می‌شود؛ یعنی مسیر ${Course.lessons.size.fa()} روزه را دقیقاً روزی یک قدم می‌روی. مرور و تمرین همیشه آزاد است.",
+                        color = colors.onSurfaceVariant,
+                        fontSize = 13.sp
+                    )
+                }
+                Switch(
+                    checked = Progress.oneADay,
+                    onCheckedChange = { Progress.oneADay = it; Progress.save() }
+                )
+            }
         }
 
         Card("اتصال به Claude 🤖") {

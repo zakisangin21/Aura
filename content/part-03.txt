@@ -1,0 +1,110 @@
+@unit|9|خانه و اتاق‌ها|از ورودی تا آشپزخانه؛ همه‌چیز دربارهٔ خانه و اجاره|🏠|A1
+@day|خانه و ساختمان
+N|در فرانسه طبقهٔ همکف «rez-de-chaussée» است و طبقهٔ بالای آن «premier étage»، یعنی همان طبقهٔ اول خودمان. واژه‌هایی که به -ment ختم می‌شوند معمولاً مذکرند: l'appartement.
+W|la maison|خانه
+W|l'appartement|آپارتمان
+W|l'immeuble|ساختمان (چندطبقه)
+W|la pièce|اتاق (به‌طور کلی)
+W|l'étage|طبقه
+W|le rez-de-chaussée|همکف
+W|l'ascenseur|آسانسور
+P|Mon appartement est au premier étage|آپارتمان من در طبقهٔ اول است
+P|Notre maison est petite|خانهٔ ما کوچک است
+P|L'ascenseur est en panne|آسانسور خراب است
+@day|اتاق‌های خانه
+N|«Il y a» یعنی «هست» یا «وجود دارد» و برای مفرد و جمع یکسان است: il y a une cuisine، il y a trois chambres. توجه: «les toilettes» همیشه جمع است.
+W|la cuisine|آشپزخانه
+W|le salon|اتاق پذیرایی
+W|la chambre|اتاق خواب
+W|la salle de bains|حمام
+W|les toilettes|توالت
+W|le couloir|راهرو
+W|le balcon|بالکن
+P|Il y a trois chambres|سه اتاق خواب هست
+P|La cuisine est à gauche|آشپزخانه سمت چپ است
+P|Où sont les toilettes|دستشویی کجاست
+@day|حیاط و فضاهای دیگر
+N|«La cave» در فرانسه یعنی انباری زیرزمینی و بسیاری از آپارتمان‌ها یک cave جدا دارند. «Salle à manger» یعنی اتاقی برای غذا خوردن (salle = سالن).
+W|le jardin|باغچه
+W|le garage|گاراژ
+W|la cave|زیرزمین
+W|le grenier|زیرشیروانی
+W|la terrasse|تراس
+W|le hall d'entrée|سرسرای ورودی
+W|la salle à manger|اتاق ناهارخوری
+P|Le jardin est derrière la maison|باغچه پشت خانه است
+P|La voiture est dans le garage|ماشین در گاراژ است
+P|Nous avons un grand jardin|ما یک باغچهٔ بزرگ داریم
+@day|مبلمان
+N|وقتی کلمه با مصوت شروع شود، le یا la به l' تبدیل می‌شود و جنسیت دیده نمی‌شود. پس کلمه را با جنسیتش یاد بگیر: l'armoire و l'étagère هر دو مؤنث‌اند.
+W|le canapé|مبل
+W|le fauteuil|صندلی راحتی
+W|la table|میز
+W|la chaise|صندلی
+W|l'armoire|کمد لباس
+W|l'étagère|قفسه
+W|le tapis|فرش
+P|Le canapé est très grand|مبل خیلی بزرگ است
+P|Il y a une table et quatre chaises|یک میز و چهار صندلی هست
+P|Les livres sont sur l'étagère|کتاب‌ها روی قفسه هستند
+@day|اتاق خواب و حمام
+N|پایان «-eiller» مثل «ِیه» خوانده می‌شود: oreiller ≈ «اُرِیه». به‌یاد داشته باش که ll در این کلمه مثل y تلفظ می‌شود.
+W|le lit|تخت
+W|l'oreiller|بالش
+W|la couverture|پتو
+W|la douche|دوش
+W|la baignoire|وان حمام
+W|le miroir|آینه
+W|la serviette|حوله
+P|Il y a un miroir ici|اینجا یک آینه هست
+P|Je voudrais une autre couverture|یک پتوی دیگر می‌خواستم (مؤدبانه)
+P|Où est ma serviette|حولهٔ من کجاست
+@day|آشپزخانه و لوازم برقی
+N|در «lave-linge» و «lave-vaisselle» فعل lave (می‌شوید) با linge (رخت) یا vaisselle (ظرف‌ها) ترکیب شده است. «Le micro-ondes» حتی در مفرد s دارد.
+W|le frigo|یخچال
+W|la cuisinière|اجاق گاز
+W|le four|فر
+W|le lave-linge|ماشین لباسشویی
+W|le lave-vaisselle|ماشین ظرفشویی
+W|l'évier|سینک ظرفشویی
+W|le micro-ondes|مایکروفر
+P|Le lait est dans le frigo|شیر در یخچال است
+P|Il y a un lave-linge dans la cuisine|در آشپزخانه یک ماشین لباسشویی هست
+P|Le micro-ondes est sur le frigo|مایکروفر روی یخچال است
+P|Le lave-vaisselle est en panne|ماشین ظرفشویی خراب است
+@day|در، پنجره و پله
+N|عبارت «fermer à clé» یعنی در را قفل کردن و «ouvrir la porte» یعنی در را باز کردن. «La clé» را «la clef» هم می‌نویسند، اما «clé» رایج‌تر است.
+W|la porte|در
+W|la fenêtre|پنجره
+W|le mur|دیوار
+W|le plafond|سقف
+W|le sol|کف
+W|l'escalier|راه‌پله
+W|la clé|کلید
+P|Les murs sont blancs|دیوارها سفید هستند
+P|La clé est sur la table|کلید روی میز است
+P|La fenêtre est ouverte|پنجره باز است
+@day|توصیف خانه
+N|صفت‌هایی که به -eux ختم می‌شوند در مؤنث -euse می‌گیرند: lumineux ← lumineuse، spacieux ← spacieuse. «Ancien» در مؤنث «ancienne» می‌شود.
+W|lumineux|پرنور (مؤنث: lumineuse)
+W|spacieux|جادار (مؤنث: spacieuse)
+W|confortable|راحت
+W|ancien|قدیمی (مؤنث: ancienne)
+W|tranquille|ساکت
+W|bruyant|پرسروصدا
+W|meublé|مبله
+P|Mon salon est très lumineux|اتاق پذیرایی من خیلی پرنور است
+P|La chambre est grande et tranquille|اتاق خواب بزرگ و ساکت است
+P|C'est un appartement meublé|این یک آپارتمان مبله است
+@day|اجارهٔ خانه
+N|در آگهی‌های اجاره «CC» یعنی «charges comprises»، یعنی هزینه‌های ساختمان (آب مشترک، نظافت و...) در مبلغ اجاره حساب شده است.
+W|louer|اجاره کردن
+W|le loyer|اجاره‌بها
+W|le propriétaire|صاحب‌خانه
+W|le locataire|مستأجر
+W|le voisin|همسایه (مرد)
+W|le contrat|قرارداد
+W|déménager|اسباب‌کشی کردن
+P|Je voudrais louer un appartement|می‌خواستم یک آپارتمان اجاره کنم (مؤدبانه)
+P|Le loyer est de six cents euros|اجاره‌بها ششصد یورو است
+P|Mon voisin est très gentil|همسایهٔ من خیلی مهربان است

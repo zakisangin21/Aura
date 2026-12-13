@@ -1,0 +1,110 @@
+@unit|1|سلام و احوال‌پرسی|اولین کلمه‌هایی که هر روز لازم داری|👋|A1
+@day|سلام و خداحافظی
+N|در فرانسه «Bonjour» تا عصر و «Bonsoir» بعد از غروب گفته می‌شود. «Salut» فقط بین دوستان است.
+W|bonjour|سلام (روز بخیر)
+W|salut|سلام (دوستانه)
+W|bonsoir|عصر بخیر
+W|au revoir|خداحافظ
+W|à bientôt|به زودی می‌بینمت
+W|merci|ممنون
+W|s'il vous plaît|لطفاً (رسمی)
+P|Bonjour Madame|سلام خانم
+P|Bonsoir et merci|عصر بخیر و ممنون
+P|Au revoir et à bientôt|خداحافظ و به زودی می‌بینمت
+@day|مؤدب بودن
+N|فرانسوی‌ها «s'il vous plaît» و «merci» را زیاد می‌گویند. «Pardon» برای رد شدن از میان شلوغی است و «excusez-moi» برای جلب توجه یا عذرخواهی رسمی.
+W|merci beaucoup|خیلی ممنون
+W|de rien|قابلی ندارد (دوستانه)
+W|je vous en prie|خواهش می‌کنم (رسمی)
+W|s'il te plaît|لطفاً (دوستانه)
+W|excusez-moi|ببخشید (رسمی)
+W|pardon|ببخشید (هنگام رد شدن)
+W|désolé|متأسفم (مؤنث: désolée)
+P|Excusez-moi Monsieur|ببخشید آقا
+P|Merci beaucoup Madame|خیلی ممنون خانم
+P|De rien Paul|قابلی ندارد پل
+@day|بله و نه
+N|«Si» فقط وقتی می‌گوییم که سؤال منفی است و جواب ما مثبت است. مثلاً به «Tu ne viens pas ?» می‌گوییم «Si !» یعنی «چرا، می‌آیم».
+W|oui|بله
+W|non|نه
+W|peut-être|شاید
+W|d'accord|باشه (موافقم)
+W|bien sûr|البته
+W|si|چرا (جواب مثبت به سؤال منفی)
+W|volontiers|با کمال میل
+P|Oui merci|بله ممنون
+P|Non merci|نه ممنون
+P|D'accord à bientôt|باشه به زودی می‌بینمت
+@day|حالت چطور است؟
+N|«Ça va ?» هم سؤال است هم جواب. اگر بپرسند «Ça va ?» می‌توانی بگویی «Ça va bien» و بعد بپرسی «Et toi ?».
+W|ça va|خوبی؟ / خوبم
+W|bien|خوب
+W|très bien|خیلی خوب
+W|mal|بد
+W|pas mal|بد نیست
+W|comme ci comme ça|بین بین
+W|et toi|تو چطور؟ (دوستانه)
+P|Salut ça va|سلام خوبی؟
+P|Ça va très bien merci|خیلی خوبم ممنون
+P|Pas mal et toi|بد نیستم تو چطوری؟
+@day|تو یا شما؟
+N|«Tu» برای دوست، خانواده و بچه‌هاست. «Vous» برای غریبه، آدم بزرگ‌تر و موقعیت رسمی است و برای چند نفر هم به کار می‌رود.
+W|tu|تو (دوستانه)
+W|vous|شما (رسمی یا جمع)
+W|monsieur|آقا
+W|madame|خانم
+W|comment|چطور
+W|comment allez-vous|حال شما چطور است؟ (رسمی)
+W|comment vas-tu|حالت چطور است؟ (دوستانه)
+P|Bonjour Monsieur comment allez-vous|سلام آقا حال شما چطور است؟
+P|Salut Sara comment vas-tu|سلام سارا حالت چطور است؟
+P|Très bien et vous Madame|خیلی خوب و شما خانم؟
+@day|آرزوی خوب برای همدیگر
+N|«Bonne nuit» فقط موقع خواب می‌گوییم. «À tout à l'heure» یعنی همین امروز و کمی بعد می‌بینمت، نه فردا.
+W|bonne journée|روز خوبی داشته باشید
+W|bonne soirée|شب خوبی داشته باشید (اول شب)
+W|bonne nuit|شب بخیر (موقع خواب)
+W|à demain|فردا می‌بینمت
+W|à tout à l'heure|کمی بعد می‌بینمت
+W|à ce soir|امشب می‌بینمت
+W|bonne chance|موفق باشی
+P|Bonne journée Madame|روز خوبی داشته باشید خانم
+P|À demain Paul|فردا می‌بینمت پل
+P|Bonne nuit Sara|شب بخیر سارا
+@day|در کلاس: متوجه نمی‌شوم
+N|برای منفی کردن فعل، «ne» را قبل از فعل و «pas» را بعد از آن می‌گذاریم: «Je comprends» می‌شود «Je ne comprends pas». هر وقت نفهمیدی همین را بگو.
+W|comprendre|فهمیدن
+W|je comprends|می‌فهمم
+W|je ne sais pas|نمی‌دانم
+W|répéter|تکرار کردن
+W|parler|صحبت کردن
+W|lentement|آهسته
+W|encore une fois|یک بار دیگر
+P|Je ne comprends pas|نمی‌فهمم
+P|Répétez s'il vous plaît|لطفاً تکرار کنید (رسمی)
+P|Parlez lentement s'il vous plaît|لطفاً آهسته صحبت کنید (رسمی)
+@day|در کلاس: کلمه و جمله
+N|«Écoutez et répétez» جمله‌ای است که معلم زیاد می‌گوید. «Écrire» یعنی نوشتن و «lire» یعنی خواندن؛ هر دو فعل بی‌قاعده‌اند، فعلاً فقط شکل مصدر را یاد بگیر.
+W|écouter|گوش دادن
+W|lire|خواندن
+W|écrire|نوشتن
+W|le mot|کلمه
+W|la phrase|جمله
+W|la question|سؤال
+W|la réponse|پاسخ
+P|Comment ça s'écrit|این چطور نوشته می‌شود؟
+P|Qu'est-ce que ça veut dire|این یعنی چه؟
+P|Écoutez et répétez|گوش کنید و تکرار کنید (رسمی)
+@day|جمع‌بندی: گفت‌وگوی کوتاه
+N|«Voilà» وقتی چیزی را به کسی می‌دهی یا نشان می‌دهی به کار می‌رود. «Bon courage» را قبل از کار یا امتحان می‌گوییم و معادل «خسته نباشی» و «موفق باشی» است.
+W|bienvenue|خوش آمدید
+W|voilà|بفرمایید
+W|excuse-moi|ببخشید (دوستانه)
+W|bon courage|خسته نباشی
+W|tout le monde|همه
+W|pareillement|شما هم همین‌طور
+W|ça marche|حله (محاوره)
+P|Bonjour tout le monde|سلام به همه
+P|Bienvenue Madame|خوش آمدید خانم
+P|Excusez-moi je ne comprends pas|ببخشید متوجه نمی‌شوم (رسمی)
+P|Ça marche à demain|حله فردا می‌بینمت

@@ -1,0 +1,13 @@
+@unit|1|سلام و احوال‌پرسی|اولین کلمه‌هایی که هر روز لازم داری|👋|A1
+@day|سلام و خداحافظی
+N|در فرانسه «Bonjour» تا عصر و «Bonsoir» بعد از غروب گفته می‌شود. «Salut» فقط بین دوستان است.
+W|bonjour|سلام (روز بخیر)
+W|salut|سلام (دوستانه)
+W|bonsoir|عصر بخیر
+W|au revoir|خداحافظ
+W|à bientôt|به زودی می‌بینمت
+W|merci|ممنون
+W|s'il vous plaît|لطفاً
+P|Bonjour Madame|سلام خانم
+P|Merci beaucoup|خیلی ممنون
+P|Au revoir et à bientôt|خداحافظ و به زودی می‌بینمت

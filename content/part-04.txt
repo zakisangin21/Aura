@@ -1,0 +1,109 @@
+@unit|13|بدن و سلامت|اعضای بدن، درد و دارو و رفتن پیش پزشک|🩺|A1
+@day|اعضای بدن (۱): سر و صورت
+N|بیشتر اسم‌های بدن را باید همراه le یا la حفظ کنی: la tête و la bouche مؤنث‌اند، اما le nez و le visage مذکرند. کلمهٔ «œil» جمع بی‌قاعده دارد: un œil، deux yeux.
+W|le corps|بدن
+W|la tête|سر
+W|le visage|صورت
+W|l'œil|چشم
+W|l'oreille|گوش
+W|le nez|بینی
+W|la bouche|دهان
+P|Mon frère a de grandes oreilles|برادرم گوش‌های بزرگی دارد
+P|Elle a un joli visage|او (زن) صورت قشنگی دارد
+P|Mon corps est très fatigué|بدنم خیلی خسته است
+@day|اعضای بدن (۲): بالاتنه
+N|در doigt حرف‌های g و t خوانده نمی‌شوند و می‌شود «دوا». در dent هم t بی‌صداست و n فقط صدای بینی می‌دهد: «دَن». همین حالت در بیشتر کلمه‌های پایان‌یافته به t دیده می‌شود.
+W|la dent|دندان
+W|la gorge|گلو
+W|le cou|گردن
+W|l'épaule|شانه
+W|le bras|بازو
+W|la main|دست
+W|le doigt|انگشت (دست)
+P|J'ai de petites mains|دست‌های کوچکی دارم
+P|Le bébé a deux dents|نوزاد دو دندان دارد
+P|Elle a de longs doigts|او (زن) انگشت‌های بلندی دارد
+@day|اعضای بدن (۳): تنه و درون بدن
+N|در cœur لب‌ها را گرد می‌کنیم و صدایی بین «ا» و «او» می‌سازیم. در sang حرف g خوانده نمی‌شود: «سَن». عبارت «un grand cœur» یعنی آدمی بخشنده و مهربان.
+W|le dos|کمر (پشت)
+W|le ventre|شکم
+W|l'estomac|معده
+W|la poitrine|سینه
+W|le cœur|قلب
+W|la peau|پوست
+W|le sang|خون
+P|Le cœur est dans la poitrine|قلب در سینه است
+P|Le sang est rouge|خون قرمز است
+P|Mon grand-père a un grand cœur|پدربزرگم دل بزرگی دارد
+@day|اعضای بدن (۴): پا
+N|در فارسی jambe و pied هر دو «پا» هستند، ولی در فرانسه دو کلمه‌اند: la jambe از ران تا مچ است و le pied کف پا و پنجه. تلفظ os در مفرد با s است، اما les os بدون s خوانده می‌شود.
+W|la jambe|پا (کل عضو)
+W|le genou|زانو
+W|le pied|کف پا
+W|la cheville|مچ پا
+W|l'orteil|انگشت پا
+W|le muscle|ماهیچه
+W|l'os|استخوان
+P|Il a de longues jambes|او (مرد) پاهای بلندی دارد
+P|J'ai dix orteils|من ده انگشت پا دارم
+P|Cet homme a de gros muscles|این مرد عضله‌های درشتی دارد
+@day|درد و بیماری‌های ساده
+N|برای درد می‌گوییم avoir mal + à + عضو: à la tête، à l'estomac، au dos (à+le)، aux dents (à+les). در فرانسه برای عضو از le یا la استفاده می‌کنیم، نه «من»: «j'ai mal à la tête».
+W|avoir mal|درد داشتن
+W|la douleur|درد
+W|la fièvre|تب
+W|la toux|سرفه
+W|le rhume|سرماخوردگی
+W|la grippe|آنفلوانزا
+W|le mal de tête|سردرد
+P|J'ai mal à la tête|سرم درد می‌کند
+P|Tu as mal au dos|کمرت درد می‌کند (دوستانه)
+P|Elle a mal aux dents|دندان‌هایش درد می‌کند (او زن)
+@day|پیش پزشک
+N|در فرانسه شمارهٔ اورژانس پزشکی ۱۵ (quinze) است و شمارهٔ اروپایی ۱۱۲. کلمهٔ médecin مذکر است و برای پزشک زن هم به کار می‌رود: «ma mère est médecin».
+W|le médecin|پزشک
+W|le cabinet|مطب
+W|l'ordonnance|نسخه
+W|l'infirmière|پرستار (زن)
+W|les urgences|اورژانس
+W|l'ambulance|آمبولانس
+W|le patient|بیمار (اسم)
+P|Le médecin est dans son cabinet|پزشک در مطبش است
+P|Appelez une ambulance s'il vous plaît|لطفاً یک آمبولانس خبر کنید (رسمی)
+P|Vous avez une ordonnance|شما نسخه دارید (رسمی)
+@day|در داروخانه
+N|داروخانه‌های فرانسه با صلیب سبز مشخص می‌شوند و داروساز بدون نسخه هم راهنمایی می‌کند. یادت باشد: un comprimé قرص است، un sirop شربت دارویی و une pommade پماد.
+W|le pharmacien|داروساز (مرد)
+W|le médicament|دارو
+W|le comprimé|قرص
+W|le sirop|شربت
+W|la pommade|پماد
+W|le pansement|چسب زخم
+W|le thermomètre|دماسنج
+P|Je voudrais un sirop pour la toux|یک شربت برای سرفه می‌خواهم
+P|Avez-vous un médicament pour la fièvre|آیا دارویی برای تب دارید؟ (رسمی)
+P|Prenez un comprimé après le repas|بعد از غذا یک قرص بخورید (رسمی)
+@day|حال من خوب نیست
+N|صفت‌ها با مؤنث e می‌گیرند: enrhumé، enrhumée و blessé، blessée؛ اما malade برای مذکر و مؤنث یکی است. فعل‌های tousser و respirer مثل فعل‌های -er صرف می‌شوند: je tousse، je respire.
+W|malade|مریض (صفت)
+W|enrhumé|سرماخورده
+W|blessé|زخمی (صفت)
+W|tousser|سرفه کردن
+W|respirer|نفس کشیدن
+W|se reposer|استراحت کردن
+W|guérir|بهبود یافتن
+P|Mon fils est malade aujourd'hui|پسرم امروز مریض است
+P|Elle est enrhumée|او (زن) سرماخورده است
+P|Il est blessé au genou|زانوی او (مرد) آسیب دیده است
+@day|باید مراقب باشی
+N|«Il faut + مصدر» یعنی «باید / لازم است» و فاعل مشخصی ندارد: Il faut boire de l'eau. برای «نباید» می‌گوییم il ne faut pas: Il ne faut pas fumer.
+W|il faut|لازم است (باید)
+W|la santé|سلامتی
+W|la maladie|بیماری
+W|le repos|استراحت (اسم)
+W|la blessure|زخم
+W|le vaccin|واکسن
+W|l'allergie|حساسیت (آلرژی)
+P|Il faut boire beaucoup d'eau|باید زیاد آب نوشید
+P|Il faut se reposer beaucoup|باید خیلی استراحت کرد
+P|Avez-vous de la fièvre ce matin|آیا امروز صبح تب دارید؟ (رسمی)

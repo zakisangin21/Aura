@@ -1,0 +1,111 @@
+@unit|5|خانواده و دوستان|درباره‌ی خانواده و آدم‌های نزدیکت حرف بزن|👨‍👩‍👧|A1
+@day|اعضای نزدیک خانواده
+N|در فرانسه هر اسم مذکر یا مؤنث است: père و frère و fils مذکرند، mère و sœur و fille مؤنث. کلمه‌ی fille هم «دختر (فرزند)» معنی می‌دهد و هم «دختر بچه».
+W|le père|پدر
+W|la mère|مادر
+W|le frère|برادر
+W|la sœur|خواهر
+W|le fils|پسر (فرزند)
+W|la fille|دختر (فرزند)
+W|la famille|خانواده
+P|J'ai un frère et une sœur|من یک برادر و یک خواهر دارم
+P|Nous avons une fille|ما یک دختر داریم
+P|Elle a un fils|او (زن) یک پسر دارد
+@day|صفت ملکی: مال من و مال تو
+N|صفت ملکی با اسمی که بعد از آن می‌آید هماهنگ می‌شود، نه با صاحب آن: mon père، ma mère، mes parents. پیش از اسم مؤنثی که با مصوت شروع شود هم mon می‌آید: mon amie.
+W|mon|مال من (اسم مذکر)
+W|ma|مال من (اسم مؤنث)
+W|mes|مال من (اسم جمع)
+W|ton|مال تو (اسم مذکر)
+W|ta|مال تو (اسم مؤنث)
+W|tes|مال تو (اسم جمع)
+W|voici|این است (اشاره)
+P|Voici mon père|این پدر من است
+P|Ma mère s'appelle Léa|نام مادرم لیا است
+P|Voici ta sœur et ton frère|این خواهر و برادر توست (دوستانه)
+@day|مال او، مال ما، مال شما
+N|son و sa و ses هم برای «او (مرد)» و هم «او (زن)» به کار می‌روند؛ فقط جنسیت اسمِ بعدی مهم است. notre و votre برای مفرد و nos و vos برای جمع می‌آیند. leur یعنی مال آن‌ها.
+W|son|مال او (اسم مذکر)
+W|sa|مال او (اسم مؤنث)
+W|ses|مال او (اسم جمع)
+W|notre|مال ما (مفرد)
+W|nos|مال ما (جمع)
+W|votre|مال شما (مفرد)
+W|leur|مال آن‌ها
+P|Voici notre famille|این خانواده‌ی ماست
+P|Sa mère s'appelle Marie|نام مادر او ماری است
+P|Leur fils s'appelle Paul|پسر آن‌ها پل نام دارد
+P|Ses parents s'appellent Ali et Sara|والدین او علی و سارا نام دارند
+@day|فامیل نزدیک
+N|در فارسی عمو و دایی جدا هستند، اما فرانسوی فقط oncle دارد؛ عمه و خاله هم یک کلمه‌اند: tante. cousin هم هم‌زمان یعنی پسرعمو و پسرخاله و پسردایی.
+W|le grand-père|پدربزرگ
+W|la grand-mère|مادربزرگ
+W|les grands-parents|پدربزرگ و مادربزرگ
+W|l'oncle|عمو یا دایی
+W|la tante|عمه یا خاله
+W|le cousin|پسرعمو یا پسرخاله
+W|la cousine|دخترعمو یا دخترخاله
+P|Mon oncle a une fille|عمویم یک دختر دارد
+P|Ma grand-mère a quatre-vingts ans|مادربزرگم هشتاد سال دارد
+P|Voici ma cousine Léa|این دخترعمویم لیا است
+@day|زن و شوهر و بچه‌ها
+N|la femme هم «زن» است و هم «همسر». parents در فرانسه فقط یعنی پدر و مادر، نه همه‌ی فامیل. enfant مذکر و مؤنث هم‌شکل است: un enfant و une enfant.
+W|le mari|شوهر
+W|la femme|زن (همسر)
+W|l'enfant|کودک
+W|le garçon|پسر بچه
+W|le bébé|نوزاد
+W|les parents|والدین
+W|l'adulte|بزرگسال
+P|Mon mari s'appelle Ali|شوهرم علی نام دارد
+P|Nous avons un bébé|ما یک نوزاد داریم
+P|Elle a trois enfants|او (زن) سه بچه دارد
+@day|دوست و همسایه
+N|ami و amie یک‌جور تلفظ می‌شوند ولی amie مؤنث است. copain و copine غیررسمی‌ترند و گاهی یعنی دوست‌پسر و دوست‌دختر؛ برای آن معنی روشن‌تر است petit ami.
+W|l'ami|دوست (مرد)
+W|l'amie|دوست (زن)
+W|le copain|رفیق (مرد)
+W|la copine|رفیق (زن)
+W|le voisin|همسایه (مرد)
+W|la voisine|همسایه (زن)
+W|le petit ami|دوست‌پسر
+P|Ali est mon ami|علی دوست من است
+P|Voici mon voisin Paul|این همسایه‌ام پل است
+P|Sara est son amie|سارا دوست او است
+@day|مجرد و متأهل
+N|صفت‌ها با جنسیت تغییر می‌کنند: il est marié و elle est mariée، divorcé و divorcée، seul و seule. اما célibataire برای مرد و زن یکی است.
+W|célibataire|مجرد
+W|marié|متأهل
+W|divorcé|طلاق‌گرفته
+W|le mariage|ازدواج (عروسی)
+W|le couple|زوج
+W|ensemble|با هم
+W|seul|تنها
+P|Mon frère est célibataire|برادرم مجرد است
+P|Ma sœur est mariée|خواهرم متأهل است
+P|Mon oncle est divorcé|عمویم طلاق گرفته است
+@day|خانواده‌ی همسر و دوقلوها
+N|beau و belle یعنی «زیبا» هم هستند، اما در beau-père و belle-mère یعنی خانواده‌ی همسر (یا ناپدری و نامادری). فرانسوی بین پدرزن و پدرشوهر فرق نمی‌گذارد.
+W|le beau-père|پدرزن، پدرشوهر یا ناپدری
+W|la belle-mère|مادرزن، مادرشوهر یا نامادری
+W|le beau-frère|شوهر خواهر یا برادر همسر
+W|la belle-sœur|زن برادر یا خواهر همسر
+W|le jumeau|دوقلو (پسر)
+W|le neveu|برادرزاده یا خواهرزاده (پسر)
+W|la nièce|برادرزاده یا خواهرزاده (دختر)
+P|Ma belle-mère s'appelle Marie|نام مادرزنم ماری است
+P|Mon neveu a un jumeau|برادرزاده‌ام (پسر) یک دوقلو دارد
+P|Ma belle-sœur a deux filles|زن برادرم دو دختر دارد
+@day|معرفی خانواده
+N|برای معرفی کردن به دوست می‌گویند Je te présente و به آدم غریبه یا بزرگ‌تر Je vous présente. فعل ressembler همیشه با «à» می‌آید: Il ressemble à son père.
+W|l'aîné|فرزند بزرگ‌تر
+W|le cadet|فرزند کوچک‌تر
+W|le petit-fils|نوه (پسر)
+W|la petite-fille|نوه (دختر)
+W|les petits-enfants|نوه‌ها
+W|présenter|معرفی کردن
+W|ressembler à|شبیه بودن به
+P|Je te présente ma sœur|خواهرم را به تو معرفی می‌کنم (دوستانه)
+P|Tu ressembles à ta mère|تو شبیه مادرت هستی (دوستانه)
+P|Ma grand-mère a cinq petits-enfants|مادربزرگم پنج نوه دارد
+P|Tu as des frères et sœurs|برادر و خواهر داری؟ (دوستانه)

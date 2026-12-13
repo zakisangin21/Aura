@@ -64,7 +64,8 @@ class Session(
     val title: String,
     exercises: List<Ex>,
     val lessonKey: String?,
-    val practice: Boolean
+    val practice: Boolean,
+    val def: LessonDef? = null
 ) {
     val queue = mutableStateListOf<Ex>().also { it.addAll(exercises) }
     val total = exercises.size
@@ -73,6 +74,7 @@ class Session(
     var mistakes by mutableIntStateOf(0)
     var finished by mutableStateOf(false)
     var outOfHearts by mutableStateOf(false)
+    var intro by mutableStateOf(def != null && !def.review)
     var xpEarned by mutableIntStateOf(0)
     val retried = HashSet<Ex>()
 }
@@ -95,13 +97,15 @@ private fun correctText(ex: Ex): String = when (ex) {
 fun LessonScreen(s: Session, speaker: Speaker, onExit: () -> Unit) {
     var confirmExit by remember { mutableStateOf(false) }
     BackHandler {
-        if (s.finished || s.outOfHearts) onExit() else confirmExit = true
+        if (s.finished || s.outOfHearts || s.intro) onExit() else confirmExit = true
     }
 
     if (s.outOfHearts) {
         OutOfHeartsView(onExit)
     } else if (s.finished) {
         FinishedView(s, onExit)
+    } else if (s.intro && s.def != null) {
+        IntroView(s.def, speaker, onStart = { s.intro = false }, onClose = onExit)
     } else {
         ExerciseHost(s, speaker, onClose = { confirmExit = true })
     }
@@ -787,6 +791,102 @@ private fun OutOfHeartsView(onExit: () -> Unit) {
                 modifier = Modifier.fillMaxWidth().height(52.dp),
                 shape = RoundedCornerShape(14.dp)
             ) { Text("برگشت") }
+        }
+    }
+}
+
+// ---------------------------------------------------------------------
+//  Intro page: today's note and the new words
+// ---------------------------------------------------------------------
+
+@Composable
+private fun IntroView(def: LessonDef, speaker: Speaker, onStart: () -> Unit, onClose: () -> Unit) {
+    val colors = MaterialTheme.colorScheme
+    val unit = Course.unit(def.unit)
+    Scaffold(
+        containerColor = colors.background,
+        topBar = {
+            Row(
+                Modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 12.dp, vertical = 10.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text(
+                    "✕",
+                    fontSize = 22.sp,
+                    color = colors.onSurfaceVariant,
+                    modifier = Modifier.clip(CircleShape).clickable(onClick = onClose).padding(8.dp)
+                )
+                Text(
+                    "روز ${def.day.fa()} · ${unit.level}",
+                    color = colors.onSurfaceVariant,
+                    modifier = Modifier.padding(start = 8.dp)
+                )
+            }
+        },
+        bottomBar = {
+            Surface(color = colors.surface) {
+                Box(Modifier.fillMaxWidth().navigationBarsPadding().padding(16.dp)) {
+                    Button(
+                        onClick = onStart,
+                        modifier = Modifier.fillMaxWidth().height(52.dp),
+                        shape = RoundedCornerShape(14.dp)
+                    ) { Text("شروع تمرین", fontSize = 17.sp, fontWeight = FontWeight.Bold) }
+                }
+            }
+        }
+    ) { pad ->
+        Column(
+            Modifier
+                .fillMaxSize()
+                .padding(pad)
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 20.dp, vertical = 8.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            Text(def.title, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
+            if (def.note.isNotBlank()) {
+                Column(
+                    Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(16.dp))
+                        .background(colors.primaryContainer)
+                        .padding(16.dp)
+                ) {
+                    Text("💡 نکته‌ی امروز", fontWeight = FontWeight.Bold, color = colors.onPrimaryContainer)
+                    Spacer(Modifier.height(6.dp))
+                    Text(def.note, color = colors.onPrimaryContainer, style = MaterialTheme.typography.bodyLarge)
+                }
+            }
+            if (def.words.isNotEmpty()) {
+                Text("واژه‌های امروز", fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(top = 4.dp))
+                def.words.forEach { IntroRow(it, speaker) }
+            }
+            if (def.phrases.isNotEmpty()) {
+                Text("جمله‌های امروز", fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(top = 4.dp))
+                def.phrases.forEach { IntroRow(it, speaker) }
+            }
+            Spacer(Modifier.height(8.dp))
+        }
+    }
+}
+
+@Composable
+private fun IntroRow(item: Item, speaker: Speaker) {
+    val colors = MaterialTheme.colorScheme
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(14.dp))
+            .background(colors.surface)
+            .clickable { speaker.speak(item.fr) }
+            .padding(horizontal = 14.dp, vertical = 10.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Text("🔊", fontSize = 20.sp)
+        Spacer(Modifier.size(12.dp))
+        Column(Modifier.weight(1f)) {
+            Text(item.fr, style = MaterialTheme.typography.titleMedium.auto(), fontWeight = FontWeight.SemiBold)
+            Text(item.fa, color = colors.onSurfaceVariant, fontSize = 14.sp)
         }
     }
 }
