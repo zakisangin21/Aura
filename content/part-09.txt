@@ -1,0 +1,327 @@
+@unit|32|وجه التزامی|خواسته، احساس، تردید و ضرورت|🧠|B1
+@day|چه وقت التزامی؟
+N|«Subjonctif» بعد از «que» می‌آید و حالت ذهنی دارد: خواسته، ضرورت، احساس، شک. بعد از «il faut que» حتماً التزامی بیاید.
+W|il faut que|لازم است که
+W|je veux que|می‌خواهم که
+W|pour que|برای اینکه
+W|bien que|اگرچه
+W|avant que|پیش از اینکه
+W|afin que|به‌منظور اینکه
+W|jusqu'à ce que|تا اینکه
+P|Il faut que je parte maintenant|باید همین حالا بروم
+P|Je veux que tu viennes avec nous|می‌خواهم تو با ما بیایی
+P|Bien qu'il soit fatigué il travaille|اگرچه خسته است کار می‌کند
+@day|ساختن subjonctif
+N|ریشه‌ی ils در حال + e، es، e، ions، iez، ent: que je parle، que tu parles، qu'il parle، que nous parlions، que vous parliez، qu'ils parlent.
+W|que je parle|که من صحبت کنم
+W|que tu parles|که تو صحبت کنی
+W|qu'il parle|که او صحبت کند
+W|que nous parlions|که ما صحبت کنیم
+W|que vous parliez|که شما صحبت کنید
+W|qu'ils parlent|که آن‌ها صحبت کنند
+W|le subjonctif|وجه التزامی
+P|Il faut que tu parles plus lentement|باید آهسته‌تر صحبت کنی
+P|Je veux que vous mangiez bien|می‌خواهم خوب غذا بخورید
+P|Il faut qu'ils finissent aujourd'hui|باید امروز تمام کنند
+@day|ریشه‌های بی‌قاعده
+N|بعضی فعل‌ها ریشه‌ی التزامی ویژه دارند: être ← sois، avoir ← aie، aller ← aille، faire ← fasse، pouvoir ← puisse، vouloir ← veuille، savoir ← sache.
+W|que je sois|که من باشم
+W|que j'aie|که من داشته باشم
+W|que j'aille|که من بروم
+W|que je fasse|که من انجام دهم
+W|que je puisse|که من بتوانم
+W|que je veuille|که من بخواهم
+W|que je sache|که من بدانم
+P|Il faut que je sois à l'heure|باید به‌موقع باشم
+P|Il faut que j'aille à la banque|باید به بانک بروم
+P|Je veux que tu fasses tes devoirs|می‌خواهم تکالیفت را انجام دهی
+@day|احساسات
+N|بعد از احساسات (خوشحالی، ترس، تأسف) التزامی می‌آید: je suis content que tu sois là. اگر فاعل یکی باشد مصدر می‌آید: je suis content d'être ici.
+W|je suis content que|خوشحالم که
+W|je suis triste que|ناراحتم که
+W|j'ai peur que|می‌ترسم که
+W|c'est dommage que|حیف است که
+W|ça m'étonne que|تعجب می‌کنم که
+W|je regrette que|متأسفم که
+W|je suis désolé que|متأسفم که (عذرخواهی)
+P|Je suis content que tu sois là|خوشحالم که تو اینجایی
+P|C'est dommage que tu ne puisses pas venir|حیف است که نمی‌توانی بیایی
+P|J'ai peur qu'il soit malade|می‌ترسم که او بیمار باشد
+@day|ضرورت
+N|عبارت‌های بی‌شخص مثل «il est nécessaire que»، «il est important que»، «il vaut mieux que» همه التزامی می‌گیرند.
+W|il est nécessaire que|ضروری است که
+W|il est important que|مهم است که
+W|il vaut mieux que|بهتر است که
+W|il est possible que|ممکن است که
+W|il est essentiel que|اساسی است که
+W|il est temps que|وقت آن است که
+W|il est regrettable que|جای تأسف است که
+P|Il est important que tu sois honnête|مهم است که صادق باشی
+P|Il vaut mieux que nous partions tôt|بهتر است زود برویم
+P|Il est temps que tu dormes|وقت آن است که بخوابی
+@day|شک
+N|وقتی مطمئن نیستی، التزامی می‌آید: je doute que، je ne crois pas que. اما «je pense que» (مثبت) با حال ساده می‌آید.
+W|je doute que|شک دارم که
+W|je ne crois pas que|باور ندارم که
+W|il est peu probable que|بعید است که
+W|il se peut que|امکان دارد که
+W|je ne pense pas que|فکر نمی‌کنم که
+W|il est impossible que|غیرممکن است که
+W|je ne suis pas sûr que|مطمئن نیستم که
+P|Je doute qu'il vienne|شک دارم که او بیاید
+P|Je ne pense pas que ce soit possible|فکر نمی‌کنم این ممکن باشد
+P|Il se peut qu'il pleuve ce soir|ممکن است امشب باران ببارد
+@day|خواسته و دستور
+N|فعل‌های خواسته و دستور هم التزامی می‌خواهند: je souhaite que، j'exige que، je préfère que، j'attends que.
+W|je souhaite que|آرزو دارم که
+W|j'exige que|اصرار دارم که
+W|je préfère que|ترجیح می‌دهم که
+W|j'aimerais que|دوست دارم که
+W|je demande que|درخواست می‌کنم که
+W|je propose que|پیشنهاد می‌کنم که
+W|j'attends que|منتظرم که
+P|Je préfère que tu restes ici|ترجیح می‌دهم تو اینجا بمانی
+P|J'attends que le train arrive|منتظرم قطار برسد
+P|Je propose que nous partions demain|پیشنهاد می‌کنم فردا برویم
+@day|التزامی یا مصدر؟
+N|اگر فاعل دو فعل یکی باشد، مصدر با «de/pour/avant de» می‌آید: je pars avant de manger. اگر فرق کند، «que» + التزامی.
+W|afin de|برای
+W|sans que|بدون اینکه
+W|à moins de|مگر اینکه (مصدر)
+W|de peur que|از ترس اینکه
+W|de peur de|از ترس
+W|de manière que|به نحوی که
+W|en attendant que|تا زمانی که
+P|Il sort sans que je le sache|او بیرون می‌رود بدون اینکه من بدانم
+P|Je parle lentement afin de mieux me faire comprendre|آهسته صحبت می‌کنم تا بهتر فهمیده شوم
+P|Il travaille de peur de perdre son poste|او از ترس از دست دادن کارش کار می‌کند
+@day|عبارت‌های ثابت
+N|«Pourvu que» یعنی «به شرط اینکه / امیدوارم که». «Quoi que» یعنی «هر چه». «Quel que soit» یعنی «هر چه که باشد».
+W|pourvu que|به شرط اینکه
+W|quoi que|هر چه
+W|qui que|هر کس
+W|où que|هر جا که
+W|que ce soit|چه باشد
+W|quel que soit|هر چه باشد
+W|coûte que coûte|به هر قیمتی
+P|Pourvu qu'il fasse beau demain|امیدوارم فردا هوا خوب باشد
+P|Quoi que tu fasses je serai là|هر کاری بکنی من هستم
+P|Où que tu ailles je viendrai|هر جا بروی می‌آیم
+@unit|33|ضمیرهای y و en و موصولی|حذف تکرار و ساختن جمله‌های پیچیده|🧵|B1
+@day|ضمیر y
+N|«Y» جای «à + چیز / مکان» را می‌گیرد: je vais à Paris ← j'y vais. «Allons-y!» یعنی «بریم!». «Y» قبل از فعل می‌آید.
+W|j'y vais|من آنجا می‌روم
+W|j'y habite|آنجا زندگی می‌کنم
+W|j'y pense|به آن فکر می‌کنم
+W|allons-y|برویم
+W|il y est|او آنجاست
+W|tu y es allé|تو آنجا رفتی
+W|nous y serons|ما آنجا خواهیم بود
+P|Tu vas à la bibliothèque J'y vais aussi|به کتابخانه می‌روی؟ من هم آنجا می‌روم
+P|Je pense à mon voyage j'y pense souvent|به سفرم فکر می‌کنم اغلب به آن فکر می‌کنم
+P|Allons-y il est tard|برویم دیر شده است
+@day|ضمیر en برای مقدار
+N|«En» جای «de + اسم» (مقدار) را می‌گیرد: j'ai deux frères ← j'en ai deux. در منفی: je n'en ai pas.
+W|j'en veux|از آن می‌خواهم
+W|j'en ai|از آن دارم
+W|j'en prends|از آن می‌گیرم
+W|il y en a|از آن وجود دارد
+W|je n'en ai pas|از آن ندارم
+W|j'en mange|از آن می‌خورم
+W|nous en avons|ما از آن داریم
+P|Tu veux du thé Oui j'en veux|چای می‌خواهی؟ بله می‌خواهم
+P|Il y en a trois sur la table|سه تا از آن روی میز هست
+P|Je n'en ai plus|دیگر از آن ندارم
+@day|ضمیر en برای de
+N|«En» جای هر «de + چیز» را می‌گیرد: je viens de Paris ← j'en viens. «S'occuper de» ← je m'en occupe.
+W|j'en viens|من از آنجا می‌آیم
+W|je m'en souviens|آن را به یاد دارم
+W|je m'en occupe|از آن مراقبت می‌کنم
+W|il en parle|او درباره‌ی آن صحبت می‌کند
+W|elle en a besoin|او به آن نیاز دارد
+W|j'en suis fier|به آن افتخار می‌کنم
+W|tu en as envie|تو هوسش را داری
+P|J'ai besoin d'un stylo J'en ai besoin maintenant|به یک خودکار نیاز دارم همین حالا نیاز دارم
+P|Il parle de son voyage il en parle toujours|او درباره‌ی سفرش حرف می‌زند همیشه درباره‌اش حرف می‌زند
+P|Je m'en occupe demain|فردا خودم رسیدگی می‌کنم
+@day|ضمایر موصولی
+N|ضمیرهای نسبی: qui (فاعل)، que (مفعول)، où (مکان/زمان)، dont (با de). «Ce qui» و «ce que» یعنی «آنچه».
+W|ce qui|آنچه (فاعل)
+W|ce dont|آنچه (با de)
+W|celui qui|کسی که
+W|tout ce que|هر آنچه
+W|dont|که (با de)
+W|lequel|کدام یک
+W|auquel|که به آن
+P|Voici ce qui m'intéresse|این چیزی است که برایم جالب است
+P|C'est le livre dont je t'ai parlé|این کتابی است که درباره‌اش به تو گفتم
+P|Dis-moi tout ce que tu sais|هر آنچه می‌دانی به من بگو
+@day|ساختن جمله با موصول
+N|مثال‌ها: la ville où j'habite (شهری که در آن زندگی می‌کنم)، la personne dont je parle، le livre que je lis، l'homme qui travaille ici.
+W|la ville où|شهری که در آن
+W|la personne dont|شخصی که درباره‌اش
+W|le livre que|کتابی که
+W|l'homme qui|مردی که
+W|la chose dont|چیزی که درباره‌اش
+W|le jour où|روزی که
+W|la raison pour laquelle|دلیلی که به خاطرش
+P|C'est la ville où je suis né|این شهری است که در آن به دنیا آمدم
+P|Voici la raison pour laquelle je suis ici|این دلیلی است که به خاطرش اینجا هستم
+P|Le jour où je suis arrivé il pleuvait|روزی که رسیدم باران می‌بارید
+@day|ضمایر نامعین
+N|«Quelqu'un» یعنی کسی و «quelque chose» یعنی چیزی. «N'importe quoi» یعنی هر چیزی (یا چرند). «Chacun» یعنی هر کس.
+W|quelqu'un|کسی
+W|quelque chose|چیزی
+W|chacun|هر کس
+W|certains|برخی
+W|n'importe quoi|هر چیزی
+W|n'importe qui|هر کسی
+W|n'importe où|هر جایی
+P|Quelqu'un a frappé à la porte|کسی در زد
+P|Chacun a son opinion|هر کس نظر خودش را دارد
+P|Il dit n'importe quoi|او هر چیزی می‌گوید
+@day|مکان و موقعیت
+N|«Ailleurs» یعنی جای دیگر. «Autour» یعنی دور تا دور. «Au milieu» وسط. «À l'intérieur» داخل و «à l'extérieur» بیرون.
+W|ailleurs|جای دیگر
+W|autour|اطراف
+W|au milieu|وسط
+W|au-dessus|بالای
+W|au-dessous|زیر
+W|à l'intérieur|داخل
+W|à l'extérieur|بیرون
+P|Il y a un parc au milieu de la ville|در وسط شهر پارکی هست
+P|Les enfants jouent à l'extérieur|بچه‌ها بیرون بازی می‌کنند
+P|Je voudrais vivre ailleurs|دوست دارم جای دیگری زندگی کنم
+@day|پیوندهای سخن
+N|«En fait» یعنی در واقع. «Par contre» یعنی در مقابل. «Bref» یعنی خلاصه. «C'est-à-dire» یعنی «یعنی». «D'ailleurs» یعنی «تازه».
+W|d'ailleurs|تازه
+W|par exemple|برای مثال
+W|c'est-à-dire|یعنی
+W|en fait|در واقع
+W|en revanche|در مقابل
+W|par contre|در عوض
+W|bref|خلاصه
+P|Je n'aime pas le sport en revanche j'adore la lecture|ورزش را دوست ندارم اما مطالعه را خیلی دوست دارم
+P|En fait je ne suis pas d'accord|در واقع من موافق نیستم
+P|Bref nous avons passé une belle soirée|خلاصه شب خوبی گذراندیم
+@day|به‌سبب و علی‌رغم
+N|«Malgré» یعنی با وجود. «Grâce à» یعنی به لطف (مثبت). «À cause de» یعنی به‌خاطر (منفی). «Au lieu de» یعنی «به‌جای».
+W|malgré|با وجود
+W|grâce à|به لطف
+W|à cause de|به خاطر (علت منفی)
+W|en raison de|به دلیل
+W|au lieu de|به‌جای
+W|en dépit de|علی‌رغم
+W|quant à|اما درباره‌ی
+P|Malgré la pluie nous sommes sortis|با وجود باران بیرون رفتیم
+P|J'ai réussi grâce à toi|به لطف تو موفق شدم
+P|Le vol est annulé à cause de la neige|پرواز به خاطر برف لغو شده است
+@unit|34|نظر و بحث|دفاع از نظر، موافقت و مخالفت|🗣|B1
+@day|نظر دادن
+N|«Je pense que» و «je crois que» + حال ساده. «À mon avis» و «selon moi» یعنی به نظر من. این‌ها شروع‌کننده‌ی هر بحث‌اند.
+W|je pense que|فکر می‌کنم که
+W|je crois que|باور دارم که
+W|à mon avis|به نظر من
+W|selon moi|بر اساس نظر من
+W|je trouve que|به نظرم که
+W|d'après moi|از نظر من
+W|je suis convaincu que|متقاعدم که
+P|À mon avis c'est une bonne idée|به نظر من ایده‌ی خوبی است
+P|Je trouve que ce film est trop long|به نظرم این فیلم زیادی طولانی است
+P|Je suis convaincu que tu as raison|متقاعدم که حق با توست
+@day|موافق و مخالف
+N|«Je suis pour» یعنی موافقم و «je suis contre» یعنی مخالفم. «Tu as raison» حق با توست و «tu as tort» اشتباه می‌کنی. «Au contraire» یعنی «برعکس».
+W|absolument|کاملاً
+W|précisément|دقیقاً
+W|au contraire|برعکس
+W|je suis pour|من موافقم
+W|je suis contre|من مخالفم
+W|tu as raison|حق با توست
+W|tu as tort|اشتباه می‌کنی
+P|Tu as raison je suis d'accord|حق با توست موافقم
+P|Au contraire je pense que c'est facile|برعکس فکر می‌کنم آسان است
+P|Je suis contre cette idée|من با این ایده مخالفم
+@day|دلیل و مثال
+N|«Un argument» دلیل یا استدلال است. «Une conclusion» نتیجه‌گیری. «Un exemple» مثال. «Un fait» یک واقعیت.
+W|l'argument|استدلال
+W|la raison|دلیل
+W|la conclusion|نتیجه‌گیری
+W|l'exemple|مثال
+W|le fait|واقعیت
+W|la thèse|فرضیه‌ی اصلی
+W|l'opinion|عقیده
+P|Voici mon premier argument|این اولین استدلال من است
+P|Donnez-moi un exemple s'il vous plaît|لطفاً یک مثال بزنید
+P|C'est un fait pas une opinion|این یک واقعیت است نه یک عقیده
+@day|مرتب کردن استدلال
+N|برای سازماندهی سخن: premièrement، deuxièmement، d'une part ... d'autre part، de plus، en outre، en conclusion.
+W|premièrement|اول
+W|deuxièmement|دوم
+W|d'une part|از یک سو
+W|d'autre part|از سوی دیگر
+W|en conclusion|در نتیجه
+W|de plus|علاوه بر این
+W|en outre|به‌علاوه
+P|Premièrement il faut être patient|اول باید صبور بود
+P|D'une part c'est cher d'autre part c'est loin|از یک سو گران است از سوی دیگر دور است
+P|En conclusion je suis d'accord avec vous|در نتیجه با شما موافقم
+@day|نرم کردن نظر
+N|«Certes ... mais» یعنی «درست است که ... ولی». «Toutefois» یعنی «با این حال». «Il me semble que» یعنی «به نظرم می‌رسد».
+W|certes|البته
+W|toutefois|با این همه
+W|il est vrai que|درست است که
+W|il faut reconnaître que|باید اذعان کرد که
+W|il me semble que|به نظرم می‌رسد که
+W|relativement|نسبتاً
+W|dans une certaine mesure|تا حدی
+P|Certes c'est cher mais c'est de bonne qualité|البته گران است اما با کیفیت است
+P|Il me semble que tu exagères|به نظرم اغراق می‌کنی
+P|Dans une certaine mesure vous avez raison|تا حدی حق با شماست
+@day|فعل‌های بحث
+N|«Discuter» به معنی گفتگو کردن و «débattre» یعنی بحث و جدل. «Convaincre» یعنی متقاعد کردن و «persuader» یعنی راضی کردن.
+W|débattre|بحث کردن
+W|discuter|گفتگو کردن
+W|défendre|دفاع کردن
+W|contester|اعتراض کردن
+W|convaincre|متقاعد کردن
+W|persuader|قانع کردن
+W|réfuter|رد کردن (استدلال)
+P|Nous avons discuté pendant deux heures|ما دو ساعت گفتگو کردیم
+P|Il défend son opinion|او از عقیده‌اش دفاع می‌کند
+P|Elle a réussi à me convaincre|او موفق شد مرا متقاعد کند
+@day|مفاهیم اجتماعی
+N|«La loi» قانون و «le citoyen» شهروند است. «La démocratie» دموکراسی و «l'égalité» برابری. «Liberté، égalité، fraternité» شعار فرانسه است.
+W|l'égalité|برابری
+W|la justice|عدالت
+W|la loi|قانون
+W|le citoyen|شهروند
+W|la démocratie|دموکراسی
+W|la responsabilité|مسئولیت
+W|le débat|مناظره
+P|Tous les citoyens sont égaux devant la loi|همه‌ی شهروندان پیش قانون برابرند
+P|La liberté d'expression est un droit|آزادی بیان یک حق است
+P|Le débat commence à vingt heures|مناظره ساعت بیست شروع می‌شود
+@day|اخلاق
+N|«Honnête» یعنی صادق و درستکار. «Juste» هم «عادلانه» هم «فقط» است. «Équitable» یعنی منصفانه. «Tolérant» یعنی بردبار.
+W|le bien|نیکی
+W|honnête|صادق
+W|juste|عادل
+W|injuste|ناعادلانه
+W|tolérant|بردبار
+W|respectueux|محترم
+W|équitable|منصفانه
+P|Il est honnête et respectueux|او صادق و محترم است
+P|Cette décision est injuste|این تصمیم ناعادلانه است
+P|Il faut être tolérant avec les autres|باید با دیگران بردبار بود
+@day|واکنش‌های عاطفی
+N|«Ça me choque» یعنی «مرا شوکه می‌کند». «Ça m'énerve» یعنی «عصبانیم می‌کند». «Ça me touche» یعنی «مرا تحت تأثیر قرار می‌دهد».
+W|ça me révolte|مرا برمی‌آشوبد
+W|ça me choque|مرا شوکه می‌کند
+W|ça m'inquiète|نگرانم می‌کند
+W|ça me touche|مرا متأثر می‌کند
+W|ça m'étonne|مرا متعجب می‌کند
+W|ça me fait plaisir|خوشحالم می‌کند
+W|ça m'énerve|عصبانیم می‌کند
+P|Cette nouvelle me choque|این خبر مرا شوکه می‌کند
+P|Ça me fait plaisir de te voir|از دیدنت خوشحالم
+P|Ton histoire me touche beaucoup|داستان تو مرا خیلی متأثر می‌کند

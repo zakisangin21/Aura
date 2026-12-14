@@ -1,0 +1,436 @@
+@unit|17|هتل و گردشگری|از رزرو اتاق تا بازدید از موزه|🏨|A2
+@day|ورود به هتل
+N|وقتی وارد هتل می‌شوی بگو «J'ai une réservation au nom de ...» یعنی «به نام ... رزرو دارم». «Une chambre double» اتاق دونفره است و «simple» اتاق یک‌نفره.
+W|la réception|پذیرش
+W|le réceptionniste|مسئول پذیرش
+W|la chambre double|اتاق دونفره
+W|la chambre simple|اتاق یک‌نفره
+W|le séjour|اقامت
+W|la nuitée|یک شب اقامت
+W|l'étage|طبقه
+P|J'ai une réservation au nom de Karimi|من به نام کریمی رزرو دارم
+P|Avez-vous une chambre libre|اتاق خالی دارید؟
+P|Je voudrais une chambre simple pour trois nuits|یک اتاق یک‌نفره برای سه شب می‌خواهم
+@day|امکانات هتل
+N|«Le wifi» را فرانسوی‌ها «ouifi» تلفظ می‌کنند. «Le mot de passe» یعنی رمز عبور و همیشه روی کارت اتاق یا پذیرش داده می‌شود.
+W|le wifi|وای‌فای
+W|la climatisation|تهویه‌ی مطبوع
+W|le chauffage|گرمایش
+W|la piscine|استخر
+W|le service|خدمات
+W|le mot de passe|رمز عبور
+W|la salle de sport|باشگاه ورزشی
+P|Quel est le mot de passe du wifi|رمز وای‌فای چیست؟
+P|Y a-t-il une piscine dans l'hôtel|آیا در هتل استخر هست؟
+P|Le chauffage ne marche pas|گرمایش کار نمی‌کند
+@day|ثبت‌نام و خروج
+N|«Régler» یعنی تسویه‌حساب کردن و «libérer la chambre» یعنی اتاق را تحویل دادن. معمولاً ساعت خروج حدود ۱۱ تا ۱۲ ظهر است.
+W|s'installer|جا گرفتن
+W|régler|تسویه کردن
+W|libérer|تخلیه کردن
+W|la caution|ودیعه
+W|la facture|فاکتور
+W|la fiche|برگه‌ی ثبت
+W|la carte d'identité|کارت شناسایی
+P|Je vais régler la note ce soir|من امشب صورت‌حساب را تسویه می‌کنم
+P|Il faut libérer la chambre avant midi|باید قبل از ظهر اتاق را تخلیه کرد
+P|Pouvez-vous me donner la facture|می‌توانید فاکتور را به من بدهید؟
+@day|وقتی چیزی خراب است
+N|«Il n'y a plus de» یعنی «دیگر ... نیست»: il n'y a plus d'eau chaude. برای درخواست تعمیر بگو «pouvez-vous réparer».
+W|cassé|شکسته / خراب
+W|la fuite|نشتی
+W|l'eau chaude|آب گرم
+W|le robinet|شیر آب
+W|l'ampoule|لامپ
+W|réparer|تعمیر کردن
+W|remplacer|عوض کردن
+P|Il n'y a plus d'eau chaude|دیگر آب گرم نیست
+P|La lampe ne marche pas|چراغ کار نمی‌کند
+P|Pouvez-vous réparer le robinet|می‌توانید شیر آب را تعمیر کنید؟
+@day|اداره‌ی گردشگری
+N|«L'office de tourisme» در هر شهر فرانسه هست و نقشه‌ی رایگان و پیشنهاد گردش می‌دهد. «Le guide» هم راهنمای گردشگری است هم کتاب راهنما.
+W|l'office de tourisme|اداره‌ی گردشگری
+W|la visite|بازدید
+W|le guide|راهنما
+W|le musée|موزه
+W|le monument|بنای تاریخی
+W|le château|قصر
+W|la cathédrale|کلیسای جامع
+P|Je voudrais une visite guidée|یک بازدید با راهنما می‌خواهم
+P|Le musée est ouvert tous les jours|موزه هر روز باز است
+P|Le château est très ancien|قصر خیلی قدیمی است
+@day|جاهای دیدنی
+N|«La mosquée» مسجد است و در فرانسه مسجدهای مشهوری مثل مسجد بزرگ پاریس هست. «La tour Eiffel» نماد پاریس است.
+W|l'église|کلیسا
+W|la mosquée|مسجد
+W|le palais|کاخ
+W|la tour|برج
+W|le parc|پارک
+W|la plage|ساحل
+W|le lac|دریاچه
+P|La tour Eiffel est à Paris|برج ایفل در پاریس است
+P|Nous visitons la grande mosquée|ما از مسجد بزرگ بازدید می‌کنیم
+P|La plage est très belle en été|ساحل در تابستان خیلی زیبا است
+@day|بلیت و نمایشگاه
+N|«Le tarif réduit» برای دانشجوها، کودکان و بازنشسته‌هاست. وقتی کارت دانشجویی همراهت باشد در بسیاری موزه‌ها ورودی ارزان‌تر یا رایگان می‌شود.
+W|le ticket d'entrée|بلیت ورودی
+W|l'exposition|نمایشگاه
+W|la file d'attente|صف انتظار
+W|le tarif réduit|تعرفه‌ی کاهش‌یافته
+W|l'audioguide|راهنمای صوتی
+W|la brochure|بروشور
+W|le voyageur|مسافر
+P|Un ticket d'entrée s'il vous plaît|یک بلیت ورودی لطفاً
+P|Y a-t-il un tarif réduit pour les étudiants|برای دانشجوها تعرفه‌ی کاهش‌یافته هست؟
+P|L'exposition est gratuite le dimanche|نمایشگاه یکشنبه‌ها رایگان است
+@day|یادگاری و عکس
+N|«Le timbre» یعنی تمبر. کارت‌پستال را در فرانسه از «tabac» و دکه‌ها می‌خرند و تمبرش را از پست.
+W|le souvenir|یادگاری
+W|la carte postale|کارت‌پستال
+W|l'appareil photo|دوربین
+W|la photo|عکس
+W|le timbre|تمبر
+W|l'artisanat|صنایع دستی
+W|le magnet|آهن‌ربای یادگاری
+P|Je voudrais envoyer une carte postale|می‌خواهم یک کارت‌پستال بفرستم
+P|Pouvez-vous prendre une photo|می‌توانید یک عکس بگیرید؟
+P|J'achète des souvenirs pour ma famille|برای خانواده‌ام سوغاتی می‌خرم
+@day|نظر و شکایت
+N|«Se plaindre» یعنی شکایت کردن و ضمیر انعکاسی دارد. برای شکایت مؤدبانه بگو: «Je voudrais faire une réclamation».
+W|l'avis|نظر
+W|la réclamation|شکایت
+W|se plaindre|شکایت کردن
+W|regretter|پشیمان بودن
+W|satisfait|راضی
+W|déçu|ناامید
+W|inadmissible|غیرقابل‌قبول
+P|Je suis très satisfait de l'hôtel|من از هتل خیلی راضی‌ام
+P|Je voudrais faire une réclamation|می‌خواهم شکایت ثبت کنم
+P|C'est inadmissible|این غیرقابل‌قبول است
+@unit|18|هوا و طبیعت|آب‌وهوا، منظره، حیوانات و گیاهان|⛅|A2
+@day|آب‌وهوا
+N|«Le temps» هم «زمان» است و هم «هوا». «La météo» پیش‌بینی هوا است و از رادیو و تلویزیون هر روز پخش می‌شود.
+W|le temps|هوا (و زمان)
+W|la météo|پیش‌بینی هوا
+W|le soleil|خورشید
+W|la pluie|باران
+W|le vent|باد
+W|le nuage|ابر
+W|la neige|برف
+P|Quel temps fait-il aujourd'hui|امروز هوا چطور است؟
+P|La météo annonce de la pluie|پیش‌بینی هوا باران را اعلام می‌کند
+P|Il y a beaucoup de vent|باد زیادی هست
+@day|هوا چطور است؟
+N|برای هوا از «il fait» استفاده می‌کنیم: il fait beau (هوا خوب است)، il fait mauvais (هوا بد است). برای باران و برف فعل مستقل داریم: il pleut، il neige.
+W|il fait beau|هوا خوب است
+W|il fait mauvais|هوا بد است
+W|il pleut|باران می‌بارد
+W|il neige|برف می‌بارد
+W|il y a du soleil|آفتابی است
+W|il y a des nuages|ابری است
+W|il fait gris|هوا گرفته است
+P|Il fait beau ce matin|امروز صبح هوا خوب است
+P|Il pleut depuis hier|از دیروز باران می‌بارد
+P|En hiver il neige souvent|در زمستان اغلب برف می‌بارد
+@day|دما
+N|دمای هوا در فرانسه با سانتی‌گراد است مثل ایران: «Il fait vingt degrés» یعنی هوا بیست درجه است.
+W|la température|دما
+W|le degré|درجه
+W|doux|ملایم
+W|glacial|یخ‌زده
+W|humide|مرطوب
+W|sec|خشک
+W|tiède|ولرم
+P|La température est de quinze degrés|دما پانزده درجه است
+P|L'hiver est doux ici|زمستان اینجا ملایم است
+P|L'air est très sec|هوا خیلی خشک است
+@day|پدیده‌های طبیعی
+N|«L'orage» رعدوبرق شدید و «la tempête» طوفان بزرگ است. «La canicule» موج گرمای شدید تابستان است.
+W|l'orage|رعدوبرق
+W|la tempête|طوفان
+W|l'éclair|برق
+W|le tonnerre|رعد
+W|le brouillard|مه
+W|la canicule|موج گرما
+W|l'arc-en-ciel|رنگین‌کمان
+P|Il y a un orage ce soir|امشب رعدوبرق هست
+P|Le brouillard est épais ce matin|امروز صبح مه غلیظ است
+P|Regarde l'arc-en-ciel|رنگین‌کمان را ببین
+@day|مناظر طبیعی
+N|«La mer» دریا است و «la mer Caspienne» دریای خزر؛ «l'océan» اقیانوس. بعضی کلمه‌ها شبیه فارسی‌اند: «le désert» (کویر).
+W|la montagne|کوه
+W|la mer|دریا
+W|la rivière|رودخانه
+W|la forêt|جنگل
+W|le désert|کویر
+W|la colline|تپه
+W|l'île|جزیره
+P|Nous allons à la montagne en hiver|ما در زمستان به کوه می‌رویم
+P|La mer Caspienne est au nord de l'Iran|دریای خزر در شمال ایران است
+P|La forêt est calme le matin|جنگل صبح‌ها آرام است
+@day|طبیعت بیشتر
+N|«Le fleuve» رودخانه‌ی بزرگی است که به دریا می‌ریزد و «la rivière» به رودخانه‌ی کوچک‌تر می‌ریزد. «La campagne» یعنی روستا و دشت.
+W|le fleuve|رود بزرگ
+W|la campagne|حومه / دشت
+W|la vallée|دره
+W|la côte|ساحل (خط ساحلی)
+W|la falaise|صخره‌ی ساحلی
+W|la grotte|غار
+W|le volcan|آتشفشان
+P|Je préfère vivre à la campagne|من ترجیح می‌دهم در دشت زندگی کنم
+P|La Loire est un grand fleuve|لوآر یک رود بزرگ است
+P|Le volcan est endormi|آتشفشان خفته است
+@day|حیوانات
+N|«Le chien» سگ و «le chat» گربه است. «Un animal de compagnie» یعنی حیوان خانگی.
+W|le chien|سگ
+W|le chat|گربه
+W|l'oiseau|پرنده
+W|le cheval|اسب
+W|la vache|گاو ماده
+W|le mouton|گوسفند
+W|l'animal|حیوان
+P|J'ai un chat et un chien|من یک گربه و یک سگ دارم
+P|L'oiseau chante le matin|پرنده صبح‌ها آواز می‌خواند
+P|Les vaches mangent de l'herbe|گاوها علف می‌خورند
+@day|گیاهان
+N|«Une fleur» گل است و «une plante» گیاه. «Les feuilles mortes» برگ‌های ریخته در پاییز است.
+W|l'arbre|درخت
+W|la fleur|گل
+W|l'herbe|علف
+W|la feuille|برگ
+W|la plante|گیاه
+W|la graine|دانه
+W|la racine|ریشه
+P|Il y a un grand arbre dans le jardin|در باغ یک درخت بزرگ هست
+P|Elle arrose les fleurs|او گل‌ها را آب می‌دهد
+P|Les feuilles tombent en automne|برگ‌ها در پاییز می‌ریزند
+@day|آسمان و جهت‌ها
+N|جهت‌ها: le nord، le sud، l'est، l'ouest. «L'est» مثل «est» (فعل بودن) نوشته می‌شود ولی تلفظ «اِست» دارد.
+W|le nord|شمال
+W|le sud|جنوب
+W|l'est|شرق
+W|l'ouest|غرب
+W|la lune|ماه
+W|l'étoile|ستاره
+W|le ciel|آسمان
+P|Le soleil se lève à l'est|خورشید از شرق طلوع می‌کند
+P|Il y a beaucoup d'étoiles dans le ciel|در آسمان ستاره‌های زیادی هست
+P|La Suisse est au sud de l'Allemagne|سوئیس جنوب آلمان است
+@unit|19|کار و شغل|مشاغل، مصاحبه، دفتر و تلفن|💼|A2
+@day|مشاغل بیشتر
+N|بسیاری از شغل‌ها برای زن و مرد یکی‌اند: «un ingénieur، une ingénieure». برای زنان گاهی e می‌گیرند. «Un avocat» وکیل و «une avocate» وکیل زن.
+W|le mécanicien|مکانیک
+W|le journaliste|روزنامه‌نگار
+W|le coiffeur|آرایشگر
+W|le plombier|لوله‌کش
+W|l'électricien|برق‌کار
+W|le boulanger|نانوا
+W|l'architecte|معمار
+P|Mon père est ingénieur|پدرم مهندس است
+P|Ma sœur est infirmière|خواهرم پرستار است
+P|Le plombier arrive demain|لوله‌کش فردا می‌آید
+@day|محل کار
+N|«L'entreprise» و «la société» هر دو شرکت‌اند. «Le patron» رئیس شرکت است و «l'équipe» گروه کاری.
+W|l'entreprise|شرکت
+W|l'usine|کارخانه
+W|l'atelier|کارگاه
+W|la société|شرکت (حقوقی)
+W|le chantier|کارگاه ساختمانی
+W|l'équipe|تیم
+W|le patron|رئیس
+P|Il travaille dans une grande entreprise|او در یک شرکت بزرگ کار می‌کند
+P|L'usine est à côté de la ville|کارخانه کنار شهر است
+P|Notre équipe est très sympa|تیم ما خیلی دوست‌داشتنی است
+@day|پیدا کردن کار
+N|«Le CV» با «ce-vé» تلفظ می‌شود. «Un entretien» یعنی مصاحبه‌ی کاری. «Le salaire» حقوق ماهانه است.
+W|le CV|رزومه
+W|la lettre de motivation|نامه‌ی انگیزه
+W|l'entretien|مصاحبه
+W|le poste|سمت
+W|le salaire|حقوق
+W|le contrat|قرارداد
+W|l'offre d'emploi|آگهی استخدام
+P|J'envoie mon CV demain|من فردا رزومه‌ام را می‌فرستم
+P|J'ai un entretien lundi matin|دوشنبه صبح مصاحبه دارم
+P|Je cherche un poste dans le marketing|من دنبال سمتی در بازاریابی هستم
+@day|مدیر و همکار
+N|«Le chef» هم «سرآشپز» و هم «رئیس» است. «Le stagiaire» یعنی کارآموز؛ برای زنان «la stagiaire».
+W|le directeur|مدیر (مرد)
+W|la directrice|مدیر (زن)
+W|le chef|سرپرست
+W|le stagiaire|کارآموز
+W|le supérieur|مافوق
+W|l'employé|کارمند
+W|l'associé|شریک
+P|Le directeur est en réunion|مدیر در جلسه است
+P|Mon chef est très gentil|رئیس من خیلی مهربان است
+P|Elle est stagiaire dans notre société|او در شرکت ما کارآموز است
+@day|وظایف
+N|«Gérer» یعنی اداره کردن و «vérifier» یعنی بررسی کردن. «Signer» با g تلفظ نمی‌شود: «سینیه».
+W|gérer|مدیریت کردن
+W|vérifier|بررسی کردن
+W|envoyer|فرستادن
+W|classer|بایگانی کردن
+W|imprimer|چاپ کردن
+W|signer|امضا کردن
+W|organiser un rendez-vous|ترتیب دادن قرار
+P|Je dois vérifier ce document|من باید این سند را بررسی کنم
+P|Pouvez-vous envoyer l'email aujourd'hui|می‌توانید ایمیل را امروز بفرستید؟
+P|Il répond aux clients|او به مشتری‌ها پاسخ می‌دهد
+@day|لوازم اداری
+N|«Le courrier» نامه‌ها و پست است. «L'agenda» دفتر برنامه است و «le dossier» هم پرونده است هم پوشه.
+W|l'imprimante|چاپگر
+W|le dossier|پرونده
+W|le document|سند
+W|le courrier|نامه‌ها
+W|le calendrier|تقویم
+W|le classeur|زونکن
+W|l'agenda|دفتر برنامه
+P|L'imprimante ne marche pas|چاپگر کار نمی‌کند
+P|Le dossier est sur mon bureau|پرونده روی میز کار من است
+P|Je regarde mon agenda|به دفتر برنامه‌ام نگاه می‌کنم
+@day|ساعت و مرخصی
+N|«Le temps partiel» یعنی نیمه‌وقت. در فرانسه معمولاً کارمندان پنج هفته مرخصی سالانه دارند: «les congés payés».
+W|le temps plein|تمام‌وقت
+W|le temps partiel|نیمه‌وقت
+W|les congés|مرخصی
+W|les vacances|تعطیلات
+W|la retraite|بازنشستگی
+W|le chômage|بیکاری
+W|l'heure supplémentaire|اضافه‌کاری
+P|Je travaille à temps partiel|من نیمه‌وقت کار می‌کنم
+P|Je suis en congé la semaine prochaine|من هفته‌ی بعد مرخصی هستم
+P|Mon père est à la retraite|پدرم بازنشسته است
+@day|تلفن اداری
+N|«Allô» را فقط برای پاسخ به تلفن می‌گوییم. «Ne quittez pas» یعنی «گوشی را نگه دارید». «Un instant» یعنی «لحظه‌ای».
+W|décrocher|گوشی را برداشتن
+W|raccrocher|قطع کردن
+W|la ligne|خط
+W|la sonnerie|زنگ تلفن
+W|rappeler|دوباره زنگ زدن
+W|patienter|صبر کردن
+W|la messagerie|پیام‌گیر
+P|Allô je voudrais parler à madame Martin|الو می‌خواهم با خانم مارتن صحبت کنم
+P|Ne quittez pas s'il vous plaît|لطفاً گوشی را نگه دارید
+P|Je vous rappelle demain|فردا دوباره با شما تماس می‌گیرم
+@day|مهارت‌ها
+N|«Un diplôme» مدرک دانشگاهی است و «une formation» دوره‌ی آموزشی. «Motivé» یعنی با انگیزه.
+W|la compétence|مهارت
+W|l'expérience|تجربه
+W|le diplôme|مدرک تحصیلی
+W|la formation|آموزش
+W|motivé|با انگیزه
+W|efficace|کارآمد
+W|compétent|شایسته
+P|J'ai trois ans d'expérience|من سه سال تجربه دارم
+P|Elle est très motivée|او خیلی با انگیزه است
+P|Il a un diplôme d'ingénieur|او مدرک مهندسی دارد
+@unit|20|درس و دانشگاه|مدرسه، رشته‌ها، امتحان و کتابخانه|🎓|A2
+@day|مدرسه و دانشگاه
+N|در فرانسه «le collège» دوره‌ی راهنمایی است و «le lycée» دبیرستان؛ «l'université» دانشگاه. «Un étudiant» دانشجو است نه دانش‌آموز.
+W|l'université|دانشگاه
+W|le collège|راهنمایی
+W|le lycée|دبیرستان
+W|le diplômé|فارغ‌التحصیل
+W|la faculté|دانشکده
+W|le campus|محوطه‌ی دانشگاه
+W|l'école primaire|دبستان
+P|Elle est étudiante à l'université de Lyon|او دانشجوی دانشگاه لیون است
+P|Mon frère va au lycée|برادرم به دبیرستان می‌رود
+P|Le campus est très grand|محوطه‌ی دانشگاه خیلی بزرگ است
+@day|درس‌ها (۱)
+N|اسم درس‌ها معمولاً با حرف تعریف می‌آیند: j'aime les mathématiques، j'étudie l'histoire. «Les maths» کوتاه‌شده‌ی محاوره‌ای است.
+W|les mathématiques|ریاضیات
+W|l'histoire|تاریخ
+W|la géographie|جغرافیا
+W|la physique|فیزیک
+W|la chimie|شیمی
+W|la biologie|زیست‌شناسی
+W|la philosophie|فلسفه
+P|J'aime les mathématiques|من ریاضیات را دوست دارم
+P|Elle étudie la chimie à l'université|او در دانشگاه شیمی می‌خواند
+P|L'histoire de France est intéressante|تاریخ فرانسه جالب است
+@day|درس‌ها (۲)
+N|«Le droit» یعنی حقوق (رشته‌ی دانشگاهی). «L'informatique» علوم کامپیوتر است و فرانسوی‌ها «informatique» را به جای «computer science» می‌گویند.
+W|la littérature|ادبیات
+W|l'informatique|علوم کامپیوتر
+W|l'économie|اقتصاد
+W|le droit|حقوق
+W|la médecine|پزشکی
+W|l'art|هنر
+W|la science|علم
+P|Je veux étudier l'informatique|می‌خواهم علوم کامپیوتر بخوانم
+P|La littérature persane est célèbre|ادبیات فارسی مشهور است
+P|Il étudie le droit|او حقوق می‌خواند
+@day|در کلاس
+N|«Le cartable» کیف مدرسه است. «La gomme» پاک‌کن است، «le crayon» مداد و «la règle» خط‌کش.
+W|le tableau|تخته
+W|la craie|گچ
+W|le cartable|کیف مدرسه
+W|la règle|خط‌کش
+W|le crayon|مداد
+W|la gomme|پاک‌کن
+W|la calculatrice|ماشین‌حساب
+P|Le professeur écrit au tableau|معلم روی تخته می‌نویسد
+P|Je n'ai pas de crayon|من مداد ندارم
+P|Pouvez-vous me prêter une gomme|می‌توانید یک پاک‌کن به من قرض بدهید؟
+@day|امتحان
+N|«Réussir un examen» یعنی در امتحان قبول شدن و «échouer» رد شدن. نمره‌ها در فرانسه از ۲۰ هستند: «dix sur vingt» یعنی نمره‌ی قبولی.
+W|l'examen|امتحان
+W|la note|نمره
+W|réussir|موفق شدن
+W|échouer|ناموفق شدن
+W|le résultat|نتیجه
+W|le devoir|تکلیف
+W|le contrôle|آزمون کلاسی
+P|J'ai un examen demain|من فردا امتحان دارم
+P|Il a eu dix-huit sur vingt|او هجده از بیست گرفته است
+P|Elle a réussi son examen|او امتحانش را قبول شده است
+@day|یادگیری
+N|«Réviser» یعنی مرور کردن قبل از امتحان. «Retenir» یعنی به خاطر سپردن. «Traduire» ترجمه کردن است.
+W|apprendre|یاد گرفتن
+W|réviser|مرور کردن
+W|résumer|خلاصه کردن
+W|retenir|به خاطر سپردن
+W|expliquer|توضیح دادن
+W|corriger|تصحیح کردن
+W|traduire|ترجمه کردن
+P|J'apprends le français depuis un an|من یک سال است فرانسوی یاد می‌گیرم
+P|Pouvez-vous expliquer cette phrase|می‌توانید این جمله را توضیح دهید؟
+P|Je révise avant l'examen|من پیش از امتحان مرور می‌کنم
+@day|کلاس و درس
+N|«L'enseignant» هر معلم و استاد را می‌گوید. «Un exposé» سخنرانی دانشجویی کوتاه است. «Le thème» موضوع کلی است.
+W|le cours|کلاس / درس
+W|l'exposé|ارائه
+W|l'enseignant|آموزگار
+W|le sujet|موضوع
+W|la consigne|دستورالعمل
+W|l'explication|توضیح
+W|le thème|مضمون
+P|Le cours commence à huit heures|کلاس ساعت هشت شروع می‌شود
+P|Je prépare un exposé sur la France|من یک ارائه درباره‌ی فرانسه آماده می‌کنم
+P|Je n'ai pas la réponse|من جواب را ندارم
+@day|زبان‌آموزی
+N|«La prononciation» تلفظ است و «l'accent» لهجه. «Une phrase» جمله است و «un mot» کلمه.
+W|la grammaire|دستور زبان
+W|le vocabulaire|واژگان
+W|la prononciation|تلفظ
+W|l'accent|لهجه
+W|la lettre|حرف (الفبا)
+W|la syllabe|هجا
+W|le verbe|فعل
+P|La grammaire française est difficile|دستور زبان فرانسوی سخت است
+P|Je veux améliorer ma prononciation|می‌خواهم تلفظم را بهتر کنم
+P|Comment dit-on ce mot en français|این کلمه را به فرانسوی چطور می‌گویند؟
+@day|کتابخانه
+N|«Emprunter» یعنی قرض گرفتن و «rendre» یعنی پس دادن. «La revue» مجله‌ی علمی است و «l'article» مقاله.
+W|la bibliothèque|کتابخانه
+W|emprunter|قرض گرفتن
+W|rendre|پس دادن
+W|la recherche|پژوهش
+W|l'article|مقاله
+W|la revue|مجله
+W|le dictionnaire|فرهنگ لغت
+P|Je vais à la bibliothèque|من به کتابخانه می‌روم
+P|Il faut rendre le livre mardi|باید کتاب را سه‌شنبه پس داد
+P|Je cherche un dictionnaire français persan|دنبال یک فرهنگ لغت فرانسوی فارسی می‌گردم

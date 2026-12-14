@@ -1,0 +1,436 @@
+@unit|21|گذشته‌ی نقلی با avoir|گفتن آنچه دیروز و هفته‌ی پیش کردی|⏪|A2
+@day|ساختن گذشته‌ی نقلی
+N|گذشته‌ی نقلی = avoir صرف‌شده + اسم مفعول: j'ai mangé (خوردم). برای فعل‌های -er اسم مفعول با پایان «é» ساخته می‌شود: parler ← parlé.
+W|j'ai mangé|خوردم
+W|tu as parlé|صحبت کردی
+W|il a travaillé|او کار کرد
+W|nous avons chanté|آواز خواندیم
+W|vous avez regardé|تماشا کردید
+W|ils ont écouté|گوش دادند
+W|le participe passé|اسم مفعول
+P|J'ai mangé une pizza hier|دیروز پیتزا خوردم
+P|Nous avons parlé avec le directeur|با مدیر صحبت کردیم
+P|Elle a écouté de la musique|او موسیقی گوش داد
+@day|اسم مفعول بی‌قاعده (۱)
+N|این اسم‌های مفعول را باید حفظ کرد: faire ← fait، prendre ← pris، avoir ← eu، être ← été، dire ← dit، voir ← vu، boire ← bu.
+W|j'ai fait|انجام دادم
+W|j'ai pris|گرفتم
+W|j'ai eu|داشتم
+W|j'ai été|بودم
+W|j'ai dit|گفتم
+W|j'ai vu|دیدم
+W|j'ai bu|نوشیدم
+P|J'ai fait mes devoirs|من تکالیفم را انجام دادم
+P|Nous avons pris un taxi|ما تاکسی گرفتیم
+P|Elle a eu de la chance|او شانس آورد
+@day|اسم مفعول بی‌قاعده (۲)
+N|ادامه: lire ← lu، écrire ← écrit، mettre ← mis، pouvoir ← pu، vouloir ← voulu، devoir ← dû، savoir ← su.
+W|j'ai lu|خواندم
+W|j'ai écrit|نوشتم
+W|j'ai mis|گذاشتم
+W|j'ai pu|توانستم
+W|j'ai voulu|خواستم
+W|j'ai dû|مجبور شدم
+W|j'ai su|فهمیدم
+P|J'ai lu ce livre en deux jours|من این کتاب را در دو روز خواندم
+P|Il a écrit une lettre à son ami|او نامه‌ای به دوستش نوشت
+P|Je n'ai pas pu venir hier|دیروز نتوانستم بیایم
+@day|فعل‌های -ir و -re
+N|فعل‌های -ir: finir ← fini، choisir ← choisi. فعل‌های -re: attendre ← attendu، vendre ← vendu، perdre ← perdu، répondre ← répondu.
+W|j'ai fini|تمام کردم
+W|j'ai choisi|انتخاب کردم
+W|j'ai attendu|منتظر ماندم
+W|j'ai vendu|فروختم
+W|j'ai perdu|گم کردم
+W|j'ai répondu|پاسخ دادم
+W|j'ai entendu|شنیدم
+P|J'ai fini mon travail à six heures|کارم را ساعت شش تمام کردم
+P|Il a perdu son portefeuille|او کیف پولش را گم کرد
+P|Elle a vendu sa voiture|او ماشینش را فروخت
+@day|منفی در گذشته
+N|در گذشته‌ی نقلی «ne ... pas» دور فعل کمکی می‌آید: je n'ai pas mangé. همین قاعده برای rien، personne و jamais هم برقرار است.
+W|rien|هیچ چیز
+W|personne|هیچ‌کس
+W|rien du tout|هیچ چیز اصلاً
+W|plus jamais|دیگر هرگز
+W|plus rien|دیگر هیچ چیز
+W|plus personne|دیگر هیچ‌کس
+W|pas encore|هنوز نه
+P|Je n'ai rien mangé ce matin|امروز صبح هیچ چیز نخوردم
+P|Je n'ai vu personne dans la rue|در خیابان هیچ‌کس را ندیدم
+P|Nous n'avons pas encore commandé|ما هنوز سفارش نداده‌ایم
+@day|گذشته چه وقت بود؟
+N|«Dernier» بعد از اسم می‌آید: la semaine dernière، le mois dernier. «Il y a» + مدت یعنی «پیش از»: il y a deux jours = دو روز پیش.
+W|la semaine dernière|هفته‌ی پیش
+W|le mois dernier|ماه پیش
+W|l'année dernière|سال گذشته
+W|ce matin|امروز صبح
+W|tout à l'heure|چند لحظه پیش / چند لحظه بعد
+W|récemment|به‌تازگی
+W|autrefois|در گذشته
+P|La semaine dernière nous sommes restés à la maison|هفته‌ی پیش در خانه ماندیم
+P|Il y a deux jours j'ai vu Paul|دو روز پیش پل را دیدم
+P|J'ai appelé ma mère ce matin|امروز صبح به مادرم زنگ زدم
+@day|سفر و تجربه
+N|«Découvrir» یعنی کشف کردن و اسم مفعولش «découvert» است. «Adorer» (خیلی دوست داشتن) در گذشته هم تغییر ساده‌ای دارد: j'ai adoré.
+W|j'ai visité|بازدید کردم
+W|j'ai rencontré|ملاقات کردم
+W|j'ai acheté|خریدم
+W|j'ai réservé|رزرو کردم
+W|j'ai loué|اجاره کردم
+W|j'ai découvert|کشف کردم
+W|j'ai adoré|خیلی دوست داشتم
+P|J'ai visité le Louvre l'an dernier|پارسال لوور را دیدم
+P|Nous avons loué une voiture à l'aéroport|ما در فرودگاه ماشین اجاره کردیم
+P|J'ai adoré cette ville|من این شهر را خیلی دوست داشتم
+@day|روایت کردن
+N|برای تعریف کردن ماجرا از این کلمه‌ها استفاده کن: d'abord (اول)، ensuite (بعد)، puis (سپس)، enfin (سرانجام). به ماجرا نظم می‌دهند.
+W|d'abord|ابتدا
+W|ensuite|بعد
+W|puis|سپس
+W|après|پس از
+W|enfin|سرانجام
+W|finalement|در نهایت
+W|pendant|در طول
+P|D'abord nous avons mangé puis nous avons marché|اول غذا خوردیم و بعد راه رفتیم
+P|Pendant le voyage j'ai lu deux livres|در طول سفر دو کتاب خواندم
+P|Enfin nous sommes arrivés à l'hôtel|سرانجام به هتل رسیدیم
+@day|پرسش در گذشته
+N|برای پرسش، فعل کمکی و ضمیر جابه‌جا می‌شوند و بین آن‌ها خط تیره می‌آید: as-tu mangé؟ Qu'as-tu fait؟ برای «il/elle» بعد از مصوت یک -t- می‌آید: a-t-il.
+W|as-tu|آیا ... داری (تو)
+W|avez-vous mangé|آیا خورده‌اید
+W|a-t-il|آیا او ... دارد
+W|a-t-elle|آیا او (زن) ... دارد
+W|ont-ils|آیا آن‌ها ... دارند
+W|avons-nous|آیا ما ... داریم
+W|qu'as-tu fait|چه کردی
+P|Qu'as-tu fait ce week-end|آخر هفته چه کردی؟
+P|Avez-vous mangé au restaurant hier soir|دیشب در رستوران غذا خوردید؟
+P|A-t-elle fini son travail|آیا او کارش را تمام کرده است؟
+@unit|22|گذشته‌ی نقلی با être|فعل‌های حرکتی و انعکاسی|🧳|A2
+@day|فعل‌های حرکتی (۱)
+N|حدود ۱۵ فعل حرکتی گذشته‌ی نقلی‌شان با être ساخته می‌شود: aller ← je suis allé، venir ← je suis venu، arriver ← arrivé، partir ← parti، entrer ← entré، sortir ← sorti، rester ← resté.
+W|je suis allé|رفتم
+W|je suis venu|آمدم
+W|je suis arrivé|رسیدم
+W|je suis parti|رفتم (ترک کردم)
+W|je suis entré|وارد شدم
+W|je suis sorti|بیرون رفتم
+W|je suis resté|ماندم
+P|Je suis allé au cinéma hier soir|دیشب به سینما رفتم
+P|Il est arrivé à huit heures|او ساعت هشت رسید
+P|Nous sommes restés chez nous|ما در خانه ماندیم
+@day|فعل‌های حرکتی (۲)
+N|ادامه: monter ← monté، descendre ← descendu، tomber ← tombé، naître ← né، mourir ← mort، retourner ← retourné، rentrer ← rentré.
+W|je suis monté|بالا رفتم
+W|je suis descendu|پایین آمدم
+W|je suis tombé|افتادم
+W|je suis né|به دنیا آمدم
+W|il est mort|او مرد
+W|je suis retourné|برگشتم
+W|je suis rentré|به خانه برگشتم
+P|Je suis né en mille neuf cent quatre-vingt-dix|من در ۱۹۹۰ به دنیا آمدم
+P|Elle est tombée dans l'escalier|او روی پله‌ها افتاد
+P|Je suis rentré très tard|من خیلی دیر برگشتم
+@day|هماهنگی با فاعل
+N|با être، اسم مفعول مثل صفت با فاعل مطابقت می‌کند: elle est allée (e)، ils sont allés (s)، elles sont allées (es).
+W|elle est allée|او رفت
+W|ils sont allés|آن‌ها رفتند
+W|elles sont allées|آن‌ها (زن) رفتند
+W|nous sommes partis|ما رفتیم
+W|vous êtes venus|شما آمدید
+W|elle est arrivée|او رسید
+W|il est resté|او ماند
+P|Marie est allée au marché|ماری به بازار رفت
+P|Mes parents sont arrivés hier|پدر و مادرم دیروز رسیدند
+P|Elles sont parties en vacances|آن‌ها به تعطیلات رفتند
+@day|فعل‌های انعکاسی در گذشته
+N|فعل‌های انعکاسی همیشه با être ساخته می‌شوند: je me suis levé، elle s'est habillée. اسم مفعول معمولاً با فاعل مطابقت دارد.
+W|je me suis levé|بلند شدم
+W|tu t'es couché|خوابیدی
+W|il s'est lavé|او خودش را شست
+W|elle s'est habillée|او لباس پوشید
+W|nous nous sommes dépêchés|عجله کردیم
+W|vous vous êtes reposés|استراحت کردید
+W|ils se sont promenés|آن‌ها قدم زدند
+P|Je me suis levé à six heures ce matin|امروز صبح ساعت شش بلند شدم
+P|Elle s'est couchée très tard|او خیلی دیر خوابید
+P|Nous nous sommes bien amusés|ما خیلی خوش گذراندیم
+@day|اصطلاح‌های دستوری
+N|«L'auxiliaire» فعل کمکی است: avoir یا être. «L'accord» یعنی هماهنگی. این اصطلاح‌ها را در کتاب‌های گرامر می‌بینی.
+W|l'auxiliaire|فعل کمکی
+W|l'accord|هماهنگی
+W|le masculin|مذکر
+W|le féminin|مؤنث
+W|le singulier|مفرد
+W|le pluriel|جمع
+W|la conjugaison|صرف فعل
+P|Quelle est la règle pour cet accord|قاعده‌ی این هماهنگی چیست؟
+P|Le verbe est au pluriel|فعل جمع است
+P|Il faut choisir le bon auxiliaire|باید فعل کمکی درست را انتخاب کرد
+@day|چه وقت؟
+N|«Hier soir» دیشب و «hier matin» دیروز صبح است. «Samedi dernier» یعنی شنبه‌ی گذشته. «Ce week-end» اگر به گذشته بگوییم یعنی همین آخر هفته‌ای که گذشت.
+W|hier soir|دیشب
+W|hier matin|دیروز صبح
+W|samedi dernier|شنبه‌ی پیش
+W|dimanche dernier|یکشنبه‌ی پیش
+W|l'été dernier|تابستان پیش
+W|l'hiver dernier|زمستان پیش
+W|ce week-end|این آخر هفته
+P|Hier soir nous sommes sortis avec des amis|دیشب با دوستان بیرون رفتیم
+P|Samedi dernier je suis allé à Genève|شنبه‌ی پیش به ژنو رفتم
+P|L'été dernier nous avons voyagé en Italie|تابستان پیش در ایتالیا سفر کردیم
+@day|تعطیلات و طبیعت‌گردی
+N|«La randonnée» یعنی پیاده‌روی طولانی در کوه و دشت. «Le camping» هم ایستگاه چادر زدن است و هم خود چادرنشینی.
+W|la randonnée|کوهپیمایی
+W|la croisière|گشت دریایی
+W|le camping|اردوگاه چادر
+W|la tente|چادر
+W|le sac de couchage|کیسه‌ی خواب
+W|le feu de camp|آتش اردو
+W|le circuit|مسیر گردشگری
+P|Nous avons fait une randonnée en montagne|ما در کوه کوهپیمایی کردیم
+P|Ils ont dormi dans une tente|آن‌ها در چادر خوابیدند
+P|Cette croisière était magnifique|آن گشت دریایی فوق‌العاده بود
+@day|رویدادها
+N|«L'anniversaire» هم تولد است هم سالگرد. «Joyeux anniversaire» یعنی تولدت مبارک. «Le match» مسابقه‌ی ورزشی است.
+W|la fête|جشن
+W|le mariage|عروسی
+W|l'anniversaire|تولد
+W|le concert|کنسرت
+W|le match|مسابقه
+W|le spectacle|نمایش
+W|la cérémonie|مراسم
+P|Nous sommes allés à un mariage|ما به یک عروسی رفتیم
+P|Elle a organisé une grande fête|او جشن بزرگی ترتیب داد
+P|Le concert a commencé à vingt heures|کنسرت ساعت بیست شروع شد
+@day|خاطره
+N|«Se souvenir de» و «se rappeler» هر دو یعنی به یاد آوردن. «Oublier» یعنی فراموش کردن. «Raconter» یعنی تعریف کردن.
+W|se souvenir|به یاد داشتن
+W|oublier|فراموش کردن
+W|se rappeler|به خاطر آوردن
+W|le moment|لحظه
+W|le récit|روایت
+W|l'aventure|ماجراجویی
+W|raconter|تعریف کردن
+P|Je me souviens de ce jour|من آن روز را به یاد دارم
+P|J'ai oublié mon parapluie|من چترم را فراموش کردم
+P|Raconte-moi ton voyage|سفرت را برایم تعریف کن
+@unit|23|آینده|برنامه‌ها، آرزوها و آینده‌ی ساده|🔮|A2
+@day|آینده‌ی نزدیک
+N|«Aller + مصدر» آینده‌ی نزدیک است: je vais partir. با قیدهای آینده می‌آید: demain، bientôt، la semaine prochaine.
+W|bientôt|به‌زودی
+W|prochain|بعدی
+W|la semaine prochaine|هفته‌ی بعد
+W|le mois prochain|ماه بعد
+W|l'année prochaine|سال بعد
+W|dans une heure|یک ساعت دیگر
+W|dans deux jours|دو روز دیگر
+P|Je vais partir bientôt|به‌زودی می‌روم
+P|Nous allons voyager l'année prochaine|ما سال بعد سفر خواهیم کرد
+P|Le train arrive dans une heure|قطار یک ساعت دیگر می‌رسد
+@day|آینده‌ی ساده
+N|آینده‌ی ساده = مصدر + پایان‌های -ai، -as، -a، -ons، -ez، -ont: je parlerai، tu parleras، il parlera، nous parlerons، vous parlerez، ils parleront.
+W|je parlerai|صحبت خواهم کرد
+W|tu parleras|صحبت خواهی کرد
+W|il parlera|او صحبت خواهد کرد
+W|nous parlerons|صحبت خواهیم کرد
+W|vous parlerez|صحبت خواهید کرد
+W|ils parleront|آن‌ها صحبت خواهند کرد
+W|je mangerai|خواهم خورد
+P|Demain je parlerai avec mon professeur|فردا با معلمم صحبت خواهم کرد
+P|Nous mangerons chez mes parents|ما خانه‌ی پدر و مادرم غذا خواهیم خورد
+P|Ils arriveront à midi|آن‌ها ظهر خواهند رسید
+@day|ریشه‌های بی‌قاعده
+N|بعضی فعل‌ها ریشه‌ی خاصی دارند: être ← ser-، avoir ← aur-، aller ← ir-، faire ← fer-، venir ← viendr-، pouvoir ← pourr-، vouloir ← voudr-.
+W|je serai|خواهم بود
+W|j'aurai|خواهم داشت
+W|j'irai|خواهم رفت
+W|je ferai|خواهم کرد
+W|je viendrai|خواهم آمد
+W|je pourrai|خواهم توانست
+W|je voudrai|خواهم خواست
+P|Je serai à la maison à dix heures|ساعت ده در خانه خواهم بود
+P|Nous irons à Paris en juillet|ما در ژوئیه به پاریس خواهیم رفت
+P|Demain j'aurai un examen|فردا امتحان خواهم داشت
+@day|آینده‌ی بیشتر
+N|«Il faut» در آینده می‌شود «il faudra» و «il y a» می‌شود «il y aura». این‌ها خیلی پرکاربردند.
+W|je verrai|خواهم دید
+W|je saurai|خواهم دانست
+W|je devrai|مجبور خواهم شد
+W|il faudra|لازم خواهد بود
+W|il y aura|وجود خواهد داشت
+W|je prendrai|خواهم گرفت
+W|je mettrai|خواهم گذاشت
+P|Il y aura beaucoup de monde|آدم‌های زیادی خواهند بود
+P|Je prendrai le train de huit heures|قطار ساعت هشت را خواهم گرفت
+P|Il faudra partir tôt|باید زود راه افتاد
+@day|آینده و برنامه
+N|«Un projet» هم یعنی طرح هم برنامه. «Espérer» یعنی امید داشتن و «souhaiter» یعنی آرزو کردن. هر دو معمولاً با مصدر یا «que» می‌آیند.
+W|le projet|طرح
+W|l'avenir|آینده
+W|le rêve|رؤیا
+W|l'objectif|هدف
+W|le but|مقصد / هدف
+W|espérer|امیدوار بودن
+W|souhaiter|آرزو کردن
+P|Mon rêve est de visiter Paris|رؤیای من دیدن پاریس است
+P|J'espère réussir mon examen|امیدوارم امتحانم را قبول شوم
+P|Quels sont vos projets pour l'avenir|برنامه‌های شما برای آینده چیست؟
+@day|شاید و حتماً
+N|«Peut-être» ممکن است اول جمله بیاید: peut-être que je viendrai. «Sûrement» یعنی «به احتمال زیاد» و «certainement» قوی‌تر است.
+W|possiblement|احتمالاً ممکن
+W|probablement|احتمالاً
+W|sûrement|مطمئناً
+W|certainement|حتماً
+W|sans doute|بی‌شک
+W|éventuellement|در صورت لزوم
+W|forcément|ناچار
+P|Peut-être que je viendrai demain|شاید فردا بیایم
+P|Il sera probablement en retard|او احتمالاً دیر خواهد کرد
+P|Nous irons certainement à la mer|ما حتماً به دریا خواهیم رفت
+@day|شرط و زمان
+N|«Si» + حال، آینده می‌دهد: si tu viens, je serai content. «Quand» و «dès que» با آینده‌ی ساده می‌آیند (برخلاف فارسی): quand tu arriveras.
+W|si|اگر
+W|lorsque|هنگامی که
+W|dès que|به‌محض اینکه
+W|pendant que|در حالی که
+W|avant de|پیش از
+W|jusqu'à|تا
+W|au moment où|در لحظه‌ای که
+P|Si tu viens je serai content|اگر بیایی خوشحال خواهم شد
+P|Dès que j'arriverai je t'appellerai|به‌محض رسیدن به تو زنگ می‌زنم
+P|Je lis pendant que tu cuisines|من مطالعه می‌کنم در حالی که تو آشپزی می‌کنی
+@day|تصمیم گرفتن
+N|«Décider de» + مصدر یعنی «تصمیم گرفتن به». «Hésiter» یعنی دودل بودن. «Reporter» یعنی «به بعد موکول کردن».
+W|prévoir|پیش‌بینی کردن
+W|planifier|برنامه‌ریزی کردن
+W|choisir|انتخاب کردن
+W|décider|تصمیم گرفتن
+W|hésiter|دودل بودن
+W|confirmer|تأیید کردن
+W|reporter|موکول کردن
+P|Nous avons décidé de partir demain|ما تصمیم گرفتیم فردا برویم
+P|Je vais confirmer la réservation|من رزرو را تأیید خواهم کرد
+P|Ils ont reporté la réunion|آن‌ها جلسه را به تعویق انداختند
+@day|آرزوهای خوب
+N|«Bonne chance» برای موفقیت و «bon courage» برای دلگرمی در کارهای سخت است. «Félicitations» برای تبریک به کار می‌رود.
+W|bonne chance|موفق باشی
+W|toutes mes félicitations|تبریکات صمیمانه
+W|bon voyage|سفر بخیر
+W|bonne année|سال نو مبارک
+W|joyeux anniversaire|تولدت مبارک
+W|soyez les bienvenus|خوش آمدید (جمع)
+W|bon courage|قوی باشید
+P|Bonne chance pour ton examen|برای امتحانت موفق باشی
+P|Félicitations pour ton mariage|برای عروسی‌ات تبریک می‌گویم
+P|Bienvenue à Paris|به پاریس خوش آمدید
+@unit|24|مقایسه کردن|بزرگ‌تر، بهتر، بیشترین و کمترین|⚖|A2
+@day|بیشتر و کمتر
+N|«Plus ... que» بیشتر از، «moins ... que» کمتر از، «aussi ... que» به اندازه‌ی. مثال: Paul est plus grand que Marie.
+W|plus de|بیشتر از (مقدار)
+W|moins de|کمتر از (مقدار)
+W|autant de|به همان اندازه
+W|tellement|آن‌قدر
+W|mieux|بهتر (قید)
+W|meilleur|بهتر (صفت)
+W|pire|بدتر
+P|Paul est plus grand que Marie|پل از ماری بلندتر است
+P|Cette voiture est moins chère que l'autre|این ماشین از آن یکی ارزان‌تر است
+P|Il parle mieux que moi|او از من بهتر صحبت می‌کند
+@day|بهترین و بدترین
+N|«Le plus» و «le moins» برای صفت‌های برترین: le plus grand، le moins cher. «La plus» برای مؤنث و «les plus» برای جمع است.
+W|le plus|بیشترین
+W|le moins|کمترین
+W|la plus|بیشترین (مؤنث)
+W|les plus|بیشترین (جمع)
+W|le plus grand|بزرگ‌ترین
+W|le plus petit|کوچک‌ترین
+W|le plus beau|زیباترین
+P|C'est le plus grand musée de Paris|این بزرگ‌ترین موزه‌ی پاریس است
+P|Elle est la plus intelligente de la classe|او باهوش‌ترین کلاس است
+P|Voici les plus beaux jardins de la ville|این‌ها زیباترین باغ‌های شهر هستند
+@day|صفت‌های مقایسه
+N|بسیاری از صفت‌ها جفت متضاد دارند: lent / rapide، faible / fort، lourd / léger، haut / bas.
+W|lent|کند
+W|faible|ضعیف
+W|lourd|سنگین
+W|haut|بلند (ارتفاع)
+W|bas|پایین
+W|profond|عمیق
+W|moderne|مدرن
+P|Ce train est très lent|این قطار خیلی کند است
+P|La valise est lourde|چمدان سنگین است
+P|Le lac est profond|دریاچه عمیق است
+@day|اندازه و سنجش
+N|«La longueur» طول، «la largeur» عرض و «la hauteur» ارتفاع است. «Le poids» وزن و «la vitesse» سرعت.
+W|la hauteur|ارتفاع
+W|la largeur|عرض
+W|la longueur|طول
+W|le poids|وزن
+W|la distance|فاصله
+W|la vitesse|سرعت
+W|la mesure|اندازه‌گیری
+P|Quelle est la hauteur de cette tour|ارتفاع این برج چقدر است؟
+P|La distance entre Paris et Lyon est grande|فاصله‌ی پاریس تا لیون زیاد است
+P|La vitesse est limitée à cent trente|سرعت به صد و سی محدود شده است
+@day|مثل هم، متفاوت
+N|«Pareil» و «semblable» هر دو یعنی مشابه. «La différence» یعنی تفاوت و «la ressemblance» یعنی شباهت.
+W|pareil|مثل هم
+W|semblable|مشابه
+W|différent|متفاوت
+W|identique|یکسان
+W|même|همان
+W|la différence|تفاوت
+W|la ressemblance|شباهت
+P|Nous avons la même voiture|ما ماشین یکسانی داریم
+P|Ces deux villes sont très différentes|این دو شهر خیلی متفاوت‌اند
+P|Quelle est la différence entre ces deux mots|تفاوت این دو کلمه چیست؟
+@day|مقدار و همه
+N|«Peu» کم و «plusieurs» چند. «Tout» و «tous» یعنی همه: tout le monde، tous les jours. «La plupart» یعنی بیشتر آن‌ها.
+W|peu|کم
+W|plusieurs|چند
+W|tout|همه / تمام
+W|tous|همه (جمع مذکر)
+W|aucun|هیچ‌کدام
+W|la plupart|بیشتر
+W|le tiers|یک‌سوم
+P|Il y a peu de monde ici|اینجا آدم کمی هست
+P|Tout le monde est content|همه راضی‌اند
+P|La plupart des élèves sont ici|بیشتر دانش‌آموزان اینجا هستند
+@day|ترجیح دادن
+N|«Aimer mieux» همان «préférer» است: j'aime mieux le thé. «Ça m'est égal» یعنی «برایم فرقی نمی‌کند». «Tant pis» یعنی «چه می‌شود کرد».
+W|aimer mieux|ترجیح دادن
+W|ça me plaît|به من خوش می‌آید
+W|ça m'est égal|برایم فرقی نمی‌کند
+W|tout à fait d'accord|کاملاً موافقم
+W|pas d'accord|موافق نیستم
+W|bien sûr|البته
+W|tant pis|عیبی ندارد
+P|J'aime mieux le thé que le café|من چای را بیشتر از قهوه دوست دارم
+P|Ça m'est égal|برایم فرقی نمی‌کند
+P|Nous sommes tout à fait d'accord|ما کاملاً موافقیم
+@day|شهرها و کشورها
+N|«La capitale» پایتخت است. «Le pays» کشور و «la région» منطقه یا استان. «Les habitants» مردم یک شهر.
+W|la population|جمعیت
+W|l'habitant|ساکن
+W|la capitale|پایتخت
+W|la région|منطقه
+W|la nation|ملت
+W|le continent|قاره
+W|le monde|جهان
+P|Paris est la capitale de la France|پاریس پایتخت فرانسه است
+P|Téhéran a plus d'habitants que Lyon|تهران ساکنان بیشتری از لیون دارد
+P|C'est le plus grand pays d'Europe|این بزرگ‌ترین کشور اروپاست
+@day|کیفیت و قیمت
+N|«Le rapport qualité-prix» یعنی «ارزش خرید نسبت به قیمت». برای چیز ارزان و خوب می‌گوییم: «le rapport qualité-prix est bon».
+W|la qualité|کیفیت
+W|la quantité|مقدار
+W|la valeur|ارزش
+W|abordable|مناسب (قیمت)
+W|luxueux|لوکس
+W|économique|ارزان / اقتصادی
+W|le rapport qualité-prix|ارزش خرید
+P|La qualité est meilleure ici|کیفیت اینجا بهتر است
+P|Ce restaurant est abordable|این رستوران قیمت مناسبی دارد
+P|Le rapport qualité-prix est excellent|ارزش خرید عالی است

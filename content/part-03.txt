@@ -1,0 +1,436 @@
+@unit|9|خانه و زندگی در آن|اتاق‌ها، وسایل و اجاره‌ی خانه|🏠|A1
+@day|اتاق‌های خانه
+N|«Salle de bains» یعنی حمام و «toilettes» همیشه جمع است و جدا از حمام قرار دارد. «Chambre» هم اتاق‌خواب است و هم اتاق به‌طور کلی.
+W|la maison|خانه (ویلایی)
+W|l'appartement|آپارتمان
+W|la chambre|اتاق‌خواب
+W|la cuisine|آشپزخانه
+W|le salon|اتاق پذیرایی
+W|la salle de bains|حمام
+W|les toilettes|دست‌شویی
+P|J'habite dans un petit appartement|من در یک آپارتمان کوچک زندگی می‌کنم
+P|La cuisine est à côté du salon|آشپزخانه کنار پذیرایی است
+P|Où sont les toilettes|دست‌شویی کجاست؟
+@day|مبلمان
+N|«Le canapé» مبل چندنفره است و «le fauteuil» مبل یک‌نفره. «Le bureau» هم میز کار است هم اتاق کار یا اداره.
+W|le lit|تخت
+W|la chaise|صندلی
+W|le canapé|مبل
+W|l'armoire|کمد لباس
+W|le bureau|میز کار
+W|l'étagère|قفسه
+W|le tapis|فرش
+P|Le lit est dans la chambre|تخت در اتاق‌خواب است
+P|Il y a un tapis sur le sol|روی زمین یک فرش هست
+P|Le canapé est très confortable|مبل خیلی راحت است
+@day|در آشپزخانه
+N|«Le verre» لیوان شیشه‌ای است ولی «la tasse» فنجان یا لیوان دسته‌دار است. «Un verre d'eau» یعنی یک لیوان آب.
+W|le frigo|یخچال
+W|le four|فر
+W|l'assiette|بشقاب
+W|le verre|لیوان
+W|la tasse|فنجان
+W|le couteau|چاقو
+W|la fourchette|چنگال
+P|Le frigo est dans la cuisine|یخچال در آشپزخانه است
+P|Je mets les assiettes sur la table|من بشقاب‌ها را روی میز می‌گذارم
+P|Une tasse de thé s'il vous plaît|یک فنجان چای لطفاً
+@day|حمام و اتاق‌خواب
+N|«Un oreiller» بالش است و «une couverture» پتو. اسم‌هایی که با مصوت شروع می‌شوند «l'» می‌گیرند حتی اگر مؤنث باشند: l'étagère.
+W|la douche|دوش
+W|le savon|صابون
+W|la serviette|حوله
+W|le miroir|آینه
+W|l'oreiller|بالش
+W|la couverture|پتو
+W|le rideau|پرده
+P|La serviette est dans la salle de bains|حوله در حمام است
+P|Je prends une douche le matin|من صبح دوش می‌گیرم
+P|Le miroir est sur le mur|آینه روی دیوار است
+@day|وسایل برقی و کلید
+N|«L'ordinateur» مذکر است و «la télévision» مؤنث. محاوره‌ای «télé» می‌گویند. «La clé» با دو شکل «clé» و «clef» نوشته می‌شود.
+W|la télévision|تلویزیون
+W|l'ordinateur|رایانه
+W|la lampe|چراغ
+W|la clé|کلید
+W|l'ascenseur|آسانسور
+W|la machine à laver|ماشین لباس‌شویی
+W|la prise|پریز
+P|Où est la clé de l'appartement|کلید آپارتمان کجاست؟
+P|L'ordinateur est sur le bureau|رایانه روی میز کار است
+P|L'ascenseur ne marche pas|آسانسور کار نمی‌کند
+@day|اجزای ساختمان
+N|«Le premier étage» در فرانسه یعنی طبقه‌ی بالای همکف (طبقه‌ی اول واقعی). همکف «le rez-de-chaussée» نام دارد.
+W|la porte|در
+W|la fenêtre|پنجره
+W|le mur|دیوار
+W|le toit|بام
+W|l'escalier|پله‌ها
+W|le balcon|بالکن
+W|le garage|پارکینگ
+P|Ouvrez la porte s'il vous plaît|لطفاً در را باز کنید
+P|J'habite au troisième étage|من در طبقه‌ی سوم زندگی می‌کنم
+P|La fenêtre est ouverte|پنجره باز است
+@day|هست و نیست
+N|«Il y a» هم برای مفرد و هم برای جمع به کار می‌رود: il y a un lit، il y a deux chaises. در منفی «il n'y a pas de» می‌شود و بعدش «de» می‌آید، نه «un/une».
+W|il y a|هست / وجود دارد
+W|il n'y a pas de|نیست / وجود ندارد
+W|ici|اینجا
+W|là|آنجا
+W|là-bas|آن‌طرف / آن دور
+W|partout|همه‌جا
+W|nulle part|هیچ‌جا
+P|Il y a trois chambres dans la maison|در این خانه سه اتاق‌خواب هست
+P|Il n'y a pas de balcon|بالکن ندارد
+P|Mes clés sont là-bas|کلیدهایم آن‌طرف است
+@day|اجاره و جابه‌جایی
+N|در فرانسه معمولاً اجاره‌ها ماهانه‌اند: le loyer par mois. «Déménager» یعنی خانه عوض کردن و اسباب‌کشی.
+W|louer|اجاره کردن
+W|le loyer|اجاره‌بها
+W|le propriétaire|صاحب‌خانه
+W|le locataire|مستأجر
+W|déménager|اسباب‌کشی کردن
+W|le meuble|مبل و اثاثیه
+W|la pièce|اتاق (بخشی از خانه)
+P|Je loue un appartement à Lyon|من در لیون یک آپارتمان اجاره کرده‌ام
+P|Le loyer est trop cher|اجاره خیلی گران است
+P|Nous déménageons en septembre|ما در سپتامبر اسباب‌کشی می‌کنیم
+@day|توصیف خانه
+N|«Meublé» یعنی مبله و «vide» خالی. در آگهی‌های اجاره‌ی فرانسه این دو کلمه خیلی مهم‌اند.
+W|confortable|راحت
+W|spacieux|جادار
+W|lumineux|روشن (پرنور)
+W|bruyant|پرسروصدا
+W|meublé|مبله
+W|ouvert|باز
+W|fermé|بسته
+P|Mon appartement est spacieux et lumineux|آپارتمان من جادار و پرنور است
+P|Le salon est ouvert sur la cuisine|پذیرایی به آشپزخانه باز است
+P|La rue est bruyante|خیابان پرسروصداست
+@unit|10|فعل‌های گروه اول|صرف فعل‌های -er و کارهای روزانه|🏃|A1
+@day|قاعده‌ی صرف -er
+N|بعد از حذف «er» این پایان‌ها را اضافه می‌کنیم: -e، -es، -e، -ons، -ez، -ent. در گفتار «chante / chantes / chante / chantent» یکسان تلفظ می‌شوند.
+W|chanter|آواز خواندن
+W|je chante|من آواز می‌خوانم
+W|tu chantes|تو آواز می‌خوانی
+W|il chante|او آواز می‌خواند
+W|nous chantons|ما آواز می‌خوانیم
+W|vous chantez|شما آواز می‌خوانید
+W|ils chantent|آن‌ها آواز می‌خوانند
+P|Je chante une chanson française|من یک آواز فرانسوی می‌خوانم
+P|Vous chantez très bien|شما خیلی خوب آواز می‌خوانید
+P|Ils chantent dans la rue|آن‌ها در خیابان آواز می‌خوانند
+@day|کارهای هر روز
+N|«Manger» یعنی خوردن غذا. «Travailler» با «à» (برای مکان) یا «comme» (برای شغل) می‌آید: je travaille comme professeur.
+W|manger|خوردن (غذا)
+W|travailler|کار کردن
+W|jouer|بازی کردن
+W|regarder|تماشا کردن
+W|écouter|گوش دادن
+W|danser|رقصیدن
+W|cuisiner|آشپزی کردن
+P|Je mange du pain le matin|من صبح نان می‌خورم
+P|Elle travaille dans une banque|او در بانک کار می‌کند
+P|Nous écoutons de la musique|ما موسیقی گوش می‌دهیم
+@day|جست‌وجو و پیدا کردن
+N|«Chercher» یعنی دنبال چیزی گشتن و بعدش حرف اضافه نمی‌گیرد: je cherche la clé. «Demander» هم همین‌طور: je demande l'adresse.
+W|chercher|جست‌وجو کردن
+W|trouver|پیدا کردن
+W|donner|دادن
+W|porter|پوشیدن / حمل کردن
+W|penser|فکر کردن
+W|demander|پرسیدن / درخواست کردن
+W|marcher|راه رفتن
+P|Je cherche mes clés|من دنبال کلیدهایم می‌گردم
+P|Il trouve un bon restaurant|او یک رستوران خوب پیدا می‌کند
+P|Elle demande l'adresse|او آدرس را می‌پرسد
+@day|آمدن و ماندن
+N|«Rentrer» یعنی به خانه برگشتن: je rentre à la maison. «Arriver» در برابر «quitter» است که مفعول مستقیم می‌گیرد: je quitte la maison.
+W|arriver|رسیدن
+W|rester|ماندن
+W|entrer|وارد شدن
+W|rentrer|برگشتن (به خانه)
+W|voyager|سفر کردن
+W|nager|شنا کردن
+W|quitter|ترک کردن
+P|Nous arrivons à Paris demain|ما فردا به پاریس می‌رسیم
+P|Je reste chez moi ce soir|من امشب در خانه می‌مانم
+P|Elle rentre à six heures|او ساعت شش به خانه برمی‌گردد
+@day|تغییر کوچک در نوشتن
+N|فعل‌های -ger برای حفظ تلفظ «ژ» در «nous» یک e می‌گیرند: nous mangeons. فعل‌های -cer هم c را به ç تبدیل می‌کنند: nous commençons.
+W|commencer|شروع کردن
+W|terminer|تمام کردن
+W|nous commençons|ما شروع می‌کنیم
+W|nous mangeons|ما می‌خوریم
+W|nous voyageons|ما سفر می‌کنیم
+W|nous nageons|ما شنا می‌کنیم
+W|étudier|مطالعه کردن
+P|Nous commençons à neuf heures|ما ساعت نه شروع می‌کنیم
+P|Nous mangeons ensemble le soir|ما شب‌ها با هم غذا می‌خوریم
+P|Je termine mon travail à cinq heures|من کارم را ساعت پنج تمام می‌کنم
+@day|ضمیر «on» و سوم‌شخص
+N|«On» در محاوره‌ی فرانسوی معمولاً یعنی «ما» و فعل را مثل «il» صرف می‌کنیم: on mange = ما می‌خوریم. «Elles» برای گروهی از زنان به کار می‌رود.
+W|tu manges|تو می‌خوری
+W|elle joue|او (زن) بازی می‌کند
+W|elles dansent|آن‌ها (زن) می‌رقصند
+W|ils écoutent|آن‌ها گوش می‌دهند
+W|je mange|من می‌خورم
+W|tu travailles|تو کار می‌کنی
+W|on regarde|ما تماشا می‌کنیم
+P|On mange à midi|ما ظهر غذا می‌خوریم
+P|Elles dansent très bien|آن‌ها خیلی خوب می‌رقصند
+P|Tu travailles le samedi|تو شنبه‌ها کار می‌کنی
+@day|پرسش‌ها
+N|«Est-ce que» را اول جمله بگذار تا آن را پرسشی کنی: est-ce que tu parles français؟ «Qu'est-ce que» یعنی «چه چیزی».
+W|est-ce que|(نشانه‌ی پرسش)
+W|qu'est-ce que|چه چیزی
+W|combien de|چند تا
+W|quoi|چه (چیزی)
+W|que|چه
+W|à qui|به چه کسی
+W|avec qui|با چه کسی
+P|Est-ce que tu parles français|آیا فرانسوی صحبت می‌کنی؟
+P|Qu'est-ce que vous cherchez|دنبال چه چیزی می‌گردید؟
+P|Avec qui travaillez-vous|با چه کسی کار می‌کنید؟
+@day|فعل‌های سرگرمی
+N|«Visiter» فقط برای جاها به کار می‌رود، نه آدم‌ها. برای دیدن آدم‌ها از «rendre visite à» استفاده کن.
+W|visiter|بازدید کردن
+W|téléphoner|تلفن کردن
+W|skier|اسکی کردن
+W|pêcher|ماهی گرفتن
+W|photographier|عکس گرفتن
+W|rêver|رؤیا دیدن
+W|organiser|سازمان‌دهی کردن
+P|Nous visitons un musée|ما از یک موزه بازدید می‌کنیم
+P|Je téléphone à ma mère|من به مادرم تلفن می‌کنم
+P|Ils skient en hiver|آن‌ها در زمستان اسکی می‌کنند
+@day|چگونه؟
+N|بسیاری از قیدها از صفت + «ment» ساخته می‌شوند: facile ← facilement، rapide ← rapidement. قیدها تغییر نمی‌کنند و معمولاً بعد از فعل می‌آیند.
+W|vite|سریع
+W|doucement|آرام
+W|facilement|به‌آسانی
+W|rarement|به‌ندرت
+W|rapidement|به‌سرعت
+W|soudain|ناگهان
+W|normalement|معمولاً
+P|Je parle un peu français|من کمی فرانسوی صحبت می‌کنم
+P|Il travaille beaucoup|او زیاد کار می‌کند
+P|Il marche doucement dans la rue|او در خیابان آرام راه می‌رود
+@unit|11|خرید و لباس|لباس، اندازه، پرداخت و تخفیف|🛍|A1
+@day|لباس‌ها
+N|«Un pantalon» در فرانسه مفرد است، برخلاف فارسی که «شلوار» مفرد و انگلیسی «pants» جمع. «Un pull» کوتاه‌شده‌ی «pull-over» و یعنی پلیور.
+W|la chemise|پیراهن
+W|le pantalon|شلوار
+W|la robe|لباس زنانه
+W|la jupe|دامن
+W|le pull|پلیور
+W|le manteau|پالتو
+W|la veste|کت
+P|Je porte une chemise blanche|من پیراهن سفید پوشیده‌ام
+P|Elle achète une robe rouge|او یک لباس قرمز می‌خرد
+P|Le manteau est très chaud|پالتو خیلی گرم است
+@day|کفش و متعلقات
+N|«Des chaussures» همیشه جمع است. «Une paire de» یعنی «یک جفت»: une paire de chaussures، une paire de gants.
+W|les chaussures|کفش‌ها
+W|les chaussettes|جوراب‌ها
+W|le chapeau|کلاه
+W|l'écharpe|شال گردن
+W|les gants|دستکش‌ها
+W|la ceinture|کمربند
+W|le sac|کیف
+P|J'ai besoin de nouvelles chaussures|من به کفش جدید نیاز دارم
+P|Elle porte une écharpe verte|او یک شال گردن سبز دارد
+P|Une paire de gants noirs|یک جفت دستکش سیاه
+@day|اندازه و پرو
+N|اندازه‌ی لباس «la taille» است و اندازه‌ی کفش «la pointure». در فرانسه سایز کفش بر پایه‌ی سیستم اروپایی است: مثلاً ۴۲.
+W|la taille|اندازه (لباس)
+W|la pointure|اندازه (کفش)
+W|essayer|امتحان کردن
+W|serré|تنگ
+W|ample|گشاد
+W|la cabine d'essayage|اتاق پرو
+W|l'étiquette|برچسب
+P|Quelle est votre taille|اندازه‌ی شما چند است؟
+P|Je peux essayer cette veste|می‌توانم این کت را امتحان کنم؟
+P|Elle est un peu serrée|کمی تنگ است
+@day|خریدن و فروختن
+N|«Acheter» با نوشتن تغییر می‌کند: j'achète، tu achètes، nous achetons. «Vendre» از گروه -re است: je vends.
+W|acheter|خریدن
+W|vendre|فروختن
+W|payer|پرداخت کردن
+W|coûter|هزینه داشتن
+W|dépenser|خرج کردن
+W|le vendeur|فروشنده (مرد)
+W|la vendeuse|فروشنده (زن)
+P|Combien coûte cette chemise|این پیراهن چند است؟
+P|Je voudrais acheter un manteau|می‌خواهم یک پالتو بخرم
+P|La vendeuse est très gentille|فروشنده خیلی مهربان است
+@day|پول و پرداخت
+N|«La monnaie» هم به معنای خرد پول است و هم برگشت پول. «Payer en espèces» یعنی نقدی پرداخت کردن.
+W|l'argent|پول
+W|les espèces|پول نقد
+W|la carte bancaire|کارت بانکی
+W|la monnaie|خرد / پول خرد
+W|le reçu|رسید
+W|la caisse|صندوق
+W|le portefeuille|کیف پول
+P|Je paie par carte bancaire|من با کارت بانکی پرداخت می‌کنم
+P|Avez-vous de la monnaie|پول خرد دارید؟
+P|La caisse est à gauche|صندوق سمت چپ است
+@day|تخفیف و هدیه
+N|«Les soldes» فصل حراج دولتی است و در فرانسه دو بار در سال (زمستان و تابستان) برگزار می‌شود. «La livraison» یعنی ارسال کالا به خانه.
+W|les soldes|حراج
+W|la promotion|پیشنهاد ویژه
+W|la réduction|تخفیف
+W|la livraison|ارسال
+W|le cadeau|هدیه
+W|le client|مشتری (مرد)
+W|la cliente|مشتری (زن)
+P|Il y a des soldes en janvier|در ژانویه حراج هست
+P|C'est un cadeau pour ma mère|این هدیه‌ای برای مادرم است
+P|La livraison est gratuite|ارسال رایگان است
+@day|در فروشگاه
+N|در فروشگاه معمولاً مؤدبانه می‌پرسیم: «avez-vous» یا «puis-je». «Tenez» را وقتی چیزی را به کسی می‌دهیم می‌گوییم: بفرمایید.
+W|je cherche|دنبال ... می‌گردم
+W|avez-vous|آیا دارید
+W|puis-je|آیا می‌توانم
+W|seulement|فقط
+W|autre chose|چیز دیگر
+W|c'est tout|همین است
+W|tenez|بفرمایید (بگیرید)
+P|Je voudrais un pull bleu|یک پلیور آبی می‌خواهم
+P|Avez-vous cette robe en rouge|آیا این لباس را به رنگ قرمز دارید؟
+P|C'est tout merci|همین است ممنون
+@day|پارچه و مد
+N|«Le cuir» چرم است و در مغازه‌های فرانسوی «cuir véritable» یعنی چرم واقعی. «La laine» برای لباس‌های زمستانی است.
+W|le coton|پنبه
+W|la laine|پشم
+W|le cuir|چرم
+W|la soie|ابریشم
+W|la mode|مد
+W|le style|سبک
+W|la marque|برند
+P|Ce pull est en laine|این پلیور از پشم است
+P|J'aime beaucoup ce style|این سبک را خیلی دوست دارم
+P|Cette marque est très connue|این برند خیلی معروف است
+@day|این و آن
+N|«Ce» برای مذکر، «cette» برای مؤنث، «ces» برای جمع و «cet» برای مذکر مصوت‌دار است: cet homme. «Celui-ci» یعنی «این یکی» و «celui-là» یعنی «آن یکی».
+W|ce|این (مذکر)
+W|cet|این (مذکر پیش از مصوت)
+W|cette|این (مؤنث)
+W|ces|این‌ها
+W|celui-ci|این یکی (مذکر)
+W|celle-ci|این یکی (مؤنث)
+W|ça|این / آن (محاوره)
+P|Je prends ce pantalon|من این شلوار را می‌گیرم
+P|Cette jupe est belle|این دامن زیبا است
+P|Combien coûtent ces chaussures|این کفش‌ها چند است؟
+@unit|12|در رستوران|سفارش، منو و گفتگو با گارسون|🍽|A1
+@day|سر میز
+N|«La carte» منوی کامل رستوران است و «le menu» غذای ثابت با قیمت مشخص (مثلاً ناهار با دسر). فرانسوی‌ها برای صورت‌حساب می‌گویند «l'addition».
+W|le serveur|گارسون
+W|la serveuse|پیشخدمت (زن)
+W|la carte|منوی رستوران
+W|le menu|منوی ثابت
+W|la réservation|رزرو
+W|réserver|رزرو کردن
+W|l'addition|صورت‌حساب
+P|Je voudrais réserver une table pour deux|می‌خواهم یک میز دونفره رزرو کنم
+P|La carte s'il vous plaît|منو لطفاً
+P|L'addition s'il vous plaît|صورت‌حساب لطفاً
+@day|ترتیب غذا
+N|وعده‌ی فرانسوی: l'entrée (پیش‌غذا)، le plat principal (غذای اصلی) و le dessert (دسر). «Entrée» در فرانسه پیش‌غذاست، نه غذای اصلی!
+W|l'entrée|پیش‌غذا
+W|le plat principal|غذای اصلی
+W|le dessert|دسر
+W|la soupe|سوپ
+W|le plat du jour|غذای روز
+W|la crêpe|کِرپ
+W|le gâteau|کیک
+P|Comme entrée je prends la soupe|به‌عنوان پیش‌غذا سوپ می‌گیرم
+P|Quel est le plat du jour|غذای امروز چیست؟
+P|Comme dessert un gâteau au chocolat|برای دسر یک کیک شکلاتی
+@day|غذاهای گرم
+N|«Les frites» سیب‌زمینی سرخ‌کرده است و تقریباً با هر غذایی سرو می‌شود. «Le steak-frites» غذای محبوب فرانسوی‌هاست.
+W|le kebab|کباب
+W|le steak|استیک
+W|les frites|سیب‌زمینی سرخ‌کرده
+W|la quiche|کیش
+W|le sandwich|ساندویچ
+W|l'omelette|املت
+W|la pizza|پیتزا
+P|Je prends le poulet avec du riz|من مرغ با برنج می‌گیرم
+P|Nous aimons les pâtes|ما ماکارونی را دوست داریم
+P|Le bœuf est très bon ici|گوشت گاو اینجا خیلی خوب است
+@day|مزه و دما
+N|«Frais» یعنی تازه و خنک. «Cru» یعنی خام و در برابر «cuit» است. «Croustillant» برای چیزهای ترد مثل نان تازه یا سیب‌زمینی سرخ‌شده است.
+W|amer|تلخ
+W|acide|ترش
+W|croustillant|ترد
+W|frais|تازه / خنک
+W|chaud|داغ
+W|froid|سرد
+W|cru|خام
+P|La soupe est trop salée|سوپ زیادی شور است
+P|Je n'aime pas le sucré|من شیرینی دوست ندارم
+P|Le poisson est très frais|ماهی خیلی تازه است
+@day|سفارش دادن
+N|«Goûter» یعنی «مزه کردن» و «le goûter» اسم است به معنای میان‌وعده‌ی عصر کودکان. «Déjeuner» هم فعل است (ناهار خوردن) هم اسم (ناهار).
+W|commander|سفارش دادن
+W|apporter|آوردن
+W|goûter|مزه کردن
+W|partager|تقسیم کردن
+W|recommander|توصیه کردن
+W|déjeuner|ناهار خوردن
+W|dîner|شام خوردن
+P|Nous voulons commander s'il vous plaît|می‌خواهیم سفارش بدهیم لطفاً
+P|Que recommandez-vous|چه چیزی توصیه می‌کنید؟
+P|Pouvez-vous apporter de l'eau|می‌توانید آب بیاورید؟
+@day|نیازهای غذایی
+N|«Halal» در فرانسه بسیار رایج است و در بسیاری از رستوران‌ها و قصابی‌ها پیدا می‌شود. برای پرسیدن بگو: «Est-ce que c'est halal».
+W|végétarien|گیاه‌خوار
+W|halal|حلال
+W|sans gluten|بدون گلوتن
+W|l'allergie|حساسیت
+W|la cacahuète|بادام‌زمینی
+W|le régime|رژیم غذایی
+W|l'ingrédient|ماده‌ی تشکیل‌دهنده
+P|Est-ce que c'est halal|آیا این حلال است؟
+P|Je suis végétarien|من گیاه‌خوار هستم
+P|Y a-t-il des cacahuètes dans ce plat|در این غذا بادام‌زمینی هست؟
+@day|ظرف و لوازم
+N|«Une bouteille d'eau» یعنی یک بطری آب. در فرانسه می‌توانی آب لوله‌کشی رایگان بخواهی: «une carafe d'eau».
+W|la cuillère|قاشق
+W|la nappe|رومیزی
+W|la bouteille|بطری
+W|la carafe|پارچ
+W|le pourboire|انعام
+W|le plateau|سینی
+W|la paille|نی
+P|Une carafe d'eau s'il vous plaît|یک پارچ آب لطفاً
+P|Il me faut une cuillère|به یک قاشق نیاز دارم
+P|Le pourboire est compris|انعام حساب شده است
+@day|نظر درباره‌ی غذا
+N|«Bon appétit» پیش از خوردن گفته می‌شود. هنگام نوشیدنی، فرانسوی‌ها می‌گویند «à votre santé» (به سلامتی شما).
+W|délicieux|خوشمزه
+W|excellent|عالی
+W|copieux|پرحجم
+W|léger|سبک
+W|bon appétit|نوش جان
+W|à votre santé|به سلامتی شما
+W|l'appétit|اشتها
+P|Le repas est délicieux|غذا خوشمزه است
+P|C'est un plat léger|این یک غذای سبک است
+P|Bon appétit à tous|نوش جان همگی
+@day|مشکل و پرداخت
+N|«Navré» یعنی متأسف و برای عذرخواهی رسمی است. «Séparément» یعنی جداگانه؛ فرانسوی‌ها وقتی هر کس حساب خودش را می‌پردازد می‌گویند «on paie séparément».
+W|l'erreur|اشتباه
+W|navré|متأسف (رسمی)
+W|séparément|جداگانه
+W|attendre|منتظر ماندن
+W|l'attente|انتظار
+W|manquer|کم بودن / غایب بودن
+W|rapide|سریع
+P|Il y a une erreur dans l'addition|در صورت‌حساب اشتباهی هست
+P|Nous payons séparément|ما جداگانه پرداخت می‌کنیم
+P|Nous attendons depuis vingt minutes|ما بیست دقیقه است که منتظریم

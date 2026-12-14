@@ -1,0 +1,436 @@
+@unit|25|ضمیرهای مفعولی|به‌جای تکرار اسم: le، la، les، lui، leur|🔗|A2
+@day|مفعول مستقیم
+N|ضمیر مفعول مستقیم قبل از فعل می‌آید: je vois Paul ← je le vois. شکل‌ها: me، te، le/la، nous، vous، les. جلوی مصوت «le/la» می‌شود «l'».
+W|je le vois|او را می‌بینم (مذکر)
+W|je la vois|او را می‌بینم (مؤنث)
+W|je les vois|آن‌ها را می‌بینم
+W|il me voit|او مرا می‌بیند
+W|elle te voit|او تو را می‌بیند
+W|il nous voit|او ما را می‌بیند
+W|je vous vois|شما را می‌بینم
+P|Je connais Paul je le vois souvent|من پل را می‌شناسم او را اغلب می‌بینم
+P|Cette robe est jolie je la prends|این لباس قشنگ است آن را می‌گیرم
+P|Ils nous attendent devant la gare|آن‌ها جلوی ایستگاه منتظر ما هستند
+@day|ضمیر و گذشته
+N|در گذشته‌ی نقلی ضمیر قبل از فعل کمکی می‌آید: je l'ai vu، je l'ai achetée. اگر ضمیر مفعول مقدم باشد اسم مفعول با آن مطابقت می‌کند.
+W|je le prends|آن را می‌گیرم
+W|je l'ai vu|او را دیدم
+W|je l'ai achetée|آن را خریدم (مؤنث)
+W|je ne le connais pas|او را نمی‌شناسم
+W|tu le veux|آن را می‌خواهی
+W|on les attend|منتظر آن‌ها هستیم
+W|je l'aime|دوستش دارم
+P|Je l'ai acheté hier|دیروز آن را خریدم
+P|Je ne les ai pas vus|آن‌ها را ندیدم
+P|Nous l'avons invité à dîner|ما او را به شام دعوت کردیم
+@day|مفعول غیرمستقیم
+N|برای فعل‌هایی که «à» می‌گیرند از lui (به او) و leur (به آن‌ها) استفاده می‌کنیم: je parle à Paul ← je lui parle.
+W|je lui parle|با او صحبت می‌کنم
+W|je leur parle|با آن‌ها صحبت می‌کنم
+W|il me parle|او با من صحبت می‌کند
+W|je te téléphone|به تو زنگ می‌زنم
+W|nous lui donnons|به او می‌دهیم
+W|elle nous écrit|او به ما می‌نویسد
+W|je leur réponds|به آن‌ها پاسخ می‌دهم
+P|Je lui téléphone tous les soirs|هر شب به او زنگ می‌زنم
+P|Elle leur donne un cadeau|او به آن‌ها هدیه‌ای می‌دهد
+P|Vous nous écrivez demain|شما فردا به ما می‌نویسید
+@day|فعل‌های دارای à
+N|این فعل‌ها شخص را با «à» می‌گیرند: parler à، téléphoner à، donner à، écrire à، répondre à، demander à، dire à.
+W|parler à|صحبت کردن با
+W|téléphoner à|تلفن کردن به
+W|donner à|دادن به
+W|écrire à|نوشتن به
+W|répondre à|پاسخ دادن به
+W|demander à|پرسیدن از
+W|dire à|گفتن به
+P|Je dis la vérité à mon père|من حقیقت را به پدرم می‌گویم
+P|Elle demande son chemin à un passant|او راهش را از یک رهگذر می‌پرسد
+P|Il écrit à sa sœur chaque semaine|او هر هفته به خواهرش می‌نویسد
+@day|دو ضمیر با هم
+N|اگر دو ضمیر با هم بیایند ابتدا me/te/nous/vous و بعد le/la/les و بعد lui/leur می‌آید: je le lui donne = آن را به او می‌دهم.
+W|je le lui donne|آن را به او می‌دهم
+W|je la lui donne|آن را (مؤنث) به او می‌دهم
+W|je les leur donne|آن‌ها را به آن‌ها می‌دهم
+W|je le lui dis|آن را به او می‌گویم
+W|je te le dis|آن را به تو می‌گویم
+W|il me le donne|او آن را به من می‌دهد
+W|elle nous les envoie|او آن‌ها را برای ما می‌فرستد
+P|Je te le dis demain|فردا آن را به تو می‌گویم
+P|Il me les a donnés hier|او دیروز آن‌ها را به من داد
+P|Tu me la montres|آن را به من نشان می‌دهی
+@day|امری با ضمیر
+N|در امری مثبت ضمیر بعد از فعل می‌آید و با خط تیره وصل می‌شود: donne-le! و me می‌شود «moi»: dis-moi! در امری منفی ضمیر قبل از فعل است: ne le donne pas!
+W|donne-le|آن را بده
+W|prends-la|آن را بگیر
+W|dis-moi|به من بگو
+W|regarde-moi|به من نگاه کن
+W|écoute-moi|به من گوش بده
+W|attends-moi|منتظرم باش
+W|aide-moi|به من کمک کن
+P|Dis-moi la vérité|حقیقت را به من بگو
+P|Ne le donne pas à Paul|آن را به پل نده
+P|Attends-moi devant la porte|جلوی در منتظرم باش
+@day|ضمایر تأکیدی
+N|«Moi، toi، lui، elle، nous، vous، eux، elles» بعد از حرف اضافه می‌آیند: chez moi، avec toi، pour eux. همچنین برای تأکید: moi je pense que...
+W|moi|من (تأکیدی)
+W|toi|تو (تأکیدی)
+W|eux|آن‌ها (تأکیدی)
+W|chez moi|خانه‌ی من
+W|avec lui|با او
+W|pour toi|برای تو
+W|sans moi|بدون من
+P|Tu viens chez moi ce soir|امشب خانه‌ی من می‌آیی
+P|Cadeau pour toi|هدیه برای تو
+P|Nous partons sans eux|ما بدون آن‌ها می‌رویم
+@day|این یکی، آن یکی
+N|«Celui-là» آن یکی است و «celui-ci» این یکی. جمع‌هایشان: ceux-ci، ceux-là، celles-ci، celles-là.
+W|celui-là|آن یکی (مذکر)
+W|celle-là|آن یکی (مؤنث)
+W|ceux-ci|این‌ها (مذکر)
+W|ceux-là|آن‌ها (مذکر)
+W|celles-ci|این‌ها (مؤنث)
+W|celles-là|آن‌ها (مؤنث)
+W|ce que|آنچه
+P|Je préfère celui-là|من آن یکی را ترجیح می‌دهم
+P|Montrez-moi ceux-ci|این‌ها را به من نشان دهید
+P|Je ne comprends pas ce que tu dis|نمی‌فهمم آنچه می‌گویی
+@day|ضمیر با دو فعل
+N|وقتی دو فعل پشت هم هستند، ضمیر قبل از فعل دوم (مصدر) می‌آید: je veux le voir، je vais lui téléphoner.
+W|il faut le faire|باید آن را انجام داد
+W|je veux le voir|می‌خواهم او را ببینم
+W|je peux t'aider|می‌توانم کمکت کنم
+W|je vais lui téléphoner|می‌خواهم به او زنگ بزنم
+W|nous allons vous inviter|ما می‌خواهیم شما را دعوت کنیم
+W|il va me répondre|او به من پاسخ خواهد داد
+W|elle doit les appeler|او باید به آن‌ها زنگ بزند
+P|Je vais t'envoyer un message|برایت پیام می‌فرستم
+P|Tu peux m'aider|می‌توانی به من کمک کنی
+P|Nous voulons le visiter|ما می‌خواهیم از آن بازدید کنیم
+@unit|26|ورزش و سرگرمی‌ها|ورزش، موسیقی، هنر و اوقات فراغت|⚽|A2
+@day|ورزش‌ها
+N|«Le football» همان فوتبال است و فرانسوی‌ها می‌گویند «le foot». «Le ski» و «la natation» (شنا) هم خیلی محبوب‌اند.
+W|le football|فوتبال
+W|le tennis|تنیس
+W|le basket|بسکتبال
+W|la natation|شنا (ورزش)
+W|le cyclisme|دوچرخه‌سواری
+W|la course|دویدن / مسابقه
+W|le ski|اسکی (ورزش)
+P|Mon frère adore le football|برادرم فوتبال را خیلی دوست دارد
+P|La natation est un bon sport|شنا ورزش خوبی است
+P|Nous regardons le tennis à la télé|ما تنیس را از تلویزیون تماشا می‌کنیم
+@day|ساختن جمله با ورزش
+N|«Jouer à» برای بازی‌ها و ورزش‌های توپی است: jouer au football. «Faire du/de la» برای فعالیت‌ها: faire du sport، faire de la natation. «Jouer de» برای ساز.
+W|jouer au|بازی کردن (ورزش)
+W|jouer de|نواختن (ساز)
+W|faire du|انجام دادن (مذکر)
+W|faire de la|انجام دادن (مؤنث)
+W|pratiquer|تمرین کردن / پرداختن
+W|s'entraîner|تمرین کردن (ورزشکار)
+W|gagner|برنده شدن
+P|Je joue au tennis le samedi|شنبه‌ها تنیس بازی می‌کنم
+P|Elle fait de la natation deux fois par semaine|او هفته‌ای دو بار شنا می‌کند
+P|Nous nous entraînons tous les jours|ما هر روز تمرین می‌کنیم
+@day|فوتبال
+N|«Le ballon» توپ بزرگ است ولی «la balle» توپ کوچک (مثل تنیس). «L'arbitre» داور است. «Le supporter» هوادار.
+W|le ballon|توپ
+W|le joueur|بازیکن
+W|le stade|ورزشگاه
+W|l'arbitre|داور
+W|le supporter|هوادار
+W|la victoire|پیروزی
+W|la défaite|شکست
+P|Le joueur marque un but|بازیکن گل می‌زند
+P|Le stade est plein ce soir|ورزشگاه امشب پر است
+P|Notre équipe a gagné le match|تیم ما مسابقه را برد
+@day|موسیقی
+N|«Jouer de la guitare» (با de) یعنی گیتار زدن. «Le chanteur» خواننده‌ی مرد و «la chanteuse» خواننده‌ی زن است.
+W|la guitare|گیتار
+W|le piano|پیانو
+W|le violon|ویولن
+W|la chanson|آهنگ
+W|le chanteur|خواننده (مرد)
+W|la chanteuse|خواننده (زن)
+W|l'instrument|ساز
+P|Je joue de la guitare|من گیتار می‌زنم
+P|Cette chanson est très connue|این آهنگ خیلی معروف است
+P|Elle est une belle chanteuse|او خواننده‌ی خوبی است
+@day|هنر
+N|«Le cinéma» هم سالن سینما است و هم هنر سینما. «Le théâtre» تئاتر است. «Le peintre» نقاش است.
+W|le dessin|طراحی
+W|la peinture|نقاشی
+W|la photographie|عکاسی
+W|le théâtre|تئاتر
+W|le cinéma|سینما
+W|la danse|رقص
+W|le peintre|نقاش
+P|J'aime beaucoup la peinture|من نقاشی را خیلی دوست دارم
+P|Nous allons au cinéma samedi|شنبه به سینما می‌رویم
+P|Il y a une pièce de théâtre ce soir|امشب یک نمایش تئاتر هست
+@day|کتاب و بازی
+N|«Une bande dessinée» (BD) کمیک فرانسوی است و در فرانسه و بلژیک خیلی محبوب است. «Les échecs» شطرنج است و همیشه جمع.
+W|le roman|رمان
+W|la bande dessinée|کمیک
+W|le poème|شعر
+W|le jeu vidéo|بازی ویدیویی
+W|les échecs|شطرنج
+W|les cartes|ورق‌بازی
+W|le puzzle|پازل
+P|Je lis un roman policier|من یک رمان پلیسی می‌خوانم
+P|Mon fils joue aux échecs|پسرم شطرنج بازی می‌کند
+P|Nous faisons un puzzle ensemble|ما با هم پازل حل می‌کنیم
+@day|هوای آزاد
+N|«Un pique-nique» یعنی ناهار در طبیعت. «La promenade» قدم‌زدن است. «La voile» یعنی قایق‌رانی بادبانی.
+W|la pêche|ماهیگیری
+W|le jardinage|باغبانی
+W|la promenade|پیاده‌روی
+W|le pique-nique|پیک‌نیک
+W|l'escalade|صخره‌نوردی
+W|la voile|قایق‌رانی بادبانی
+W|le barbecue|کباب‌پز
+P|Nous faisons un pique-nique au parc|ما در پارک پیک‌نیک می‌کنیم
+P|Mon père adore la pêche|پدرم ماهیگیری را خیلی دوست دارد
+P|Le dimanche nous faisons une promenade|یکشنبه‌ها قدم می‌زنیم
+@day|نظر درباره‌ی فعالیت‌ها
+N|«Passionnant» یعنی هیجان‌انگیز و جذاب. «Ennuyeux» یعنی کسل‌کننده. «Fatigant» یعنی خسته‌کننده و «relaxant» آرام‌بخش.
+W|passionnant|جذاب
+W|ennuyeux|کسل‌کننده
+W|amusant|سرگرم‌کننده
+W|intéressant|جالب
+W|fatigant|خسته‌کننده
+W|relaxant|آرام‌بخش
+W|dangereux|خطرناک
+P|Ce film est passionnant|این فیلم هیجان‌انگیز است
+P|Le ski est un sport un peu dangereux|اسکی ورزش کمی خطرناکی است
+P|La pêche est très relaxante|ماهیگیری خیلی آرام‌بخش است
+@day|دعوت و پاسخ
+N|پاسخ مثبت: «avec plaisir»، «volontiers». پاسخ منفی مؤدبانه: «malheureusement je ne peux pas». «C'est dommage» یعنی حیف است.
+W|avec plaisir|با کمال میل
+W|pourquoi pas|چرا که نه
+W|volontiers|با کمال میل (مؤدبانه)
+W|malheureusement|متأسفانه
+W|c'est dommage|حیف است
+W|ça te dit|دوست داری
+W|on se retrouve|همدیگر را می‌بینیم
+P|Ça te dit d'aller au cinéma|دوست داری به سینما برویم؟
+P|Malheureusement je ne peux pas|متأسفانه نمی‌توانم
+P|Avec plaisir à samedi|با کمال میل شنبه می‌بینمت
+@unit|27|فناوری و اینترنت|گوشی، شبکه‌های اجتماعی و خرید آنلاین|📱|A2
+@day|دستگاه‌ها
+N|«Le portable» گوشی همراه است و «l'ordinateur portable» لپ‌تاپ. «Le chargeur» شارژر است و «la batterie» باتری.
+W|le smartphone|گوشی هوشمند
+W|l'écran|صفحه‌نمایش
+W|le clavier|صفحه‌کلید
+W|la souris|ماوس
+W|la tablette|تبلت
+W|le chargeur|شارژر
+W|la batterie|باتری
+P|Mon portable n'a plus de batterie|گوشی من شارژ ندارد
+P|L'écran est cassé|صفحه‌نمایش شکسته است
+P|Où est mon chargeur|شارژر من کجاست؟
+@day|اینترنت
+N|«Internet» با «I» بزرگ نوشته نمی‌شود لزوماً. «Le lien» یعنی لینک. «Le navigateur» مرورگر و «le moteur de recherche» موتور جست‌وجو است.
+W|Internet|اینترنت
+W|le site web|وب‌سایت
+W|la page|صفحه
+W|le lien|لینک
+W|le navigateur|مرورگر
+W|le réseau|شبکه
+W|le moteur de recherche|موتور جست‌وجو
+P|Je cherche sur Internet|من در اینترنت جست‌وجو می‌کنم
+P|Cliquez sur ce lien|روی این لینک کلیک کنید
+P|Le réseau ne marche pas|شبکه کار نمی‌کند
+@day|نامه‌های الکترونیکی
+N|«Le mail» و «le courriel» هر دو ایمیل‌اند؛ «mail» محاوره‌ای‌تر است. «La pièce jointe» فایل ضمیمه و «le destinataire» گیرنده است.
+W|le SMS|پیامک
+W|le mail|ایمیل
+W|la pièce jointe|فایل پیوست
+W|le destinataire|گیرنده
+W|le brouillon|پیش‌نویس
+W|la boîte de réception|صندوق ورودی
+W|le spam|هرزنامه
+P|J'ai reçu ton mail ce matin|ایمیلت را امروز صبح دریافت کردم
+P|Je t'envoie la pièce jointe|فایل پیوست را برایت می‌فرستم
+P|Cet email est dans les spams|این ایمیل در هرزنامه‌هاست
+@day|شبکه‌های اجتماعی
+N|«S'abonner» یعنی دنبال کردن یا اشتراک گرفتن. «L'abonné» هم یعنی دنبال‌کننده. «Le commentaire» نظر زیر یک پست.
+W|le réseau social|شبکه‌ی اجتماعی
+W|le compte|حساب کاربری
+W|le profil|پروفایل
+W|l'abonné|دنبال‌کننده
+W|la publication|پست
+W|le commentaire|نظر
+W|la vidéo|ویدیو
+P|Il a beaucoup d'abonnés|او دنبال‌کننده‌ی زیادی دارد
+P|Je publie une vidéo chaque semaine|من هر هفته یک ویدیو منتشر می‌کنم
+P|Elle laisse un commentaire|او یک نظر می‌گذارد
+@day|فعل‌های دیجیتال
+N|«Télécharger» دانلود کردن است و «installer» نصب کردن. «Se connecter» وارد شدن به حساب و «se déconnecter» خروج است.
+W|cliquer|کلیک کردن
+W|taper|تایپ کردن
+W|télécharger|دانلود کردن
+W|installer|نصب کردن
+W|se connecter|وارد شدن
+W|se déconnecter|خارج شدن
+W|sauvegarder|ذخیره کردن
+P|Je dois télécharger cette application|من باید این برنامه را دانلود کنم
+P|Tapez votre mot de passe|رمز عبور را تایپ کنید
+P|N'oubliez pas de sauvegarder le fichier|یادتان نرود فایل را ذخیره کنید
+@day|مشکل فنی
+N|«Redémarrer» یعنی دوباره راه‌اندازی کردن. «Mettre à jour» یعنی به‌روزرسانی. «Hors ligne» یعنی آفلاین و «en ligne» آنلاین.
+W|la connexion|اتصال
+W|l'identifiant|نام کاربری
+W|redémarrer|دوباره راه‌اندازی کردن
+W|mettre à jour|به‌روزرسانی کردن
+W|bloquer|مسدود کردن
+W|hors ligne|آفلاین
+W|en ligne|آنلاین
+P|Ma connexion est très lente|اتصال من خیلی کند است
+P|Il faut redémarrer l'ordinateur|باید رایانه را دوباره راه‌اندازی کرد
+P|Je suis hors ligne depuis ce matin|از صبح آفلاین هستم
+@day|تماس تصویری
+N|«La visioconférence» یعنی کنفرانس ویدیویی و برای جلسه‌های کاری آنلاین به کار می‌رود. «L'application» برنامه‌ی کاربردی گوشی است.
+W|l'appel|تماس
+W|la visioconférence|تماس تصویری
+W|le micro|میکروفون
+W|la caméra|دوربین (وب‌کم)
+W|les écouteurs|هدفون
+W|le haut-parleur|بلندگو
+W|l'application|برنامه (اپ)
+P|Mon micro ne fonctionne pas|میکروفون من کار نمی‌کند
+P|Nous avons une visioconférence à dix heures|ما ساعت ده تماس تصویری داریم
+P|Pouvez-vous activer la caméra|می‌توانید دوربین را روشن کنید؟
+@day|خرید آنلاین
+N|«Le colis» یعنی بسته‌ی پستی. «Le remboursement» یعنی پس‌دادن پول و «la garantie» یعنی ضمانت. «Retourner» یعنی پس فرستادن.
+W|la commande|سفارش
+W|le panier|سبد خرید
+W|le colis|بسته‌ی پستی
+W|le paiement|پرداخت
+W|le remboursement|بازپرداخت
+W|la garantie|ضمانت
+W|retourner|بازگرداندن
+P|J'ai passé une commande sur Internet|من در اینترنت سفارش داده‌ام
+P|Mon colis arrive demain|بسته‌ام فردا می‌رسد
+P|Je voudrais un remboursement|می‌خواهم پولم برگردد
+@day|امنیت و داده‌ها
+N|«Le piratage» هک کردن است. «La confidentialité» یعنی حریم خصوصی. «Protégé» یعنی محافظت‌شده. هیچ‌وقت رمز عبورت را به کسی نده!
+W|la sécurité|امنیت
+W|la confidentialité|حریم خصوصی
+W|protégé|محافظت‌شده
+W|le piratage|هک
+W|la donnée|داده
+W|le fichier|فایل
+W|le téléchargement|دانلود
+P|La sécurité est très importante|امنیت خیلی مهم است
+P|Ce fichier est protégé par un mot de passe|این فایل با رمز عبور محافظت شده است
+P|Je protège mes données personnelles|من داده‌های شخصی‌ام را محافظت می‌کنم
+@unit|28|جشن‌ها و فرهنگ|فرانسه و ایران: جشن‌ها، غذا، سنت‌ها|🎉|A2
+@day|جشن‌های فرانسوی
+N|«Le quatorze juillet» جشن ملی فرانسه است. «Le Nouvel An» اول ژانویه. «Un jour férié» یعنی روز تعطیل رسمی.
+W|Noël|کریسمس
+W|le Nouvel An|سال نو (ژانویه)
+W|Pâques|عید پاک
+W|la fête nationale|روز ملی
+W|le quatorze juillet|چهاردهم ژوئیه
+W|la Toussaint|روز همه‌ی قدیسان
+W|le jour férié|روز تعطیل
+P|Le quatorze juillet est la fête nationale|چهاردهم ژوئیه روز ملی است
+P|Noël est le vingt-cinq décembre|کریسمس بیست‌وپنجم دسامبر است
+P|Demain est un jour férié|فردا روز تعطیل است
+@day|جشن‌های ایرانی
+N|«Norouz» نوروز است و فرانسوی‌ها هم آن را می‌شناسند و در شهرهای بزرگ برگزار می‌کنند. «Yalda» شب یلدا است، بلندترین شب سال.
+W|Norouz|نوروز
+W|Yalda|یلدا
+W|le haft-sîn|سفره‌ی هفت‌سین
+W|le Nouvel An persan|سال نو ایرانی
+W|la grenade|انار
+W|la pastèque|هندوانه
+W|le recueil|دیوان
+P|Norouz est le Nouvel An persan|نوروز سال نو ایرانی است
+P|Nous mangeons de la pastèque à Yalda|ما در یلدا هندوانه می‌خوریم
+P|Nous préparons la table du haft-sîn|ما سفره‌ی هفت‌سین را آماده می‌کنیم
+@day|مناسبت‌های دینی
+N|«Le Ramadan» ماه رمضان است و «l'Aïd» عید فطر یا قربان. در فرانسه میلیون‌ها مسلمان زندگی می‌کنند.
+W|l'Aïd|عید
+W|le Ramadan|رمضان
+W|la prière|نماز / دعا
+W|le jeûne|روزه
+W|le Coran|قرآن
+W|la tradition|سنت
+W|la religion|دین
+P|Le Ramadan est le mois du jeûne|رمضان ماه روزه است
+P|Nous célébrons l'Aïd en famille|ما عید را در کنار خانواده جشن می‌گیریم
+P|La famille prie ensemble|خانواده با هم دعا می‌کند
+@day|خوراکی‌های فرانسوی
+N|«La baguette» نان بلند فرانسوی است و هر روز تازه خریده می‌شود. «Le croissant» برای صبحانه است.
+W|la galette|گالت (نان تخت)
+W|le pain au chocolat|نان شکلاتی
+W|le camembert|پنیر کامامبر
+W|le macaron|ماکارون
+W|la tarte|تارت
+W|le sirop|شربت
+W|la spécialité|غذای محلی
+P|Je mange un croissant le matin|من صبح‌ها یک کروسان می‌خورم
+P|Cette tarte est une spécialité de la région|این تارت غذای محلی منطقه است
+P|La baguette est encore chaude|نان باگت هنوز گرم است
+@day|خوراکی‌های ایرانی
+N|«Le tahdig» برنج ته‌دیگی است. «Le safran» زعفران است و فرانسوی‌ها آن را خیلی گران‌بها می‌دانند. «La datte» خرما است.
+W|le tahdig|ته‌دیگ
+W|le ghormeh sabzi|قورمه‌سبزی
+W|le safran|زعفران
+W|le lavash|نان لواش
+W|la datte|خرما
+W|la pistache|پسته
+W|le thé noir|چای سیاه
+P|Le tahdig est la partie croustillante du riz|ته‌دیگ قسمت ترد برنج است
+P|Je mets du safran dans le riz|من در برنج زعفران می‌ریزم
+P|Les Iraniens boivent beaucoup de thé|ایرانیان چای زیادی می‌نوشند
+@day|فرهنگ و سنت
+N|«La coutume» یعنی عادت اجتماعی و «le patrimoine» یعنی میراث. «Le patrimoine mondial» یعنی میراث جهانی یونسکو.
+W|la culture|فرهنگ
+W|la coutume|رسم
+W|le patrimoine|میراث
+W|le folklore|فولکلور
+W|l'héritage|میراث (ارث)
+W|le festival|جشنواره
+W|la célébration|جشن
+P|Chaque pays a sa culture|هر کشور فرهنگ خودش را دارد
+P|Ce festival attire beaucoup de touristes|این جشنواره گردشگران زیادی جذب می‌کند
+P|C'est une vieille coutume|این یک رسم قدیمی است
+@day|هنر و ادبیات
+N|«Un écrivain» نویسنده است. «Un chef-d'œuvre» شاهکار است. حافظ و سعدی در فرانسه ترجمه و خوانده شده‌اند.
+W|l'écrivain|نویسنده
+W|le sculpteur|مجسمه‌ساز
+W|le compositeur|آهنگساز
+W|le chef-d'œuvre|شاهکار
+W|l'œuvre|اثر
+W|l'artiste|هنرمند
+W|le conte|داستان کوتاه
+P|Hafez est un grand poète persan|حافظ شاعر بزرگ ایرانی است
+P|Ce roman est un chef-d'œuvre|این رمان یک شاهکار است
+P|Cet artiste est célèbre dans le monde entier|این هنرمند در سراسر جهان مشهور است
+@day|سلام کردن به سبک فرانسوی
+N|«La bise» بوسه‌ی دوستانه‌ی دو طرف گونه است. با غریبه «la poignée de main» (دست دادن) و «vouvoyer» (شما گفتن) رایج‌تر است.
+W|la bise|بوسه‌ی دوستانه
+W|la poignée de main|دست دادن
+W|vouvoyer|شما گفتن
+W|tutoyer|تو گفتن
+W|la politesse|ادب
+W|le tutoiement|تو گفتن (اسم)
+W|le vouvoiement|شما گفتن (اسم)
+P|En France on fait la bise|در فرانسه گونه‌ی هم را می‌بوسند
+P|On vouvoie les personnes âgées|به سالمندان شما می‌گوییم
+P|On peut se tutoyer|می‌توانیم به هم تو بگوییم
+@day|مهمان‌نوازی
+N|تعارف ایرانی در فرانسه ناآشناست. اگر فرانسوی‌ها بگویند «non merci» واقعاً یعنی نه. «Insister» یعنی اصرار کردن.
+W|l'hospitalité|مهمان‌نوازی
+W|offrir|هدیه دادن / تعارف کردن
+W|refuser|رد کردن
+W|accepter|پذیرفتن
+W|insister|اصرار کردن
+W|remercier|تشکر کردن
+W|la gentillesse|مهربانی
+P|Merci pour votre hospitalité|از مهمان‌نوازی شما سپاسگزارم
+P|Je vous offre un thé|من به شما یک چای تعارف می‌کنم
+P|Il refuse poliment|او مؤدبانه رد می‌کند

@@ -1,0 +1,436 @@
+@unit|13|بدن و سلامتی|اعضای بدن، درد و رفتن پیش پزشک|🩺|A1
+@day|اعضای بدن
+N|«Le bras» دست از شانه تا مچ است و «la main» کف دست و انگشتان. «Le pied» پا از مچ به پایین است و «la jambe» ساق و ران.
+W|la tête|سر
+W|le visage|صورت
+W|le bras|بازو
+W|la main|دست (کف)
+W|la jambe|پا (ساق)
+W|le pied|پا (کف)
+W|le dos|پشت
+P|Il a mal à la tête|او سردرد دارد
+P|Je lève la main|من دستم را بالا می‌برم
+P|Mon pied est froid|پایم سرد است
+@day|صورت
+N|«L'œil» مفرد است و جمعش «les yeux» است و کاملاً بی‌قاعده. «Les cheveux» همیشه جمع است.
+W|l'œil|چشم
+W|le nez|بینی
+W|la bouche|دهان
+W|l'oreille|گوش
+W|les cheveux|مو
+W|la dent|دندان
+W|le cou|گردن
+P|Elle a les yeux bleus|او چشمان آبی دارد
+P|Il a les cheveux noirs|او موهای سیاه دارد
+P|Je me brosse les dents|من دندان‌هایم را مسواک می‌زنم
+@day|درد دارم
+N|برای درد می‌گوییم «avoir mal à» و بعد عضو: j'ai mal à la tête (سردرد دارم)، j'ai mal au dos (کمردرد دارم)، j'ai mal aux pieds.
+W|avoir mal à|درد داشتن
+W|la gorge|گلو
+W|le ventre|شکم
+W|l'estomac|معده
+W|le genou|زانو
+W|l'épaule|شانه
+W|la douleur|درد
+P|J'ai mal au dos|من کمردرد دارم
+P|Elle a mal à la gorge|او گلودرد دارد
+P|Où avez-vous mal|کجایتان درد می‌کند؟
+@day|بیماری‌های ساده
+N|«Le rhume» سرماخوردگی و «la grippe» آنفلوانزاست. «Être malade» یعنی بیمار بودن و «être en forme» یعنی سر حال بودن.
+W|le rhume|سرماخوردگی
+W|la grippe|آنفلوانزا
+W|la fièvre|تب
+W|la toux|سرفه
+W|malade|بیمار
+W|en forme|سرحال
+W|guéri|بهبودیافته
+P|Je suis malade depuis lundi|من از دوشنبه بیمارم
+P|Il a de la fièvre|او تب دارد
+P|Tu as l'air en forme|سرحال به نظر می‌رسی
+@day|پیش پزشک
+N|«Le docteur» و «le médecin» هر دو پزشک‌اند. «Une ordonnance» نسخه‌ی پزشک است و بدون آن بعضی دارو‌ها در داروخانه داده نمی‌شود.
+W|le docteur|دکتر
+W|l'ordonnance|نسخه
+W|le médicament|دارو
+W|le comprimé|قرص
+W|le pharmacien|داروساز
+W|l'urgence|اورژانس
+W|la santé|سلامتی
+P|Je dois voir le docteur|من باید دکتر را ببینم
+P|Voici votre ordonnance|این نسخه‌ی شماست
+P|Prenez ce médicament deux fois par jour|این دارو را دو بار در روز مصرف کنید
+@day|توصیه‌های سلامتی
+N|«Il faut» یعنی «لازم است» و بعدش فعل مصدر می‌آید: il faut dormir، il faut boire de l'eau. «Soigner» یعنی درمان کردن یا مراقبت کردن.
+W|il faut|لازم است
+W|le repos|استراحت
+W|en bonne santé|سالم
+W|guérir|بهبود یافتن
+W|respirer|نفس کشیدن
+W|soigner|درمان کردن
+W|l'exercice|ورزش (تمرین)
+P|Il faut boire de l'eau|باید آب نوشید
+P|Vous avez besoin de repos|شما به استراحت نیاز دارید
+P|Je veux rester en bonne santé|می‌خواهم سالم بمانم
+@day|کمک!
+N|شماره‌ی اورژانس در فرانسه ۱۱۲ (اروپا) یا ۱۵ (پزشکی فوری) است. «Au secours» را برای کمک خواستن فریاد می‌زنیم.
+W|au secours|کمک
+W|alerter|مطلع کردن (مسئولان)
+W|l'ambulance|آمبولانس
+W|la police|پلیس
+W|le pompier|آتش‌نشان
+W|le danger|خطر
+W|urgent|فوری
+P|Appelez une ambulance|آمبولانس خبر کنید
+P|C'est urgent|فوری است
+P|Au secours j'ai besoin d'aide|کمک من کمک لازم دارم
+@day|حواس پنج‌گانه
+N|«Le goût» یعنی «مزه / حس چشایی» و «l'odeur» بوی چیزهاست. «Sentir» هم «بو کردن» و هم «حس کردن» است.
+W|le goût|مزه
+W|l'odeur|بو
+W|le bruit|صدا
+W|la vue|بینایی
+W|entendre|شنیدن
+W|sentir|بو کردن
+W|toucher|لمس کردن
+P|J'entends un bruit|من صدایی می‌شنوم
+P|Ça sent bon|بوی خوبی می‌دهد
+P|Je n'aime pas le goût du café|من مزه‌ی قهوه را دوست ندارم
+@day|بهداشت شخصی
+N|«La brosse à dents» مسواک و «le dentifrice» خمیردندان است. در فرانسه خمیردندان و شامپو در «pharmacie» هم فروخته می‌شوند.
+W|la brosse à dents|مسواک
+W|le dentifrice|خمیردندان
+W|le shampooing|شامپو
+W|le peigne|شانه‌ی مو
+W|le rasoir|ریش‌تراش
+W|la crème|کِرم
+W|le parfum|عطر
+P|J'ai besoin d'un dentifrice|من به خمیردندان نیاز دارم
+P|Où est le shampooing|شامپو کجاست؟
+P|Elle met du parfum|او عطر می‌زند
+@unit|14|برنامه‌ی روزانه|از صبح تا شب، با فعل‌های انعکاسی|⏰|A1
+@day|فعل‌های انعکاسی
+N|فعل‌های انعکاسی یک ضمیر اضافی دارند: je me lève، tu te lèves، il se lève. وقتی فرد کاری را روی خودش انجام می‌دهد از آن‌ها استفاده می‌کنیم.
+W|se lever|از خواب بلند شدن
+W|se réveiller|بیدار شدن
+W|se coucher|خوابیدن (به رختخواب رفتن)
+W|se laver|شستن (خود)
+W|s'habiller|لباس پوشیدن
+W|se brosser|برس زدن
+W|se dépêcher|عجله کردن
+P|Je me lève à sept heures|من ساعت هفت از خواب بلند می‌شوم
+P|Elle se réveille tôt|او زود بیدار می‌شود
+P|Nous nous dépêchons|ما عجله می‌کنیم
+@day|صرف فعل انعکاسی
+N|ضمیرها: me، te، se، nous، vous، se. قبل از مصوت به «m'، t'، s'» تبدیل می‌شوند: je m'habille، il s'habille.
+W|je me lève|من بلند می‌شوم
+W|tu te lèves|تو بلند می‌شوی
+W|il se lève|او بلند می‌شود
+W|nous nous levons|ما بلند می‌شویم
+W|vous vous levez|شما بلند می‌شوید
+W|ils se lèvent|آن‌ها بلند می‌شوند
+W|je me couche|من می‌خوابم
+P|Tu te lèves à quelle heure|تو چه ساعتی بلند می‌شوی؟
+P|Je m'habille et je mange|من لباس می‌پوشم و غذا می‌خورم
+P|Ils se couchent tard|آن‌ها دیر می‌خوابند
+@day|خواب و بیداری
+N|«La grasse matinée» یعنی تا دیروقت خوابیدن. فرانسوی‌ها می‌گویند «faire la grasse matinée» (در آخر هفته تا ظهر خوابیدن).
+W|tard|دیر
+W|le réveil|ساعت زنگ‌دار
+W|la sieste|خواب نیم‌روزی
+W|le sommeil|خواب
+W|la grasse matinée|دیر بیدار شدن
+W|le lever du soleil|طلوع خورشید
+W|le coucher du soleil|غروب خورشید
+P|Mon réveil sonne à six heures|ساعت زنگ‌دارم ساعت شش زنگ می‌زند
+P|Je fais la sieste après le déjeuner|من بعد از ناهار خواب نیم‌روزی می‌کنم
+P|Le dimanche je fais la grasse matinée|یکشنبه‌ها تا دیروقت می‌خوابم
+@day|وعده‌های غذایی
+N|«Le petit-déjeuner» صبحانه است. در فرانسه ناهار «le déjeuner» و شام «le dîner» نام دارد و در بلژیک و سوئیس گاهی «le souper» می‌گویند.
+W|le petit-déjeuner|صبحانه
+W|le déjeuner|ناهار
+W|le dîner|شام
+W|le goûter|میان‌وعده‌ی عصر
+W|le repas|وعده‌ی غذایی
+W|la pause|استراحت (کوتاه)
+W|le casse-croûte|لقمه‌ی سبک
+P|Je prends le petit-déjeuner à huit heures|من ساعت هشت صبحانه می‌خورم
+P|Le déjeuner est à midi et demi|ناهار ساعت دوازده و نیم است
+P|Les enfants prennent le goûter|بچه‌ها میان‌وعده می‌خورند
+@day|روز کاری
+N|«Le trajet» مسیر کوتاه رفت‌وآمد است و «la réunion» جلسه. «L'emploi du temps» برنامه‌ی زمان‌بندی‌شده‌ی روزانه است.
+W|le trajet|مسیر (رفت‌وآمد)
+W|la réunion|جلسه
+W|le travail|کار
+W|l'emploi du temps|برنامه‌ی زمانی
+W|le programme|برنامه
+W|l'horaire|ساعت کاری
+W|le métier|حرفه
+P|Mon trajet dure trente minutes|مسیر من سی دقیقه طول می‌کشد
+P|J'ai une réunion à dix heures|من ساعت ده جلسه دارم
+P|Quel est votre emploi du temps|برنامه‌ی زمانی شما چیست؟
+@day|کارهای خانه
+N|«Faire les courses» یعنی خرید روزانه (مثل مواد غذایی) و «faire le ménage» یعنی نظافت خانه. «Faire» را در واحد ۱۵ کامل یاد می‌گیری.
+W|le ménage|نظافت خانه
+W|la vaisselle|ظرف‌ها
+W|la lessive|لباس‌شویی
+W|les courses|خرید روزانه
+W|ranger|مرتب کردن
+W|nettoyer|تمیز کردن
+W|laver|شستن (چیزی)
+P|Je fais les courses le samedi|من شنبه‌ها خرید می‌کنم
+P|Il fait la vaisselle après le dîner|او بعد از شام ظرف می‌شوید
+P|Nous rangeons la maison|ما خانه را مرتب می‌کنیم
+@day|چند بار؟
+N|«Une fois» یعنی یک بار، «deux fois» دو بار. «Par» یعنی «در هر»: une fois par semaine = هفته‌ای یک بار.
+W|chaque|هر
+W|d'habitude|معمولاً
+W|en général|به‌طور کلی
+W|une fois|یک بار
+W|deux fois|دو بار
+W|par semaine|در هفته
+W|par jour|در روز
+P|D'habitude je me lève à sept heures|معمولاً ساعت هفت بلند می‌شوم
+P|Je vais au gymnase deux fois par semaine|من هفته‌ای دو بار به باشگاه می‌روم
+P|Chaque matin je bois du café|هر صبح قهوه می‌نوشم
+@day|شب و تفریح
+N|«Un film» فیلم سینمایی است و «une série» سریال. «Le jeu» هم بازی و هم قمار معنا می‌دهد، اما معمولاً به معنای بازی است.
+W|le film|فیلم
+W|la série|سریال
+W|le jeu|بازی
+W|la musique|موسیقی
+W|la lecture|مطالعه
+W|le bain|حمام (در وان)
+W|la veille|شب قبل
+P|Le soir je regarde une série|شب‌ها یک سریال تماشا می‌کنم
+P|J'aime la lecture avant de dormir|من مطالعه پیش از خواب را دوست دارم
+P|Nous jouons à un jeu de cartes|ما یک بازی ورق می‌کنیم
+@day|آخر هفته
+N|«Se promener» یعنی قدم زدن برای تفریح. «Se détendre» و «se reposer» هر دو برای استراحت‌اند؛ اولی بیشتر آرامش ذهنی.
+W|se promener|قدم زدن
+W|se reposer|استراحت کردن
+W|s'amuser|خوش گذراندن
+W|se détendre|آرامش گرفتن
+W|se retrouver|همدیگر را پیدا کردن
+W|se préparer|آماده شدن
+W|s'ennuyer|حوصله‌ی کسی سر رفتن
+P|Le week-end nous nous promenons|آخر هفته‌ها قدم می‌زنیم
+P|Les enfants s'amusent dans le jardin|بچه‌ها در باغ خوش می‌گذرانند
+P|Je me repose à la maison|من در خانه استراحت می‌کنم
+@unit|15|فعل‌های بی‌قاعده|فعل‌های پرکاربرد که باید حفظ کرد|🧩|A2
+@day|فعل faire
+N|«Faire» یعنی «انجام دادن / ساختن» و در بسیاری عبارت‌ها می‌آید: faire du sport، faire la cuisine، il fait chaud (هوا گرم است).
+W|faire|انجام دادن
+W|je fais|من انجام می‌دهم
+W|tu fais|تو انجام می‌دهی
+W|il fait|او انجام می‌دهد
+W|nous faisons|ما انجام می‌دهیم
+W|vous faites|شما انجام می‌دهید
+W|ils font|آن‌ها انجام می‌دهند
+P|Qu'est-ce que tu fais ce soir|امشب چه کار می‌کنی؟
+P|Nous faisons un gâteau|ما یک کیک درست می‌کنیم
+P|Ils font du sport le dimanche|آن‌ها یکشنبه‌ها ورزش می‌کنند
+@day|فعل venir
+N|«Venir de» + مصدر یعنی «همین الان کاری را کرده‌ام»: je viens de manger = همین الان غذا خوردم.
+W|venir|آمدن
+W|je viens|من می‌آیم
+W|tu viens|تو می‌آیی
+W|il vient|او می‌آید
+W|nous venons|ما می‌آییم
+W|vous venez|شما می‌آیید
+W|ils viennent|آن‌ها می‌آیند
+P|Je viens de Téhéran|من اهل تهران هستم
+P|Tu viens avec nous|تو با ما می‌آیی
+P|Ils viennent ce soir|آن‌ها امشب می‌آیند
+@day|فعل pouvoir
+N|«Pouvoir» برای توانایی و اجازه است: je peux nager (می‌توانم شنا کنم)، puis-je entrer (اجازه هست وارد شوم؟). بعدش مصدر می‌آید.
+W|pouvoir|توانستن
+W|je peux|من می‌توانم
+W|tu peux|تو می‌توانی
+W|il peut|او می‌تواند
+W|nous pouvons|ما می‌توانیم
+W|vous pouvez|شما می‌توانید
+W|ils peuvent|آن‌ها می‌توانند
+P|Je peux vous aider|می‌توانم به شما کمک کنم
+P|Vous pouvez répéter s'il vous plaît|می‌توانید تکرار کنید لطفاً؟
+P|Ils ne peuvent pas venir|آن‌ها نمی‌توانند بیایند
+@day|فعل vouloir
+N|«Je veux» قاطع است و ممکن است بی‌ادبانه به نظر برسد؛ مؤدبانه بگو «je voudrais». «Vouloir dire» یعنی «معنا داشتن»: ça veut dire.
+W|vouloir|خواستن
+W|je veux|من می‌خواهم
+W|tu veux|تو می‌خواهی
+W|il veut|او می‌خواهد
+W|nous voulons|ما می‌خواهیم
+W|vous voulez|شما می‌خواهید
+W|ils veulent|آن‌ها می‌خواهند
+P|Je veux apprendre le français|من می‌خواهم فرانسوی یاد بگیرم
+P|Que veux-tu manger|چه می‌خواهی بخوری؟
+P|Que signifie ce mot|این کلمه چه معنایی دارد؟
+@day|فعل devoir
+N|«Devoir» یعنی «باید»: je dois partir (باید بروم). با اسم به معنای «بدهکار بودن» هم می‌آید: je dois dix euros à Paul.
+W|devoir|باید
+W|je dois|من باید
+W|tu dois|تو باید
+W|il doit|او باید
+W|nous devons|ما باید
+W|vous devez|شما باید
+W|ils doivent|آن‌ها باید
+P|Je dois partir maintenant|من باید همین حالا بروم
+P|Vous devez porter un casque|شما باید کلاه ایمنی بپوشید
+P|Nous devons travailler demain|ما باید فردا کار کنیم
+@day|فعل prendre
+N|«Prendre» یعنی گرفتن و برای غذا و وسیله هم به کار می‌رود: prendre le bus، prendre un café، prendre une douche. «Comprendre» و «apprendre» هم مثل آن صرف می‌شوند.
+W|prendre|گرفتن
+W|je prends|من می‌گیرم
+W|tu prends|تو می‌گیری
+W|il prend|او می‌گیرد
+W|nous prenons|ما می‌گیریم
+W|vous prenez|شما می‌گیرید
+W|ils prennent|آن‌ها می‌گیرند
+P|Je prends un thé|من یک چای می‌گیرم
+P|Vous prenez le train|شما قطار می‌گیرید
+P|Ils prennent leurs clés|آن‌ها کلیدهایشان را برمی‌دارند
+@day|فعل savoir
+N|«Savoir» یعنی «از بر بودن یا دانستن مهارت»: je sais nager. «Connaître» برای شناختن آدم‌ها و مکان‌هاست. فرق مهمی است!
+W|savoir|دانستن
+W|je sais|من می‌دانم
+W|tu sais|تو می‌دانی
+W|il sait|او می‌داند
+W|nous savons|ما می‌دانیم
+W|vous savez|شما می‌دانید
+W|ils savent|آن‌ها می‌دانند
+P|Je ne sais pas|من نمی‌دانم
+P|Tu sais nager|تو شنا بلدی
+P|Vous savez où est la gare|می‌دانید ایستگاه قطار کجاست؟
+@day|فعل‌های گفتن و نوشتن
+N|«Dire» یعنی گفتن و «vous dites» (شما می‌گویید) بی‌قاعده است. «Lire» (خواندن) و «écrire» (نوشتن) هم بی‌قاعده‌اند: nous lisons، nous écrivons.
+W|dire|گفتن
+W|voir|دیدن
+W|boire|نوشیدن
+W|lire|خواندن (متن)
+W|écrire|نوشتن
+W|mettre|گذاشتن
+W|dormir|خوابیدن
+P|Je lis un livre|من یک کتاب می‌خوانم
+P|Qu'est-ce que vous dites|چه می‌گویید؟
+P|Je mets mon manteau|من پالتویم را می‌پوشم
+@day|بیشتر بی‌قاعده‌ها
+N|«Partir» برای رفتن از جایی است و «sortir» برای بیرون رفتن. «Ouvrir» مثل فعل‌های -er صرف می‌شود: j'ouvre، tu ouvres، il ouvre.
+W|partir|رفتن (ترک کردن)
+W|sortir|بیرون رفتن
+W|ouvrir|باز کردن
+W|courir|دویدن
+W|croire|باور کردن
+W|recevoir|دریافت کردن
+W|rire|خندیدن
+P|Je pars à huit heures|من ساعت هشت می‌روم
+P|Nous sortons ce soir|ما امشب بیرون می‌رویم
+P|Elle reçoit un cadeau|او یک هدیه دریافت می‌کند
+@unit|16|حمل‌ونقل و سفر|قطار، هواپیما، ماشین و مشکلات سفر|🚆|A2
+@day|در ایستگاه قطار
+N|فرانسه شبکه‌ی قطار سریع‌السیر TGV دارد. روی بلیت «voie» (خط) و «quai» (سکو) را دقت کن؛ قبل از سوار شدن باید بلیت را اعتبارسنجی کنی (composter).
+W|le train|قطار
+W|la gare|ایستگاه قطار
+W|le quai|سکو
+W|le billet|بلیت
+W|la voie|خط (ریل)
+W|le contrôleur|بلیت‌بگیر
+W|le voyage|سفر
+P|À quelle heure part le train pour Lyon|قطار لیون ساعت چند حرکت می‌کند؟
+P|Le train est sur la voie numéro quatre|قطار روی خط شماره‌ی چهار است
+P|Je voudrais un billet pour Paris|من یک بلیت به مقصد پاریس می‌خواهم
+@day|بلیت و رزرو
+N|«Un aller simple» بلیت یک‌طرفه و «un aller-retour» رفت و برگشت است. «Première classe» گران‌تر ولی راحت‌تر است.
+W|l'aller simple|بلیت یک‌طرفه
+W|l'aller-retour|بلیت رفت و برگشت
+W|le tarif|تعرفه
+W|la correspondance|تغییر قطار
+W|la première classe|درجه‌ی یک
+W|le siège|صندلی
+W|le compartiment|کوپه
+P|Un aller-retour pour Marseille s'il vous plaît|یک بلیت رفت و برگشت به مارسی لطفاً
+P|Quel est le tarif pour un enfant|تعرفه برای کودک چقدر است؟
+P|Il y a une correspondance à Lyon|در لیون تعویض قطار هست
+@day|فرودگاه
+N|برای پرواز بین‌المللی دو ساعت قبل در فرودگاه باشید. «L'embarquement» یعنی سوار شدن به هواپیما.
+W|l'avion|هواپیما
+W|l'aéroport|فرودگاه
+W|le vol|پرواز
+W|le passeport|گذرنامه
+W|la valise|چمدان
+W|l'embarquement|سوار شدن
+W|la porte d'embarquement|گیت پرواز
+P|Mon vol part à dix heures|پرواز من ساعت ده پرواز می‌کند
+P|J'ai perdu ma valise|من چمدانم را گم کرده‌ام
+P|Où est la porte d'embarquement|گیت پرواز کجاست؟
+@day|رانندگی
+N|«Le permis» یعنی گواهینامه‌ی رانندگی و «l'essence» بنزین. در فرانسه اتوبان‌ها (autoroutes) عوارض دارند: le péage.
+W|la route|جاده
+W|l'essence|بنزین
+W|le parking|پارکینگ
+W|le permis|گواهینامه
+W|la circulation|ترافیک
+W|l'autoroute|اتوبان
+W|le péage|عوارضی
+P|Je n'ai pas mon permis|من گواهینامه ندارم
+P|Il y a beaucoup de circulation|ترافیک زیادی هست
+P|Où puis-je acheter de l'essence|بنزین را کجا می‌توانم بخرم؟
+@day|ساعت حرکت و رسیدن
+N|«Le retard» یعنی تأخیر و در اطلاعیه‌ها خیلی می‌شنوی: «le train a dix minutes de retard». «Direct» یعنی بدون توقف.
+W|le départ|حرکت
+W|l'arrivée|ورود
+W|le retard|تأخیر
+W|annulé|لغو شده
+W|direct|مستقیم (بدون توقف)
+W|l'annonce|اطلاعیه
+W|le panneau|تابلو
+P|Le train a vingt minutes de retard|قطار بیست دقیقه تأخیر دارد
+P|Le vol est annulé|پرواز لغو شده است
+P|Regardez le panneau des départs|به تابلوی حرکت‌ها نگاه کنید
+@day|پیاده و دوچرخه
+N|«Le passage piéton» خط عابر پیاده است. در شهرهای فرانسه خطوط دوچرخه‌سواری (pistes cyclables) خیلی رایج‌اند.
+W|le trottoir|پیاده‌رو
+W|le passage piéton|خط عابر پیاده
+W|la piste cyclable|مسیر دوچرخه
+W|le casque|کلاه ایمنی
+W|la moto|موتورسیکلت
+W|le scooter|اسکوتر
+W|le piéton|عابر پیاده
+P|Marchez sur le trottoir|روی پیاده‌رو راه بروید
+P|Il faut porter un casque|باید کلاه ایمنی بپوشید
+P|Le piéton traverse au feu rouge|عابر پیاده با چراغ قرمز عبور می‌کند
+@day|گذرنامه و مرز
+N|برای بیشتر کشورهای اروپایی در منطقه‌ی شنگن ویزای مشترک لازم است. «La douane» یعنی گمرک و «la frontière» مرز.
+W|le bagage|بار
+W|le sac à dos|کوله‌پشتی
+W|la douane|گمرک
+W|la frontière|مرز
+W|le visa|ویزا
+W|l'étranger|خارجی / خارج
+W|le touriste|گردشگر
+P|Avez-vous quelque chose à déclarer|آیا چیزی برای اظهار دارید؟
+P|Mon visa est valable trois mois|ویزای من سه ماه اعتبار دارد
+P|Il voyage à l'étranger|او به خارج سفر می‌کند
+@day|فعل‌های سفر
+N|«Monter dans» برای سوار شدن و «descendre de» برای پیاده شدن است: je monte dans le train، je descends du bus.
+W|monter|سوار شدن / بالا رفتن
+W|descendre|پیاده شدن / پایین رفتن
+W|changer|عوض کردن
+W|conduire|رانندگی کردن
+W|garer|پارک کردن
+W|atterrir|فرود آمدن
+W|décoller|پرواز کردن (بلند شدن)
+P|Je monte dans le train|من سوار قطار می‌شوم
+P|Vous descendez à la prochaine station|شما در ایستگاه بعدی پیاده می‌شوید
+P|Il conduit très bien|او خیلی خوب رانندگی می‌کند
+@day|مشکلات سفر
+N|«Une panne» یعنی خرابی (ماشین، برق، ...). «Une grève» اعتصاب است و در فرانسه بسیار رایج؛ گاهی حمل‌ونقل را مختل می‌کند.
+W|la panne|خرابی
+W|l'accident|تصادف
+W|la grève|اعتصاب
+W|le bouchon|راه‌بندان
+W|perdu|گم‌شده
+W|complet|پر (ظرفیت)
+W|bloqué|بسته‌شده
+P|Notre voiture est en panne|ماشین ما خراب شده است
+P|Il y a une grève des trains|اعتصاب قطار هست
+P|Je suis perdu|من گم شده‌ام

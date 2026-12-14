@@ -1,0 +1,436 @@
+@unit|1|سلام و احوال‌پرسی|اولین کلمه‌هایی که هر روز لازم داری|👋|A1
+@day|سلام و خداحافظی
+N|در فرانسه هر بار وارد مغازه یا مطب می‌شوی، اول باید «Bonjour» بگویی؛ شروع صحبت بدون سلام بی‌ادبی حساب می‌شود. از عصر به بعد «Bonsoir» می‌گویند.
+W|bonjour|سلام (روز بخیر)
+W|salut|سلام (دوستانه)
+W|bonsoir|عصر بخیر
+W|au revoir|خداحافظ
+W|à bientôt|به زودی می‌بینمت
+W|madame|خانم
+W|monsieur|آقا
+P|Bonjour Madame|سلام خانم
+P|Bonsoir Monsieur|عصر بخیر آقا
+P|Au revoir et à bientôt|خداحافظ و به زودی می‌بینمت
+@day|تشکر و مؤدب بودن
+N|«S'il vous plaît» رسمی است؛ بین دوستان می‌گویند «s'il te plaît». «Bonne journée» هنگام خداحافظی در روز و «Bonne soirée» از عصر به بعد گفته می‌شود.
+W|merci|ممنون
+W|s'il vous plaît|لطفاً
+W|de rien|خواهش می‌کنم
+W|bonne nuit|شب بخیر
+W|bonne journée|روز خوبی داشته باشید
+W|bonne soirée|عصر خوبی داشته باشید
+W|bienvenue|خوش آمدید
+P|Merci beaucoup Madame|خیلی ممنون خانم
+P|S'il vous plaît Monsieur|لطفاً آقا
+P|Bienvenue et bonne journée|خوش آمدید و روز خوبی داشته باشید
+@day|حال شما چطور است؟
+N|«Ça va» هم سؤال است هم جواب: «Ça va ?» یعنی «خوبی؟» و «Ça va» یعنی «خوبم». با غریبه‌ها «Comment allez-vous» رسمی‌تر است.
+W|comment|چطور
+W|ça va|خوبم / خوبی؟
+W|bien|خوب (قید)
+W|très|خیلی
+W|mal|بد (قید)
+W|et|و
+W|aussi|همچنین
+P|Comment allez-vous|حال شما چطور است؟
+P|Ça va très bien merci|خیلی خوبم، ممنون
+P|Ça va mal|حالم بد است
+@day|بله، نه و ببخشید
+N|«Pardon» برای عذرخواهی سریع است (مثلاً وقتی به کسی می‌خوری) و «Excusez-moi» برای جلب توجه یا مزاحمت رسمی‌تر. «D'accord» یعنی باشه یا موافقم.
+W|oui|بله
+W|non|نه (خیر)
+W|peut-être|شاید
+W|d'accord|باشه / موافقم
+W|pardon|پوزش می‌خواهم
+W|excusez-moi|ببخشید (رسمی)
+W|désolé|متأسفم
+P|Oui d'accord merci|بله، باشه، ممنون
+P|Excusez-moi Madame|ببخشید خانم
+P|Non merci Monsieur|نه، ممنون آقا
+@day|تو یا شما؟
+N|«Tu» برای دوست، هم‌سن و کودک است و «vous» برای غریبه، بزرگ‌تر و موقعیت رسمی؛ «vous» برای جمع هم به کار می‌رود. اگر مطمئن نیستی، «vous» بگو.
+W|tu|تو (دوستانه)
+W|vous|شما (رسمی)
+W|mademoiselle|دوشیزه
+W|enchanté|خوشوقتم
+W|ravi|خوشحال (مرد)
+W|le nom|نام خانوادگی
+W|le prénom|نام کوچک
+P|Enchanté Monsieur|خوشوقتم آقا
+P|Comment vas-tu|حال تو چطور است؟ (دوستانه)
+P|Voici Madame Martin|این خانم مارتن است
+@day|نمی‌فهمم
+N|این سه جمله نجات‌دهنده‌اند: «Je ne comprends pas»، «Répétez s'il vous plaît» و «Parlez lentement». فعل «comprendre» با «ne ... pas» منفی می‌شود.
+W|comprendre|فهمیدن
+W|répéter|تکرار کردن
+W|parler|صحبت کردن
+W|lentement|آهسته
+W|encore|دوباره
+W|un peu|کمی
+W|beaucoup|زیاد
+P|Je ne comprends pas|نمی‌فهمم
+P|Répétez s'il vous plaît|لطفاً تکرار کنید
+P|Parlez lentement s'il vous plaît|لطفاً آهسته صحبت کنید
+@day|یک کلمه یعنی چه؟
+N|برای پرسیدن معنی کلمه بگو «Que veut dire ... ?» و برای املا «Comment ça s'écrit ?». فعل «épeler» یعنی حرف‌به‌حرف گفتن.
+W|le mot|کلمه
+W|la phrase|جمله
+W|la question|پرسش
+W|la réponse|پاسخ
+W|épeler|هجی کردن
+W|signifier|معنی داشتن
+W|aider|کمک کردن
+P|Que veut dire ce mot|این کلمه یعنی چه؟
+P|Comment ça s'écrit|این چطور نوشته می‌شود؟
+P|Pouvez-vous m'aider s'il vous plaît|لطفاً می‌توانید به من کمک کنید؟
+@day|در کلاس
+N|«Le» برای اسم مذکر و «la» برای مؤنث است؛ جنس اسم را همراه با آن یاد بگیر: le livre، la leçon. قبل از مصوت «l'» می‌آید: l'élève.
+W|le professeur|استاد / معلم
+W|l'élève|دانش‌آموز
+W|la classe|کلاس
+W|le livre|کتاب
+W|le stylo|خودکار
+W|le cahier|دفتر
+W|la leçon|درس
+P|Ouvrez votre livre|کتابتان را باز کنید
+P|Voici mon stylo|این خودکار من است
+P|La leçon commence maintenant|درس الان شروع می‌شود
+@day|آفرین و تشویق
+N|فرانسوی‌ها هنگام دادن چیزی به کسی «Voilà» می‌گویند و برای تشویق «Bravo» و «Super». این‌ها را در فیلم و زندگی زیاد می‌شنوی.
+W|bravo|آفرین
+W|super|عالی
+W|exactement|دقیقاً
+W|voilà|بفرمایید
+W|attention|مراقب باش
+W|courage|قوی باش
+W|félicitations|تبریک
+P|Bravo très bien|آفرین، خیلی خوب
+P|Félicitations et bonne chance|تبریک و موفق باشی
+P|Voilà c'est tout|همین بود
+@unit|2|معرفی خود|من کی هستم؟ اسمم چیست؟|🙋|A1
+@day|ضمیرها
+N|«Ils» برای گروهی از مردان یا گروه مختلط است و «elles» فقط برای گروه زنان. «On» در محاوره یعنی «ما» و فعلش مثل «il» صرف می‌شود.
+W|je|من
+W|il|او (مرد)
+W|elle|او (زن)
+W|nous|ما
+W|ils|آن‌ها (مردانه یا مختلط)
+W|elles|آن‌ها (زنانه)
+W|on|ما (محاوره‌ای)
+P|Je suis Ali|من علی هستم
+P|Elle est Sara|او سارا است (زن)
+P|Nous sommes ici|ما اینجا هستیم
+@day|فعل بودن
+N|فعل «être» بی‌قاعده‌ترین فعل فرانسه است: je suis، tu es، il est، nous sommes، vous êtes، ils sont. این‌ها را حفظ کن؛ همه‌جا لازم می‌شوند.
+W|être|بودن
+W|je suis|من هستم
+W|tu es|تو هستی
+W|il est|او (مرد) است
+W|elle est|او (زن) است
+W|nous sommes|ما هستیم
+W|vous êtes|شما هستید
+P|Je suis étudiant|من دانشجو هستم (مرد)
+P|Vous êtes ici|شما اینجا هستید
+P|Tu es prêt|تو آماده‌ای (مرد)
+@day|اسم تو چیست؟
+N|«Je m'appelle» تحت‌اللفظی یعنی «من خودم را صدا می‌کنم». حرف «m'» کوتاه‌شدهٔ «me» است و قبل از مصوت به این شکل در می‌آید.
+W|s'appeler|نام داشتن
+W|je m'appelle|اسم من ... است
+W|tu t'appelles|اسم تو ... است
+W|il s'appelle|اسم او (مرد) ... است
+W|elle s'appelle|اسم او (زن) ... است
+W|vous vous appelez|اسم شما ... است
+W|nous nous appelons|اسم ما ... است
+P|Je m'appelle Ali|اسم من علی است
+P|Comment vous appelez-vous|اسم شما چیست؟
+P|Il s'appelle Paul et elle s'appelle Marie|اسم او پل است و اسم او ماری است
+@day|کشورها
+N|«En» با کشورهای مؤنث و «au» با کشورهای مذکر می‌آید: en France، au Portugal. بیشتر کشورهایی که به e ختم می‌شوند مؤنث‌اند.
+W|la France|فرانسه
+W|l'Iran|ایران
+W|l'Allemagne|آلمان
+W|l'Italie|ایتالیا
+W|l'Espagne|اسپانیا
+W|la Suisse|سوئیس
+W|le pays|کشور
+P|Je suis de France|من اهل فرانسه‌ام
+P|Il habite en Suisse|او در سوئیس زندگی می‌کند
+P|Elle vient d'Iran|او از ایران آمده است
+@day|ملیت‌ها
+N|صفت ملیت برای مرد و زن فرق می‌کند: iranien ← iranienne، français ← française؛ معمولاً یک e به آخر اضافه می‌شود. «Suisse» برای هر دو یکی است.
+W|français|فرانسوی (مرد)
+W|française|فرانسوی (زن)
+W|iranien|ایرانی (مرد)
+W|iranienne|ایرانی (زن)
+W|suisse|سوئیسی
+W|allemand|آلمانی (مرد)
+W|italien|ایتالیایی (مرد)
+P|Je suis iranien|من ایرانی هستم (مرد)
+P|Elle est française|او فرانسوی است
+P|Nous sommes suisses|ما سوئیسی هستیم
+@day|زبان‌ها
+N|نام زبان‌ها با حرف کوچک و معمولاً با «le» می‌آید: le français، le persan. بعد از «parler» معمولاً «le» حذف می‌شود: je parle français.
+W|la langue|زبان (واژه)
+W|le français|زبان فرانسه
+W|le persan|زبان فارسی
+W|l'anglais|زبان انگلیسی
+W|l'allemand|زبان آلمانی
+W|l'italien|زبان ایتالیایی
+W|l'espagnol|زبان اسپانیایی
+P|Je parle français et persan|من فرانسوی و فارسی صحبت می‌کنم
+P|Parlez-vous anglais|آیا انگلیسی صحبت می‌کنید؟
+P|Je parle un peu allemand|من کمی آلمانی صحبت می‌کنم
+@day|شغل‌ها
+N|بعد از «être» شغل معمولاً بدون حرف تعریف می‌آید: je suis médecin (نه «un médecin»). در شغل‌های زنانه معمولاً یک e اضافه می‌شود: étudiant ← étudiante.
+W|le médecin|پزشک
+W|l'infirmier|پرستار (مرد)
+W|l'ingénieur|مهندس
+W|l'étudiant|دانشجو (مرد)
+W|l'étudiante|دانشجو (زن)
+W|l'avocat|وکیل
+W|le cuisinier|آشپز
+P|Je suis médecin|من پزشک هستم
+P|Elle est étudiante|او دانشجو است (زن)
+P|Il est ingénieur|او مهندس است (مرد)
+@day|کجا زندگی می‌کنی؟
+N|«Habiter» یعنی زندگی کردن؛ برای شهر از «à» استفاده می‌کنیم: j'habite à Paris. «Numéro» شمارهٔ تلفن یا شمارهٔ خانه است.
+W|habiter|زندگی کردن
+W|l'adresse|آدرس
+W|le numéro|شماره
+W|l'email|ایمیل
+W|le téléphone|تلفن
+W|célibataire|مجرد
+W|marié|متأهل (مرد)
+P|J'habite à Paris|من در پاریس زندگی می‌کنم
+P|Quelle est votre adresse|آدرس شما چیست؟
+P|Il est marié|او متأهل است (مرد)
+@day|سؤال‌های معرفی
+N|«Pourquoi» می‌پرسد چرا و «parce que» جواب می‌دهد چون. قبل از مصوت «parce que» می‌شود «parce qu'».
+W|qui|چه کسی
+W|où|کجا
+W|d'où|از کجا
+W|quel|کدام / چه (مذکر)
+W|pourquoi|چرا
+W|parce que|چون
+W|ensemble|با هم
+P|Qui est-ce|این کیست؟
+P|D'où venez-vous|شما اهل کجا هستید؟
+P|Je suis ici parce que j'aime la France|من اینجا هستم چون فرانسه را دوست دارم
+@unit|3|اعداد و سن|شمردن، سن و قیمت|🔢|A1
+@day|صفر تا شش
+N|«Un» مذکر و «une» مؤنث است: un livre، une table. اعداد ۰ تا ۶ را بلند و پشت‌سرهم تمرین کن تا کاملاً روی زبانت بنشینند.
+W|zéro|صفر
+W|un|یک
+W|deux|دو
+W|trois|سه
+W|quatre|چهار
+W|cinq|پنج
+W|six|شش
+P|Un deux trois|یک، دو، سه
+P|Deux et deux font quatre|دو و دو می‌شود چهار
+P|Trois plus trois font six|سه به‌علاوه سه می‌شود شش
+@day|هفت تا سیزده
+N|«Neuf» هم یعنی «نُه» و هم صفتِ «نو و تازه»؛ از روی جمله معلوم می‌شود کدام است.
+W|sept|هفت
+W|huit|هشت
+W|neuf|نُه (عدد ۹)
+W|dix|ده
+W|onze|یازده
+W|douze|دوازده
+W|treize|سیزده
+P|Dix moins un font neuf|ده منهای یک می‌شود نُه
+P|Huit et quatre font douze|هشت و چهار می‌شود دوازده
+P|Onze plus deux font treize|یازده به‌علاوه دو می‌شود سیزده
+@day|چهارده تا بیست
+N|از ۱۷ تا ۱۹ شمارش به شکل «ده و هفت» است: dix-sept، dix-huit، dix-neuf. تا ۱۶ هر عدد کلمهٔ مستقل دارد.
+W|quatorze|چهارده
+W|quinze|پانزده
+W|seize|شانزده
+W|dix-sept|هفده
+W|dix-huit|هجده
+W|dix-neuf|نوزده
+W|vingt|بیست
+P|Quinze et cinq font vingt|پانزده و پنج می‌شود بیست
+P|Dix-sept moins deux font quinze|هفده منهای دو می‌شود پانزده
+P|Seize plus quatre font vingt|شانزده به‌علاوه چهار می‌شود بیست
+@day|سی تا نود
+N|در فرانسه از ۷۰ به بعد شمارش ویژه است: soixante-dix یعنی «شصت و ده» و quatre-vingts یعنی «چهار بیست». در سوئیس و بلژیک می‌گویند septante (۷۰) و nonante (۹۰).
+W|trente|سی
+W|quarante|چهل
+W|cinquante|پنجاه
+W|soixante|شصت
+W|soixante-dix|هفتاد
+W|quatre-vingts|هشتاد
+W|quatre-vingt-dix|نود
+P|Trente et vingt font cinquante|سی و بیست می‌شود پنجاه
+P|Soixante et dix font quatre-vingts|شصت و ده می‌شود هشتاد
+P|Quarante plus quarante font quatre-vingts|چهل به‌علاوه چهل می‌شود هشتاد
+@day|صد و هزار
+N|«Cent» وقتی ضرب‌شده باشد و بعدش عدد نیاید s می‌گیرد: deux cents؛ ولی deux cent vingt. «Mille» هرگز s نمی‌گیرد.
+W|cent|صد
+W|mille|هزار
+W|plus|به‌علاوه
+W|moins|منهای
+W|fois|ضرب در
+W|le nombre|عدد (شمار)
+W|le chiffre|رقم
+P|Cent plus cent font deux cents|صد به‌علاوه صد می‌شود دویست
+P|Deux fois cinq font dix|دو ضرب در پنج می‌شود ده
+P|Mille moins cent font neuf cents|هزار منهای صد می‌شود نه‌صد
+@day|فعل داشتن و سن
+N|برای سن از «avoir» استفاده می‌کنیم، نه «être»: «J'ai vingt ans» یعنی «من بیست سال دارم». کلمهٔ «ans» همیشه لازم است.
+W|avoir|داشتن
+W|j'ai|من دارم
+W|tu as|تو داری
+W|il a|او (مرد) دارد
+W|nous avons|ما داریم
+W|vous avez|شما دارید
+W|ils ont|آن‌ها دارند
+P|J'ai vingt ans|من بیست سال دارم
+P|Quel âge avez-vous|شما چند ساله‌اید؟
+P|Il a trente ans|او سی سال دارد (مرد)
+@day|تلفن و تماس
+N|فرانسوی‌ها شمارهٔ تلفن را دو رقم دو رقم می‌گویند: ۰۶ ۱۲ ۳۴ را «zéro six، douze، trente-quatre» می‌خوانند.
+W|le portable|موبایل
+W|appeler|تماس گرفتن
+W|répondre|پاسخ دادن
+W|le message|پیام
+W|composer|شماره گرفتن
+W|occupé|مشغول
+W|le répondeur|پیام‌گیر
+P|Quel est votre numéro de portable|شمارهٔ موبایل شما چیست؟
+P|Appelez-moi s'il vous plaît|لطفاً با من تماس بگیرید
+P|Je compose le numéro|من شماره را می‌گیرم
+@day|یورو و قیمت
+N|برای قیمت بگو «Ça coûte ... euros». «Centime» یک صدم یورو است. «Bon marché» ثابت است و تغییر نمی‌کند.
+W|l'euro|یورو
+W|le prix|قیمت
+W|le centime|سنت
+W|cher|گران
+W|bon marché|ارزان
+W|combien|چقدر
+W|gratuit|رایگان
+P|Combien ça coûte|این چقدر می‌شود؟
+P|Ça coûte dix euros|این ده یورو می‌شود
+P|C'est trop cher|این خیلی گران است
+@day|مقدار و وزن
+N|بعد از مقدار «de» می‌آید و حرف تعریف حذف می‌شود: un kilo de pommes، un litre d'eau.
+W|la moitié|نصف
+W|le quart|یک‌چهارم
+W|la paire|جفت
+W|la douzaine|دوجین
+W|le kilo|کیلو
+W|le litre|لیتر
+W|le gramme|گرم
+P|Un kilo de pommes s'il vous plaît|یک کیلو سیب لطفاً
+P|Un demi-litre d'eau|نیم لیتر آب
+P|La moitié de dix est cinq|نصفِ ده پنج است
+@unit|4|خوراکی و نوشیدنی|سفارش دادن و حرف زدن دربارهٔ غذا|🥐|A1
+@day|نوشیدنی‌ها
+N|«Je voudrais» مؤدبانه‌ترین راه سفارش دادن است و از «je veux» محترمانه‌تر. بعد از سفارش معمولاً «s'il vous plaît» هم می‌گویند.
+W|l'eau|آب
+W|le café|قهوه
+W|le thé|چای
+W|le lait|شیر
+W|le jus d'orange|آب‌پرتقال
+W|le chocolat chaud|شکلات داغ
+W|la boisson|نوشیدنی
+P|Je voudrais un café|یک قهوه می‌خواستم
+P|Un thé s'il vous plaît|یک چای لطفاً
+P|De l'eau s'il vous plaît|آب لطفاً
+@day|نان و صبحانه
+N|نانوایی (boulangerie) در فرانسه فرهنگ است و باگت هر روز تازه خریده می‌شود. «Le pain» مذکر است ولی «la baguette» مؤنث؛ جنس را با کلمه یاد بگیر.
+W|le pain|نان
+W|le croissant|کروسان
+W|la baguette|باگت
+W|le beurre|کره
+W|la confiture|مربا
+W|le fromage|پنیر
+W|l'œuf|تخم‌مرغ
+P|Je mange du pain et du beurre|من نان و کره می‌خورم
+P|Une baguette s'il vous plaît|یک باگت لطفاً
+P|Elle aime la confiture|او مربا دوست دارد (زن)
+@day|میوه‌ها
+N|بیشتر نام میوه‌ها مؤنث است (la pomme، la poire، la fraise) ولی «le raisin» مذکر است. جنس را همراه کلمه به خاطر بسپار.
+W|la pomme|سیب
+W|la banane|موز
+W|l'orange|پرتقال
+W|la fraise|توت‌فرنگی
+W|le raisin|انگور
+W|la poire|گلابی
+W|la cerise|گیلاس
+P|Je mange une pomme|من یک سیب می‌خورم
+P|J'aime les fraises|من توت‌فرنگی دوست دارم
+P|Les oranges sont bonnes|پرتقال‌ها خوشمزه‌اند
+@day|سبزیجات
+N|«Pomme de terre» یعنی «سیب‌زمینی» (تحت‌اللفظی: سیبِ زمین). کلمهٔ «salade» هم سالاد است هم کاهو.
+W|la tomate|گوجه‌فرنگی
+W|la pomme de terre|سیب‌زمینی
+W|la carotte|هویج
+W|l'oignon|پیاز
+W|la salade|سالاد
+W|le concombre|خیار
+W|le champignon|قارچ
+P|Je voudrais des tomates|من چند گوجه‌فرنگی می‌خواهم
+P|La salade est fraîche|سالاد تازه است
+P|Je prépare une salade de tomates|من یک سالاد گوجه‌فرنگی درست می‌کنم
+@day|گوشت، ماهی و برنج
+N|در بسیاری از قصابی‌های فرانسه گوشت حلال هم هست؛ می‌توانی بپرسی: «C'est halal ?». «Les pâtes» یعنی ماکارونی و همیشه جمع است.
+W|la viande|گوشت
+W|le poulet|مرغ
+W|le bœuf|گوشت گاو
+W|l'agneau|بره
+W|le poisson|ماهی
+W|le riz|برنج
+W|les pâtes|ماکارونی
+P|Le poulet et le riz|مرغ و برنج
+P|Elle mange du poulet|او مرغ می‌خورد (زن)
+P|Le poisson est très bon|ماهی خیلی خوشمزه است
+@day|le، la، un، une
+N|«Le/la/les» معین‌اند («این» یا «همان») و «un/une/des» نامعین («یک» یا «چند»). بعد از «j'aime» معمولاً حرف تعریف معین می‌آید: j'aime le café.
+W|le|حرف تعریف معین مذکر
+W|la|حرف تعریف معین مؤنث
+W|les|حرف تعریف معین جمع
+W|l'|حرف تعریف معین پیش از مصوت
+W|quelques|چند / برخی
+W|une|حرف تعریف نامعین مؤنث
+W|des|حرف تعریف نامعین جمع
+P|Le pain est frais|نان تازه است
+P|Une pomme et des fraises|یک سیب و چند توت‌فرنگی
+P|J'aime les pâtes et la salade|من ماکارونی و سالاد دوست دارم
+@day|du، de la، مقداری از
+N|«Du / de la / de l'» یعنی «مقداری از»: je bois du thé. در جملهٔ منفی همه به «de» تبدیل می‌شوند: je ne bois pas de thé.
+W|du|مقداری از (مذکر)
+W|de la|مقداری از (مؤنث)
+W|de l'|مقداری از (پیش از مصوت)
+W|assez de|به اندازهٔ کافی
+W|pas de|هیچ ... (منفی)
+W|trop de|بیش از حد
+W|un morceau de|یک تکه
+P|Je bois du thé|من چای می‌نوشم
+P|Il y a de la confiture|مربا هست
+P|Je ne mange pas de pain|من نان نمی‌خورم
+@day|دوست دارم یا ندارم
+N|«Aimer» فعل گروه اول است: j'aime، tu aimes، il aime، nous aimons، vous aimez، ils aiment. «Adorer» یعنی خیلی دوست داشتن و «détester» یعنی بدم می‌آید.
+W|aimer|دوست داشتن
+W|préférer|ترجیح دادن
+W|adorer|عاشق بودن
+W|détester|بدم آمدن
+W|sucré|شیرین
+W|salé|شور
+W|épicé|تند
+P|J'aime le café sucré|من قهوهٔ شیرین دوست دارم
+P|Je préfère le thé|من چای را ترجیح می‌دهم
+P|Je déteste la nourriture épicée|از غذای تند بدم می‌آید
+@day|سفارش در کافه
+N|بعد از مقدار «de» می‌آید و حرف تعریف حذف می‌شود: une tasse de thé (نه «du thé»). «Avez-vous ...» یعنی «آیا ... دارید؟».
+W|je voudrais|می‌خواستم
+W|un verre de|یک لیوان
+W|une tasse de|یک فنجان
+W|une bouteille de|یک بطری
+W|une assiette de|یک بشقاب
+W|le sucre|شکر
+W|le sel|نمک
+P|Je voudrais une tasse de thé|یک فنجان چای می‌خواستم
+P|Avez-vous du lait|آیا شیر دارید؟
+P|Une bouteille d'eau et un verre de jus|یک بطری آب و یک لیوان آبمیوه

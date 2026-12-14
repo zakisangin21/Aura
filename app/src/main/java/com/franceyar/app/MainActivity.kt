@@ -34,7 +34,9 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        Course.load(this)
         Progress.load(this)
+        Progress.prune()
         setContent {
             FranceTheme { App() }
         }
@@ -77,8 +79,7 @@ fun App() {
         if (Progress.hearts <= 0) {
             noHearts = true
         } else {
-            val unit = Course.units[def.unit - 1]
-            session = Session(unit.title, Gen.buildLesson(def), def.key, false)
+            session = Session(def.title, Gen.buildLesson(def), def.key, false, def)
         }
     }
 

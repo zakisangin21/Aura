@@ -1,0 +1,327 @@
+@unit|38|سلامت و سبک زندگی|تغذیه سالم، ورزش، آرامش و پزشکی|🥗|B1
+@day|تغذیه سالم
+N|«Une alimentation équilibrée» یعنی رژیم متعادل. «Les protéines» پروتئین‌ها و «les vitamines» ویتامین‌ها‌اند. «Bio» یعنی ارگانیک.
+W|l'équilibre|تعادل
+W|la protéine|پروتئین
+W|la vitamine|ویتامین
+W|la calorie|کالری
+W|le gras|چربی
+W|le bio|محصول ارگانیک
+W|le complément|مکمل
+P|Il faut manger équilibré|باید متعادل غذا خورد
+P|Ces fruits sont riches en vitamines|این میوه‌ها سرشار از ویتامین هستند
+P|Je préfère les produits bio|من محصولات ارگانیک را ترجیح می‌دهم
+@day|ورزش و تناسب اندام
+N|«La musculation» بدنسازی است. «L'étirement» کشش عضله. «L'endurance» استقامت. «Le souffle» یعنی نفس؛ «être à bout de souffle» یعنی نفس‌نفس زدن.
+W|l'endurance|استقامت
+W|la musculation|بدنسازی
+W|l'étirement|کشش
+W|le muscle|ماهیچه
+W|l'entraînement|تمرین
+W|la forme|فرم بدنی
+W|le souffle|نفس
+P|Je fais de la musculation trois fois par semaine|من هفته‌ای سه بار بدنسازی می‌کنم
+P|L'étirement est important après le sport|کشش بعد از ورزش مهم است
+P|Il est à bout de souffle|او نفس‌نفس می‌زند
+@day|استرس و آرامش
+N|«Le stress» استرس. «L'épuisement» فرسودگی. «La détente» آرامش. «La méditation» مراقبه. «L'insomnie» بی‌خوابی. اگر مشکل جدی بود با پزشک مشورت کن.
+W|le stress|استرس
+W|la fatigue|خستگی
+W|l'insomnie|بی‌خوابی
+W|la relaxation|آرام‌سازی
+W|la méditation|مراقبه
+W|l'épuisement|فرسودگی
+W|la détente|آرامش
+P|Le stress fatigue beaucoup|استرس خیلی خسته می‌کند
+P|La méditation m'aide à dormir|مراقبه به من کمک می‌کند بخوابم
+P|J'ai besoin de détente|به آرامش نیاز دارم
+@day|عادت‌های زندگی
+N|«Fumer» سیگار کشیدن. «Arrêter» ترک کردن یا متوقف شدن. «Éviter» دوری کردن. «Limiter» محدود کردن. «Une habitude» عادت.
+W|fumer|سیگار کشیدن
+W|le tabac|تنباکو
+W|la cigarette|سیگار
+W|arrêter|ترک کردن
+W|éviter|پرهیز کردن
+W|limiter|محدود کردن
+W|l'habitude|عادت
+P|Il faut arrêter de fumer|باید سیگار را ترک کرد
+P|J'évite le sucre le soir|شب‌ها از شکر پرهیز می‌کنم
+P|C'est une mauvaise habitude|این عادت بدی است
+@day|پزشکی مدرن
+N|«Le vaccin» واکسن. «La prévention» پیشگیری. «Le dépistage» غربالگری. «La radiographie» رادیولوژی. «L'opération» جراحی.
+W|le vaccin|واکسن
+W|la prévention|پیشگیری
+W|le dépistage|غربالگری
+W|l'analyse|آزمایش
+W|la radiographie|رادیوگرافی
+W|l'opération|عمل جراحی
+W|la clinique|کلینیک
+P|Le vaccin est gratuit pour les enfants|واکسن برای کودکان رایگان است
+P|Le médecin demande une analyse de sang|پزشک آزمایش خون می‌خواهد
+P|La prévention est très importante|پیشگیری خیلی مهم است
+@day|اعضای داخلی
+N|«Le cœur» قلب. «Le poumon» ریه. «Le cerveau» مغز. «Le sang» خون. «La peau» پوست. «L'os» استخوان. «Le foie» کبد.
+W|le cœur|قلب
+W|le poumon|ریه
+W|le cerveau|مغز
+W|le sang|خون
+W|la peau|پوست
+W|l'os|استخوان
+W|le foie|کبد
+P|Le cœur pompe le sang|قلب خون را پمپ می‌کند
+P|Le cerveau est un organe complexe|مغز عضوی پیچیده است
+P|La peau protège le corps|پوست از بدن محافظت می‌کند
+@day|گزارش علائم
+N|«Le symptôme» نشانه‌ی بیماری. «La blessure» زخم یا آسیب. «L'infection» عفونت. «Soulager» تسکین دادن. «Se blesser» آسیب دیدن.
+W|le symptôme|علامت
+W|la blessure|زخم
+W|l'infection|عفونت
+W|soulager|تسکین دادن
+W|saigner|خون آمدن
+W|se blesser|آسیب دیدن
+W|enflé|ورم‌کرده
+P|Quels sont vos symptômes|علائم شما چیست؟
+P|Je me suis blessé au genou|زانویم آسیب دید
+P|Ce médicament soulage la douleur|این دارو درد را تسکین می‌دهد
+@day|بهزیستی
+N|«Le bien-être» یعنی رفاه و سلامت روحی. «Le yoga» یوگا. «La marche» پیاده‌روی. «Se ressourcer» یعنی انرژی تازه گرفتن. «Prendre soin de» یعنی مراقبت کردن از.
+W|le bien-être|بهزیستی
+W|le massage|ماساژ
+W|le yoga|یوگا
+W|la marche|پیاده‌روی
+W|se ressourcer|انرژی گرفتن
+W|prendre soin de|مراقبت کردن از
+W|la vitalité|سرزندگی
+P|La marche est bonne pour le bien-être|پیاده‌روی برای بهزیستی خوب است
+P|Prenez soin de vous|مراقب خودتان باشید
+P|Je fais du yoga pour me ressourcer|برای انرژی گرفتن یوگا می‌کنم
+@day|سبک زندگی
+N|«Sédentaire» یعنی کم‌تحرک. «Actif» پرتحرک. «Sain» سالم. «L'hygiène de vie» یعنی عادت‌های سلامتی. «Le rythme» ریتم زندگی.
+W|l'hygiène de vie|سبک زندگی سالم
+W|le rythme|ریتم
+W|la routine|روال
+W|équilibré|متعادل
+W|sain|سالم
+W|sédentaire|کم‌تحرک
+W|actif|فعال
+P|Une bonne hygiène de vie est essentielle|سبک زندگی سالم ضروری است
+P|Mon travail est sédentaire|کار من کم‌تحرک است
+P|Il mène une vie saine|او زندگی سالمی دارد
+@unit|39|زبان محیط حرفه‌ای|جلسه، ایمیل رسمی، مذاکره و کارآفرینی|🏢|B1
+@day|جلسه
+N|«L'ordre du jour» دستور جلسه. «Le compte rendu» صورت‌جلسه. «Le diaporama» اسلایدشو. «La présentation» ارائه. «Le résumé» خلاصه.
+W|l'ordre du jour|دستور جلسه
+W|le compte rendu|صورت‌جلسه
+W|le rapport|گزارش
+W|la présentation|ارائه
+W|le diaporama|اسلایدشو
+W|la proposition|پیشنهاد
+W|le résumé|خلاصه
+P|Voici l'ordre du jour de la réunion|این دستور جلسه است
+P|Je prépare une présentation pour le client|من یک ارائه برای مشتری آماده می‌کنم
+P|Pouvez-vous écrire le compte rendu|می‌توانید صورت‌جلسه را بنویسید؟
+@day|نامه‌ی رسمی
+N|شروع: «Madame، Monsieur،». پایان: «Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées» یا کوتاه‌تر: «Cordialement».
+W|ci-joint|پیوست
+W|suite à|در پی
+W|veuillez agréer|لطفاً بپذیرید
+W|dans l'attente de|در انتظار
+W|je me permets de|اجازه می‌گیرم که
+W|à ce sujet|در این باره
+W|cordialement|با احترام
+P|Veuillez trouver ci-joint mon CV|لطفاً رزومه‌ام را پیوست ملاحظه کنید
+P|Suite à votre appel je vous écris|در پی تماس شما برایتان می‌نویسم
+P|Je reste à votre disposition|در خدمت شما هستم
+@day|مذاکره
+N|«Le devis» برآورد قیمت. «Le délai» مهلت. «Le compromis» مصالحه. «Négocier» مذاکره کردن. «L'offre» پیشنهاد قیمت.
+W|négocier|مذاکره کردن
+W|proposer|پیشنهاد دادن
+W|l'offre|پیشنهاد قیمت
+W|la demande|تقاضا
+W|le compromis|مصالحه
+W|le devis|برآورد قیمت
+W|le délai|مهلت
+P|Nous voulons négocier le prix|ما می‌خواهیم قیمت را مذاکره کنیم
+P|Pouvez-vous m'envoyer un devis|می‌توانید برایم برآورد قیمت بفرستید؟
+P|Le délai est trop court|مهلت خیلی کوتاه است
+@day|مالی شرکت
+N|«Le chiffre d'affaires» گردش مالی. «Le bénéfice» سود. «La perte» زیان. «Le coût» هزینه. «La dépense» خرج. «L'investisseur» سرمایه‌گذار.
+W|le chiffre d'affaires|گردش مالی
+W|le bénéfice|سود
+W|la perte|زیان
+W|le coût|هزینه
+W|la dépense|خرج
+W|l'investisseur|سرمایه‌گذار
+W|le capital|سرمایه
+P|Le chiffre d'affaires augmente|گردش مالی بالا می‌رود
+P|L'entreprise fait des bénéfices|شرکت سود می‌کند
+P|Les coûts sont trop élevés|هزینه‌ها خیلی بالا هستند
+@day|مدیریت
+N|«Diriger» اداره کردن. «Déléguer» تفویض کردن. «Motiver» انگیزه دادن. «Encadrer» هدایت کردن. «Évaluer» ارزیابی کردن. «Former» آموزش دادن.
+W|diriger|رهبری کردن
+W|déléguer|تفویض کردن
+W|motiver|انگیزه دادن
+W|encadrer|سرپرستی کردن
+W|évaluer|ارزیابی کردن
+W|former|آموزش دادن
+W|le manager|مدیر
+P|Un bon manager sait déléguer|یک مدیر خوب می‌داند چگونه تفویض کند
+P|Elle dirige une équipe de dix personnes|او یک تیم ده‌نفره را اداره می‌کند
+P|Nous formons les nouveaux employés|ما کارمندان جدید را آموزش می‌دهیم
+@day|مدیریت پروژه
+N|«La tâche» وظیفه. «L'échéance» سررسید. «Le planning» برنامه‌ی زمانی. «L'étape» مرحله. «La priorité» اولویت. «Le risque» ریسک.
+W|la tâche|وظیفه
+W|l'échéance|سررسید
+W|le planning|برنامه‌ی زمان‌بندی
+W|l'étape|مرحله
+W|la priorité|اولویت
+W|le risque|ریسک
+W|le livrable|تحویلی پروژه
+P|La prochaine échéance est vendredi|سررسید بعدی جمعه است
+P|Nous devons respecter le planning|باید برنامه‌ی زمانی را رعایت کنیم
+P|Quelle est la priorité du projet|اولویت پروژه چیست؟
+@day|استخدام
+N|«Recruter» و «embaucher» هر دو استخدام کردن‌اند. «Licencier» اخراج کردن. «Démissionner» استعفا دادن. «La candidature» درخواست استخدام.
+W|recruter|جذب کردن
+W|embaucher|استخدام کردن
+W|licencier|اخراج کردن
+W|démissionner|استعفا دادن
+W|l'augmentation|افزایش حقوق
+W|le candidat|متقاضی
+W|la candidature|درخواست شغلی
+P|Nous cherchons à recruter un ingénieur|ما می‌خواهیم یک مهندس جذب کنیم
+P|J'ai envoyé ma candidature hier|دیروز درخواست شغلی‌ام را فرستادم
+P|Il a démissionné la semaine dernière|او هفته‌ی پیش استعفا داد
+@day|بازاریابی
+N|«La publicité» تبلیغات. «La campagne» کمپین. «La clientèle» مشتریان. «La concurrence» رقابت. «Le slogan» شعار تبلیغاتی.
+W|la publicité|تبلیغات
+W|la campagne publicitaire|کمپین تبلیغاتی
+W|la clientèle|مشتریان
+W|la concurrence|رقابت
+W|le produit|محصول
+W|la vente|فروش
+W|le slogan|شعار
+P|Cette publicité est très efficace|این تبلیغ خیلی مؤثر است
+P|La concurrence est forte dans ce secteur|رقابت در این بخش شدید است
+P|Nous lançons une nouvelle campagne|ما کمپین جدیدی راه می‌اندازیم
+@day|کارآفرینی
+N|«Une start-up» شرکت نوپا. «Lancer» راه‌اندازی کردن. «Créer» ایجاد کردن. «Le fondateur» بنیان‌گذار. «Le financement» تأمین مالی.
+W|l'entrepreneur|کارآفرین
+W|la start-up|شرکت نوپا
+W|créer|ایجاد کردن
+W|lancer|راه‌اندازی کردن
+W|le fondateur|بنیان‌گذار
+W|l'idée|ایده
+W|le financement|تأمین مالی
+P|Il veut créer sa propre entreprise|او می‌خواهد شرکت خودش را بسازد
+P|Cette start-up cherche un financement|این شرکت نوپا به‌دنبال تأمین مالی است
+P|J'ai une bonne idée|ایده‌ی خوبی دارم
+@unit|40|اصطلاحات و پایان مسیر|ضرب‌المثل‌ها، محاوره و جمع‌بندی|🏁|B1
+@day|اصطلاحات رنگارنگ (۱)
+N|اصطلاحات معنای تحت‌اللفظی ندارند: «avoir le cafard» (غمگین بودن، نه «سوسک داشتن»)، «avoir la pêche» (سرحال بودن).
+W|avoir le cafard|دلتنگ و غمگین بودن
+W|avoir la pêche|سرحال بودن
+W|un coup de foudre|عشق در نگاه اول
+W|poser un lapin|سر قرار نیامدن
+W|casser les pieds|اذیت کردن
+W|coûter les yeux de la tête|خیلی گران بودن
+W|tomber dans les pommes|غش کردن
+P|Aujourd'hui j'ai la pêche|امروز سرحال هستم
+P|Ce sac coûte les yeux de la tête|این کیف خیلی گران است
+P|Il m'a posé un lapin|او سر قرار نیامد
+@day|اصطلاحات رنگارنگ (۲)
+N|«Il pleut des cordes» یعنی شدید باران می‌بارد. «Revenons à nos moutons» یعنی «برگردیم سر اصل مطلب».
+W|il pleut des cordes|سیل‌آسا باران می‌بارد
+W|revenons à nos moutons|برگردیم سر اصل مطلب
+W|c'est du gâteau|خیلی آسان است
+W|mettre son grain de sel|دخالت بی‌جا کردن
+W|avoir un chat dans la gorge|گلو گرفته بودن
+W|prendre le taureau par les cornes|با جرأت اقدام کردن
+W|ça marche|باشد
+P|Ce test est du gâteau|این آزمون خیلی آسان است
+P|Il pleut des cordes aujourd'hui|امروز سیل‌آسا باران می‌بارد
+P|Revenons à nos moutons|برگردیم سر اصل مطلب
+@day|زبان محاوره
+N|فرانسوی محاوره‌ای: «le boulot» (کار)، «la bouffe» (غذا)، «bosser» (کار کردن)، «un truc» (یک چیز)، «le mec» (پسر). در نوشتار رسمی استفاده نکن!
+W|le boulot|کار (محاوره)
+W|la bouffe|غذا (محاوره)
+W|bosser|کار کردن (محاوره)
+W|un truc|یک چیز
+W|le mec|آقا / پسر
+W|la fringue|لباس (محاوره)
+W|le fric|پول (محاوره)
+P|Je dois aller au boulot|باید به سر کار بروم
+P|La bouffe est super ici|غذا اینجا عالی است
+P|Passe-moi ce truc|آن چیز را به من بده
+@day|ورلان (زبان جوانان)
+N|«Verlan» یعنی برعکس کردن هجاها: «femme» ← «meuf»، «fou» ← «ouf»، «lourd» ← «relou». جوانان فرانسه از آن زیاد استفاده می‌کنند.
+W|la meuf|زن (ورلان)
+W|ouf|دیوانه (ورلان)
+W|relou|اعصاب‌خردکن
+W|chelou|مشکوک (ورلان)
+W|cimer|مرسی (ورلان)
+W|la teuf|مهمانی
+W|zarbi|عجیب
+P|C'est ouf cette histoire|این داستان دیوانه‌کننده است
+P|Il est vraiment relou|او واقعاً اعصاب‌خردکن است
+P|On fait une teuf ce soir|امشب مهمانی می‌گیریم
+@day|ضرب‌المثل‌ها
+N|«Petit à petit l'oiseau fait son nid» یعنی قطره قطره دریا می‌شود. «Mieux vaut tard que jamais» یعنی «دیر بهتر از هرگز است».
+W|petit à petit l'oiseau fait son nid|قطره قطره دریا می‌شود
+W|mieux vaut tard que jamais|دیر رسیدن بهتر از هرگز نیست
+W|l'habit ne fait pas le moine|لباس معیار شخصیت نیست
+W|qui vivra verra|زنده بمانی می‌بینی
+W|chacun son goût|سلیقه‌ها فرق دارند
+W|tel père tel fils|پسر کو ندارد نشان از پدر
+W|rien ne sert de courir|شتاب فایده ندارد
+P|Mieux vaut tard que jamais|دیر بهتر از هرگز است
+P|Petit à petit l'oiseau fait son nid|قطره قطره دریا می‌شود
+P|Chacun son goût|هر کس سلیقه‌ی خودش را دارد
+@day|ادب پیشرفته
+N|«Je vous en prie» یعنی «خواهش می‌کنم». «Veuillez m'excuser» یعنی «لطفاً مرا ببخشید» (رسمی). «Sauf votre respect» یعنی «با کمال احترام».
+W|je vous en prie|خواهش می‌کنم
+W|il n'y a pas de quoi|قابلی ندارد
+W|avec tout mon respect|با تمام احترام
+W|veuillez m'excuser|لطفاً مرا ببخشید
+W|sauf votre respect|با اجازه‌ی شما
+W|permettez-moi de|اجازه بدهید
+W|je suis à votre disposition|در خدمت شما هستم
+P|Veuillez m'excuser pour le retard|لطفاً بابت تأخیر مرا ببخشید
+P|Permettez-moi de me présenter|اجازه بدهید خودم را معرفی کنم
+P|Il n'y a pas de quoi|قابلی ندارد
+@day|واکنش‌ها
+N|«Quelle surprise» چه شگفتی! «C'est incroyable» باورنکردنی است. «Pas possible» یعنی «امکان ندارد». «Ça alors» یعنی «عجب!».
+W|quelle surprise|چه سورپرایزی
+W|c'est incroyable|باورنکردنی است
+W|pas possible|امکان ندارد
+W|tu plaisantes|شوخی می‌کنی
+W|j'hallucine|باورم نمی‌شود
+W|ça alors|عجب
+W|mince alors|ای وای
+P|Tu plaisantes c'est incroyable|شوخی می‌کنی باورنکردنی است
+P|Ça alors je ne m'y attendais pas|عجب انتظارش را نداشتم
+P|Pas possible tu as gagné|امکان ندارد تو برنده شدی
+@day|وقتی نمی‌فهمی
+N|عبارت‌های نجات‌دهنده برای وقتی نمی‌فهمی: «Je n'ai pas compris»، «Pouvez-vous répéter», «Comment ça s'écrit», «Que signifie ce mot».
+W|je n'ai pas compris|متوجه نشدم
+W|comment ça s'écrit|چطور نوشته می‌شود
+W|je ne sais pas comment dire|نمی‌دانم چطور بگویم
+W|parlez plus lentement|آهسته‌تر صحبت کنید
+W|j'apprends le français|من فرانسوی یاد می‌گیرم
+W|je suis iranien|من ایرانی هستم
+W|pouvez-vous m'aider|می‌توانید کمکم کنید
+P|Je n'ai pas compris pouvez-vous répéter|متوجه نشدم می‌توانید تکرار کنید؟
+P|Comment ça s'écrit en français|این در فرانسوی چطور نوشته می‌شود؟
+P|J'apprends le français depuis un an et demi|یک سال و نیم است فرانسوی یاد می‌گیرم
+@day|آفرین! مسیر را تمام کردی
+N|تو چهار صد روز فرانسوی خواندی و از حرف سلام تا اصطلاحات رسیدی. حالا با فرانسوی‌زبان‌ها حرف بزن، فیلم ببین، کتاب بخوان. ادامه بده!
+W|félicitations pour tout|برای همه‌چیز تبریک
+W|bonne continuation|ادامه‌ی خوبی داشته باشی
+W|à toi de jouer|نوبت توست
+W|continue comme ça|همین‌طور ادامه بده
+W|tu as réussi|موفق شدی
+W|la fin|پایان
+W|le début|آغاز
+P|Tu parles bien français maintenant|حالا فرانسوی را خوب صحبت می‌کنی
+P|À toi de jouer continue comme ça|نوبت توست همین‌طور ادامه بده
+P|Au revoir et bonne chance|خداحافظ و موفق باشی

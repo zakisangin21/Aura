@@ -1,0 +1,4360 @@
+@unit|1|سلام و احوال‌پرسی|اولین کلمه‌هایی که هر روز لازم داری|👋|A1
+@day|سلام و خداحافظی
+N|در فرانسه هر بار وارد مغازه یا مطب می‌شوی، اول باید «Bonjour» بگویی؛ شروع صحبت بدون سلام بی‌ادبی حساب می‌شود. از عصر به بعد «Bonsoir» می‌گویند.
+W|bonjour|سلام (روز بخیر)
+W|salut|سلام (دوستانه)
+W|bonsoir|عصر بخیر
+W|au revoir|خداحافظ
+W|à bientôt|به زودی می‌بینمت
+W|madame|خانم
+W|monsieur|آقا
+P|Bonjour Madame|سلام خانم
+P|Bonsoir Monsieur|عصر بخیر آقا
+P|Au revoir et à bientôt|خداحافظ و به زودی می‌بینمت
+@day|تشکر و مؤدب بودن
+N|«S'il vous plaît» رسمی است؛ بین دوستان می‌گویند «s'il te plaît». «Bonne journée» هنگام خداحافظی در روز و «Bonne soirée» از عصر به بعد گفته می‌شود.
+W|merci|ممنون
+W|s'il vous plaît|لطفاً
+W|de rien|خواهش می‌کنم
+W|bonne nuit|شب بخیر
+W|bonne journée|روز خوبی داشته باشید
+W|bonne soirée|عصر خوبی داشته باشید
+W|bienvenue|خوش آمدید
+P|Merci beaucoup Madame|خیلی ممنون خانم
+P|S'il vous plaît Monsieur|لطفاً آقا
+P|Bienvenue et bonne journée|خوش آمدید و روز خوبی داشته باشید
+@day|حال شما چطور است؟
+N|«Ça va» هم سؤال است هم جواب: «Ça va ?» یعنی «خوبی؟» و «Ça va» یعنی «خوبم». با غریبه‌ها «Comment allez-vous» رسمی‌تر است.
+W|comment|چطور
+W|ça va|خوبم / خوبی؟
+W|bien|خوب (قید)
+W|très|خیلی
+W|mal|بد (قید)
+W|et|و
+W|aussi|همچنین
+P|Comment allez-vous|حال شما چطور است؟
+P|Ça va très bien merci|خیلی خوبم، ممنون
+P|Ça va mal|حالم بد است
+@day|بله، نه و ببخشید
+N|«Pardon» برای عذرخواهی سریع است (مثلاً وقتی به کسی می‌خوری) و «Excusez-moi» برای جلب توجه یا مزاحمت رسمی‌تر. «D'accord» یعنی باشه یا موافقم.
+W|oui|بله
+W|non|نه (خیر)
+W|peut-être|شاید
+W|d'accord|باشه / موافقم
+W|pardon|پوزش می‌خواهم
+W|excusez-moi|ببخشید (رسمی)
+W|désolé|متأسفم
+P|Oui d'accord merci|بله، باشه، ممنون
+P|Excusez-moi Madame|ببخشید خانم
+P|Non merci Monsieur|نه، ممنون آقا
+@day|تو یا شما؟
+N|«Tu» برای دوست، هم‌سن و کودک است و «vous» برای غریبه، بزرگ‌تر و موقعیت رسمی؛ «vous» برای جمع هم به کار می‌رود. اگر مطمئن نیستی، «vous» بگو.
+W|tu|تو (دوستانه)
+W|vous|شما (رسمی)
+W|mademoiselle|دوشیزه
+W|enchanté|خوشوقتم
+W|ravi|خوشحال (مرد)
+W|le nom|نام خانوادگی
+W|le prénom|نام کوچک
+P|Enchanté Monsieur|خوشوقتم آقا
+P|Comment vas-tu|حال تو چطور است؟ (دوستانه)
+P|Voici Madame Martin|این خانم مارتن است
+@day|نمی‌فهمم
+N|این سه جمله نجات‌دهنده‌اند: «Je ne comprends pas»، «Répétez s'il vous plaît» و «Parlez lentement». فعل «comprendre» با «ne ... pas» منفی می‌شود.
+W|comprendre|فهمیدن
+W|répéter|تکرار کردن
+W|parler|صحبت کردن
+W|lentement|آهسته
+W|encore|دوباره
+W|un peu|کمی
+W|beaucoup|زیاد
+P|Je ne comprends pas|نمی‌فهمم
+P|Répétez s'il vous plaît|لطفاً تکرار کنید
+P|Parlez lentement s'il vous plaît|لطفاً آهسته صحبت کنید
+@day|یک کلمه یعنی چه؟
+N|برای پرسیدن معنی کلمه بگو «Que veut dire ... ?» و برای املا «Comment ça s'écrit ?». فعل «épeler» یعنی حرف‌به‌حرف گفتن.
+W|le mot|کلمه
+W|la phrase|جمله
+W|la question|پرسش
+W|la réponse|پاسخ
+W|épeler|هجی کردن
+W|signifier|معنی داشتن
+W|aider|کمک کردن
+P|Que veut dire ce mot|این کلمه یعنی چه؟
+P|Comment ça s'écrit|این چطور نوشته می‌شود؟
+P|Pouvez-vous m'aider s'il vous plaît|لطفاً می‌توانید به من کمک کنید؟
+@day|در کلاس
+N|«Le» برای اسم مذکر و «la» برای مؤنث است؛ جنس اسم را همراه با آن یاد بگیر: le livre، la leçon. قبل از مصوت «l'» می‌آید: l'élève.
+W|le professeur|استاد / معلم
+W|l'élève|دانش‌آموز
+W|la classe|کلاس
+W|le livre|کتاب
+W|le stylo|خودکار
+W|le cahier|دفتر
+W|la leçon|درس
+P|Ouvrez votre livre|کتابتان را باز کنید
+P|Voici mon stylo|این خودکار من است
+P|La leçon commence maintenant|درس الان شروع می‌شود
+@day|آفرین و تشویق
+N|فرانسوی‌ها هنگام دادن چیزی به کسی «Voilà» می‌گویند و برای تشویق «Bravo» و «Super». این‌ها را در فیلم و زندگی زیاد می‌شنوی.
+W|bravo|آفرین
+W|super|عالی
+W|exactement|دقیقاً
+W|voilà|بفرمایید
+W|attention|مراقب باش
+W|courage|قوی باش
+W|félicitations|تبریک
+P|Bravo très bien|آفرین، خیلی خوب
+P|Félicitations et bonne chance|تبریک و موفق باشی
+P|Voilà c'est tout|همین بود
+@unit|2|معرفی خود|من کی هستم؟ اسمم چیست؟|🙋|A1
+@day|ضمیرها
+N|«Ils» برای گروهی از مردان یا گروه مختلط است و «elles» فقط برای گروه زنان. «On» در محاوره یعنی «ما» و فعلش مثل «il» صرف می‌شود.
+W|je|من
+W|il|او (مرد)
+W|elle|او (زن)
+W|nous|ما
+W|ils|آن‌ها (مردانه یا مختلط)
+W|elles|آن‌ها (زنانه)
+W|on|ما (محاوره‌ای)
+P|Je suis Ali|من علی هستم
+P|Elle est Sara|او سارا است (زن)
+P|Nous sommes ici|ما اینجا هستیم
+@day|فعل بودن
+N|فعل «être» بی‌قاعده‌ترین فعل فرانسه است: je suis، tu es، il est، nous sommes، vous êtes، ils sont. این‌ها را حفظ کن؛ همه‌جا لازم می‌شوند.
+W|être|بودن
+W|je suis|من هستم
+W|tu es|تو هستی
+W|il est|او (مرد) است
+W|elle est|او (زن) است
+W|nous sommes|ما هستیم
+W|vous êtes|شما هستید
+P|Je suis étudiant|من دانشجو هستم (مرد)
+P|Vous êtes ici|شما اینجا هستید
+P|Tu es prêt|تو آماده‌ای (مرد)
+@day|اسم تو چیست؟
+N|«Je m'appelle» تحت‌اللفظی یعنی «من خودم را صدا می‌کنم». حرف «m'» کوتاه‌شدهٔ «me» است و قبل از مصوت به این شکل در می‌آید.
+W|s'appeler|نام داشتن
+W|je m'appelle|اسم من ... است
+W|tu t'appelles|اسم تو ... است
+W|il s'appelle|اسم او (مرد) ... است
+W|elle s'appelle|اسم او (زن) ... است
+W|vous vous appelez|اسم شما ... است
+W|nous nous appelons|اسم ما ... است
+P|Je m'appelle Ali|اسم من علی است
+P|Comment vous appelez-vous|اسم شما چیست؟
+P|Il s'appelle Paul et elle s'appelle Marie|اسم او پل است و اسم او ماری است
+@day|کشورها
+N|«En» با کشورهای مؤنث و «au» با کشورهای مذکر می‌آید: en France، au Portugal. بیشتر کشورهایی که به e ختم می‌شوند مؤنث‌اند.
+W|la France|فرانسه
+W|l'Iran|ایران
+W|l'Allemagne|آلمان
+W|l'Italie|ایتالیا
+W|l'Espagne|اسپانیا
+W|la Suisse|سوئیس
+W|le pays|کشور
+P|Je suis de France|من اهل فرانسه‌ام
+P|Il habite en Suisse|او در سوئیس زندگی می‌کند
+P|Elle vient d'Iran|او از ایران آمده است
+@day|ملیت‌ها
+N|صفت ملیت برای مرد و زن فرق می‌کند: iranien ← iranienne، français ← française؛ معمولاً یک e به آخر اضافه می‌شود. «Suisse» برای هر دو یکی است.
+W|français|فرانسوی (مرد)
+W|française|فرانسوی (زن)
+W|iranien|ایرانی (مرد)
+W|iranienne|ایرانی (زن)
+W|suisse|سوئیسی
+W|allemand|آلمانی (مرد)
+W|italien|ایتالیایی (مرد)
+P|Je suis iranien|من ایرانی هستم (مرد)
+P|Elle est française|او فرانسوی است
+P|Nous sommes suisses|ما سوئیسی هستیم
+@day|زبان‌ها
+N|نام زبان‌ها با حرف کوچک و معمولاً با «le» می‌آید: le français، le persan. بعد از «parler» معمولاً «le» حذف می‌شود: je parle français.
+W|la langue|زبان (واژه)
+W|le français|زبان فرانسه
+W|le persan|زبان فارسی
+W|l'anglais|زبان انگلیسی
+W|l'allemand|زبان آلمانی
+W|l'italien|زبان ایتالیایی
+W|l'espagnol|زبان اسپانیایی
+P|Je parle français et persan|من فرانسوی و فارسی صحبت می‌کنم
+P|Parlez-vous anglais|آیا انگلیسی صحبت می‌کنید؟
+P|Je parle un peu allemand|من کمی آلمانی صحبت می‌کنم
+@day|شغل‌ها
+N|بعد از «être» شغل معمولاً بدون حرف تعریف می‌آید: je suis médecin (نه «un médecin»). در شغل‌های زنانه معمولاً یک e اضافه می‌شود: étudiant ← étudiante.
+W|le médecin|پزشک
+W|l'infirmier|پرستار (مرد)
+W|l'ingénieur|مهندس
+W|l'étudiant|دانشجو (مرد)
+W|l'étudiante|دانشجو (زن)
+W|l'avocat|وکیل
+W|le cuisinier|آشپز
+P|Je suis médecin|من پزشک هستم
+P|Elle est étudiante|او دانشجو است (زن)
+P|Il est ingénieur|او مهندس است (مرد)
+@day|کجا زندگی می‌کنی؟
+N|«Habiter» یعنی زندگی کردن؛ برای شهر از «à» استفاده می‌کنیم: j'habite à Paris. «Numéro» شمارهٔ تلفن یا شمارهٔ خانه است.
+W|habiter|زندگی کردن
+W|l'adresse|آدرس
+W|le numéro|شماره
+W|l'email|ایمیل
+W|le téléphone|تلفن
+W|célibataire|مجرد
+W|marié|متأهل (مرد)
+P|J'habite à Paris|من در پاریس زندگی می‌کنم
+P|Quelle est votre adresse|آدرس شما چیست؟
+P|Il est marié|او متأهل است (مرد)
+@day|سؤال‌های معرفی
+N|«Pourquoi» می‌پرسد چرا و «parce que» جواب می‌دهد چون. قبل از مصوت «parce que» می‌شود «parce qu'».
+W|qui|چه کسی
+W|où|کجا
+W|d'où|از کجا
+W|quel|کدام / چه (مذکر)
+W|pourquoi|چرا
+W|parce que|چون
+W|ensemble|با هم
+P|Qui est-ce|این کیست؟
+P|D'où venez-vous|شما اهل کجا هستید؟
+P|Je suis ici parce que j'aime la France|من اینجا هستم چون فرانسه را دوست دارم
+@unit|3|اعداد و سن|شمردن، سن و قیمت|🔢|A1
+@day|صفر تا شش
+N|«Un» مذکر و «une» مؤنث است: un livre، une table. اعداد ۰ تا ۶ را بلند و پشت‌سرهم تمرین کن تا کاملاً روی زبانت بنشینند.
+W|zéro|صفر
+W|un|یک
+W|deux|دو
+W|trois|سه
+W|quatre|چهار
+W|cinq|پنج
+W|six|شش
+P|Un deux trois|یک، دو، سه
+P|Deux et deux font quatre|دو و دو می‌شود چهار
+P|Trois plus trois font six|سه به‌علاوه سه می‌شود شش
+@day|هفت تا سیزده
+N|«Neuf» هم یعنی «نُه» و هم صفتِ «نو و تازه»؛ از روی جمله معلوم می‌شود کدام است.
+W|sept|هفت
+W|huit|هشت
+W|neuf|نُه (عدد ۹)
+W|dix|ده
+W|onze|یازده
+W|douze|دوازده
+W|treize|سیزده
+P|Dix moins un font neuf|ده منهای یک می‌شود نُه
+P|Huit et quatre font douze|هشت و چهار می‌شود دوازده
+P|Onze plus deux font treize|یازده به‌علاوه دو می‌شود سیزده
+@day|چهارده تا بیست
+N|از ۱۷ تا ۱۹ شمارش به شکل «ده و هفت» است: dix-sept، dix-huit، dix-neuf. تا ۱۶ هر عدد کلمهٔ مستقل دارد.
+W|quatorze|چهارده
+W|quinze|پانزده
+W|seize|شانزده
+W|dix-sept|هفده
+W|dix-huit|هجده
+W|dix-neuf|نوزده
+W|vingt|بیست
+P|Quinze et cinq font vingt|پانزده و پنج می‌شود بیست
+P|Dix-sept moins deux font quinze|هفده منهای دو می‌شود پانزده
+P|Seize plus quatre font vingt|شانزده به‌علاوه چهار می‌شود بیست
+@day|سی تا نود
+N|در فرانسه از ۷۰ به بعد شمارش ویژه است: soixante-dix یعنی «شصت و ده» و quatre-vingts یعنی «چهار بیست». در سوئیس و بلژیک می‌گویند septante (۷۰) و nonante (۹۰).
+W|trente|سی
+W|quarante|چهل
+W|cinquante|پنجاه
+W|soixante|شصت
+W|soixante-dix|هفتاد
+W|quatre-vingts|هشتاد
+W|quatre-vingt-dix|نود
+P|Trente et vingt font cinquante|سی و بیست می‌شود پنجاه
+P|Soixante et dix font quatre-vingts|شصت و ده می‌شود هشتاد
+P|Quarante plus quarante font quatre-vingts|چهل به‌علاوه چهل می‌شود هشتاد
+@day|صد و هزار
+N|«Cent» وقتی ضرب‌شده باشد و بعدش عدد نیاید s می‌گیرد: deux cents؛ ولی deux cent vingt. «Mille» هرگز s نمی‌گیرد.
+W|cent|صد
+W|mille|هزار
+W|plus|به‌علاوه
+W|moins|منهای
+W|fois|ضرب در
+W|le nombre|عدد (شمار)
+W|le chiffre|رقم
+P|Cent plus cent font deux cents|صد به‌علاوه صد می‌شود دویست
+P|Deux fois cinq font dix|دو ضرب در پنج می‌شود ده
+P|Mille moins cent font neuf cents|هزار منهای صد می‌شود نه‌صد
+@day|فعل داشتن و سن
+N|برای سن از «avoir» استفاده می‌کنیم، نه «être»: «J'ai vingt ans» یعنی «من بیست سال دارم». کلمهٔ «ans» همیشه لازم است.
+W|avoir|داشتن
+W|j'ai|من دارم
+W|tu as|تو داری
+W|il a|او (مرد) دارد
+W|nous avons|ما داریم
+W|vous avez|شما دارید
+W|ils ont|آن‌ها دارند
+P|J'ai vingt ans|من بیست سال دارم
+P|Quel âge avez-vous|شما چند ساله‌اید؟
+P|Il a trente ans|او سی سال دارد (مرد)
+@day|تلفن و تماس
+N|فرانسوی‌ها شمارهٔ تلفن را دو رقم دو رقم می‌گویند: ۰۶ ۱۲ ۳۴ را «zéro six، douze، trente-quatre» می‌خوانند.
+W|le portable|موبایل
+W|appeler|تماس گرفتن
+W|répondre|پاسخ دادن
+W|le message|پیام
+W|composer|شماره گرفتن
+W|occupé|مشغول
+W|le répondeur|پیام‌گیر
+P|Quel est votre numéro de portable|شمارهٔ موبایل شما چیست؟
+P|Appelez-moi s'il vous plaît|لطفاً با من تماس بگیرید
+P|Je compose le numéro|من شماره را می‌گیرم
+@day|یورو و قیمت
+N|برای قیمت بگو «Ça coûte ... euros». «Centime» یک صدم یورو است. «Bon marché» ثابت است و تغییر نمی‌کند.
+W|l'euro|یورو
+W|le prix|قیمت
+W|le centime|سنت
+W|cher|گران
+W|bon marché|ارزان
+W|combien|چقدر
+W|gratuit|رایگان
+P|Combien ça coûte|این چقدر می‌شود؟
+P|Ça coûte dix euros|این ده یورو می‌شود
+P|C'est trop cher|این خیلی گران است
+@day|مقدار و وزن
+N|بعد از مقدار «de» می‌آید و حرف تعریف حذف می‌شود: un kilo de pommes، un litre d'eau.
+W|la moitié|نصف
+W|le quart|یک‌چهارم
+W|la paire|جفت
+W|la douzaine|دوجین
+W|le kilo|کیلو
+W|le litre|لیتر
+W|le gramme|گرم
+P|Un kilo de pommes s'il vous plaît|یک کیلو سیب لطفاً
+P|Un demi-litre d'eau|نیم لیتر آب
+P|La moitié de dix est cinq|نصفِ ده پنج است
+@unit|4|خوراکی و نوشیدنی|سفارش دادن و حرف زدن دربارهٔ غذا|🥐|A1
+@day|نوشیدنی‌ها
+N|«Je voudrais» مؤدبانه‌ترین راه سفارش دادن است و از «je veux» محترمانه‌تر. بعد از سفارش معمولاً «s'il vous plaît» هم می‌گویند.
+W|l'eau|آب
+W|le café|قهوه
+W|le thé|چای
+W|le lait|شیر
+W|le jus d'orange|آب‌پرتقال
+W|le chocolat chaud|شکلات داغ
+W|la boisson|نوشیدنی
+P|Je voudrais un café|یک قهوه می‌خواستم
+P|Un thé s'il vous plaît|یک چای لطفاً
+P|De l'eau s'il vous plaît|آب لطفاً
+@day|نان و صبحانه
+N|نانوایی (boulangerie) در فرانسه فرهنگ است و باگت هر روز تازه خریده می‌شود. «Le pain» مذکر است ولی «la baguette» مؤنث؛ جنس را با کلمه یاد بگیر.
+W|le pain|نان
+W|le croissant|کروسان
+W|la baguette|باگت
+W|le beurre|کره
+W|la confiture|مربا
+W|le fromage|پنیر
+W|l'œuf|تخم‌مرغ
+P|Je mange du pain et du beurre|من نان و کره می‌خورم
+P|Une baguette s'il vous plaît|یک باگت لطفاً
+P|Elle aime la confiture|او مربا دوست دارد (زن)
+@day|میوه‌ها
+N|بیشتر نام میوه‌ها مؤنث است (la pomme، la poire، la fraise) ولی «le raisin» مذکر است. جنس را همراه کلمه به خاطر بسپار.
+W|la pomme|سیب
+W|la banane|موز
+W|l'orange|پرتقال
+W|la fraise|توت‌فرنگی
+W|le raisin|انگور
+W|la poire|گلابی
+W|la cerise|گیلاس
+P|Je mange une pomme|من یک سیب می‌خورم
+P|J'aime les fraises|من توت‌فرنگی دوست دارم
+P|Les oranges sont bonnes|پرتقال‌ها خوشمزه‌اند
+@day|سبزیجات
+N|«Pomme de terre» یعنی «سیب‌زمینی» (تحت‌اللفظی: سیبِ زمین). کلمهٔ «salade» هم سالاد است هم کاهو.
+W|la tomate|گوجه‌فرنگی
+W|la pomme de terre|سیب‌زمینی
+W|la carotte|هویج
+W|l'oignon|پیاز
+W|la salade|سالاد
+W|le concombre|خیار
+W|le champignon|قارچ
+P|Je voudrais des tomates|من چند گوجه‌فرنگی می‌خواهم
+P|La salade est fraîche|سالاد تازه است
+P|Je prépare une salade de tomates|من یک سالاد گوجه‌فرنگی درست می‌کنم
+@day|گوشت، ماهی و برنج
+N|در بسیاری از قصابی‌های فرانسه گوشت حلال هم هست؛ می‌توانی بپرسی: «C'est halal ?». «Les pâtes» یعنی ماکارونی و همیشه جمع است.
+W|la viande|گوشت
+W|le poulet|مرغ
+W|le bœuf|گوشت گاو
+W|l'agneau|بره
+W|le poisson|ماهی
+W|le riz|برنج
+W|les pâtes|ماکارونی
+P|Le poulet et le riz|مرغ و برنج
+P|Elle mange du poulet|او مرغ می‌خورد (زن)
+P|Le poisson est très bon|ماهی خیلی خوشمزه است
+@day|le، la، un، une
+N|«Le/la/les» معین‌اند («این» یا «همان») و «un/une/des» نامعین («یک» یا «چند»). بعد از «j'aime» معمولاً حرف تعریف معین می‌آید: j'aime le café.
+W|le|حرف تعریف معین مذکر
+W|la|حرف تعریف معین مؤنث
+W|les|حرف تعریف معین جمع
+W|l'|حرف تعریف معین پیش از مصوت
+W|quelques|چند / برخی
+W|une|حرف تعریف نامعین مؤنث
+W|des|حرف تعریف نامعین جمع
+P|Le pain est frais|نان تازه است
+P|Une pomme et des fraises|یک سیب و چند توت‌فرنگی
+P|J'aime les pâtes et la salade|من ماکارونی و سالاد دوست دارم
+@day|du، de la، مقداری از
+N|«Du / de la / de l'» یعنی «مقداری از»: je bois du thé. در جملهٔ منفی همه به «de» تبدیل می‌شوند: je ne bois pas de thé.
+W|du|مقداری از (مذکر)
+W|de la|مقداری از (مؤنث)
+W|de l'|مقداری از (پیش از مصوت)
+W|assez de|به اندازهٔ کافی
+W|pas de|هیچ ... (منفی)
+W|trop de|بیش از حد
+W|un morceau de|یک تکه
+P|Je bois du thé|من چای می‌نوشم
+P|Il y a de la confiture|مربا هست
+P|Je ne mange pas de pain|من نان نمی‌خورم
+@day|دوست دارم یا ندارم
+N|«Aimer» فعل گروه اول است: j'aime، tu aimes، il aime، nous aimons، vous aimez، ils aiment. «Adorer» یعنی خیلی دوست داشتن و «détester» یعنی بدم می‌آید.
+W|aimer|دوست داشتن
+W|préférer|ترجیح دادن
+W|adorer|عاشق بودن
+W|détester|بدم آمدن
+W|sucré|شیرین
+W|salé|شور
+W|épicé|تند
+P|J'aime le café sucré|من قهوهٔ شیرین دوست دارم
+P|Je préfère le thé|من چای را ترجیح می‌دهم
+P|Je déteste la nourriture épicée|از غذای تند بدم می‌آید
+@day|سفارش در کافه
+N|بعد از مقدار «de» می‌آید و حرف تعریف حذف می‌شود: une tasse de thé (نه «du thé»). «Avez-vous ...» یعنی «آیا ... دارید؟».
+W|je voudrais|می‌خواستم
+W|un verre de|یک لیوان
+W|une tasse de|یک فنجان
+W|une bouteille de|یک بطری
+W|une assiette de|یک بشقاب
+W|le sucre|شکر
+W|le sel|نمک
+P|Je voudrais une tasse de thé|یک فنجان چای می‌خواستم
+P|Avez-vous du lait|آیا شیر دارید؟
+P|Une bouteille d'eau et un verre de jus|یک بطری آب و یک لیوان آبمیوه
+@unit|5|خانواده و دوستان|اعضای خانواده، دوستان و آشنایی‌ها|👨‍👩‍👧|A1
+@day|خانواده‌ی نزدیک
+N|بیشتر کلمه‌های خانواده جنس دارند: le père (پدر) مذکر و la mère (مادر) مؤنث. «Les parents» یعنی پدر و مادر، نه فامیل!
+W|la famille|خانواده
+W|le père|پدر
+W|la mère|مادر
+W|le frère|برادر
+W|la sœur|خواهر
+W|les parents|پدر و مادر
+W|l'enfant|کودک / فرزند
+P|Voici ma famille|این خانواده‌ی من است
+P|Mon père et ma mère sont ici|پدر و مادرم اینجا هستند
+P|J'ai un frère et une sœur|من یک برادر و یک خواهر دارم
+@day|فامیل
+N|«Oncle» و «tante» مثل فارسی بین پدری و مادری فرقی نمی‌گذارند: tante یعنی عمه یا خاله و oncle یعنی عمو یا دایی.
+W|le grand-père|پدربزرگ / پدربزرگ مادری
+W|la grand-mère|مادربزرگ
+W|les grands-parents|پدربزرگ و مادربزرگ
+W|l'oncle|عمو یا دایی
+W|la tante|عمه یا خاله
+W|le cousin|پسرعمو / پسرخاله / پسردایی
+W|la cousine|دخترعمو / دخترخاله / دخترداییم
+P|Mon grand-père habite à Paris|پدربزرگم در پاریس زندگی می‌کند
+P|Ma tante s'appelle Marie|اسم خاله‌ام ماری است
+P|Mon oncle est médecin|دایی‌ام پزشک است
+@day|دوستان و همسایه‌ها
+N|«Un ami» یعنی دوست پسر یا دوست مرد و «une amie» دوست زن. «Mon petit ami» به معنای دوست‌پسر (رابطه‌ی عاطفی) است، پس مراقب باش.
+W|l'ami|دوست (مرد)
+W|l'amie|دوست (زن)
+W|le copain|رفیق (مرد)
+W|la copine|رفیق (زن)
+W|le voisin|همسایه (مرد)
+W|la voisine|همسایه (زن)
+W|le collègue|همکار
+P|Voici mon ami Paul|این دوستم پل است
+P|Ma voisine est très gentille|همسایه‌ام خیلی مهربان است
+P|Mon collègue est ici|همکارم اینجاست
+@day|مال من، مال تو
+N|صفت ملکی با اسمِ بعد از خودش مطابقت دارد، نه با صاحبش: mon frère، ma sœur، mes parents. قبل از اسم مؤنثی که با مصوت شروع می‌شود هم «mon» می‌آید: mon amie.
+W|mon|مال من (مذکر)
+W|ma|مال من (مؤنث)
+W|mes|مال من (جمع)
+W|ton|مال تو (مذکر)
+W|ta|مال تو (مؤنث)
+W|notre|مال ما (مفرد)
+W|votre|مال شما (مفرد)
+P|Mon frère et ma sœur|برادرم و خواهرم
+P|Ta mère est ici|مادرت اینجاست
+P|Notre famille est grande|خانواده‌ی ما بزرگ است
+@day|مال او، مال آن‌ها
+N|«Son/sa/ses» هم «مال او (مرد)» هم «مال او (زن)» است؛ جنس صاحب مهم نیست، جنس چیزِ مالکیت مهم است: son frère = برادرش (هر دو).
+W|son|مال او (مذکر)
+W|sa|مال او (مؤنث)
+W|ses|مال او (جمع)
+W|leur|مال آن‌ها (مفرد)
+W|leurs|مال آن‌ها (جمع)
+W|tes|مال تو (جمع)
+W|vos|مال شما (جمع)
+P|Son frère s'appelle Paul|برادرش پل نام دارد
+P|Leurs enfants sont ici|فرزندانشان اینجا هستند
+P|Sa sœur habite en Suisse|خواهرش در سوئیس زندگی می‌کند
+@day|مرد، زن، پسر، دختر
+N|«Fille» دو معنی دارد: دختر (در برابر پسر) و دختر (در برابر پدر و مادر). «Fils» یعنی پسر و s آخرش تلفظ می‌شود: «فیس».
+W|l'homme|مرد
+W|la femme|زن
+W|le garçon|پسر بچه
+W|la fille|دختر
+W|le fils|پسر (فرزند)
+W|le bébé|نوزاد
+W|l'adulte|بزرگسال
+P|Le garçon et la fille sont frère et sœur|پسر و دختر برادر و خواهرند
+P|J'ai un fils et une fille|من یک پسر و یک دختر دارم
+P|La femme est ma mère|آن زن مادر من است
+@day|زوج‌ها و رابطه‌ها
+N|«Le mari» شوهر و «l'épouse» یا «la femme» همسر زن است. «Jumeau» و «jumelle» دوقلوی پسر و دختر هستند.
+W|le mari|شوهر
+W|l'épouse|همسر (زن)
+W|le couple|زوج
+W|le fiancé|نامزد (مرد)
+W|la fiancée|نامزد (زن)
+W|le jumeau|دوقلو (پسر)
+W|la jumelle|دوقلو (دختر)
+P|Voici mon mari et mes enfants|این شوهرم و فرزندانم هستند
+P|Elle est ma fiancée|او نامزد من است
+P|Ils sont jumeaux|آن‌ها دوقلو هستند
+@day|سن و ترتیب تولد
+N|«Aîné» بزرگ‌ترین فرزند و «cadet» کوچک‌ترین است؛ برای مؤنث e می‌گیرند: ma sœur aînée، ma sœur cadette.
+W|l'âge|سن
+W|jeune|جوان
+W|vieux|پیر
+W|aîné|بزرگ‌تر (فرزند)
+W|cadet|کوچک‌تر (فرزند)
+W|l'adolescent|نوجوان
+W|la naissance|تولد
+P|Mon frère aîné a trente ans|برادر بزرگم سی سال دارد
+P|Ma sœur cadette est jeune|خواهر کوچکم جوان است
+P|Mon grand-père est vieux|پدربزرگم پیر است
+@day|آشنا شدن
+N|«Connaître» برای آدم‌ها و جاهایی است که می‌شناسی: je connais Paul. «Rencontrer» یعنی برای اولین بار دیدن یا ملاقات کردن.
+W|rencontrer|ملاقات کردن
+W|présenter|معرفی کردن
+W|inviter|دعوت کردن
+W|connaître|شناختن
+W|retrouver|دوباره دیدن
+W|l'invité|مهمان
+W|le rendez-vous|قرار ملاقات
+P|Je voudrais vous présenter ma famille|می‌خواهم خانواده‌ام را به شما معرفی کنم
+P|Nous invitons nos amis|ما دوستانمان را دعوت می‌کنیم
+P|J'ai rendez-vous avec mon cousin|من با پسرعمویم قرار دارم
+@unit|6|رنگ‌ها و توصیف|توصیف آدم‌ها و چیزها|🎨|A1
+@day|رنگ‌های اصلی
+N|رنگ‌ها صفت‌اند و بعد از اسم می‌آیند: une voiture rouge. اگر اسم مؤنث باشد معمولاً e می‌گیرند: vert ← verte.
+W|rouge|قرمز
+W|bleu|آبی
+W|vert|سبز
+W|jaune|زرد
+W|noir|سیاه
+W|blanc|سفید
+W|gris|خاکستری
+P|Le ciel est bleu|آسمان آبی است
+P|La pomme est rouge|سیب قرمز است
+P|Le café est noir|قهوه سیاه است
+@day|رنگ‌های بیشتر
+N|رنگ‌هایی که از اسم آمده‌اند مثل «orange» و «marron» ثابت‌اند و جمع هم نمی‌گیرند: des chaussures marron.
+W|orange|نارنجی
+W|rose|صورتی
+W|violet|بنفش
+W|marron|قهوه‌ای
+W|beige|کرم
+W|doré|طلایی
+W|argenté|نقره‌ای
+P|Ma voiture est grise|ماشین من خاکستری است
+P|Le livre est marron|کتاب قهوه‌ای است
+P|La banane est jaune|موز زرد است
+@day|اندازه و شکل
+N|«Grand» هم بزرگ و هم بلندقد است. مؤنث بیشتر صفت‌ها با e ساخته می‌شود: grand ← grande، petit ← petite.
+W|grand|بزرگ / بلند
+W|petit|کوچک
+W|long|دراز
+W|court|کوتاه
+W|large|پهن
+W|étroit|باریک
+W|énorme|غول‌پیکر
+P|La maison est grande|خانه بزرگ است
+P|Le livre est court|کتاب کوتاه است
+P|La table est large|میز پهن است
+@day|ظاهر
+N|«Beau» برای مؤنث «belle» می‌شود و قبل از اسم مذکرِ مصوت‌دار «bel»: un bel homme. «Gros» اگر برای آدم‌ها گفته شود ممکن است توهین‌آمیز باشد.
+W|beau|زیبا (مذکر)
+W|joli|قشنگ
+W|laid|زشت
+W|mince|لاغر
+W|gros|چاق / درشت
+W|fort|قوی
+W|élégant|شیک
+P|Elle est belle|او زیبا است
+P|Il est grand et fort|او بلندقد و قوی است
+P|Le jardin est joli|باغ قشنگ است
+@day|شخصیت
+N|بیشتر صفت‌هایی که به e ختم می‌شوند برای مذکر و مؤنث یکی‌اند: drôle، timide، sympa. «Sympa» محاوره‌ای است و تغییر نمی‌کند.
+W|gentil|مهربان
+W|méchant|بدجنس
+W|sympa|دوست‌داشتنی
+W|timide|خجالتی
+W|drôle|بامزه
+W|intelligent|باهوش
+W|paresseux|تنبل
+P|Il est très gentil|او خیلی مهربان است
+P|Elle est timide|او خجالتی است
+P|Mon ami est drôle|دوستم بامزه است
+@day|حال و احساس
+N|«Être» + صفت حال را می‌گوید: je suis fatigué. برای زن e اضافه می‌کنیم: je suis fatiguée؛ تلفظش فرقی نمی‌کند.
+W|content|راضی
+W|triste|غمگین
+W|fatigué|خسته
+W|heureux|خوشبخت
+W|calme|آرام
+W|nerveux|عصبی
+W|surpris|متعجب
+P|Je suis fatigué|من خسته‌ام
+P|Elle est contente|او راضی است
+P|Nous sommes tristes|ما غمگین هستیم
+@day|ویژگی‌های روزمره
+N|«Facile» و «difficile» برای مذکر و مؤنث یکی‌اند. «Ancien» وقتی قبل از اسم بیاید یعنی «سابق» و بعد از اسم یعنی «قدیمی».
+W|nouveau|جدید
+W|ancien|قدیمی
+W|propre|تمیز
+W|sale|کثیف
+W|facile|آسان
+W|difficile|سخت
+W|important|مهم
+P|La leçon est facile|درس آسان است
+P|Le livre est nouveau|کتاب جدید است
+P|La table est propre|میز تمیز است
+@day|قیدهای شدت
+N|«Très» قبل از صفت می‌آید: très grand. «Trop» یعنی بیش از اندازه و حس منفی دارد؛ «assez» یعنی «کافی» یا «نسبتاً».
+W|trop|بیش از حد
+W|assez|نسبتاً
+W|vraiment|واقعاً
+W|tout à fait|کاملاً
+W|pas du tout|اصلاً
+W|presque|تقریباً
+W|plutôt|بیشتر
+P|Le café est trop chaud|قهوه بیش از حد داغ است
+P|Elle est assez grande|او نسبتاً بلندقد است
+P|Je ne suis pas du tout fatigué|من اصلاً خسته نیستم
+@day|این است، آن است
+N|«C'est» یعنی «این است» و برای معرفی چیزها به کار می‌رود: c'est un livre. «Il est» برای توصیف: il est grand. «Mais» اما و «ou» یا است.
+W|c'est|این است
+W|ce n'est pas|این نیست
+W|mais|اما
+W|ou|یا
+W|avec|با
+W|sans|بدون
+W|pour|برای
+P|C'est un grand garçon|او پسر قدبلندی است
+P|Ce n'est pas facile mais c'est intéressant|آسان نیست اما جالب است
+P|Un café avec du lait ou sans sucre|یک قهوه با شیر یا بدون شکر
+@unit|7|روزها، ماه‌ها و ساعت|هفته، سال، فصل‌ها و ساعت|📅|A1
+@day|روزهای هفته
+N|در فرانسه هفته از دوشنبه شروع می‌شود (در ایران از شنبه). نام روزها و ماه‌ها با حرف کوچک نوشته می‌شود. «Le lundi» یعنی «دوشنبه‌ها».
+W|lundi|دوشنبه
+W|mardi|سه‌شنبه
+W|mercredi|چهارشنبه
+W|jeudi|پنجشنبه
+W|vendredi|جمعه
+W|samedi|شنبه
+W|dimanche|یکشنبه
+P|Aujourd'hui c'est lundi|امروز دوشنبه است
+P|Demain c'est mardi|فردا سه‌شنبه است
+P|Je suis ici le jeudi|من پنجشنبه‌ها اینجا هستم
+@day|امروز، فردا، دیروز
+N|«Hier c'était dimanche» یعنی «دیروز یکشنبه بود». برای گذشته معمولاً از c'était استفاده می‌کنیم. «Après-demain» یعنی پس‌فردا.
+W|aujourd'hui|امروز
+W|demain|فردا
+W|hier|دیروز
+W|après-demain|پس‌فردا
+W|avant-hier|پریروز
+W|la semaine|هفته
+W|le week-end|آخر هفته
+P|Hier c'était dimanche|دیروز یکشنبه بود
+P|Après-demain c'est jeudi|پس‌فردا پنجشنبه است
+P|La semaine commence lundi|هفته از دوشنبه شروع می‌شود
+@day|ماه‌ها (۱)
+N|نام ماه‌ها مثل فارسی نیست و ترکیب «en + ماه» می‌گوییم: en mars. «Mars» آخرش s تلفظ می‌شود: «مارس».
+W|janvier|ژانویه
+W|février|فوریه
+W|mars|مارس
+W|avril|آوریل
+W|mai|مه
+W|juin|ژوئن
+W|juillet|ژوئیه
+P|Mon anniversaire est en mars|تولد من در مارس است
+P|Le mois de février est court|ماه فوریه کوتاه است
+P|Nous voyageons en juin|ما در ژوئن سفر می‌کنیم
+@day|ماه‌ها (۲)
+N|برای تاریخ از عدد معمولی استفاده می‌کنیم و فقط روز اول ماه «premier» است: le premier mai، le deux mai.
+W|août|اوت
+W|septembre|سپتامبر
+W|octobre|اکتبر
+W|novembre|نوامبر
+W|décembre|دسامبر
+W|le mois|ماه (واحد زمان)
+W|l'année|سال
+P|L'année finit en décembre|سال در دسامبر تمام می‌شود
+P|Octobre est un bon mois|اکتبر ماه خوبی است
+P|Nous partons en août|ما در اوت می‌رویم
+@day|فصل‌ها
+N|«L'été» تابستان و «l'hiver» زمستان است. با فصل‌ها «en» به کار می‌رود، جز بهار: au printemps، en été، en automne، en hiver.
+W|le printemps|بهار
+W|l'été|تابستان
+W|l'automne|پاییز
+W|l'hiver|زمستان
+W|la saison|فصل
+W|la date|تاریخ
+W|le jour|روز
+P|L'été est chaud|تابستان گرم است
+P|J'aime le printemps|من بهار را دوست دارم
+P|Quelle saison préférez-vous|کدام فصل را ترجیح می‌دهید؟
+@day|ساعت
+N|«Il est midi» ظهر و «il est minuit» نیمه‌شب است. فرانسوی‌ها «heure» را حتی وقتی ساعت یک است جمع نمی‌بندند: une heure، ولی deux heures.
+W|l'heure|ساعت (زمان)
+W|la minute|دقیقه
+W|la seconde|ثانیه
+W|midi|ظهر
+W|minuit|نیمه‌شب
+W|le quart d'heure|ربع ساعت
+W|la montre|ساعت مچی
+P|Quelle heure est-il|ساعت چند است؟
+P|Il est midi|ظهر است
+P|Il est dix heures et quart|ساعت ده و ربع است
+@day|ساعت را بگو
+N|«Et demie» یعنی «و نیم» و «moins le quart» یعنی «به ربع مانده»: il est trois heures moins le quart = ساعت سه‌ونیم به ربع مانده، یعنی ۲:۴۵.
+W|et demie|و نیم
+W|moins le quart|به ربع مانده
+W|pile|سر ساعت
+W|en retard|دیر
+W|en avance|زود رسیده
+W|à l'heure|به‌موقع
+W|tôt|زود
+P|Il est trois heures et demie|ساعت سه و نیم است
+P|Je suis en retard|من دیر کرده‌ام
+P|Le train arrive à huit heures pile|قطار سر ساعت هشت می‌رسد
+@day|بخش‌های روز
+N|«Le matin» یعنی صبح و «la matinée» یعنی تمام مدت صبح؛ همین فرق بین «le soir» و «la soirée»، «le jour» و «la journée» هم هست.
+W|le matin|صبح
+W|l'après-midi|بعدازظهر
+W|le soir|عصر / شب
+W|la nuit|شب (تاریکی)
+W|la journée|طول روز
+W|la soirée|طول شب
+W|tous les jours|هر روز
+P|Je travaille le matin|من صبح‌ها کار می‌کنم
+P|Nous mangeons à midi|ما ظهر غذا می‌خوریم
+P|Le soir je lis un livre|شب‌ها کتاب می‌خوانم
+@day|چه وقت؟
+N|قیدهای تکرار بعد از فعل می‌آیند: je vais souvent au marché. «Ne ... jamais» مثل «ne ... pas» منفی ساز است.
+W|quand|کی
+W|à quelle heure|ساعت چند
+W|souvent|اغلب
+W|parfois|گاهی
+W|toujours|همیشه
+W|jamais|هرگز
+W|déjà|قبلاً
+P|Quand est ton anniversaire|تولدت کی است؟
+P|À quelle heure commence le cours|کلاس ساعت چند شروع می‌شود؟
+P|Je ne suis jamais en retard|من هرگز دیر نمی‌کنم
+@unit|8|شهر و آدرس|راه پرسیدن و جاهای شهر|🏙|A1
+@day|شهر و خیابان
+N|«Ville» شهر و «village» روستا است. «Centre-ville» یعنی مرکز شهر و همیشه با خط تیره نوشته می‌شود.
+W|la ville|شهر
+W|la rue|خیابان
+W|la place|میدان
+W|le quartier|محله
+W|le centre-ville|مرکز شهر
+W|le village|روستا
+W|le pont|پل
+P|J'habite dans une petite ville|من در یک شهر کوچک زندگی می‌کنم
+P|La place est très belle|میدان خیلی زیبا است
+P|Le village est calme|روستا آرام است
+@day|ساختمان‌های مهم
+N|«La poste» یعنی اداره‌ی پست. «L'hôpital» با h بی‌صدا شروع می‌شود، پس «l'» می‌گیرد: l'hôpital.
+W|l'école|مدرسه
+W|la banque|بانک
+W|la poste|اداره‌ی پست
+W|l'hôpital|بیمارستان
+W|la pharmacie|داروخانه
+W|le restaurant|رستوران
+W|l'hôtel|هتل
+P|Où est la poste|اداره‌ی پست کجاست؟
+P|La pharmacie est ici|داروخانه اینجاست
+P|L'hôtel est grand|هتل بزرگ است
+@day|مغازه‌ها
+N|اغلب پسوند «-erie» فروشگاه را نشان می‌دهد: boulangerie (نانوایی)، boucherie (قصابی)، librairie (کتاب‌فروشی). «Librairie» کتاب‌فروشی است نه کتابخانه!
+W|la boulangerie|نانوایی
+W|la boucherie|قصابی
+W|le supermarché|سوپرمارکت
+W|le marché|بازار
+W|la librairie|کتاب‌فروشی
+W|la boutique|مغازه‌ی کوچک
+W|le magasin|فروشگاه
+P|Je vais à la boulangerie|من به نانوایی می‌روم
+P|Le supermarché est ouvert|سوپرمارکت باز است
+P|Où est la librairie|کتاب‌فروشی کجاست؟
+@day|وسیله‌ی نقلیه
+N|با وسیله‌ی عمومی «prendre» می‌گوییم: je prends le bus. برای دوچرخه و پا حرف اضافه «à» می‌آید: à vélo، à pied.
+W|le bus|اتوبوس
+W|le métro|مترو
+W|le tram|تراموا
+W|la voiture|ماشین
+W|le vélo|دوچرخه
+W|le taxi|تاکسی
+W|l'arrêt|ایستگاه (توقف)
+P|Je prends le bus|من اتوبوس می‌گیرم
+P|L'arrêt de bus est ici|ایستگاه اتوبوس اینجاست
+P|Il va au travail à vélo|او با دوچرخه سر کار می‌رود
+@day|چپ و راست
+N|«À gauche» چپ و «à droite» راست است. «Tout droit» یعنی مستقیم و همیشه جدا نوشته می‌شود.
+W|à gauche|سمت چپ
+W|à droite|سمت راست
+W|tout droit|مستقیم
+W|devant|جلوی
+W|derrière|پشت
+W|à côté de|کنار
+W|en face de|روبه‌روی
+P|La banque est à droite|بانک سمت راست است
+P|La poste est en face de l'école|اداره‌ی پست روبه‌روی مدرسه است
+P|Continuez tout droit|مستقیم ادامه بدهید
+@day|نزدیک و دور
+N|بعد از «de» اگر «le» بیاید «du» می‌شود: près du centre. اگر «les» بیاید «des» می‌شود: près des magasins.
+W|près de|نزدیک
+W|loin de|دور از
+W|entre|بین
+W|sur|روی
+W|sous|زیر
+W|dans|داخل
+W|au coin de|سر گوشه‌ی
+P|Le restaurant est près de la gare|رستوران نزدیک ایستگاه قطار است
+P|L'hôtel est loin du centre|هتل از مرکز دور است
+P|Le café est entre la banque et la poste|کافه بین بانک و اداره‌ی پست است
+@day|فعل رفتن
+N|«Aller» بی‌قاعده است: je vais، tu vas، il va، nous allons، vous allez، ils vont. با آن آینده‌ی نزدیک هم می‌سازیم: je vais manger.
+W|aller|رفتن
+W|je vais|من می‌روم
+W|tu vas|تو می‌روی
+W|il va|او می‌رود
+W|nous allons|ما می‌رویم
+W|vous allez|شما می‌روید
+W|ils vont|آن‌ها می‌روند
+P|Je vais au marché|من به بازار می‌روم
+P|Nous allons à la pharmacie|ما به داروخانه می‌رویم
+P|Où allez-vous|شما کجا می‌روید؟
+@day|به، در، نزد
+N|«À + le» می‌شود «au» و «à + les» می‌شود «aux»: je vais au cinéma، nous allons aux États-Unis. «Chez» یعنی «خانه‌ی کسی».
+W|au|به (مذکر)
+W|à la|به (مؤنث)
+W|à l'|به (پیش از مصوت)
+W|aux|به (جمع)
+W|chez|خانه‌ی / نزد
+W|en ville|در شهر
+W|à pied|پیاده
+P|Je vais chez mon ami|من به خانه‌ی دوستم می‌روم
+P|Nous allons au cinéma à pied|ما پیاده به سینما می‌رویم
+P|Elle va à l'école en bus|او با اتوبوس به مدرسه می‌رود
+@day|راه پرسیدن
+N|برای راه پرسیدن با «Excusez-moi» شروع کن. دستورها صیغه‌ی «vous» امری‌اند: tournez، traversez، continuez.
+W|tourner|پیچیدن
+W|traverser|عبور کردن
+W|continuer|ادامه دادن
+W|le feu|چراغ راهنما
+W|le carrefour|چهارراه
+W|le plan|نقشه
+W|la direction|جهت
+P|Excusez-moi où est la gare|ببخشید، ایستگاه قطار کجاست؟
+P|Tournez à gauche au carrefour|در چهارراه به چپ بپیچید
+P|Traversez la rue puis continuez tout droit|از خیابان رد شوید و بعد مستقیم ادامه دهید
+@unit|9|خانه و زندگی در آن|اتاق‌ها، وسایل و اجاره‌ی خانه|🏠|A1
+@day|اتاق‌های خانه
+N|«Salle de bains» یعنی حمام و «toilettes» همیشه جمع است و جدا از حمام قرار دارد. «Chambre» هم اتاق‌خواب است و هم اتاق به‌طور کلی.
+W|la maison|خانه (ویلایی)
+W|l'appartement|آپارتمان
+W|la chambre|اتاق‌خواب
+W|la cuisine|آشپزخانه
+W|le salon|اتاق پذیرایی
+W|la salle de bains|حمام
+W|les toilettes|دست‌شویی
+P|J'habite dans un petit appartement|من در یک آپارتمان کوچک زندگی می‌کنم
+P|La cuisine est à côté du salon|آشپزخانه کنار پذیرایی است
+P|Où sont les toilettes|دست‌شویی کجاست؟
+@day|مبلمان
+N|«Le canapé» مبل چندنفره است و «le fauteuil» مبل یک‌نفره. «Le bureau» هم میز کار است هم اتاق کار یا اداره.
+W|le lit|تخت
+W|la chaise|صندلی
+W|le canapé|مبل
+W|l'armoire|کمد لباس
+W|le bureau|میز کار
+W|l'étagère|قفسه
+W|le tapis|فرش
+P|Le lit est dans la chambre|تخت در اتاق‌خواب است
+P|Il y a un tapis sur le sol|روی زمین یک فرش هست
+P|Le canapé est très confortable|مبل خیلی راحت است
+@day|در آشپزخانه
+N|«Le verre» لیوان شیشه‌ای است ولی «la tasse» فنجان یا لیوان دسته‌دار است. «Un verre d'eau» یعنی یک لیوان آب.
+W|le frigo|یخچال
+W|le four|فر
+W|l'assiette|بشقاب
+W|le verre|لیوان
+W|la tasse|فنجان
+W|le couteau|چاقو
+W|la fourchette|چنگال
+P|Le frigo est dans la cuisine|یخچال در آشپزخانه است
+P|Je mets les assiettes sur la table|من بشقاب‌ها را روی میز می‌گذارم
+P|Une tasse de thé s'il vous plaît|یک فنجان چای لطفاً
+@day|حمام و اتاق‌خواب
+N|«Un oreiller» بالش است و «une couverture» پتو. اسم‌هایی که با مصوت شروع می‌شوند «l'» می‌گیرند حتی اگر مؤنث باشند: l'étagère.
+W|la douche|دوش
+W|le savon|صابون
+W|la serviette|حوله
+W|le miroir|آینه
+W|l'oreiller|بالش
+W|la couverture|پتو
+W|le rideau|پرده
+P|La serviette est dans la salle de bains|حوله در حمام است
+P|Je prends une douche le matin|من صبح دوش می‌گیرم
+P|Le miroir est sur le mur|آینه روی دیوار است
+@day|وسایل برقی و کلید
+N|«L'ordinateur» مذکر است و «la télévision» مؤنث. محاوره‌ای «télé» می‌گویند. «La clé» با دو شکل «clé» و «clef» نوشته می‌شود.
+W|la télévision|تلویزیون
+W|l'ordinateur|رایانه
+W|la lampe|چراغ
+W|la clé|کلید
+W|l'ascenseur|آسانسور
+W|la machine à laver|ماشین لباس‌شویی
+W|la prise|پریز
+P|Où est la clé de l'appartement|کلید آپارتمان کجاست؟
+P|L'ordinateur est sur le bureau|رایانه روی میز کار است
+P|L'ascenseur ne marche pas|آسانسور کار نمی‌کند
+@day|اجزای ساختمان
+N|«Le premier étage» در فرانسه یعنی طبقه‌ی بالای همکف (طبقه‌ی اول واقعی). همکف «le rez-de-chaussée» نام دارد.
+W|la porte|در
+W|la fenêtre|پنجره
+W|le mur|دیوار
+W|le toit|بام
+W|l'escalier|پله‌ها
+W|le balcon|بالکن
+W|le garage|پارکینگ
+P|Ouvrez la porte s'il vous plaît|لطفاً در را باز کنید
+P|J'habite au troisième étage|من در طبقه‌ی سوم زندگی می‌کنم
+P|La fenêtre est ouverte|پنجره باز است
+@day|هست و نیست
+N|«Il y a» هم برای مفرد و هم برای جمع به کار می‌رود: il y a un lit، il y a deux chaises. در منفی «il n'y a pas de» می‌شود و بعدش «de» می‌آید، نه «un/une».
+W|il y a|هست / وجود دارد
+W|il n'y a pas de|نیست / وجود ندارد
+W|ici|اینجا
+W|là|آنجا
+W|là-bas|آن‌طرف / آن دور
+W|partout|همه‌جا
+W|nulle part|هیچ‌جا
+P|Il y a trois chambres dans la maison|در این خانه سه اتاق‌خواب هست
+P|Il n'y a pas de balcon|بالکن ندارد
+P|Mes clés sont là-bas|کلیدهایم آن‌طرف است
+@day|اجاره و جابه‌جایی
+N|در فرانسه معمولاً اجاره‌ها ماهانه‌اند: le loyer par mois. «Déménager» یعنی خانه عوض کردن و اسباب‌کشی.
+W|louer|اجاره کردن
+W|le loyer|اجاره‌بها
+W|le propriétaire|صاحب‌خانه
+W|le locataire|مستأجر
+W|déménager|اسباب‌کشی کردن
+W|le meuble|مبل و اثاثیه
+W|la pièce|اتاق (بخشی از خانه)
+P|Je loue un appartement à Lyon|من در لیون یک آپارتمان اجاره کرده‌ام
+P|Le loyer est trop cher|اجاره خیلی گران است
+P|Nous déménageons en septembre|ما در سپتامبر اسباب‌کشی می‌کنیم
+@day|توصیف خانه
+N|«Meublé» یعنی مبله و «vide» خالی. در آگهی‌های اجاره‌ی فرانسه این دو کلمه خیلی مهم‌اند.
+W|confortable|راحت
+W|spacieux|جادار
+W|lumineux|روشن (پرنور)
+W|bruyant|پرسروصدا
+W|meublé|مبله
+W|ouvert|باز
+W|fermé|بسته
+P|Mon appartement est spacieux et lumineux|آپارتمان من جادار و پرنور است
+P|Le salon est ouvert sur la cuisine|پذیرایی به آشپزخانه باز است
+P|La rue est bruyante|خیابان پرسروصداست
+@unit|10|فعل‌های گروه اول|صرف فعل‌های -er و کارهای روزانه|🏃|A1
+@day|قاعده‌ی صرف -er
+N|بعد از حذف «er» این پایان‌ها را اضافه می‌کنیم: -e، -es، -e، -ons، -ez، -ent. در گفتار «chante / chantes / chante / chantent» یکسان تلفظ می‌شوند.
+W|chanter|آواز خواندن
+W|je chante|من آواز می‌خوانم
+W|tu chantes|تو آواز می‌خوانی
+W|il chante|او آواز می‌خواند
+W|nous chantons|ما آواز می‌خوانیم
+W|vous chantez|شما آواز می‌خوانید
+W|ils chantent|آن‌ها آواز می‌خوانند
+P|Je chante une chanson française|من یک آواز فرانسوی می‌خوانم
+P|Vous chantez très bien|شما خیلی خوب آواز می‌خوانید
+P|Ils chantent dans la rue|آن‌ها در خیابان آواز می‌خوانند
+@day|کارهای هر روز
+N|«Manger» یعنی خوردن غذا. «Travailler» با «à» (برای مکان) یا «comme» (برای شغل) می‌آید: je travaille comme professeur.
+W|manger|خوردن (غذا)
+W|travailler|کار کردن
+W|jouer|بازی کردن
+W|regarder|تماشا کردن
+W|écouter|گوش دادن
+W|danser|رقصیدن
+W|cuisiner|آشپزی کردن
+P|Je mange du pain le matin|من صبح نان می‌خورم
+P|Elle travaille dans une banque|او در بانک کار می‌کند
+P|Nous écoutons de la musique|ما موسیقی گوش می‌دهیم
+@day|جست‌وجو و پیدا کردن
+N|«Chercher» یعنی دنبال چیزی گشتن و بعدش حرف اضافه نمی‌گیرد: je cherche la clé. «Demander» هم همین‌طور: je demande l'adresse.
+W|chercher|جست‌وجو کردن
+W|trouver|پیدا کردن
+W|donner|دادن
+W|porter|پوشیدن / حمل کردن
+W|penser|فکر کردن
+W|demander|پرسیدن / درخواست کردن
+W|marcher|راه رفتن
+P|Je cherche mes clés|من دنبال کلیدهایم می‌گردم
+P|Il trouve un bon restaurant|او یک رستوران خوب پیدا می‌کند
+P|Elle demande l'adresse|او آدرس را می‌پرسد
+@day|آمدن و ماندن
+N|«Rentrer» یعنی به خانه برگشتن: je rentre à la maison. «Arriver» در برابر «quitter» است که مفعول مستقیم می‌گیرد: je quitte la maison.
+W|arriver|رسیدن
+W|rester|ماندن
+W|entrer|وارد شدن
+W|rentrer|برگشتن (به خانه)
+W|voyager|سفر کردن
+W|nager|شنا کردن
+W|quitter|ترک کردن
+P|Nous arrivons à Paris demain|ما فردا به پاریس می‌رسیم
+P|Je reste chez moi ce soir|من امشب در خانه می‌مانم
+P|Elle rentre à six heures|او ساعت شش به خانه برمی‌گردد
+@day|تغییر کوچک در نوشتن
+N|فعل‌های -ger برای حفظ تلفظ «ژ» در «nous» یک e می‌گیرند: nous mangeons. فعل‌های -cer هم c را به ç تبدیل می‌کنند: nous commençons.
+W|commencer|شروع کردن
+W|terminer|تمام کردن
+W|nous commençons|ما شروع می‌کنیم
+W|nous mangeons|ما می‌خوریم
+W|nous voyageons|ما سفر می‌کنیم
+W|nous nageons|ما شنا می‌کنیم
+W|étudier|مطالعه کردن
+P|Nous commençons à neuf heures|ما ساعت نه شروع می‌کنیم
+P|Nous mangeons ensemble le soir|ما شب‌ها با هم غذا می‌خوریم
+P|Je termine mon travail à cinq heures|من کارم را ساعت پنج تمام می‌کنم
+@day|ضمیر «on» و سوم‌شخص
+N|«On» در محاوره‌ی فرانسوی معمولاً یعنی «ما» و فعل را مثل «il» صرف می‌کنیم: on mange = ما می‌خوریم. «Elles» برای گروهی از زنان به کار می‌رود.
+W|tu manges|تو می‌خوری
+W|elle joue|او (زن) بازی می‌کند
+W|elles dansent|آن‌ها (زن) می‌رقصند
+W|ils écoutent|آن‌ها گوش می‌دهند
+W|je mange|من می‌خورم
+W|tu travailles|تو کار می‌کنی
+W|on regarde|ما تماشا می‌کنیم
+P|On mange à midi|ما ظهر غذا می‌خوریم
+P|Elles dansent très bien|آن‌ها خیلی خوب می‌رقصند
+P|Tu travailles le samedi|تو شنبه‌ها کار می‌کنی
+@day|پرسش‌ها
+N|«Est-ce que» را اول جمله بگذار تا آن را پرسشی کنی: est-ce que tu parles français؟ «Qu'est-ce que» یعنی «چه چیزی».
+W|est-ce que|(نشانه‌ی پرسش)
+W|qu'est-ce que|چه چیزی
+W|combien de|چند تا
+W|quoi|چه (چیزی)
+W|que|چه
+W|à qui|به چه کسی
+W|avec qui|با چه کسی
+P|Est-ce que tu parles français|آیا فرانسوی صحبت می‌کنی؟
+P|Qu'est-ce que vous cherchez|دنبال چه چیزی می‌گردید؟
+P|Avec qui travaillez-vous|با چه کسی کار می‌کنید؟
+@day|فعل‌های سرگرمی
+N|«Visiter» فقط برای جاها به کار می‌رود، نه آدم‌ها. برای دیدن آدم‌ها از «rendre visite à» استفاده کن.
+W|visiter|بازدید کردن
+W|téléphoner|تلفن کردن
+W|skier|اسکی کردن
+W|pêcher|ماهی گرفتن
+W|photographier|عکس گرفتن
+W|rêver|رؤیا دیدن
+W|organiser|سازمان‌دهی کردن
+P|Nous visitons un musée|ما از یک موزه بازدید می‌کنیم
+P|Je téléphone à ma mère|من به مادرم تلفن می‌کنم
+P|Ils skient en hiver|آن‌ها در زمستان اسکی می‌کنند
+@day|چگونه؟
+N|بسیاری از قیدها از صفت + «ment» ساخته می‌شوند: facile ← facilement، rapide ← rapidement. قیدها تغییر نمی‌کنند و معمولاً بعد از فعل می‌آیند.
+W|vite|سریع
+W|doucement|آرام
+W|facilement|به‌آسانی
+W|rarement|به‌ندرت
+W|rapidement|به‌سرعت
+W|soudain|ناگهان
+W|normalement|معمولاً
+P|Je parle un peu français|من کمی فرانسوی صحبت می‌کنم
+P|Il travaille beaucoup|او زیاد کار می‌کند
+P|Il marche doucement dans la rue|او در خیابان آرام راه می‌رود
+@unit|11|خرید و لباس|لباس، اندازه، پرداخت و تخفیف|🛍|A1
+@day|لباس‌ها
+N|«Un pantalon» در فرانسه مفرد است، برخلاف فارسی که «شلوار» مفرد و انگلیسی «pants» جمع. «Un pull» کوتاه‌شده‌ی «pull-over» و یعنی پلیور.
+W|la chemise|پیراهن
+W|le pantalon|شلوار
+W|la robe|لباس زنانه
+W|la jupe|دامن
+W|le pull|پلیور
+W|le manteau|پالتو
+W|la veste|کت
+P|Je porte une chemise blanche|من پیراهن سفید پوشیده‌ام
+P|Elle achète une robe rouge|او یک لباس قرمز می‌خرد
+P|Le manteau est très chaud|پالتو خیلی گرم است
+@day|کفش و متعلقات
+N|«Des chaussures» همیشه جمع است. «Une paire de» یعنی «یک جفت»: une paire de chaussures، une paire de gants.
+W|les chaussures|کفش‌ها
+W|les chaussettes|جوراب‌ها
+W|le chapeau|کلاه
+W|l'écharpe|شال گردن
+W|les gants|دستکش‌ها
+W|la ceinture|کمربند
+W|le sac|کیف
+P|J'ai besoin de nouvelles chaussures|من به کفش جدید نیاز دارم
+P|Elle porte une écharpe verte|او یک شال گردن سبز دارد
+P|Une paire de gants noirs|یک جفت دستکش سیاه
+@day|اندازه و پرو
+N|اندازه‌ی لباس «la taille» است و اندازه‌ی کفش «la pointure». در فرانسه سایز کفش بر پایه‌ی سیستم اروپایی است: مثلاً ۴۲.
+W|la taille|اندازه (لباس)
+W|la pointure|اندازه (کفش)
+W|essayer|امتحان کردن
+W|serré|تنگ
+W|ample|گشاد
+W|la cabine d'essayage|اتاق پرو
+W|l'étiquette|برچسب
+P|Quelle est votre taille|اندازه‌ی شما چند است؟
+P|Je peux essayer cette veste|می‌توانم این کت را امتحان کنم؟
+P|Elle est un peu serrée|کمی تنگ است
+@day|خریدن و فروختن
+N|«Acheter» با نوشتن تغییر می‌کند: j'achète، tu achètes، nous achetons. «Vendre» از گروه -re است: je vends.
+W|acheter|خریدن
+W|vendre|فروختن
+W|payer|پرداخت کردن
+W|coûter|هزینه داشتن
+W|dépenser|خرج کردن
+W|le vendeur|فروشنده (مرد)
+W|la vendeuse|فروشنده (زن)
+P|Combien coûte cette chemise|این پیراهن چند است؟
+P|Je voudrais acheter un manteau|می‌خواهم یک پالتو بخرم
+P|La vendeuse est très gentille|فروشنده خیلی مهربان است
+@day|پول و پرداخت
+N|«La monnaie» هم به معنای خرد پول است و هم برگشت پول. «Payer en espèces» یعنی نقدی پرداخت کردن.
+W|l'argent|پول
+W|les espèces|پول نقد
+W|la carte bancaire|کارت بانکی
+W|la monnaie|خرد / پول خرد
+W|le reçu|رسید
+W|la caisse|صندوق
+W|le portefeuille|کیف پول
+P|Je paie par carte bancaire|من با کارت بانکی پرداخت می‌کنم
+P|Avez-vous de la monnaie|پول خرد دارید؟
+P|La caisse est à gauche|صندوق سمت چپ است
+@day|تخفیف و هدیه
+N|«Les soldes» فصل حراج دولتی است و در فرانسه دو بار در سال (زمستان و تابستان) برگزار می‌شود. «La livraison» یعنی ارسال کالا به خانه.
+W|les soldes|حراج
+W|la promotion|پیشنهاد ویژه
+W|la réduction|تخفیف
+W|la livraison|ارسال
+W|le cadeau|هدیه
+W|le client|مشتری (مرد)
+W|la cliente|مشتری (زن)
+P|Il y a des soldes en janvier|در ژانویه حراج هست
+P|C'est un cadeau pour ma mère|این هدیه‌ای برای مادرم است
+P|La livraison est gratuite|ارسال رایگان است
+@day|در فروشگاه
+N|در فروشگاه معمولاً مؤدبانه می‌پرسیم: «avez-vous» یا «puis-je». «Tenez» را وقتی چیزی را به کسی می‌دهیم می‌گوییم: بفرمایید.
+W|je cherche|دنبال ... می‌گردم
+W|avez-vous|آیا دارید
+W|puis-je|آیا می‌توانم
+W|seulement|فقط
+W|autre chose|چیز دیگر
+W|c'est tout|همین است
+W|tenez|بفرمایید (بگیرید)
+P|Je voudrais un pull bleu|یک پلیور آبی می‌خواهم
+P|Avez-vous cette robe en rouge|آیا این لباس را به رنگ قرمز دارید؟
+P|C'est tout merci|همین است ممنون
+@day|پارچه و مد
+N|«Le cuir» چرم است و در مغازه‌های فرانسوی «cuir véritable» یعنی چرم واقعی. «La laine» برای لباس‌های زمستانی است.
+W|le coton|پنبه
+W|la laine|پشم
+W|le cuir|چرم
+W|la soie|ابریشم
+W|la mode|مد
+W|le style|سبک
+W|la marque|برند
+P|Ce pull est en laine|این پلیور از پشم است
+P|J'aime beaucoup ce style|این سبک را خیلی دوست دارم
+P|Cette marque est très connue|این برند خیلی معروف است
+@day|این و آن
+N|«Ce» برای مذکر، «cette» برای مؤنث، «ces» برای جمع و «cet» برای مذکر مصوت‌دار است: cet homme. «Celui-ci» یعنی «این یکی» و «celui-là» یعنی «آن یکی».
+W|ce|این (مذکر)
+W|cet|این (مذکر پیش از مصوت)
+W|cette|این (مؤنث)
+W|ces|این‌ها
+W|celui-ci|این یکی (مذکر)
+W|celle-ci|این یکی (مؤنث)
+W|ça|این / آن (محاوره)
+P|Je prends ce pantalon|من این شلوار را می‌گیرم
+P|Cette jupe est belle|این دامن زیبا است
+P|Combien coûtent ces chaussures|این کفش‌ها چند است؟
+@unit|12|در رستوران|سفارش، منو و گفتگو با گارسون|🍽|A1
+@day|سر میز
+N|«La carte» منوی کامل رستوران است و «le menu» غذای ثابت با قیمت مشخص (مثلاً ناهار با دسر). فرانسوی‌ها برای صورت‌حساب می‌گویند «l'addition».
+W|le serveur|گارسون
+W|la serveuse|پیشخدمت (زن)
+W|la carte|منوی رستوران
+W|le menu|منوی ثابت
+W|la réservation|رزرو
+W|réserver|رزرو کردن
+W|l'addition|صورت‌حساب
+P|Je voudrais réserver une table pour deux|می‌خواهم یک میز دونفره رزرو کنم
+P|La carte s'il vous plaît|منو لطفاً
+P|L'addition s'il vous plaît|صورت‌حساب لطفاً
+@day|ترتیب غذا
+N|وعده‌ی فرانسوی: l'entrée (پیش‌غذا)، le plat principal (غذای اصلی) و le dessert (دسر). «Entrée» در فرانسه پیش‌غذاست، نه غذای اصلی!
+W|l'entrée|پیش‌غذا
+W|le plat principal|غذای اصلی
+W|le dessert|دسر
+W|la soupe|سوپ
+W|le plat du jour|غذای روز
+W|la crêpe|کِرپ
+W|le gâteau|کیک
+P|Comme entrée je prends la soupe|به‌عنوان پیش‌غذا سوپ می‌گیرم
+P|Quel est le plat du jour|غذای امروز چیست؟
+P|Comme dessert un gâteau au chocolat|برای دسر یک کیک شکلاتی
+@day|غذاهای گرم
+N|«Les frites» سیب‌زمینی سرخ‌کرده است و تقریباً با هر غذایی سرو می‌شود. «Le steak-frites» غذای محبوب فرانسوی‌هاست.
+W|le kebab|کباب
+W|le steak|استیک
+W|les frites|سیب‌زمینی سرخ‌کرده
+W|la quiche|کیش
+W|le sandwich|ساندویچ
+W|l'omelette|املت
+W|la pizza|پیتزا
+P|Je prends le poulet avec du riz|من مرغ با برنج می‌گیرم
+P|Nous aimons les pâtes|ما ماکارونی را دوست داریم
+P|Le bœuf est très bon ici|گوشت گاو اینجا خیلی خوب است
+@day|مزه و دما
+N|«Frais» یعنی تازه و خنک. «Cru» یعنی خام و در برابر «cuit» است. «Croustillant» برای چیزهای ترد مثل نان تازه یا سیب‌زمینی سرخ‌شده است.
+W|amer|تلخ
+W|acide|ترش
+W|croustillant|ترد
+W|frais|تازه / خنک
+W|chaud|داغ
+W|froid|سرد
+W|cru|خام
+P|La soupe est trop salée|سوپ زیادی شور است
+P|Je n'aime pas le sucré|من شیرینی دوست ندارم
+P|Le poisson est très frais|ماهی خیلی تازه است
+@day|سفارش دادن
+N|«Goûter» یعنی «مزه کردن» و «le goûter» اسم است به معنای میان‌وعده‌ی عصر کودکان. «Déjeuner» هم فعل است (ناهار خوردن) هم اسم (ناهار).
+W|commander|سفارش دادن
+W|apporter|آوردن
+W|goûter|مزه کردن
+W|partager|تقسیم کردن
+W|recommander|توصیه کردن
+W|déjeuner|ناهار خوردن
+W|dîner|شام خوردن
+P|Nous voulons commander s'il vous plaît|می‌خواهیم سفارش بدهیم لطفاً
+P|Que recommandez-vous|چه چیزی توصیه می‌کنید؟
+P|Pouvez-vous apporter de l'eau|می‌توانید آب بیاورید؟
+@day|نیازهای غذایی
+N|«Halal» در فرانسه بسیار رایج است و در بسیاری از رستوران‌ها و قصابی‌ها پیدا می‌شود. برای پرسیدن بگو: «Est-ce que c'est halal».
+W|végétarien|گیاه‌خوار
+W|halal|حلال
+W|sans gluten|بدون گلوتن
+W|l'allergie|حساسیت
+W|la cacahuète|بادام‌زمینی
+W|le régime|رژیم غذایی
+W|l'ingrédient|ماده‌ی تشکیل‌دهنده
+P|Est-ce que c'est halal|آیا این حلال است؟
+P|Je suis végétarien|من گیاه‌خوار هستم
+P|Y a-t-il des cacahuètes dans ce plat|در این غذا بادام‌زمینی هست؟
+@day|ظرف و لوازم
+N|«Une bouteille d'eau» یعنی یک بطری آب. در فرانسه می‌توانی آب لوله‌کشی رایگان بخواهی: «une carafe d'eau».
+W|la cuillère|قاشق
+W|la nappe|رومیزی
+W|la bouteille|بطری
+W|la carafe|پارچ
+W|le pourboire|انعام
+W|le plateau|سینی
+W|la paille|نی
+P|Une carafe d'eau s'il vous plaît|یک پارچ آب لطفاً
+P|Il me faut une cuillère|به یک قاشق نیاز دارم
+P|Le pourboire est compris|انعام حساب شده است
+@day|نظر درباره‌ی غذا
+N|«Bon appétit» پیش از خوردن گفته می‌شود. هنگام نوشیدنی، فرانسوی‌ها می‌گویند «à votre santé» (به سلامتی شما).
+W|délicieux|خوشمزه
+W|excellent|عالی
+W|copieux|پرحجم
+W|léger|سبک
+W|bon appétit|نوش جان
+W|à votre santé|به سلامتی شما
+W|l'appétit|اشتها
+P|Le repas est délicieux|غذا خوشمزه است
+P|C'est un plat léger|این یک غذای سبک است
+P|Bon appétit à tous|نوش جان همگی
+@day|مشکل و پرداخت
+N|«Navré» یعنی متأسف و برای عذرخواهی رسمی است. «Séparément» یعنی جداگانه؛ فرانسوی‌ها وقتی هر کس حساب خودش را می‌پردازد می‌گویند «on paie séparément».
+W|l'erreur|اشتباه
+W|navré|متأسف (رسمی)
+W|séparément|جداگانه
+W|attendre|منتظر ماندن
+W|l'attente|انتظار
+W|manquer|کم بودن / غایب بودن
+W|rapide|سریع
+P|Il y a une erreur dans l'addition|در صورت‌حساب اشتباهی هست
+P|Nous payons séparément|ما جداگانه پرداخت می‌کنیم
+P|Nous attendons depuis vingt minutes|ما بیست دقیقه است که منتظریم
+@unit|13|بدن و سلامتی|اعضای بدن، درد و رفتن پیش پزشک|🩺|A1
+@day|اعضای بدن
+N|«Le bras» دست از شانه تا مچ است و «la main» کف دست و انگشتان. «Le pied» پا از مچ به پایین است و «la jambe» ساق و ران.
+W|la tête|سر
+W|le visage|صورت
+W|le bras|بازو
+W|la main|دست (کف)
+W|la jambe|پا (ساق)
+W|le pied|پا (کف)
+W|le dos|پشت
+P|Il a mal à la tête|او سردرد دارد
+P|Je lève la main|من دستم را بالا می‌برم
+P|Mon pied est froid|پایم سرد است
+@day|صورت
+N|«L'œil» مفرد است و جمعش «les yeux» است و کاملاً بی‌قاعده. «Les cheveux» همیشه جمع است.
+W|l'œil|چشم
+W|le nez|بینی
+W|la bouche|دهان
+W|l'oreille|گوش
+W|les cheveux|مو
+W|la dent|دندان
+W|le cou|گردن
+P|Elle a les yeux bleus|او چشمان آبی دارد
+P|Il a les cheveux noirs|او موهای سیاه دارد
+P|Je me brosse les dents|من دندان‌هایم را مسواک می‌زنم
+@day|درد دارم
+N|برای درد می‌گوییم «avoir mal à» و بعد عضو: j'ai mal à la tête (سردرد دارم)، j'ai mal au dos (کمردرد دارم)، j'ai mal aux pieds.
+W|avoir mal à|درد داشتن
+W|la gorge|گلو
+W|le ventre|شکم
+W|l'estomac|معده
+W|le genou|زانو
+W|l'épaule|شانه
+W|la douleur|درد
+P|J'ai mal au dos|من کمردرد دارم
+P|Elle a mal à la gorge|او گلودرد دارد
+P|Où avez-vous mal|کجایتان درد می‌کند؟
+@day|بیماری‌های ساده
+N|«Le rhume» سرماخوردگی و «la grippe» آنفلوانزاست. «Être malade» یعنی بیمار بودن و «être en forme» یعنی سر حال بودن.
+W|le rhume|سرماخوردگی
+W|la grippe|آنفلوانزا
+W|la fièvre|تب
+W|la toux|سرفه
+W|malade|بیمار
+W|en forme|سرحال
+W|guéri|بهبودیافته
+P|Je suis malade depuis lundi|من از دوشنبه بیمارم
+P|Il a de la fièvre|او تب دارد
+P|Tu as l'air en forme|سرحال به نظر می‌رسی
+@day|پیش پزشک
+N|«Le docteur» و «le médecin» هر دو پزشک‌اند. «Une ordonnance» نسخه‌ی پزشک است و بدون آن بعضی دارو‌ها در داروخانه داده نمی‌شود.
+W|le docteur|دکتر
+W|l'ordonnance|نسخه
+W|le médicament|دارو
+W|le comprimé|قرص
+W|le pharmacien|داروساز
+W|l'urgence|اورژانس
+W|la santé|سلامتی
+P|Je dois voir le docteur|من باید دکتر را ببینم
+P|Voici votre ordonnance|این نسخه‌ی شماست
+P|Prenez ce médicament deux fois par jour|این دارو را دو بار در روز مصرف کنید
+@day|توصیه‌های سلامتی
+N|«Il faut» یعنی «لازم است» و بعدش فعل مصدر می‌آید: il faut dormir، il faut boire de l'eau. «Soigner» یعنی درمان کردن یا مراقبت کردن.
+W|il faut|لازم است
+W|le repos|استراحت
+W|en bonne santé|سالم
+W|guérir|بهبود یافتن
+W|respirer|نفس کشیدن
+W|soigner|درمان کردن
+W|l'exercice|ورزش (تمرین)
+P|Il faut boire de l'eau|باید آب نوشید
+P|Vous avez besoin de repos|شما به استراحت نیاز دارید
+P|Je veux rester en bonne santé|می‌خواهم سالم بمانم
+@day|کمک!
+N|شماره‌ی اورژانس در فرانسه ۱۱۲ (اروپا) یا ۱۵ (پزشکی فوری) است. «Au secours» را برای کمک خواستن فریاد می‌زنیم.
+W|au secours|کمک
+W|alerter|مطلع کردن (مسئولان)
+W|l'ambulance|آمبولانس
+W|la police|پلیس
+W|le pompier|آتش‌نشان
+W|le danger|خطر
+W|urgent|فوری
+P|Appelez une ambulance|آمبولانس خبر کنید
+P|C'est urgent|فوری است
+P|Au secours j'ai besoin d'aide|کمک من کمک لازم دارم
+@day|حواس پنج‌گانه
+N|«Le goût» یعنی «مزه / حس چشایی» و «l'odeur» بوی چیزهاست. «Sentir» هم «بو کردن» و هم «حس کردن» است.
+W|le goût|مزه
+W|l'odeur|بو
+W|le bruit|صدا
+W|la vue|بینایی
+W|entendre|شنیدن
+W|sentir|بو کردن
+W|toucher|لمس کردن
+P|J'entends un bruit|من صدایی می‌شنوم
+P|Ça sent bon|بوی خوبی می‌دهد
+P|Je n'aime pas le goût du café|من مزه‌ی قهوه را دوست ندارم
+@day|بهداشت شخصی
+N|«La brosse à dents» مسواک و «le dentifrice» خمیردندان است. در فرانسه خمیردندان و شامپو در «pharmacie» هم فروخته می‌شوند.
+W|la brosse à dents|مسواک
+W|le dentifrice|خمیردندان
+W|le shampooing|شامپو
+W|le peigne|شانه‌ی مو
+W|le rasoir|ریش‌تراش
+W|la crème|کِرم
+W|le parfum|عطر
+P|J'ai besoin d'un dentifrice|من به خمیردندان نیاز دارم
+P|Où est le shampooing|شامپو کجاست؟
+P|Elle met du parfum|او عطر می‌زند
+@unit|14|برنامه‌ی روزانه|از صبح تا شب، با فعل‌های انعکاسی|⏰|A1
+@day|فعل‌های انعکاسی
+N|فعل‌های انعکاسی یک ضمیر اضافی دارند: je me lève، tu te lèves، il se lève. وقتی فرد کاری را روی خودش انجام می‌دهد از آن‌ها استفاده می‌کنیم.
+W|se lever|از خواب بلند شدن
+W|se réveiller|بیدار شدن
+W|se coucher|خوابیدن (به رختخواب رفتن)
+W|se laver|شستن (خود)
+W|s'habiller|لباس پوشیدن
+W|se brosser|برس زدن
+W|se dépêcher|عجله کردن
+P|Je me lève à sept heures|من ساعت هفت از خواب بلند می‌شوم
+P|Elle se réveille tôt|او زود بیدار می‌شود
+P|Nous nous dépêchons|ما عجله می‌کنیم
+@day|صرف فعل انعکاسی
+N|ضمیرها: me، te، se، nous، vous، se. قبل از مصوت به «m'، t'، s'» تبدیل می‌شوند: je m'habille، il s'habille.
+W|je me lève|من بلند می‌شوم
+W|tu te lèves|تو بلند می‌شوی
+W|il se lève|او بلند می‌شود
+W|nous nous levons|ما بلند می‌شویم
+W|vous vous levez|شما بلند می‌شوید
+W|ils se lèvent|آن‌ها بلند می‌شوند
+W|je me couche|من می‌خوابم
+P|Tu te lèves à quelle heure|تو چه ساعتی بلند می‌شوی؟
+P|Je m'habille et je mange|من لباس می‌پوشم و غذا می‌خورم
+P|Ils se couchent tard|آن‌ها دیر می‌خوابند
+@day|خواب و بیداری
+N|«La grasse matinée» یعنی تا دیروقت خوابیدن. فرانسوی‌ها می‌گویند «faire la grasse matinée» (در آخر هفته تا ظهر خوابیدن).
+W|tard|دیر
+W|le réveil|ساعت زنگ‌دار
+W|la sieste|خواب نیم‌روزی
+W|le sommeil|خواب
+W|la grasse matinée|دیر بیدار شدن
+W|le lever du soleil|طلوع خورشید
+W|le coucher du soleil|غروب خورشید
+P|Mon réveil sonne à six heures|ساعت زنگ‌دارم ساعت شش زنگ می‌زند
+P|Je fais la sieste après le déjeuner|من بعد از ناهار خواب نیم‌روزی می‌کنم
+P|Le dimanche je fais la grasse matinée|یکشنبه‌ها تا دیروقت می‌خوابم
+@day|وعده‌های غذایی
+N|«Le petit-déjeuner» صبحانه است. در فرانسه ناهار «le déjeuner» و شام «le dîner» نام دارد و در بلژیک و سوئیس گاهی «le souper» می‌گویند.
+W|le petit-déjeuner|صبحانه
+W|le déjeuner|ناهار
+W|le dîner|شام
+W|le goûter|میان‌وعده‌ی عصر
+W|le repas|وعده‌ی غذایی
+W|la pause|استراحت (کوتاه)
+W|le casse-croûte|لقمه‌ی سبک
+P|Je prends le petit-déjeuner à huit heures|من ساعت هشت صبحانه می‌خورم
+P|Le déjeuner est à midi et demi|ناهار ساعت دوازده و نیم است
+P|Les enfants prennent le goûter|بچه‌ها میان‌وعده می‌خورند
+@day|روز کاری
+N|«Le trajet» مسیر کوتاه رفت‌وآمد است و «la réunion» جلسه. «L'emploi du temps» برنامه‌ی زمان‌بندی‌شده‌ی روزانه است.
+W|le trajet|مسیر (رفت‌وآمد)
+W|la réunion|جلسه
+W|le travail|کار
+W|l'emploi du temps|برنامه‌ی زمانی
+W|le programme|برنامه
+W|l'horaire|ساعت کاری
+W|le métier|حرفه
+P|Mon trajet dure trente minutes|مسیر من سی دقیقه طول می‌کشد
+P|J'ai une réunion à dix heures|من ساعت ده جلسه دارم
+P|Quel est votre emploi du temps|برنامه‌ی زمانی شما چیست؟
+@day|کارهای خانه
+N|«Faire les courses» یعنی خرید روزانه (مثل مواد غذایی) و «faire le ménage» یعنی نظافت خانه. «Faire» را در واحد ۱۵ کامل یاد می‌گیری.
+W|le ménage|نظافت خانه
+W|la vaisselle|ظرف‌ها
+W|la lessive|لباس‌شویی
+W|les courses|خرید روزانه
+W|ranger|مرتب کردن
+W|nettoyer|تمیز کردن
+W|laver|شستن (چیزی)
+P|Je fais les courses le samedi|من شنبه‌ها خرید می‌کنم
+P|Il fait la vaisselle après le dîner|او بعد از شام ظرف می‌شوید
+P|Nous rangeons la maison|ما خانه را مرتب می‌کنیم
+@day|چند بار؟
+N|«Une fois» یعنی یک بار، «deux fois» دو بار. «Par» یعنی «در هر»: une fois par semaine = هفته‌ای یک بار.
+W|chaque|هر
+W|d'habitude|معمولاً
+W|en général|به‌طور کلی
+W|une fois|یک بار
+W|deux fois|دو بار
+W|par semaine|در هفته
+W|par jour|در روز
+P|D'habitude je me lève à sept heures|معمولاً ساعت هفت بلند می‌شوم
+P|Je vais au gymnase deux fois par semaine|من هفته‌ای دو بار به باشگاه می‌روم
+P|Chaque matin je bois du café|هر صبح قهوه می‌نوشم
+@day|شب و تفریح
+N|«Un film» فیلم سینمایی است و «une série» سریال. «Le jeu» هم بازی و هم قمار معنا می‌دهد، اما معمولاً به معنای بازی است.
+W|le film|فیلم
+W|la série|سریال
+W|le jeu|بازی
+W|la musique|موسیقی
+W|la lecture|مطالعه
+W|le bain|حمام (در وان)
+W|la veille|شب قبل
+P|Le soir je regarde une série|شب‌ها یک سریال تماشا می‌کنم
+P|J'aime la lecture avant de dormir|من مطالعه پیش از خواب را دوست دارم
+P|Nous jouons à un jeu de cartes|ما یک بازی ورق می‌کنیم
+@day|آخر هفته
+N|«Se promener» یعنی قدم زدن برای تفریح. «Se détendre» و «se reposer» هر دو برای استراحت‌اند؛ اولی بیشتر آرامش ذهنی.
+W|se promener|قدم زدن
+W|se reposer|استراحت کردن
+W|s'amuser|خوش گذراندن
+W|se détendre|آرامش گرفتن
+W|se retrouver|همدیگر را پیدا کردن
+W|se préparer|آماده شدن
+W|s'ennuyer|حوصله‌ی کسی سر رفتن
+P|Le week-end nous nous promenons|آخر هفته‌ها قدم می‌زنیم
+P|Les enfants s'amusent dans le jardin|بچه‌ها در باغ خوش می‌گذرانند
+P|Je me repose à la maison|من در خانه استراحت می‌کنم
+@unit|15|فعل‌های بی‌قاعده|فعل‌های پرکاربرد که باید حفظ کرد|🧩|A2
+@day|فعل faire
+N|«Faire» یعنی «انجام دادن / ساختن» و در بسیاری عبارت‌ها می‌آید: faire du sport، faire la cuisine، il fait chaud (هوا گرم است).
+W|faire|انجام دادن
+W|je fais|من انجام می‌دهم
+W|tu fais|تو انجام می‌دهی
+W|il fait|او انجام می‌دهد
+W|nous faisons|ما انجام می‌دهیم
+W|vous faites|شما انجام می‌دهید
+W|ils font|آن‌ها انجام می‌دهند
+P|Qu'est-ce que tu fais ce soir|امشب چه کار می‌کنی؟
+P|Nous faisons un gâteau|ما یک کیک درست می‌کنیم
+P|Ils font du sport le dimanche|آن‌ها یکشنبه‌ها ورزش می‌کنند
+@day|فعل venir
+N|«Venir de» + مصدر یعنی «همین الان کاری را کرده‌ام»: je viens de manger = همین الان غذا خوردم.
+W|venir|آمدن
+W|je viens|من می‌آیم
+W|tu viens|تو می‌آیی
+W|il vient|او می‌آید
+W|nous venons|ما می‌آییم
+W|vous venez|شما می‌آیید
+W|ils viennent|آن‌ها می‌آیند
+P|Je viens de Téhéran|من اهل تهران هستم
+P|Tu viens avec nous|تو با ما می‌آیی
+P|Ils viennent ce soir|آن‌ها امشب می‌آیند
+@day|فعل pouvoir
+N|«Pouvoir» برای توانایی و اجازه است: je peux nager (می‌توانم شنا کنم)، puis-je entrer (اجازه هست وارد شوم؟). بعدش مصدر می‌آید.
+W|pouvoir|توانستن
+W|je peux|من می‌توانم
+W|tu peux|تو می‌توانی
+W|il peut|او می‌تواند
+W|nous pouvons|ما می‌توانیم
+W|vous pouvez|شما می‌توانید
+W|ils peuvent|آن‌ها می‌توانند
+P|Je peux vous aider|می‌توانم به شما کمک کنم
+P|Vous pouvez répéter s'il vous plaît|می‌توانید تکرار کنید لطفاً؟
+P|Ils ne peuvent pas venir|آن‌ها نمی‌توانند بیایند
+@day|فعل vouloir
+N|«Je veux» قاطع است و ممکن است بی‌ادبانه به نظر برسد؛ مؤدبانه بگو «je voudrais». «Vouloir dire» یعنی «معنا داشتن»: ça veut dire.
+W|vouloir|خواستن
+W|je veux|من می‌خواهم
+W|tu veux|تو می‌خواهی
+W|il veut|او می‌خواهد
+W|nous voulons|ما می‌خواهیم
+W|vous voulez|شما می‌خواهید
+W|ils veulent|آن‌ها می‌خواهند
+P|Je veux apprendre le français|من می‌خواهم فرانسوی یاد بگیرم
+P|Que veux-tu manger|چه می‌خواهی بخوری؟
+P|Que signifie ce mot|این کلمه چه معنایی دارد؟
+@day|فعل devoir
+N|«Devoir» یعنی «باید»: je dois partir (باید بروم). با اسم به معنای «بدهکار بودن» هم می‌آید: je dois dix euros à Paul.
+W|devoir|باید
+W|je dois|من باید
+W|tu dois|تو باید
+W|il doit|او باید
+W|nous devons|ما باید
+W|vous devez|شما باید
+W|ils doivent|آن‌ها باید
+P|Je dois partir maintenant|من باید همین حالا بروم
+P|Vous devez porter un casque|شما باید کلاه ایمنی بپوشید
+P|Nous devons travailler demain|ما باید فردا کار کنیم
+@day|فعل prendre
+N|«Prendre» یعنی گرفتن و برای غذا و وسیله هم به کار می‌رود: prendre le bus، prendre un café، prendre une douche. «Comprendre» و «apprendre» هم مثل آن صرف می‌شوند.
+W|prendre|گرفتن
+W|je prends|من می‌گیرم
+W|tu prends|تو می‌گیری
+W|il prend|او می‌گیرد
+W|nous prenons|ما می‌گیریم
+W|vous prenez|شما می‌گیرید
+W|ils prennent|آن‌ها می‌گیرند
+P|Je prends un thé|من یک چای می‌گیرم
+P|Vous prenez le train|شما قطار می‌گیرید
+P|Ils prennent leurs clés|آن‌ها کلیدهایشان را برمی‌دارند
+@day|فعل savoir
+N|«Savoir» یعنی «از بر بودن یا دانستن مهارت»: je sais nager. «Connaître» برای شناختن آدم‌ها و مکان‌هاست. فرق مهمی است!
+W|savoir|دانستن
+W|je sais|من می‌دانم
+W|tu sais|تو می‌دانی
+W|il sait|او می‌داند
+W|nous savons|ما می‌دانیم
+W|vous savez|شما می‌دانید
+W|ils savent|آن‌ها می‌دانند
+P|Je ne sais pas|من نمی‌دانم
+P|Tu sais nager|تو شنا بلدی
+P|Vous savez où est la gare|می‌دانید ایستگاه قطار کجاست؟
+@day|فعل‌های گفتن و نوشتن
+N|«Dire» یعنی گفتن و «vous dites» (شما می‌گویید) بی‌قاعده است. «Lire» (خواندن) و «écrire» (نوشتن) هم بی‌قاعده‌اند: nous lisons، nous écrivons.
+W|dire|گفتن
+W|voir|دیدن
+W|boire|نوشیدن
+W|lire|خواندن (متن)
+W|écrire|نوشتن
+W|mettre|گذاشتن
+W|dormir|خوابیدن
+P|Je lis un livre|من یک کتاب می‌خوانم
+P|Qu'est-ce que vous dites|چه می‌گویید؟
+P|Je mets mon manteau|من پالتویم را می‌پوشم
+@day|بیشتر بی‌قاعده‌ها
+N|«Partir» برای رفتن از جایی است و «sortir» برای بیرون رفتن. «Ouvrir» مثل فعل‌های -er صرف می‌شود: j'ouvre، tu ouvres، il ouvre.
+W|partir|رفتن (ترک کردن)
+W|sortir|بیرون رفتن
+W|ouvrir|باز کردن
+W|courir|دویدن
+W|croire|باور کردن
+W|recevoir|دریافت کردن
+W|rire|خندیدن
+P|Je pars à huit heures|من ساعت هشت می‌روم
+P|Nous sortons ce soir|ما امشب بیرون می‌رویم
+P|Elle reçoit un cadeau|او یک هدیه دریافت می‌کند
+@unit|16|حمل‌ونقل و سفر|قطار، هواپیما، ماشین و مشکلات سفر|🚆|A2
+@day|در ایستگاه قطار
+N|فرانسه شبکه‌ی قطار سریع‌السیر TGV دارد. روی بلیت «voie» (خط) و «quai» (سکو) را دقت کن؛ قبل از سوار شدن باید بلیت را اعتبارسنجی کنی (composter).
+W|le train|قطار
+W|la gare|ایستگاه قطار
+W|le quai|سکو
+W|le billet|بلیت
+W|la voie|خط (ریل)
+W|le contrôleur|بلیت‌بگیر
+W|le voyage|سفر
+P|À quelle heure part le train pour Lyon|قطار لیون ساعت چند حرکت می‌کند؟
+P|Le train est sur la voie numéro quatre|قطار روی خط شماره‌ی چهار است
+P|Je voudrais un billet pour Paris|من یک بلیت به مقصد پاریس می‌خواهم
+@day|بلیت و رزرو
+N|«Un aller simple» بلیت یک‌طرفه و «un aller-retour» رفت و برگشت است. «Première classe» گران‌تر ولی راحت‌تر است.
+W|l'aller simple|بلیت یک‌طرفه
+W|l'aller-retour|بلیت رفت و برگشت
+W|le tarif|تعرفه
+W|la correspondance|تغییر قطار
+W|la première classe|درجه‌ی یک
+W|le siège|صندلی
+W|le compartiment|کوپه
+P|Un aller-retour pour Marseille s'il vous plaît|یک بلیت رفت و برگشت به مارسی لطفاً
+P|Quel est le tarif pour un enfant|تعرفه برای کودک چقدر است؟
+P|Il y a une correspondance à Lyon|در لیون تعویض قطار هست
+@day|فرودگاه
+N|برای پرواز بین‌المللی دو ساعت قبل در فرودگاه باشید. «L'embarquement» یعنی سوار شدن به هواپیما.
+W|l'avion|هواپیما
+W|l'aéroport|فرودگاه
+W|le vol|پرواز
+W|le passeport|گذرنامه
+W|la valise|چمدان
+W|l'embarquement|سوار شدن
+W|la porte d'embarquement|گیت پرواز
+P|Mon vol part à dix heures|پرواز من ساعت ده پرواز می‌کند
+P|J'ai perdu ma valise|من چمدانم را گم کرده‌ام
+P|Où est la porte d'embarquement|گیت پرواز کجاست؟
+@day|رانندگی
+N|«Le permis» یعنی گواهینامه‌ی رانندگی و «l'essence» بنزین. در فرانسه اتوبان‌ها (autoroutes) عوارض دارند: le péage.
+W|la route|جاده
+W|l'essence|بنزین
+W|le parking|پارکینگ
+W|le permis|گواهینامه
+W|la circulation|ترافیک
+W|l'autoroute|اتوبان
+W|le péage|عوارضی
+P|Je n'ai pas mon permis|من گواهینامه ندارم
+P|Il y a beaucoup de circulation|ترافیک زیادی هست
+P|Où puis-je acheter de l'essence|بنزین را کجا می‌توانم بخرم؟
+@day|ساعت حرکت و رسیدن
+N|«Le retard» یعنی تأخیر و در اطلاعیه‌ها خیلی می‌شنوی: «le train a dix minutes de retard». «Direct» یعنی بدون توقف.
+W|le départ|حرکت
+W|l'arrivée|ورود
+W|le retard|تأخیر
+W|annulé|لغو شده
+W|direct|مستقیم (بدون توقف)
+W|l'annonce|اطلاعیه
+W|le panneau|تابلو
+P|Le train a vingt minutes de retard|قطار بیست دقیقه تأخیر دارد
+P|Le vol est annulé|پرواز لغو شده است
+P|Regardez le panneau des départs|به تابلوی حرکت‌ها نگاه کنید
+@day|پیاده و دوچرخه
+N|«Le passage piéton» خط عابر پیاده است. در شهرهای فرانسه خطوط دوچرخه‌سواری (pistes cyclables) خیلی رایج‌اند.
+W|le trottoir|پیاده‌رو
+W|le passage piéton|خط عابر پیاده
+W|la piste cyclable|مسیر دوچرخه
+W|le casque|کلاه ایمنی
+W|la moto|موتورسیکلت
+W|le scooter|اسکوتر
+W|le piéton|عابر پیاده
+P|Marchez sur le trottoir|روی پیاده‌رو راه بروید
+P|Il faut porter un casque|باید کلاه ایمنی بپوشید
+P|Le piéton traverse au feu rouge|عابر پیاده با چراغ قرمز عبور می‌کند
+@day|گذرنامه و مرز
+N|برای بیشتر کشورهای اروپایی در منطقه‌ی شنگن ویزای مشترک لازم است. «La douane» یعنی گمرک و «la frontière» مرز.
+W|le bagage|بار
+W|le sac à dos|کوله‌پشتی
+W|la douane|گمرک
+W|la frontière|مرز
+W|le visa|ویزا
+W|l'étranger|خارجی / خارج
+W|le touriste|گردشگر
+P|Avez-vous quelque chose à déclarer|آیا چیزی برای اظهار دارید؟
+P|Mon visa est valable trois mois|ویزای من سه ماه اعتبار دارد
+P|Il voyage à l'étranger|او به خارج سفر می‌کند
+@day|فعل‌های سفر
+N|«Monter dans» برای سوار شدن و «descendre de» برای پیاده شدن است: je monte dans le train، je descends du bus.
+W|monter|سوار شدن / بالا رفتن
+W|descendre|پیاده شدن / پایین رفتن
+W|changer|عوض کردن
+W|conduire|رانندگی کردن
+W|garer|پارک کردن
+W|atterrir|فرود آمدن
+W|décoller|پرواز کردن (بلند شدن)
+P|Je monte dans le train|من سوار قطار می‌شوم
+P|Vous descendez à la prochaine station|شما در ایستگاه بعدی پیاده می‌شوید
+P|Il conduit très bien|او خیلی خوب رانندگی می‌کند
+@day|مشکلات سفر
+N|«Une panne» یعنی خرابی (ماشین، برق، ...). «Une grève» اعتصاب است و در فرانسه بسیار رایج؛ گاهی حمل‌ونقل را مختل می‌کند.
+W|la panne|خرابی
+W|l'accident|تصادف
+W|la grève|اعتصاب
+W|le bouchon|راه‌بندان
+W|perdu|گم‌شده
+W|complet|پر (ظرفیت)
+W|bloqué|بسته‌شده
+P|Notre voiture est en panne|ماشین ما خراب شده است
+P|Il y a une grève des trains|اعتصاب قطار هست
+P|Je suis perdu|من گم شده‌ام
+@unit|17|هتل و گردشگری|از رزرو اتاق تا بازدید از موزه|🏨|A2
+@day|ورود به هتل
+N|وقتی وارد هتل می‌شوی بگو «J'ai une réservation au nom de ...» یعنی «به نام ... رزرو دارم». «Une chambre double» اتاق دونفره است و «simple» اتاق یک‌نفره.
+W|la réception|پذیرش
+W|le réceptionniste|مسئول پذیرش
+W|la chambre double|اتاق دونفره
+W|la chambre simple|اتاق یک‌نفره
+W|le séjour|اقامت
+W|la nuitée|یک شب اقامت
+W|l'étage|طبقه
+P|J'ai une réservation au nom de Karimi|من به نام کریمی رزرو دارم
+P|Avez-vous une chambre libre|اتاق خالی دارید؟
+P|Je voudrais une chambre simple pour trois nuits|یک اتاق یک‌نفره برای سه شب می‌خواهم
+@day|امکانات هتل
+N|«Le wifi» را فرانسوی‌ها «ouifi» تلفظ می‌کنند. «Le mot de passe» یعنی رمز عبور و همیشه روی کارت اتاق یا پذیرش داده می‌شود.
+W|le wifi|وای‌فای
+W|la climatisation|تهویه‌ی مطبوع
+W|le chauffage|گرمایش
+W|la piscine|استخر
+W|le service|خدمات
+W|le mot de passe|رمز عبور
+W|la salle de sport|باشگاه ورزشی
+P|Quel est le mot de passe du wifi|رمز وای‌فای چیست؟
+P|Y a-t-il une piscine dans l'hôtel|آیا در هتل استخر هست؟
+P|Le chauffage ne marche pas|گرمایش کار نمی‌کند
+@day|ثبت‌نام و خروج
+N|«Régler» یعنی تسویه‌حساب کردن و «libérer la chambre» یعنی اتاق را تحویل دادن. معمولاً ساعت خروج حدود ۱۱ تا ۱۲ ظهر است.
+W|s'installer|جا گرفتن
+W|régler|تسویه کردن
+W|libérer|تخلیه کردن
+W|la caution|ودیعه
+W|la facture|فاکتور
+W|la fiche|برگه‌ی ثبت
+W|la carte d'identité|کارت شناسایی
+P|Je vais régler la note ce soir|من امشب صورت‌حساب را تسویه می‌کنم
+P|Il faut libérer la chambre avant midi|باید قبل از ظهر اتاق را تخلیه کرد
+P|Pouvez-vous me donner la facture|می‌توانید فاکتور را به من بدهید؟
+@day|وقتی چیزی خراب است
+N|«Il n'y a plus de» یعنی «دیگر ... نیست»: il n'y a plus d'eau chaude. برای درخواست تعمیر بگو «pouvez-vous réparer».
+W|cassé|شکسته / خراب
+W|la fuite|نشتی
+W|l'eau chaude|آب گرم
+W|le robinet|شیر آب
+W|l'ampoule|لامپ
+W|réparer|تعمیر کردن
+W|remplacer|عوض کردن
+P|Il n'y a plus d'eau chaude|دیگر آب گرم نیست
+P|La lampe ne marche pas|چراغ کار نمی‌کند
+P|Pouvez-vous réparer le robinet|می‌توانید شیر آب را تعمیر کنید؟
+@day|اداره‌ی گردشگری
+N|«L'office de tourisme» در هر شهر فرانسه هست و نقشه‌ی رایگان و پیشنهاد گردش می‌دهد. «Le guide» هم راهنمای گردشگری است هم کتاب راهنما.
+W|l'office de tourisme|اداره‌ی گردشگری
+W|la visite|بازدید
+W|le guide|راهنما
+W|le musée|موزه
+W|le monument|بنای تاریخی
+W|le château|قصر
+W|la cathédrale|کلیسای جامع
+P|Je voudrais une visite guidée|یک بازدید با راهنما می‌خواهم
+P|Le musée est ouvert tous les jours|موزه هر روز باز است
+P|Le château est très ancien|قصر خیلی قدیمی است
+@day|جاهای دیدنی
+N|«La mosquée» مسجد است و در فرانسه مسجدهای مشهوری مثل مسجد بزرگ پاریس هست. «La tour Eiffel» نماد پاریس است.
+W|l'église|کلیسا
+W|la mosquée|مسجد
+W|le palais|کاخ
+W|la tour|برج
+W|le parc|پارک
+W|la plage|ساحل
+W|le lac|دریاچه
+P|La tour Eiffel est à Paris|برج ایفل در پاریس است
+P|Nous visitons la grande mosquée|ما از مسجد بزرگ بازدید می‌کنیم
+P|La plage est très belle en été|ساحل در تابستان خیلی زیبا است
+@day|بلیت و نمایشگاه
+N|«Le tarif réduit» برای دانشجوها، کودکان و بازنشسته‌هاست. وقتی کارت دانشجویی همراهت باشد در بسیاری موزه‌ها ورودی ارزان‌تر یا رایگان می‌شود.
+W|le ticket d'entrée|بلیت ورودی
+W|l'exposition|نمایشگاه
+W|la file d'attente|صف انتظار
+W|le tarif réduit|تعرفه‌ی کاهش‌یافته
+W|l'audioguide|راهنمای صوتی
+W|la brochure|بروشور
+W|le voyageur|مسافر
+P|Un ticket d'entrée s'il vous plaît|یک بلیت ورودی لطفاً
+P|Y a-t-il un tarif réduit pour les étudiants|برای دانشجوها تعرفه‌ی کاهش‌یافته هست؟
+P|L'exposition est gratuite le dimanche|نمایشگاه یکشنبه‌ها رایگان است
+@day|یادگاری و عکس
+N|«Le timbre» یعنی تمبر. کارت‌پستال را در فرانسه از «tabac» و دکه‌ها می‌خرند و تمبرش را از پست.
+W|le souvenir|یادگاری
+W|la carte postale|کارت‌پستال
+W|l'appareil photo|دوربین
+W|la photo|عکس
+W|le timbre|تمبر
+W|l'artisanat|صنایع دستی
+W|le magnet|آهن‌ربای یادگاری
+P|Je voudrais envoyer une carte postale|می‌خواهم یک کارت‌پستال بفرستم
+P|Pouvez-vous prendre une photo|می‌توانید یک عکس بگیرید؟
+P|J'achète des souvenirs pour ma famille|برای خانواده‌ام سوغاتی می‌خرم
+@day|نظر و شکایت
+N|«Se plaindre» یعنی شکایت کردن و ضمیر انعکاسی دارد. برای شکایت مؤدبانه بگو: «Je voudrais faire une réclamation».
+W|l'avis|نظر
+W|la réclamation|شکایت
+W|se plaindre|شکایت کردن
+W|regretter|پشیمان بودن
+W|satisfait|راضی
+W|déçu|ناامید
+W|inadmissible|غیرقابل‌قبول
+P|Je suis très satisfait de l'hôtel|من از هتل خیلی راضی‌ام
+P|Je voudrais faire une réclamation|می‌خواهم شکایت ثبت کنم
+P|C'est inadmissible|این غیرقابل‌قبول است
+@unit|18|هوا و طبیعت|آب‌وهوا، منظره، حیوانات و گیاهان|⛅|A2
+@day|آب‌وهوا
+N|«Le temps» هم «زمان» است و هم «هوا». «La météo» پیش‌بینی هوا است و از رادیو و تلویزیون هر روز پخش می‌شود.
+W|le temps|هوا (و زمان)
+W|la météo|پیش‌بینی هوا
+W|le soleil|خورشید
+W|la pluie|باران
+W|le vent|باد
+W|le nuage|ابر
+W|la neige|برف
+P|Quel temps fait-il aujourd'hui|امروز هوا چطور است؟
+P|La météo annonce de la pluie|پیش‌بینی هوا باران را اعلام می‌کند
+P|Il y a beaucoup de vent|باد زیادی هست
+@day|هوا چطور است؟
+N|برای هوا از «il fait» استفاده می‌کنیم: il fait beau (هوا خوب است)، il fait mauvais (هوا بد است). برای باران و برف فعل مستقل داریم: il pleut، il neige.
+W|il fait beau|هوا خوب است
+W|il fait mauvais|هوا بد است
+W|il pleut|باران می‌بارد
+W|il neige|برف می‌بارد
+W|il y a du soleil|آفتابی است
+W|il y a des nuages|ابری است
+W|il fait gris|هوا گرفته است
+P|Il fait beau ce matin|امروز صبح هوا خوب است
+P|Il pleut depuis hier|از دیروز باران می‌بارد
+P|En hiver il neige souvent|در زمستان اغلب برف می‌بارد
+@day|دما
+N|دمای هوا در فرانسه با سانتی‌گراد است مثل ایران: «Il fait vingt degrés» یعنی هوا بیست درجه است.
+W|la température|دما
+W|le degré|درجه
+W|doux|ملایم
+W|glacial|یخ‌زده
+W|humide|مرطوب
+W|sec|خشک
+W|tiède|ولرم
+P|La température est de quinze degrés|دما پانزده درجه است
+P|L'hiver est doux ici|زمستان اینجا ملایم است
+P|L'air est très sec|هوا خیلی خشک است
+@day|پدیده‌های طبیعی
+N|«L'orage» رعدوبرق شدید و «la tempête» طوفان بزرگ است. «La canicule» موج گرمای شدید تابستان است.
+W|l'orage|رعدوبرق
+W|la tempête|طوفان
+W|l'éclair|برق
+W|le tonnerre|رعد
+W|le brouillard|مه
+W|la canicule|موج گرما
+W|l'arc-en-ciel|رنگین‌کمان
+P|Il y a un orage ce soir|امشب رعدوبرق هست
+P|Le brouillard est épais ce matin|امروز صبح مه غلیظ است
+P|Regarde l'arc-en-ciel|رنگین‌کمان را ببین
+@day|مناظر طبیعی
+N|«La mer» دریا است و «la mer Caspienne» دریای خزر؛ «l'océan» اقیانوس. بعضی کلمه‌ها شبیه فارسی‌اند: «le désert» (کویر).
+W|la montagne|کوه
+W|la mer|دریا
+W|la rivière|رودخانه
+W|la forêt|جنگل
+W|le désert|کویر
+W|la colline|تپه
+W|l'île|جزیره
+P|Nous allons à la montagne en hiver|ما در زمستان به کوه می‌رویم
+P|La mer Caspienne est au nord de l'Iran|دریای خزر در شمال ایران است
+P|La forêt est calme le matin|جنگل صبح‌ها آرام است
+@day|طبیعت بیشتر
+N|«Le fleuve» رودخانه‌ی بزرگی است که به دریا می‌ریزد و «la rivière» به رودخانه‌ی کوچک‌تر می‌ریزد. «La campagne» یعنی روستا و دشت.
+W|le fleuve|رود بزرگ
+W|la campagne|حومه / دشت
+W|la vallée|دره
+W|la côte|ساحل (خط ساحلی)
+W|la falaise|صخره‌ی ساحلی
+W|la grotte|غار
+W|le volcan|آتشفشان
+P|Je préfère vivre à la campagne|من ترجیح می‌دهم در دشت زندگی کنم
+P|La Loire est un grand fleuve|لوآر یک رود بزرگ است
+P|Le volcan est endormi|آتشفشان خفته است
+@day|حیوانات
+N|«Le chien» سگ و «le chat» گربه است. «Un animal de compagnie» یعنی حیوان خانگی.
+W|le chien|سگ
+W|le chat|گربه
+W|l'oiseau|پرنده
+W|le cheval|اسب
+W|la vache|گاو ماده
+W|le mouton|گوسفند
+W|l'animal|حیوان
+P|J'ai un chat et un chien|من یک گربه و یک سگ دارم
+P|L'oiseau chante le matin|پرنده صبح‌ها آواز می‌خواند
+P|Les vaches mangent de l'herbe|گاوها علف می‌خورند
+@day|گیاهان
+N|«Une fleur» گل است و «une plante» گیاه. «Les feuilles mortes» برگ‌های ریخته در پاییز است.
+W|l'arbre|درخت
+W|la fleur|گل
+W|l'herbe|علف
+W|la feuille|برگ
+W|la plante|گیاه
+W|la graine|دانه
+W|la racine|ریشه
+P|Il y a un grand arbre dans le jardin|در باغ یک درخت بزرگ هست
+P|Elle arrose les fleurs|او گل‌ها را آب می‌دهد
+P|Les feuilles tombent en automne|برگ‌ها در پاییز می‌ریزند
+@day|آسمان و جهت‌ها
+N|جهت‌ها: le nord، le sud، l'est، l'ouest. «L'est» مثل «est» (فعل بودن) نوشته می‌شود ولی تلفظ «اِست» دارد.
+W|le nord|شمال
+W|le sud|جنوب
+W|l'est|شرق
+W|l'ouest|غرب
+W|la lune|ماه
+W|l'étoile|ستاره
+W|le ciel|آسمان
+P|Le soleil se lève à l'est|خورشید از شرق طلوع می‌کند
+P|Il y a beaucoup d'étoiles dans le ciel|در آسمان ستاره‌های زیادی هست
+P|La Suisse est au sud de l'Allemagne|سوئیس جنوب آلمان است
+@unit|19|کار و شغل|مشاغل، مصاحبه، دفتر و تلفن|💼|A2
+@day|مشاغل بیشتر
+N|بسیاری از شغل‌ها برای زن و مرد یکی‌اند: «un ingénieur، une ingénieure». برای زنان گاهی e می‌گیرند. «Un avocat» وکیل و «une avocate» وکیل زن.
+W|le mécanicien|مکانیک
+W|le journaliste|روزنامه‌نگار
+W|le coiffeur|آرایشگر
+W|le plombier|لوله‌کش
+W|l'électricien|برق‌کار
+W|le boulanger|نانوا
+W|l'architecte|معمار
+P|Mon père est ingénieur|پدرم مهندس است
+P|Ma sœur est infirmière|خواهرم پرستار است
+P|Le plombier arrive demain|لوله‌کش فردا می‌آید
+@day|محل کار
+N|«L'entreprise» و «la société» هر دو شرکت‌اند. «Le patron» رئیس شرکت است و «l'équipe» گروه کاری.
+W|l'entreprise|شرکت
+W|l'usine|کارخانه
+W|l'atelier|کارگاه
+W|la société|شرکت (حقوقی)
+W|le chantier|کارگاه ساختمانی
+W|l'équipe|تیم
+W|le patron|رئیس
+P|Il travaille dans une grande entreprise|او در یک شرکت بزرگ کار می‌کند
+P|L'usine est à côté de la ville|کارخانه کنار شهر است
+P|Notre équipe est très sympa|تیم ما خیلی دوست‌داشتنی است
+@day|پیدا کردن کار
+N|«Le CV» با «ce-vé» تلفظ می‌شود. «Un entretien» یعنی مصاحبه‌ی کاری. «Le salaire» حقوق ماهانه است.
+W|le CV|رزومه
+W|la lettre de motivation|نامه‌ی انگیزه
+W|l'entretien|مصاحبه
+W|le poste|سمت
+W|le salaire|حقوق
+W|le contrat|قرارداد
+W|l'offre d'emploi|آگهی استخدام
+P|J'envoie mon CV demain|من فردا رزومه‌ام را می‌فرستم
+P|J'ai un entretien lundi matin|دوشنبه صبح مصاحبه دارم
+P|Je cherche un poste dans le marketing|من دنبال سمتی در بازاریابی هستم
+@day|مدیر و همکار
+N|«Le chef» هم «سرآشپز» و هم «رئیس» است. «Le stagiaire» یعنی کارآموز؛ برای زنان «la stagiaire».
+W|le directeur|مدیر (مرد)
+W|la directrice|مدیر (زن)
+W|le chef|سرپرست
+W|le stagiaire|کارآموز
+W|le supérieur|مافوق
+W|l'employé|کارمند
+W|l'associé|شریک
+P|Le directeur est en réunion|مدیر در جلسه است
+P|Mon chef est très gentil|رئیس من خیلی مهربان است
+P|Elle est stagiaire dans notre société|او در شرکت ما کارآموز است
+@day|وظایف
+N|«Gérer» یعنی اداره کردن و «vérifier» یعنی بررسی کردن. «Signer» با g تلفظ نمی‌شود: «سینیه».
+W|gérer|مدیریت کردن
+W|vérifier|بررسی کردن
+W|envoyer|فرستادن
+W|classer|بایگانی کردن
+W|imprimer|چاپ کردن
+W|signer|امضا کردن
+W|organiser un rendez-vous|ترتیب دادن قرار
+P|Je dois vérifier ce document|من باید این سند را بررسی کنم
+P|Pouvez-vous envoyer l'email aujourd'hui|می‌توانید ایمیل را امروز بفرستید؟
+P|Il répond aux clients|او به مشتری‌ها پاسخ می‌دهد
+@day|لوازم اداری
+N|«Le courrier» نامه‌ها و پست است. «L'agenda» دفتر برنامه است و «le dossier» هم پرونده است هم پوشه.
+W|l'imprimante|چاپگر
+W|le dossier|پرونده
+W|le document|سند
+W|le courrier|نامه‌ها
+W|le calendrier|تقویم
+W|le classeur|زونکن
+W|l'agenda|دفتر برنامه
+P|L'imprimante ne marche pas|چاپگر کار نمی‌کند
+P|Le dossier est sur mon bureau|پرونده روی میز کار من است
+P|Je regarde mon agenda|به دفتر برنامه‌ام نگاه می‌کنم
+@day|ساعت و مرخصی
+N|«Le temps partiel» یعنی نیمه‌وقت. در فرانسه معمولاً کارمندان پنج هفته مرخصی سالانه دارند: «les congés payés».
+W|le temps plein|تمام‌وقت
+W|le temps partiel|نیمه‌وقت
+W|les congés|مرخصی
+W|les vacances|تعطیلات
+W|la retraite|بازنشستگی
+W|le chômage|بیکاری
+W|l'heure supplémentaire|اضافه‌کاری
+P|Je travaille à temps partiel|من نیمه‌وقت کار می‌کنم
+P|Je suis en congé la semaine prochaine|من هفته‌ی بعد مرخصی هستم
+P|Mon père est à la retraite|پدرم بازنشسته است
+@day|تلفن اداری
+N|«Allô» را فقط برای پاسخ به تلفن می‌گوییم. «Ne quittez pas» یعنی «گوشی را نگه دارید». «Un instant» یعنی «لحظه‌ای».
+W|décrocher|گوشی را برداشتن
+W|raccrocher|قطع کردن
+W|la ligne|خط
+W|la sonnerie|زنگ تلفن
+W|rappeler|دوباره زنگ زدن
+W|patienter|صبر کردن
+W|la messagerie|پیام‌گیر
+P|Allô je voudrais parler à madame Martin|الو می‌خواهم با خانم مارتن صحبت کنم
+P|Ne quittez pas s'il vous plaît|لطفاً گوشی را نگه دارید
+P|Je vous rappelle demain|فردا دوباره با شما تماس می‌گیرم
+@day|مهارت‌ها
+N|«Un diplôme» مدرک دانشگاهی است و «une formation» دوره‌ی آموزشی. «Motivé» یعنی با انگیزه.
+W|la compétence|مهارت
+W|l'expérience|تجربه
+W|le diplôme|مدرک تحصیلی
+W|la formation|آموزش
+W|motivé|با انگیزه
+W|efficace|کارآمد
+W|compétent|شایسته
+P|J'ai trois ans d'expérience|من سه سال تجربه دارم
+P|Elle est très motivée|او خیلی با انگیزه است
+P|Il a un diplôme d'ingénieur|او مدرک مهندسی دارد
+@unit|20|درس و دانشگاه|مدرسه، رشته‌ها، امتحان و کتابخانه|🎓|A2
+@day|مدرسه و دانشگاه
+N|در فرانسه «le collège» دوره‌ی راهنمایی است و «le lycée» دبیرستان؛ «l'université» دانشگاه. «Un étudiant» دانشجو است نه دانش‌آموز.
+W|l'université|دانشگاه
+W|le collège|راهنمایی
+W|le lycée|دبیرستان
+W|le diplômé|فارغ‌التحصیل
+W|la faculté|دانشکده
+W|le campus|محوطه‌ی دانشگاه
+W|l'école primaire|دبستان
+P|Elle est étudiante à l'université de Lyon|او دانشجوی دانشگاه لیون است
+P|Mon frère va au lycée|برادرم به دبیرستان می‌رود
+P|Le campus est très grand|محوطه‌ی دانشگاه خیلی بزرگ است
+@day|درس‌ها (۱)
+N|اسم درس‌ها معمولاً با حرف تعریف می‌آیند: j'aime les mathématiques، j'étudie l'histoire. «Les maths» کوتاه‌شده‌ی محاوره‌ای است.
+W|les mathématiques|ریاضیات
+W|l'histoire|تاریخ
+W|la géographie|جغرافیا
+W|la physique|فیزیک
+W|la chimie|شیمی
+W|la biologie|زیست‌شناسی
+W|la philosophie|فلسفه
+P|J'aime les mathématiques|من ریاضیات را دوست دارم
+P|Elle étudie la chimie à l'université|او در دانشگاه شیمی می‌خواند
+P|L'histoire de France est intéressante|تاریخ فرانسه جالب است
+@day|درس‌ها (۲)
+N|«Le droit» یعنی حقوق (رشته‌ی دانشگاهی). «L'informatique» علوم کامپیوتر است و فرانسوی‌ها «informatique» را به جای «computer science» می‌گویند.
+W|la littérature|ادبیات
+W|l'informatique|علوم کامپیوتر
+W|l'économie|اقتصاد
+W|le droit|حقوق
+W|la médecine|پزشکی
+W|l'art|هنر
+W|la science|علم
+P|Je veux étudier l'informatique|می‌خواهم علوم کامپیوتر بخوانم
+P|La littérature persane est célèbre|ادبیات فارسی مشهور است
+P|Il étudie le droit|او حقوق می‌خواند
+@day|در کلاس
+N|«Le cartable» کیف مدرسه است. «La gomme» پاک‌کن است، «le crayon» مداد و «la règle» خط‌کش.
+W|le tableau|تخته
+W|la craie|گچ
+W|le cartable|کیف مدرسه
+W|la règle|خط‌کش
+W|le crayon|مداد
+W|la gomme|پاک‌کن
+W|la calculatrice|ماشین‌حساب
+P|Le professeur écrit au tableau|معلم روی تخته می‌نویسد
+P|Je n'ai pas de crayon|من مداد ندارم
+P|Pouvez-vous me prêter une gomme|می‌توانید یک پاک‌کن به من قرض بدهید؟
+@day|امتحان
+N|«Réussir un examen» یعنی در امتحان قبول شدن و «échouer» رد شدن. نمره‌ها در فرانسه از ۲۰ هستند: «dix sur vingt» یعنی نمره‌ی قبولی.
+W|l'examen|امتحان
+W|la note|نمره
+W|réussir|موفق شدن
+W|échouer|ناموفق شدن
+W|le résultat|نتیجه
+W|le devoir|تکلیف
+W|le contrôle|آزمون کلاسی
+P|J'ai un examen demain|من فردا امتحان دارم
+P|Il a eu dix-huit sur vingt|او هجده از بیست گرفته است
+P|Elle a réussi son examen|او امتحانش را قبول شده است
+@day|یادگیری
+N|«Réviser» یعنی مرور کردن قبل از امتحان. «Retenir» یعنی به خاطر سپردن. «Traduire» ترجمه کردن است.
+W|apprendre|یاد گرفتن
+W|réviser|مرور کردن
+W|résumer|خلاصه کردن
+W|retenir|به خاطر سپردن
+W|expliquer|توضیح دادن
+W|corriger|تصحیح کردن
+W|traduire|ترجمه کردن
+P|J'apprends le français depuis un an|من یک سال است فرانسوی یاد می‌گیرم
+P|Pouvez-vous expliquer cette phrase|می‌توانید این جمله را توضیح دهید؟
+P|Je révise avant l'examen|من پیش از امتحان مرور می‌کنم
+@day|کلاس و درس
+N|«L'enseignant» هر معلم و استاد را می‌گوید. «Un exposé» سخنرانی دانشجویی کوتاه است. «Le thème» موضوع کلی است.
+W|le cours|کلاس / درس
+W|l'exposé|ارائه
+W|l'enseignant|آموزگار
+W|le sujet|موضوع
+W|la consigne|دستورالعمل
+W|l'explication|توضیح
+W|le thème|مضمون
+P|Le cours commence à huit heures|کلاس ساعت هشت شروع می‌شود
+P|Je prépare un exposé sur la France|من یک ارائه درباره‌ی فرانسه آماده می‌کنم
+P|Je n'ai pas la réponse|من جواب را ندارم
+@day|زبان‌آموزی
+N|«La prononciation» تلفظ است و «l'accent» لهجه. «Une phrase» جمله است و «un mot» کلمه.
+W|la grammaire|دستور زبان
+W|le vocabulaire|واژگان
+W|la prononciation|تلفظ
+W|l'accent|لهجه
+W|la lettre|حرف (الفبا)
+W|la syllabe|هجا
+W|le verbe|فعل
+P|La grammaire française est difficile|دستور زبان فرانسوی سخت است
+P|Je veux améliorer ma prononciation|می‌خواهم تلفظم را بهتر کنم
+P|Comment dit-on ce mot en français|این کلمه را به فرانسوی چطور می‌گویند؟
+@day|کتابخانه
+N|«Emprunter» یعنی قرض گرفتن و «rendre» یعنی پس دادن. «La revue» مجله‌ی علمی است و «l'article» مقاله.
+W|la bibliothèque|کتابخانه
+W|emprunter|قرض گرفتن
+W|rendre|پس دادن
+W|la recherche|پژوهش
+W|l'article|مقاله
+W|la revue|مجله
+W|le dictionnaire|فرهنگ لغت
+P|Je vais à la bibliothèque|من به کتابخانه می‌روم
+P|Il faut rendre le livre mardi|باید کتاب را سه‌شنبه پس داد
+P|Je cherche un dictionnaire français persan|دنبال یک فرهنگ لغت فرانسوی فارسی می‌گردم
+@unit|21|گذشته‌ی نقلی با avoir|گفتن آنچه دیروز و هفته‌ی پیش کردی|⏪|A2
+@day|ساختن گذشته‌ی نقلی
+N|گذشته‌ی نقلی = avoir صرف‌شده + اسم مفعول: j'ai mangé (خوردم). برای فعل‌های -er اسم مفعول با پایان «é» ساخته می‌شود: parler ← parlé.
+W|j'ai mangé|خوردم
+W|tu as parlé|صحبت کردی
+W|il a travaillé|او کار کرد
+W|nous avons chanté|آواز خواندیم
+W|vous avez regardé|تماشا کردید
+W|ils ont écouté|گوش دادند
+W|le participe passé|اسم مفعول
+P|J'ai mangé une pizza hier|دیروز پیتزا خوردم
+P|Nous avons parlé avec le directeur|با مدیر صحبت کردیم
+P|Elle a écouté de la musique|او موسیقی گوش داد
+@day|اسم مفعول بی‌قاعده (۱)
+N|این اسم‌های مفعول را باید حفظ کرد: faire ← fait، prendre ← pris، avoir ← eu، être ← été، dire ← dit، voir ← vu، boire ← bu.
+W|j'ai fait|انجام دادم
+W|j'ai pris|گرفتم
+W|j'ai eu|داشتم
+W|j'ai été|بودم
+W|j'ai dit|گفتم
+W|j'ai vu|دیدم
+W|j'ai bu|نوشیدم
+P|J'ai fait mes devoirs|من تکالیفم را انجام دادم
+P|Nous avons pris un taxi|ما تاکسی گرفتیم
+P|Elle a eu de la chance|او شانس آورد
+@day|اسم مفعول بی‌قاعده (۲)
+N|ادامه: lire ← lu، écrire ← écrit، mettre ← mis، pouvoir ← pu، vouloir ← voulu، devoir ← dû، savoir ← su.
+W|j'ai lu|خواندم
+W|j'ai écrit|نوشتم
+W|j'ai mis|گذاشتم
+W|j'ai pu|توانستم
+W|j'ai voulu|خواستم
+W|j'ai dû|مجبور شدم
+W|j'ai su|فهمیدم
+P|J'ai lu ce livre en deux jours|من این کتاب را در دو روز خواندم
+P|Il a écrit une lettre à son ami|او نامه‌ای به دوستش نوشت
+P|Je n'ai pas pu venir hier|دیروز نتوانستم بیایم
+@day|فعل‌های -ir و -re
+N|فعل‌های -ir: finir ← fini، choisir ← choisi. فعل‌های -re: attendre ← attendu، vendre ← vendu، perdre ← perdu، répondre ← répondu.
+W|j'ai fini|تمام کردم
+W|j'ai choisi|انتخاب کردم
+W|j'ai attendu|منتظر ماندم
+W|j'ai vendu|فروختم
+W|j'ai perdu|گم کردم
+W|j'ai répondu|پاسخ دادم
+W|j'ai entendu|شنیدم
+P|J'ai fini mon travail à six heures|کارم را ساعت شش تمام کردم
+P|Il a perdu son portefeuille|او کیف پولش را گم کرد
+P|Elle a vendu sa voiture|او ماشینش را فروخت
+@day|منفی در گذشته
+N|در گذشته‌ی نقلی «ne ... pas» دور فعل کمکی می‌آید: je n'ai pas mangé. همین قاعده برای rien، personne و jamais هم برقرار است.
+W|rien|هیچ چیز
+W|personne|هیچ‌کس
+W|rien du tout|هیچ چیز اصلاً
+W|plus jamais|دیگر هرگز
+W|plus rien|دیگر هیچ چیز
+W|plus personne|دیگر هیچ‌کس
+W|pas encore|هنوز نه
+P|Je n'ai rien mangé ce matin|امروز صبح هیچ چیز نخوردم
+P|Je n'ai vu personne dans la rue|در خیابان هیچ‌کس را ندیدم
+P|Nous n'avons pas encore commandé|ما هنوز سفارش نداده‌ایم
+@day|گذشته چه وقت بود؟
+N|«Dernier» بعد از اسم می‌آید: la semaine dernière، le mois dernier. «Il y a» + مدت یعنی «پیش از»: il y a deux jours = دو روز پیش.
+W|la semaine dernière|هفته‌ی پیش
+W|le mois dernier|ماه پیش
+W|l'année dernière|سال گذشته
+W|ce matin|امروز صبح
+W|tout à l'heure|چند لحظه پیش / چند لحظه بعد
+W|récemment|به‌تازگی
+W|autrefois|در گذشته
+P|La semaine dernière nous sommes restés à la maison|هفته‌ی پیش در خانه ماندیم
+P|Il y a deux jours j'ai vu Paul|دو روز پیش پل را دیدم
+P|J'ai appelé ma mère ce matin|امروز صبح به مادرم زنگ زدم
+@day|سفر و تجربه
+N|«Découvrir» یعنی کشف کردن و اسم مفعولش «découvert» است. «Adorer» (خیلی دوست داشتن) در گذشته هم تغییر ساده‌ای دارد: j'ai adoré.
+W|j'ai visité|بازدید کردم
+W|j'ai rencontré|ملاقات کردم
+W|j'ai acheté|خریدم
+W|j'ai réservé|رزرو کردم
+W|j'ai loué|اجاره کردم
+W|j'ai découvert|کشف کردم
+W|j'ai adoré|خیلی دوست داشتم
+P|J'ai visité le Louvre l'an dernier|پارسال لوور را دیدم
+P|Nous avons loué une voiture à l'aéroport|ما در فرودگاه ماشین اجاره کردیم
+P|J'ai adoré cette ville|من این شهر را خیلی دوست داشتم
+@day|روایت کردن
+N|برای تعریف کردن ماجرا از این کلمه‌ها استفاده کن: d'abord (اول)، ensuite (بعد)، puis (سپس)، enfin (سرانجام). به ماجرا نظم می‌دهند.
+W|d'abord|ابتدا
+W|ensuite|بعد
+W|puis|سپس
+W|après|پس از
+W|enfin|سرانجام
+W|finalement|در نهایت
+W|pendant|در طول
+P|D'abord nous avons mangé puis nous avons marché|اول غذا خوردیم و بعد راه رفتیم
+P|Pendant le voyage j'ai lu deux livres|در طول سفر دو کتاب خواندم
+P|Enfin nous sommes arrivés à l'hôtel|سرانجام به هتل رسیدیم
+@day|پرسش در گذشته
+N|برای پرسش، فعل کمکی و ضمیر جابه‌جا می‌شوند و بین آن‌ها خط تیره می‌آید: as-tu mangé؟ Qu'as-tu fait؟ برای «il/elle» بعد از مصوت یک -t- می‌آید: a-t-il.
+W|as-tu|آیا ... داری (تو)
+W|avez-vous mangé|آیا خورده‌اید
+W|a-t-il|آیا او ... دارد
+W|a-t-elle|آیا او (زن) ... دارد
+W|ont-ils|آیا آن‌ها ... دارند
+W|avons-nous|آیا ما ... داریم
+W|qu'as-tu fait|چه کردی
+P|Qu'as-tu fait ce week-end|آخر هفته چه کردی؟
+P|Avez-vous mangé au restaurant hier soir|دیشب در رستوران غذا خوردید؟
+P|A-t-elle fini son travail|آیا او کارش را تمام کرده است؟
+@unit|22|گذشته‌ی نقلی با être|فعل‌های حرکتی و انعکاسی|🧳|A2
+@day|فعل‌های حرکتی (۱)
+N|حدود ۱۵ فعل حرکتی گذشته‌ی نقلی‌شان با être ساخته می‌شود: aller ← je suis allé، venir ← je suis venu، arriver ← arrivé، partir ← parti، entrer ← entré، sortir ← sorti، rester ← resté.
+W|je suis allé|رفتم
+W|je suis venu|آمدم
+W|je suis arrivé|رسیدم
+W|je suis parti|رفتم (ترک کردم)
+W|je suis entré|وارد شدم
+W|je suis sorti|بیرون رفتم
+W|je suis resté|ماندم
+P|Je suis allé au cinéma hier soir|دیشب به سینما رفتم
+P|Il est arrivé à huit heures|او ساعت هشت رسید
+P|Nous sommes restés chez nous|ما در خانه ماندیم
+@day|فعل‌های حرکتی (۲)
+N|ادامه: monter ← monté، descendre ← descendu، tomber ← tombé، naître ← né، mourir ← mort، retourner ← retourné، rentrer ← rentré.
+W|je suis monté|بالا رفتم
+W|je suis descendu|پایین آمدم
+W|je suis tombé|افتادم
+W|je suis né|به دنیا آمدم
+W|il est mort|او مرد
+W|je suis retourné|برگشتم
+W|je suis rentré|به خانه برگشتم
+P|Je suis né en mille neuf cent quatre-vingt-dix|من در ۱۹۹۰ به دنیا آمدم
+P|Elle est tombée dans l'escalier|او روی پله‌ها افتاد
+P|Je suis rentré très tard|من خیلی دیر برگشتم
+@day|هماهنگی با فاعل
+N|با être، اسم مفعول مثل صفت با فاعل مطابقت می‌کند: elle est allée (e)، ils sont allés (s)، elles sont allées (es).
+W|elle est allée|او رفت
+W|ils sont allés|آن‌ها رفتند
+W|elles sont allées|آن‌ها (زن) رفتند
+W|nous sommes partis|ما رفتیم
+W|vous êtes venus|شما آمدید
+W|elle est arrivée|او رسید
+W|il est resté|او ماند
+P|Marie est allée au marché|ماری به بازار رفت
+P|Mes parents sont arrivés hier|پدر و مادرم دیروز رسیدند
+P|Elles sont parties en vacances|آن‌ها به تعطیلات رفتند
+@day|فعل‌های انعکاسی در گذشته
+N|فعل‌های انعکاسی همیشه با être ساخته می‌شوند: je me suis levé، elle s'est habillée. اسم مفعول معمولاً با فاعل مطابقت دارد.
+W|je me suis levé|بلند شدم
+W|tu t'es couché|خوابیدی
+W|il s'est lavé|او خودش را شست
+W|elle s'est habillée|او لباس پوشید
+W|nous nous sommes dépêchés|عجله کردیم
+W|vous vous êtes reposés|استراحت کردید
+W|ils se sont promenés|آن‌ها قدم زدند
+P|Je me suis levé à six heures ce matin|امروز صبح ساعت شش بلند شدم
+P|Elle s'est couchée très tard|او خیلی دیر خوابید
+P|Nous nous sommes bien amusés|ما خیلی خوش گذراندیم
+@day|اصطلاح‌های دستوری
+N|«L'auxiliaire» فعل کمکی است: avoir یا être. «L'accord» یعنی هماهنگی. این اصطلاح‌ها را در کتاب‌های گرامر می‌بینی.
+W|l'auxiliaire|فعل کمکی
+W|l'accord|هماهنگی
+W|le masculin|مذکر
+W|le féminin|مؤنث
+W|le singulier|مفرد
+W|le pluriel|جمع
+W|la conjugaison|صرف فعل
+P|Quelle est la règle pour cet accord|قاعده‌ی این هماهنگی چیست؟
+P|Le verbe est au pluriel|فعل جمع است
+P|Il faut choisir le bon auxiliaire|باید فعل کمکی درست را انتخاب کرد
+@day|چه وقت؟
+N|«Hier soir» دیشب و «hier matin» دیروز صبح است. «Samedi dernier» یعنی شنبه‌ی گذشته. «Ce week-end» اگر به گذشته بگوییم یعنی همین آخر هفته‌ای که گذشت.
+W|hier soir|دیشب
+W|hier matin|دیروز صبح
+W|samedi dernier|شنبه‌ی پیش
+W|dimanche dernier|یکشنبه‌ی پیش
+W|l'été dernier|تابستان پیش
+W|l'hiver dernier|زمستان پیش
+W|ce week-end|این آخر هفته
+P|Hier soir nous sommes sortis avec des amis|دیشب با دوستان بیرون رفتیم
+P|Samedi dernier je suis allé à Genève|شنبه‌ی پیش به ژنو رفتم
+P|L'été dernier nous avons voyagé en Italie|تابستان پیش در ایتالیا سفر کردیم
+@day|تعطیلات و طبیعت‌گردی
+N|«La randonnée» یعنی پیاده‌روی طولانی در کوه و دشت. «Le camping» هم ایستگاه چادر زدن است و هم خود چادرنشینی.
+W|la randonnée|کوهپیمایی
+W|la croisière|گشت دریایی
+W|le camping|اردوگاه چادر
+W|la tente|چادر
+W|le sac de couchage|کیسه‌ی خواب
+W|le feu de camp|آتش اردو
+W|le circuit|مسیر گردشگری
+P|Nous avons fait une randonnée en montagne|ما در کوه کوهپیمایی کردیم
+P|Ils ont dormi dans une tente|آن‌ها در چادر خوابیدند
+P|Cette croisière était magnifique|آن گشت دریایی فوق‌العاده بود
+@day|رویدادها
+N|«L'anniversaire» هم تولد است هم سالگرد. «Joyeux anniversaire» یعنی تولدت مبارک. «Le match» مسابقه‌ی ورزشی است.
+W|la fête|جشن
+W|le mariage|عروسی
+W|l'anniversaire|تولد
+W|le concert|کنسرت
+W|le match|مسابقه
+W|le spectacle|نمایش
+W|la cérémonie|مراسم
+P|Nous sommes allés à un mariage|ما به یک عروسی رفتیم
+P|Elle a organisé une grande fête|او جشن بزرگی ترتیب داد
+P|Le concert a commencé à vingt heures|کنسرت ساعت بیست شروع شد
+@day|خاطره
+N|«Se souvenir de» و «se rappeler» هر دو یعنی به یاد آوردن. «Oublier» یعنی فراموش کردن. «Raconter» یعنی تعریف کردن.
+W|se souvenir|به یاد داشتن
+W|oublier|فراموش کردن
+W|se rappeler|به خاطر آوردن
+W|le moment|لحظه
+W|le récit|روایت
+W|l'aventure|ماجراجویی
+W|raconter|تعریف کردن
+P|Je me souviens de ce jour|من آن روز را به یاد دارم
+P|J'ai oublié mon parapluie|من چترم را فراموش کردم
+P|Raconte-moi ton voyage|سفرت را برایم تعریف کن
+@unit|23|آینده|برنامه‌ها، آرزوها و آینده‌ی ساده|🔮|A2
+@day|آینده‌ی نزدیک
+N|«Aller + مصدر» آینده‌ی نزدیک است: je vais partir. با قیدهای آینده می‌آید: demain، bientôt، la semaine prochaine.
+W|bientôt|به‌زودی
+W|prochain|بعدی
+W|la semaine prochaine|هفته‌ی بعد
+W|le mois prochain|ماه بعد
+W|l'année prochaine|سال بعد
+W|dans une heure|یک ساعت دیگر
+W|dans deux jours|دو روز دیگر
+P|Je vais partir bientôt|به‌زودی می‌روم
+P|Nous allons voyager l'année prochaine|ما سال بعد سفر خواهیم کرد
+P|Le train arrive dans une heure|قطار یک ساعت دیگر می‌رسد
+@day|آینده‌ی ساده
+N|آینده‌ی ساده = مصدر + پایان‌های -ai، -as، -a، -ons، -ez، -ont: je parlerai، tu parleras، il parlera، nous parlerons، vous parlerez، ils parleront.
+W|je parlerai|صحبت خواهم کرد
+W|tu parleras|صحبت خواهی کرد
+W|il parlera|او صحبت خواهد کرد
+W|nous parlerons|صحبت خواهیم کرد
+W|vous parlerez|صحبت خواهید کرد
+W|ils parleront|آن‌ها صحبت خواهند کرد
+W|je mangerai|خواهم خورد
+P|Demain je parlerai avec mon professeur|فردا با معلمم صحبت خواهم کرد
+P|Nous mangerons chez mes parents|ما خانه‌ی پدر و مادرم غذا خواهیم خورد
+P|Ils arriveront à midi|آن‌ها ظهر خواهند رسید
+@day|ریشه‌های بی‌قاعده
+N|بعضی فعل‌ها ریشه‌ی خاصی دارند: être ← ser-، avoir ← aur-، aller ← ir-، faire ← fer-، venir ← viendr-، pouvoir ← pourr-، vouloir ← voudr-.
+W|je serai|خواهم بود
+W|j'aurai|خواهم داشت
+W|j'irai|خواهم رفت
+W|je ferai|خواهم کرد
+W|je viendrai|خواهم آمد
+W|je pourrai|خواهم توانست
+W|je voudrai|خواهم خواست
+P|Je serai à la maison à dix heures|ساعت ده در خانه خواهم بود
+P|Nous irons à Paris en juillet|ما در ژوئیه به پاریس خواهیم رفت
+P|Demain j'aurai un examen|فردا امتحان خواهم داشت
+@day|آینده‌ی بیشتر
+N|«Il faut» در آینده می‌شود «il faudra» و «il y a» می‌شود «il y aura». این‌ها خیلی پرکاربردند.
+W|je verrai|خواهم دید
+W|je saurai|خواهم دانست
+W|je devrai|مجبور خواهم شد
+W|il faudra|لازم خواهد بود
+W|il y aura|وجود خواهد داشت
+W|je prendrai|خواهم گرفت
+W|je mettrai|خواهم گذاشت
+P|Il y aura beaucoup de monde|آدم‌های زیادی خواهند بود
+P|Je prendrai le train de huit heures|قطار ساعت هشت را خواهم گرفت
+P|Il faudra partir tôt|باید زود راه افتاد
+@day|آینده و برنامه
+N|«Un projet» هم یعنی طرح هم برنامه. «Espérer» یعنی امید داشتن و «souhaiter» یعنی آرزو کردن. هر دو معمولاً با مصدر یا «que» می‌آیند.
+W|le projet|طرح
+W|l'avenir|آینده
+W|le rêve|رؤیا
+W|l'objectif|هدف
+W|le but|مقصد / هدف
+W|espérer|امیدوار بودن
+W|souhaiter|آرزو کردن
+P|Mon rêve est de visiter Paris|رؤیای من دیدن پاریس است
+P|J'espère réussir mon examen|امیدوارم امتحانم را قبول شوم
+P|Quels sont vos projets pour l'avenir|برنامه‌های شما برای آینده چیست؟
+@day|شاید و حتماً
+N|«Peut-être» ممکن است اول جمله بیاید: peut-être que je viendrai. «Sûrement» یعنی «به احتمال زیاد» و «certainement» قوی‌تر است.
+W|possiblement|احتمالاً ممکن
+W|probablement|احتمالاً
+W|sûrement|مطمئناً
+W|certainement|حتماً
+W|sans doute|بی‌شک
+W|éventuellement|در صورت لزوم
+W|forcément|ناچار
+P|Peut-être que je viendrai demain|شاید فردا بیایم
+P|Il sera probablement en retard|او احتمالاً دیر خواهد کرد
+P|Nous irons certainement à la mer|ما حتماً به دریا خواهیم رفت
+@day|شرط و زمان
+N|«Si» + حال، آینده می‌دهد: si tu viens, je serai content. «Quand» و «dès que» با آینده‌ی ساده می‌آیند (برخلاف فارسی): quand tu arriveras.
+W|si|اگر
+W|lorsque|هنگامی که
+W|dès que|به‌محض اینکه
+W|pendant que|در حالی که
+W|avant de|پیش از
+W|jusqu'à|تا
+W|au moment où|در لحظه‌ای که
+P|Si tu viens je serai content|اگر بیایی خوشحال خواهم شد
+P|Dès que j'arriverai je t'appellerai|به‌محض رسیدن به تو زنگ می‌زنم
+P|Je lis pendant que tu cuisines|من مطالعه می‌کنم در حالی که تو آشپزی می‌کنی
+@day|تصمیم گرفتن
+N|«Décider de» + مصدر یعنی «تصمیم گرفتن به». «Hésiter» یعنی دودل بودن. «Reporter» یعنی «به بعد موکول کردن».
+W|prévoir|پیش‌بینی کردن
+W|planifier|برنامه‌ریزی کردن
+W|choisir|انتخاب کردن
+W|décider|تصمیم گرفتن
+W|hésiter|دودل بودن
+W|confirmer|تأیید کردن
+W|reporter|موکول کردن
+P|Nous avons décidé de partir demain|ما تصمیم گرفتیم فردا برویم
+P|Je vais confirmer la réservation|من رزرو را تأیید خواهم کرد
+P|Ils ont reporté la réunion|آن‌ها جلسه را به تعویق انداختند
+@day|آرزوهای خوب
+N|«Bonne chance» برای موفقیت و «bon courage» برای دلگرمی در کارهای سخت است. «Félicitations» برای تبریک به کار می‌رود.
+W|bonne chance|موفق باشی
+W|toutes mes félicitations|تبریکات صمیمانه
+W|bon voyage|سفر بخیر
+W|bonne année|سال نو مبارک
+W|joyeux anniversaire|تولدت مبارک
+W|soyez les bienvenus|خوش آمدید (جمع)
+W|bon courage|قوی باشید
+P|Bonne chance pour ton examen|برای امتحانت موفق باشی
+P|Félicitations pour ton mariage|برای عروسی‌ات تبریک می‌گویم
+P|Bienvenue à Paris|به پاریس خوش آمدید
+@unit|24|مقایسه کردن|بزرگ‌تر، بهتر، بیشترین و کمترین|⚖|A2
+@day|بیشتر و کمتر
+N|«Plus ... que» بیشتر از، «moins ... que» کمتر از، «aussi ... que» به اندازه‌ی. مثال: Paul est plus grand que Marie.
+W|plus de|بیشتر از (مقدار)
+W|moins de|کمتر از (مقدار)
+W|autant de|به همان اندازه
+W|tellement|آن‌قدر
+W|mieux|بهتر (قید)
+W|meilleur|بهتر (صفت)
+W|pire|بدتر
+P|Paul est plus grand que Marie|پل از ماری بلندتر است
+P|Cette voiture est moins chère que l'autre|این ماشین از آن یکی ارزان‌تر است
+P|Il parle mieux que moi|او از من بهتر صحبت می‌کند
+@day|بهترین و بدترین
+N|«Le plus» و «le moins» برای صفت‌های برترین: le plus grand، le moins cher. «La plus» برای مؤنث و «les plus» برای جمع است.
+W|le plus|بیشترین
+W|le moins|کمترین
+W|la plus|بیشترین (مؤنث)
+W|les plus|بیشترین (جمع)
+W|le plus grand|بزرگ‌ترین
+W|le plus petit|کوچک‌ترین
+W|le plus beau|زیباترین
+P|C'est le plus grand musée de Paris|این بزرگ‌ترین موزه‌ی پاریس است
+P|Elle est la plus intelligente de la classe|او باهوش‌ترین کلاس است
+P|Voici les plus beaux jardins de la ville|این‌ها زیباترین باغ‌های شهر هستند
+@day|صفت‌های مقایسه
+N|بسیاری از صفت‌ها جفت متضاد دارند: lent / rapide، faible / fort، lourd / léger، haut / bas.
+W|lent|کند
+W|faible|ضعیف
+W|lourd|سنگین
+W|haut|بلند (ارتفاع)
+W|bas|پایین
+W|profond|عمیق
+W|moderne|مدرن
+P|Ce train est très lent|این قطار خیلی کند است
+P|La valise est lourde|چمدان سنگین است
+P|Le lac est profond|دریاچه عمیق است
+@day|اندازه و سنجش
+N|«La longueur» طول، «la largeur» عرض و «la hauteur» ارتفاع است. «Le poids» وزن و «la vitesse» سرعت.
+W|la hauteur|ارتفاع
+W|la largeur|عرض
+W|la longueur|طول
+W|le poids|وزن
+W|la distance|فاصله
+W|la vitesse|سرعت
+W|la mesure|اندازه‌گیری
+P|Quelle est la hauteur de cette tour|ارتفاع این برج چقدر است؟
+P|La distance entre Paris et Lyon est grande|فاصله‌ی پاریس تا لیون زیاد است
+P|La vitesse est limitée à cent trente|سرعت به صد و سی محدود شده است
+@day|مثل هم، متفاوت
+N|«Pareil» و «semblable» هر دو یعنی مشابه. «La différence» یعنی تفاوت و «la ressemblance» یعنی شباهت.
+W|pareil|مثل هم
+W|semblable|مشابه
+W|différent|متفاوت
+W|identique|یکسان
+W|même|همان
+W|la différence|تفاوت
+W|la ressemblance|شباهت
+P|Nous avons la même voiture|ما ماشین یکسانی داریم
+P|Ces deux villes sont très différentes|این دو شهر خیلی متفاوت‌اند
+P|Quelle est la différence entre ces deux mots|تفاوت این دو کلمه چیست؟
+@day|مقدار و همه
+N|«Peu» کم و «plusieurs» چند. «Tout» و «tous» یعنی همه: tout le monde، tous les jours. «La plupart» یعنی بیشتر آن‌ها.
+W|peu|کم
+W|plusieurs|چند
+W|tout|همه / تمام
+W|tous|همه (جمع مذکر)
+W|aucun|هیچ‌کدام
+W|la plupart|بیشتر
+W|le tiers|یک‌سوم
+P|Il y a peu de monde ici|اینجا آدم کمی هست
+P|Tout le monde est content|همه راضی‌اند
+P|La plupart des élèves sont ici|بیشتر دانش‌آموزان اینجا هستند
+@day|ترجیح دادن
+N|«Aimer mieux» همان «préférer» است: j'aime mieux le thé. «Ça m'est égal» یعنی «برایم فرقی نمی‌کند». «Tant pis» یعنی «چه می‌شود کرد».
+W|aimer mieux|ترجیح دادن
+W|ça me plaît|به من خوش می‌آید
+W|ça m'est égal|برایم فرقی نمی‌کند
+W|tout à fait d'accord|کاملاً موافقم
+W|pas d'accord|موافق نیستم
+W|bien sûr|البته
+W|tant pis|عیبی ندارد
+P|J'aime mieux le thé que le café|من چای را بیشتر از قهوه دوست دارم
+P|Ça m'est égal|برایم فرقی نمی‌کند
+P|Nous sommes tout à fait d'accord|ما کاملاً موافقیم
+@day|شهرها و کشورها
+N|«La capitale» پایتخت است. «Le pays» کشور و «la région» منطقه یا استان. «Les habitants» مردم یک شهر.
+W|la population|جمعیت
+W|l'habitant|ساکن
+W|la capitale|پایتخت
+W|la région|منطقه
+W|la nation|ملت
+W|le continent|قاره
+W|le monde|جهان
+P|Paris est la capitale de la France|پاریس پایتخت فرانسه است
+P|Téhéran a plus d'habitants que Lyon|تهران ساکنان بیشتری از لیون دارد
+P|C'est le plus grand pays d'Europe|این بزرگ‌ترین کشور اروپاست
+@day|کیفیت و قیمت
+N|«Le rapport qualité-prix» یعنی «ارزش خرید نسبت به قیمت». برای چیز ارزان و خوب می‌گوییم: «le rapport qualité-prix est bon».
+W|la qualité|کیفیت
+W|la quantité|مقدار
+W|la valeur|ارزش
+W|abordable|مناسب (قیمت)
+W|luxueux|لوکس
+W|économique|ارزان / اقتصادی
+W|le rapport qualité-prix|ارزش خرید
+P|La qualité est meilleure ici|کیفیت اینجا بهتر است
+P|Ce restaurant est abordable|این رستوران قیمت مناسبی دارد
+P|Le rapport qualité-prix est excellent|ارزش خرید عالی است
+@unit|25|ضمیرهای مفعولی|به‌جای تکرار اسم: le، la، les، lui، leur|🔗|A2
+@day|مفعول مستقیم
+N|ضمیر مفعول مستقیم قبل از فعل می‌آید: je vois Paul ← je le vois. شکل‌ها: me، te، le/la، nous، vous، les. جلوی مصوت «le/la» می‌شود «l'».
+W|je le vois|او را می‌بینم (مذکر)
+W|je la vois|او را می‌بینم (مؤنث)
+W|je les vois|آن‌ها را می‌بینم
+W|il me voit|او مرا می‌بیند
+W|elle te voit|او تو را می‌بیند
+W|il nous voit|او ما را می‌بیند
+W|je vous vois|شما را می‌بینم
+P|Je connais Paul je le vois souvent|من پل را می‌شناسم او را اغلب می‌بینم
+P|Cette robe est jolie je la prends|این لباس قشنگ است آن را می‌گیرم
+P|Ils nous attendent devant la gare|آن‌ها جلوی ایستگاه منتظر ما هستند
+@day|ضمیر و گذشته
+N|در گذشته‌ی نقلی ضمیر قبل از فعل کمکی می‌آید: je l'ai vu، je l'ai achetée. اگر ضمیر مفعول مقدم باشد اسم مفعول با آن مطابقت می‌کند.
+W|je le prends|آن را می‌گیرم
+W|je l'ai vu|او را دیدم
+W|je l'ai achetée|آن را خریدم (مؤنث)
+W|je ne le connais pas|او را نمی‌شناسم
+W|tu le veux|آن را می‌خواهی
+W|on les attend|منتظر آن‌ها هستیم
+W|je l'aime|دوستش دارم
+P|Je l'ai acheté hier|دیروز آن را خریدم
+P|Je ne les ai pas vus|آن‌ها را ندیدم
+P|Nous l'avons invité à dîner|ما او را به شام دعوت کردیم
+@day|مفعول غیرمستقیم
+N|برای فعل‌هایی که «à» می‌گیرند از lui (به او) و leur (به آن‌ها) استفاده می‌کنیم: je parle à Paul ← je lui parle.
+W|je lui parle|با او صحبت می‌کنم
+W|je leur parle|با آن‌ها صحبت می‌کنم
+W|il me parle|او با من صحبت می‌کند
+W|je te téléphone|به تو زنگ می‌زنم
+W|nous lui donnons|به او می‌دهیم
+W|elle nous écrit|او به ما می‌نویسد
+W|je leur réponds|به آن‌ها پاسخ می‌دهم
+P|Je lui téléphone tous les soirs|هر شب به او زنگ می‌زنم
+P|Elle leur donne un cadeau|او به آن‌ها هدیه‌ای می‌دهد
+P|Vous nous écrivez demain|شما فردا به ما می‌نویسید
+@day|فعل‌های دارای à
+N|این فعل‌ها شخص را با «à» می‌گیرند: parler à، téléphoner à، donner à، écrire à، répondre à، demander à، dire à.
+W|parler à|صحبت کردن با
+W|téléphoner à|تلفن کردن به
+W|donner à|دادن به
+W|écrire à|نوشتن به
+W|répondre à|پاسخ دادن به
+W|demander à|پرسیدن از
+W|dire à|گفتن به
+P|Je dis la vérité à mon père|من حقیقت را به پدرم می‌گویم
+P|Elle demande son chemin à un passant|او راهش را از یک رهگذر می‌پرسد
+P|Il écrit à sa sœur chaque semaine|او هر هفته به خواهرش می‌نویسد
+@day|دو ضمیر با هم
+N|اگر دو ضمیر با هم بیایند ابتدا me/te/nous/vous و بعد le/la/les و بعد lui/leur می‌آید: je le lui donne = آن را به او می‌دهم.
+W|je le lui donne|آن را به او می‌دهم
+W|je la lui donne|آن را (مؤنث) به او می‌دهم
+W|je les leur donne|آن‌ها را به آن‌ها می‌دهم
+W|je le lui dis|آن را به او می‌گویم
+W|je te le dis|آن را به تو می‌گویم
+W|il me le donne|او آن را به من می‌دهد
+W|elle nous les envoie|او آن‌ها را برای ما می‌فرستد
+P|Je te le dis demain|فردا آن را به تو می‌گویم
+P|Il me les a donnés hier|او دیروز آن‌ها را به من داد
+P|Tu me la montres|آن را به من نشان می‌دهی
+@day|امری با ضمیر
+N|در امری مثبت ضمیر بعد از فعل می‌آید و با خط تیره وصل می‌شود: donne-le! و me می‌شود «moi»: dis-moi! در امری منفی ضمیر قبل از فعل است: ne le donne pas!
+W|donne-le|آن را بده
+W|prends-la|آن را بگیر
+W|dis-moi|به من بگو
+W|regarde-moi|به من نگاه کن
+W|écoute-moi|به من گوش بده
+W|attends-moi|منتظرم باش
+W|aide-moi|به من کمک کن
+P|Dis-moi la vérité|حقیقت را به من بگو
+P|Ne le donne pas à Paul|آن را به پل نده
+P|Attends-moi devant la porte|جلوی در منتظرم باش
+@day|ضمایر تأکیدی
+N|«Moi، toi، lui، elle، nous، vous، eux، elles» بعد از حرف اضافه می‌آیند: chez moi، avec toi، pour eux. همچنین برای تأکید: moi je pense que...
+W|moi|من (تأکیدی)
+W|toi|تو (تأکیدی)
+W|eux|آن‌ها (تأکیدی)
+W|chez moi|خانه‌ی من
+W|avec lui|با او
+W|pour toi|برای تو
+W|sans moi|بدون من
+P|Tu viens chez moi ce soir|امشب خانه‌ی من می‌آیی
+P|Cadeau pour toi|هدیه برای تو
+P|Nous partons sans eux|ما بدون آن‌ها می‌رویم
+@day|این یکی، آن یکی
+N|«Celui-là» آن یکی است و «celui-ci» این یکی. جمع‌هایشان: ceux-ci، ceux-là، celles-ci، celles-là.
+W|celui-là|آن یکی (مذکر)
+W|celle-là|آن یکی (مؤنث)
+W|ceux-ci|این‌ها (مذکر)
+W|ceux-là|آن‌ها (مذکر)
+W|celles-ci|این‌ها (مؤنث)
+W|celles-là|آن‌ها (مؤنث)
+W|ce que|آنچه
+P|Je préfère celui-là|من آن یکی را ترجیح می‌دهم
+P|Montrez-moi ceux-ci|این‌ها را به من نشان دهید
+P|Je ne comprends pas ce que tu dis|نمی‌فهمم آنچه می‌گویی
+@day|ضمیر با دو فعل
+N|وقتی دو فعل پشت هم هستند، ضمیر قبل از فعل دوم (مصدر) می‌آید: je veux le voir، je vais lui téléphoner.
+W|il faut le faire|باید آن را انجام داد
+W|je veux le voir|می‌خواهم او را ببینم
+W|je peux t'aider|می‌توانم کمکت کنم
+W|je vais lui téléphoner|می‌خواهم به او زنگ بزنم
+W|nous allons vous inviter|ما می‌خواهیم شما را دعوت کنیم
+W|il va me répondre|او به من پاسخ خواهد داد
+W|elle doit les appeler|او باید به آن‌ها زنگ بزند
+P|Je vais t'envoyer un message|برایت پیام می‌فرستم
+P|Tu peux m'aider|می‌توانی به من کمک کنی
+P|Nous voulons le visiter|ما می‌خواهیم از آن بازدید کنیم
+@unit|26|ورزش و سرگرمی‌ها|ورزش، موسیقی، هنر و اوقات فراغت|⚽|A2
+@day|ورزش‌ها
+N|«Le football» همان فوتبال است و فرانسوی‌ها می‌گویند «le foot». «Le ski» و «la natation» (شنا) هم خیلی محبوب‌اند.
+W|le football|فوتبال
+W|le tennis|تنیس
+W|le basket|بسکتبال
+W|la natation|شنا (ورزش)
+W|le cyclisme|دوچرخه‌سواری
+W|la course|دویدن / مسابقه
+W|le ski|اسکی (ورزش)
+P|Mon frère adore le football|برادرم فوتبال را خیلی دوست دارد
+P|La natation est un bon sport|شنا ورزش خوبی است
+P|Nous regardons le tennis à la télé|ما تنیس را از تلویزیون تماشا می‌کنیم
+@day|ساختن جمله با ورزش
+N|«Jouer à» برای بازی‌ها و ورزش‌های توپی است: jouer au football. «Faire du/de la» برای فعالیت‌ها: faire du sport، faire de la natation. «Jouer de» برای ساز.
+W|jouer au|بازی کردن (ورزش)
+W|jouer de|نواختن (ساز)
+W|faire du|انجام دادن (مذکر)
+W|faire de la|انجام دادن (مؤنث)
+W|pratiquer|تمرین کردن / پرداختن
+W|s'entraîner|تمرین کردن (ورزشکار)
+W|gagner|برنده شدن
+P|Je joue au tennis le samedi|شنبه‌ها تنیس بازی می‌کنم
+P|Elle fait de la natation deux fois par semaine|او هفته‌ای دو بار شنا می‌کند
+P|Nous nous entraînons tous les jours|ما هر روز تمرین می‌کنیم
+@day|فوتبال
+N|«Le ballon» توپ بزرگ است ولی «la balle» توپ کوچک (مثل تنیس). «L'arbitre» داور است. «Le supporter» هوادار.
+W|le ballon|توپ
+W|le joueur|بازیکن
+W|le stade|ورزشگاه
+W|l'arbitre|داور
+W|le supporter|هوادار
+W|la victoire|پیروزی
+W|la défaite|شکست
+P|Le joueur marque un but|بازیکن گل می‌زند
+P|Le stade est plein ce soir|ورزشگاه امشب پر است
+P|Notre équipe a gagné le match|تیم ما مسابقه را برد
+@day|موسیقی
+N|«Jouer de la guitare» (با de) یعنی گیتار زدن. «Le chanteur» خواننده‌ی مرد و «la chanteuse» خواننده‌ی زن است.
+W|la guitare|گیتار
+W|le piano|پیانو
+W|le violon|ویولن
+W|la chanson|آهنگ
+W|le chanteur|خواننده (مرد)
+W|la chanteuse|خواننده (زن)
+W|l'instrument|ساز
+P|Je joue de la guitare|من گیتار می‌زنم
+P|Cette chanson est très connue|این آهنگ خیلی معروف است
+P|Elle est une belle chanteuse|او خواننده‌ی خوبی است
+@day|هنر
+N|«Le cinéma» هم سالن سینما است و هم هنر سینما. «Le théâtre» تئاتر است. «Le peintre» نقاش است.
+W|le dessin|طراحی
+W|la peinture|نقاشی
+W|la photographie|عکاسی
+W|le théâtre|تئاتر
+W|le cinéma|سینما
+W|la danse|رقص
+W|le peintre|نقاش
+P|J'aime beaucoup la peinture|من نقاشی را خیلی دوست دارم
+P|Nous allons au cinéma samedi|شنبه به سینما می‌رویم
+P|Il y a une pièce de théâtre ce soir|امشب یک نمایش تئاتر هست
+@day|کتاب و بازی
+N|«Une bande dessinée» (BD) کمیک فرانسوی است و در فرانسه و بلژیک خیلی محبوب است. «Les échecs» شطرنج است و همیشه جمع.
+W|le roman|رمان
+W|la bande dessinée|کمیک
+W|le poème|شعر
+W|le jeu vidéo|بازی ویدیویی
+W|les échecs|شطرنج
+W|les cartes|ورق‌بازی
+W|le puzzle|پازل
+P|Je lis un roman policier|من یک رمان پلیسی می‌خوانم
+P|Mon fils joue aux échecs|پسرم شطرنج بازی می‌کند
+P|Nous faisons un puzzle ensemble|ما با هم پازل حل می‌کنیم
+@day|هوای آزاد
+N|«Un pique-nique» یعنی ناهار در طبیعت. «La promenade» قدم‌زدن است. «La voile» یعنی قایق‌رانی بادبانی.
+W|la pêche|ماهیگیری
+W|le jardinage|باغبانی
+W|la promenade|پیاده‌روی
+W|le pique-nique|پیک‌نیک
+W|l'escalade|صخره‌نوردی
+W|la voile|قایق‌رانی بادبانی
+W|le barbecue|کباب‌پز
+P|Nous faisons un pique-nique au parc|ما در پارک پیک‌نیک می‌کنیم
+P|Mon père adore la pêche|پدرم ماهیگیری را خیلی دوست دارد
+P|Le dimanche nous faisons une promenade|یکشنبه‌ها قدم می‌زنیم
+@day|نظر درباره‌ی فعالیت‌ها
+N|«Passionnant» یعنی هیجان‌انگیز و جذاب. «Ennuyeux» یعنی کسل‌کننده. «Fatigant» یعنی خسته‌کننده و «relaxant» آرام‌بخش.
+W|passionnant|جذاب
+W|ennuyeux|کسل‌کننده
+W|amusant|سرگرم‌کننده
+W|intéressant|جالب
+W|fatigant|خسته‌کننده
+W|relaxant|آرام‌بخش
+W|dangereux|خطرناک
+P|Ce film est passionnant|این فیلم هیجان‌انگیز است
+P|Le ski est un sport un peu dangereux|اسکی ورزش کمی خطرناکی است
+P|La pêche est très relaxante|ماهیگیری خیلی آرام‌بخش است
+@day|دعوت و پاسخ
+N|پاسخ مثبت: «avec plaisir»، «volontiers». پاسخ منفی مؤدبانه: «malheureusement je ne peux pas». «C'est dommage» یعنی حیف است.
+W|avec plaisir|با کمال میل
+W|pourquoi pas|چرا که نه
+W|volontiers|با کمال میل (مؤدبانه)
+W|malheureusement|متأسفانه
+W|c'est dommage|حیف است
+W|ça te dit|دوست داری
+W|on se retrouve|همدیگر را می‌بینیم
+P|Ça te dit d'aller au cinéma|دوست داری به سینما برویم؟
+P|Malheureusement je ne peux pas|متأسفانه نمی‌توانم
+P|Avec plaisir à samedi|با کمال میل شنبه می‌بینمت
+@unit|27|فناوری و اینترنت|گوشی، شبکه‌های اجتماعی و خرید آنلاین|📱|A2
+@day|دستگاه‌ها
+N|«Le portable» گوشی همراه است و «l'ordinateur portable» لپ‌تاپ. «Le chargeur» شارژر است و «la batterie» باتری.
+W|le smartphone|گوشی هوشمند
+W|l'écran|صفحه‌نمایش
+W|le clavier|صفحه‌کلید
+W|la souris|ماوس
+W|la tablette|تبلت
+W|le chargeur|شارژر
+W|la batterie|باتری
+P|Mon portable n'a plus de batterie|گوشی من شارژ ندارد
+P|L'écran est cassé|صفحه‌نمایش شکسته است
+P|Où est mon chargeur|شارژر من کجاست؟
+@day|اینترنت
+N|«Internet» با «I» بزرگ نوشته نمی‌شود لزوماً. «Le lien» یعنی لینک. «Le navigateur» مرورگر و «le moteur de recherche» موتور جست‌وجو است.
+W|Internet|اینترنت
+W|le site web|وب‌سایت
+W|la page|صفحه
+W|le lien|لینک
+W|le navigateur|مرورگر
+W|le réseau|شبکه
+W|le moteur de recherche|موتور جست‌وجو
+P|Je cherche sur Internet|من در اینترنت جست‌وجو می‌کنم
+P|Cliquez sur ce lien|روی این لینک کلیک کنید
+P|Le réseau ne marche pas|شبکه کار نمی‌کند
+@day|نامه‌های الکترونیکی
+N|«Le mail» و «le courriel» هر دو ایمیل‌اند؛ «mail» محاوره‌ای‌تر است. «La pièce jointe» فایل ضمیمه و «le destinataire» گیرنده است.
+W|le SMS|پیامک
+W|le mail|ایمیل
+W|la pièce jointe|فایل پیوست
+W|le destinataire|گیرنده
+W|le brouillon|پیش‌نویس
+W|la boîte de réception|صندوق ورودی
+W|le spam|هرزنامه
+P|J'ai reçu ton mail ce matin|ایمیلت را امروز صبح دریافت کردم
+P|Je t'envoie la pièce jointe|فایل پیوست را برایت می‌فرستم
+P|Cet email est dans les spams|این ایمیل در هرزنامه‌هاست
+@day|شبکه‌های اجتماعی
+N|«S'abonner» یعنی دنبال کردن یا اشتراک گرفتن. «L'abonné» هم یعنی دنبال‌کننده. «Le commentaire» نظر زیر یک پست.
+W|le réseau social|شبکه‌ی اجتماعی
+W|le compte|حساب کاربری
+W|le profil|پروفایل
+W|l'abonné|دنبال‌کننده
+W|la publication|پست
+W|le commentaire|نظر
+W|la vidéo|ویدیو
+P|Il a beaucoup d'abonnés|او دنبال‌کننده‌ی زیادی دارد
+P|Je publie une vidéo chaque semaine|من هر هفته یک ویدیو منتشر می‌کنم
+P|Elle laisse un commentaire|او یک نظر می‌گذارد
+@day|فعل‌های دیجیتال
+N|«Télécharger» دانلود کردن است و «installer» نصب کردن. «Se connecter» وارد شدن به حساب و «se déconnecter» خروج است.
+W|cliquer|کلیک کردن
+W|taper|تایپ کردن
+W|télécharger|دانلود کردن
+W|installer|نصب کردن
+W|se connecter|وارد شدن
+W|se déconnecter|خارج شدن
+W|sauvegarder|ذخیره کردن
+P|Je dois télécharger cette application|من باید این برنامه را دانلود کنم
+P|Tapez votre mot de passe|رمز عبور را تایپ کنید
+P|N'oubliez pas de sauvegarder le fichier|یادتان نرود فایل را ذخیره کنید
+@day|مشکل فنی
+N|«Redémarrer» یعنی دوباره راه‌اندازی کردن. «Mettre à jour» یعنی به‌روزرسانی. «Hors ligne» یعنی آفلاین و «en ligne» آنلاین.
+W|la connexion|اتصال
+W|l'identifiant|نام کاربری
+W|redémarrer|دوباره راه‌اندازی کردن
+W|mettre à jour|به‌روزرسانی کردن
+W|bloquer|مسدود کردن
+W|hors ligne|آفلاین
+W|en ligne|آنلاین
+P|Ma connexion est très lente|اتصال من خیلی کند است
+P|Il faut redémarrer l'ordinateur|باید رایانه را دوباره راه‌اندازی کرد
+P|Je suis hors ligne depuis ce matin|از صبح آفلاین هستم
+@day|تماس تصویری
+N|«La visioconférence» یعنی کنفرانس ویدیویی و برای جلسه‌های کاری آنلاین به کار می‌رود. «L'application» برنامه‌ی کاربردی گوشی است.
+W|l'appel|تماس
+W|la visioconférence|تماس تصویری
+W|le micro|میکروفون
+W|la caméra|دوربین (وب‌کم)
+W|les écouteurs|هدفون
+W|le haut-parleur|بلندگو
+W|l'application|برنامه (اپ)
+P|Mon micro ne fonctionne pas|میکروفون من کار نمی‌کند
+P|Nous avons une visioconférence à dix heures|ما ساعت ده تماس تصویری داریم
+P|Pouvez-vous activer la caméra|می‌توانید دوربین را روشن کنید؟
+@day|خرید آنلاین
+N|«Le colis» یعنی بسته‌ی پستی. «Le remboursement» یعنی پس‌دادن پول و «la garantie» یعنی ضمانت. «Retourner» یعنی پس فرستادن.
+W|la commande|سفارش
+W|le panier|سبد خرید
+W|le colis|بسته‌ی پستی
+W|le paiement|پرداخت
+W|le remboursement|بازپرداخت
+W|la garantie|ضمانت
+W|retourner|بازگرداندن
+P|J'ai passé une commande sur Internet|من در اینترنت سفارش داده‌ام
+P|Mon colis arrive demain|بسته‌ام فردا می‌رسد
+P|Je voudrais un remboursement|می‌خواهم پولم برگردد
+@day|امنیت و داده‌ها
+N|«Le piratage» هک کردن است. «La confidentialité» یعنی حریم خصوصی. «Protégé» یعنی محافظت‌شده. هیچ‌وقت رمز عبورت را به کسی نده!
+W|la sécurité|امنیت
+W|la confidentialité|حریم خصوصی
+W|protégé|محافظت‌شده
+W|le piratage|هک
+W|la donnée|داده
+W|le fichier|فایل
+W|le téléchargement|دانلود
+P|La sécurité est très importante|امنیت خیلی مهم است
+P|Ce fichier est protégé par un mot de passe|این فایل با رمز عبور محافظت شده است
+P|Je protège mes données personnelles|من داده‌های شخصی‌ام را محافظت می‌کنم
+@unit|28|جشن‌ها و فرهنگ|فرانسه و ایران: جشن‌ها، غذا، سنت‌ها|🎉|A2
+@day|جشن‌های فرانسوی
+N|«Le quatorze juillet» جشن ملی فرانسه است. «Le Nouvel An» اول ژانویه. «Un jour férié» یعنی روز تعطیل رسمی.
+W|Noël|کریسمس
+W|le Nouvel An|سال نو (ژانویه)
+W|Pâques|عید پاک
+W|la fête nationale|روز ملی
+W|le quatorze juillet|چهاردهم ژوئیه
+W|la Toussaint|روز همه‌ی قدیسان
+W|le jour férié|روز تعطیل
+P|Le quatorze juillet est la fête nationale|چهاردهم ژوئیه روز ملی است
+P|Noël est le vingt-cinq décembre|کریسمس بیست‌وپنجم دسامبر است
+P|Demain est un jour férié|فردا روز تعطیل است
+@day|جشن‌های ایرانی
+N|«Norouz» نوروز است و فرانسوی‌ها هم آن را می‌شناسند و در شهرهای بزرگ برگزار می‌کنند. «Yalda» شب یلدا است، بلندترین شب سال.
+W|Norouz|نوروز
+W|Yalda|یلدا
+W|le haft-sîn|سفره‌ی هفت‌سین
+W|le Nouvel An persan|سال نو ایرانی
+W|la grenade|انار
+W|la pastèque|هندوانه
+W|le recueil|دیوان
+P|Norouz est le Nouvel An persan|نوروز سال نو ایرانی است
+P|Nous mangeons de la pastèque à Yalda|ما در یلدا هندوانه می‌خوریم
+P|Nous préparons la table du haft-sîn|ما سفره‌ی هفت‌سین را آماده می‌کنیم
+@day|مناسبت‌های دینی
+N|«Le Ramadan» ماه رمضان است و «l'Aïd» عید فطر یا قربان. در فرانسه میلیون‌ها مسلمان زندگی می‌کنند.
+W|l'Aïd|عید
+W|le Ramadan|رمضان
+W|la prière|نماز / دعا
+W|le jeûne|روزه
+W|le Coran|قرآن
+W|la tradition|سنت
+W|la religion|دین
+P|Le Ramadan est le mois du jeûne|رمضان ماه روزه است
+P|Nous célébrons l'Aïd en famille|ما عید را در کنار خانواده جشن می‌گیریم
+P|La famille prie ensemble|خانواده با هم دعا می‌کند
+@day|خوراکی‌های فرانسوی
+N|«La baguette» نان بلند فرانسوی است و هر روز تازه خریده می‌شود. «Le croissant» برای صبحانه است.
+W|la galette|گالت (نان تخت)
+W|le pain au chocolat|نان شکلاتی
+W|le camembert|پنیر کامامبر
+W|le macaron|ماکارون
+W|la tarte|تارت
+W|le sirop|شربت
+W|la spécialité|غذای محلی
+P|Je mange un croissant le matin|من صبح‌ها یک کروسان می‌خورم
+P|Cette tarte est une spécialité de la région|این تارت غذای محلی منطقه است
+P|La baguette est encore chaude|نان باگت هنوز گرم است
+@day|خوراکی‌های ایرانی
+N|«Le tahdig» برنج ته‌دیگی است. «Le safran» زعفران است و فرانسوی‌ها آن را خیلی گران‌بها می‌دانند. «La datte» خرما است.
+W|le tahdig|ته‌دیگ
+W|le ghormeh sabzi|قورمه‌سبزی
+W|le safran|زعفران
+W|le lavash|نان لواش
+W|la datte|خرما
+W|la pistache|پسته
+W|le thé noir|چای سیاه
+P|Le tahdig est la partie croustillante du riz|ته‌دیگ قسمت ترد برنج است
+P|Je mets du safran dans le riz|من در برنج زعفران می‌ریزم
+P|Les Iraniens boivent beaucoup de thé|ایرانیان چای زیادی می‌نوشند
+@day|فرهنگ و سنت
+N|«La coutume» یعنی عادت اجتماعی و «le patrimoine» یعنی میراث. «Le patrimoine mondial» یعنی میراث جهانی یونسکو.
+W|la culture|فرهنگ
+W|la coutume|رسم
+W|le patrimoine|میراث
+W|le folklore|فولکلور
+W|l'héritage|میراث (ارث)
+W|le festival|جشنواره
+W|la célébration|جشن
+P|Chaque pays a sa culture|هر کشور فرهنگ خودش را دارد
+P|Ce festival attire beaucoup de touristes|این جشنواره گردشگران زیادی جذب می‌کند
+P|C'est une vieille coutume|این یک رسم قدیمی است
+@day|هنر و ادبیات
+N|«Un écrivain» نویسنده است. «Un chef-d'œuvre» شاهکار است. حافظ و سعدی در فرانسه ترجمه و خوانده شده‌اند.
+W|l'écrivain|نویسنده
+W|le sculpteur|مجسمه‌ساز
+W|le compositeur|آهنگساز
+W|le chef-d'œuvre|شاهکار
+W|l'œuvre|اثر
+W|l'artiste|هنرمند
+W|le conte|داستان کوتاه
+P|Hafez est un grand poète persan|حافظ شاعر بزرگ ایرانی است
+P|Ce roman est un chef-d'œuvre|این رمان یک شاهکار است
+P|Cet artiste est célèbre dans le monde entier|این هنرمند در سراسر جهان مشهور است
+@day|سلام کردن به سبک فرانسوی
+N|«La bise» بوسه‌ی دوستانه‌ی دو طرف گونه است. با غریبه «la poignée de main» (دست دادن) و «vouvoyer» (شما گفتن) رایج‌تر است.
+W|la bise|بوسه‌ی دوستانه
+W|la poignée de main|دست دادن
+W|vouvoyer|شما گفتن
+W|tutoyer|تو گفتن
+W|la politesse|ادب
+W|le tutoiement|تو گفتن (اسم)
+W|le vouvoiement|شما گفتن (اسم)
+P|En France on fait la bise|در فرانسه گونه‌ی هم را می‌بوسند
+P|On vouvoie les personnes âgées|به سالمندان شما می‌گوییم
+P|On peut se tutoyer|می‌توانیم به هم تو بگوییم
+@day|مهمان‌نوازی
+N|تعارف ایرانی در فرانسه ناآشناست. اگر فرانسوی‌ها بگویند «non merci» واقعاً یعنی نه. «Insister» یعنی اصرار کردن.
+W|l'hospitalité|مهمان‌نوازی
+W|offrir|هدیه دادن / تعارف کردن
+W|refuser|رد کردن
+W|accepter|پذیرفتن
+W|insister|اصرار کردن
+W|remercier|تشکر کردن
+W|la gentillesse|مهربانی
+P|Merci pour votre hospitalité|از مهمان‌نوازی شما سپاسگزارم
+P|Je vous offre un thé|من به شما یک چای تعارف می‌کنم
+P|Il refuse poliment|او مؤدبانه رد می‌کند
+@unit|29|گذشته‌ی استمراری|توصیف گذشته، عادت‌ها و کودکی|📖|B1
+@day|ساختن imparfait
+N|ریشه: صیغه‌ی nous حال بدون «ons» + پایان‌های -ais، -ais، -ait، -ions، -iez، -aient. مثلاً nous parlons ← je parlais. «Imparfait» برای گذشته‌ی استمراری و توصیف است.
+W|je parlais|صحبت می‌کردم
+W|tu parlais|صحبت می‌کردی
+W|il parlait|او صحبت می‌کرد
+W|nous parlions|صحبت می‌کردیم
+W|vous parliez|صحبت می‌کردید
+W|ils parlaient|آن‌ها صحبت می‌کردند
+W|l'imparfait|گذشته‌ی استمراری
+P|Quand j'étais petit je parlais persan|وقتی کوچک بودم فارسی صحبت می‌کردم
+P|Nous habitions à Téhéran|ما در تهران زندگی می‌کردیم
+P|Elle travaillait dans une école|او در یک مدرسه کار می‌کرد
+@day|être و avoir در گذشته
+N|«Être» تنها فعلی است که ریشه‌اش در imparfait تغییر می‌کند: ét-. بقیه‌ی پایان‌ها یکسان‌اند: j'étais، tu étais، il était، nous étions، vous étiez، ils étaient.
+W|j'étais|بودم
+W|tu étais|بودی
+W|il était|او بود
+W|nous étions|بودیم
+W|vous étiez|بودید
+W|ils étaient|بودند
+W|j'avais|داشتم
+P|J'étais très timide à l'école|در مدرسه خیلی خجالتی بودم
+P|Nous avions un grand jardin|ما باغ بزرگی داشتیم
+P|Ils étaient contents|آن‌ها راضی بودند
+@day|عادت‌های گذشته
+N|قیدهای زمانی مثل «à cette époque» و «dans le temps» همیشه با imparfait می‌آیند چون از وضعیت یا عادتی در گذشته می‌گویند.
+W|à cette époque|در آن دوره
+W|en ce temps-là|در آن زمان
+W|jadis|در قدیم
+W|dans le temps|در گذشته
+W|à l'époque|آن موقع
+W|quand j'étais petit|وقتی کوچک بودم
+W|chaque été|هر تابستان
+P|À cette époque je ne travaillais pas|در آن دوره کار نمی‌کردم
+P|Chaque été nous allions chez ma grand-mère|هر تابستان خانه‌ی مادربزرگم می‌رفتیم
+P|Dans le temps les gens écrivaient des lettres|قدیم‌ها مردم نامه می‌نوشتند
+@day|توصیف گذشته
+N|برای توصیف هوا و صحنه در گذشته فقط از imparfait استفاده می‌شود: il faisait beau، il pleuvait، c'était، il y avait.
+W|il faisait beau|هوا خوب بود
+W|il pleuvait|باران می‌بارید
+W|c'était|این بود
+W|il y avait|وجود داشت
+W|il faisait froid|هوا سرد بود
+W|il neigeait|برف می‌بارید
+W|il y avait du vent|باد می‌وزید
+P|Il faisait beau ce jour-là|آن روز هوا خوب بود
+P|Il y avait beaucoup de monde|آدم‌های زیادی بودند
+P|C'était un très bon repas|غذای خیلی خوبی بود
+@day|فعل‌های حالت
+N|فعل‌های ذهنی و حالتی (penser، vouloir، savoir، croire، pouvoir، devoir) معمولاً در imparfait می‌آیند چون حالتی طولانی‌اند.
+W|je pensais|فکر می‌کردم
+W|je voulais|می‌خواستم
+W|je savais|می‌دانستم
+W|je croyais|باور داشتم
+W|je pouvais|می‌توانستم
+W|je devais|باید می‌شدم
+W|je venais|می‌آمدم
+P|Je pensais que tu étais malade|فکر می‌کردم بیمار هستی
+P|Il voulait devenir pilote|او می‌خواست خلبان شود
+P|Nous ne savions pas la réponse|ما جواب را نمی‌دانستیم
+@day|کودکی
+N|«L'enfance» یعنی دوران کودکی. «Le jouet» اسباب‌بازی. «La cour de récréation» حیاط مدرسه. در فرانسه معمولاً «la maternelle» پیش‌دبستانی است.
+W|l'enfance|کودکی
+W|la jeunesse|جوانی
+W|le jouet|اسباب‌بازی
+W|la poupée|عروسک
+W|la cour de récréation|حیاط مدرسه
+W|le grenier|اتاق زیرشیروانی
+W|la berceuse|لالایی
+P|Dans mon enfance je jouais dehors|در کودکی‌ام بیرون بازی می‌کردم
+P|Ma mère chantait une berceuse|مادرم لالایی می‌خواند
+P|Nous avions beaucoup de jouets|ما اسباب‌بازی زیادی داشتیم
+@day|قبل و حالا
+N|«Avant» یعنی پیش‌تر و «maintenant» یعنی حالا. «De nos jours» یعنی امروزه. «Évoluer» یعنی تحول یافتن.
+W|avant|پیش‌تر
+W|maintenant|اکنون
+W|de nos jours|امروزه
+W|à présent|در حال حاضر
+W|désormais|از این پس
+W|évoluer|تحول یافتن
+W|la génération|نسل
+P|Avant je n'aimais pas le café|پیش‌تر قهوه را دوست نداشتم
+P|De nos jours tout le monde a un téléphone|امروزه همه تلفن دارند
+P|Les choses ont beaucoup évolué|اوضاع خیلی تغییر کرده است
+@day|منفی در گذشته
+N|منفی در imparfait ساده است: je ne savais pas، il n'était pas là. «Je n'avais jamais» یعنی «هرگز نداشتم».
+W|je ne savais pas|نمی‌دانستم
+W|tu ne venais pas|نمی‌آمدی
+W|il n'était pas là|او آنجا نبود
+W|nous n'avions pas|ما نداشتیم
+W|vous ne pouviez pas|نمی‌توانستید
+W|ils ne voulaient pas|آن‌ها نمی‌خواستند
+W|je n'avais jamais|هرگز نداشتم
+P|Je n'avais jamais vu la mer|من هرگز دریا را ندیده بودم
+P|Il n'y avait pas de métro|مترو وجود نداشت
+P|Ils ne voulaient pas partir|آن‌ها نمی‌خواستند بروند
+@day|در حال انجام
+N|«Être en train de» یعنی «مشغول ... بودن». «Venir de» + مصدر یعنی «تازه ... کرده». «Aller» + مصدر در گذشته یعنی «می‌خواستم ... کنم».
+W|j'étais en train de|مشغول ... بودم
+W|il était en train de|او مشغول ... بود
+W|je venais de|تازه ... کرده بودم
+W|il venait de|او تازه ... کرده بود
+W|j'allais partir|می‌خواستم بروم
+W|elle allait sortir|او می‌خواست بیرون برود
+W|nous étions sur le point de|نزدیک بود که ما
+P|J'étais en train de manger quand tu as appelé|وقتی زنگ زدی مشغول غذا خوردن بودم
+P|Il venait d'arriver|او تازه رسیده بود
+P|J'allais partir à ce moment-là|در آن لحظه می‌خواستم بروم
+@unit|30|گذشته‌ی نقلی یا استمراری؟|روایت داستان با دو زمان گذشته|🎬|B1
+@day|ناگهان
+N|رویدادهای ناگهانی با گذشته‌ی نقلی می‌آیند و با این کلمه‌ها همراه‌اند: soudain، tout à coup، un jour، ce jour-là.
+W|tout à coup|ناگهان
+W|un jour|یک روز
+W|ce jour-là|آن روز
+W|alors|پس / آنگاه
+W|à ce moment-là|در آن لحظه
+W|tout d'un coup|یک‌باره
+W|brusquement|ناگهانی
+P|Tout à coup le téléphone a sonné|ناگهان تلفن زنگ زد
+P|Un jour nous avons visité Rome|یک روز رم را دیدیم
+P|Ce jour-là il pleuvait beaucoup|آن روز باران زیادی می‌بارید
+@day|رویدادها
+N|«Pendant que je dormais, quelqu'un a frappé à la porte»: خواب (imparfait) در پس‌زمینه و کوبیدن در (passé composé) رویداد است.
+W|sonner|زنگ زدن
+W|frapper|در زدن / کوبیدن
+W|éclater|منفجر شدن
+W|se produire|رخ دادن
+W|survenir|ناگهان رخ دادن
+W|casser|شکستن
+W|heurter|برخورد کردن
+P|Pendant que je dormais quelqu'un a frappé|وقتی خواب بودم کسی در زد
+P|Le verre s'est cassé|لیوان شکست
+P|Un accident s'est produit hier|دیروز تصادفی رخ داد
+@day|داستان پلیسی
+N|«Le témoin» شاهد است و «la preuve» دلیل. «L'enquête» یعنی تحقیقات پلیس. این واژه‌ها در گزارش‌های خبری فراوان‌اند.
+W|le voleur|دزد
+W|le cambriolage|سرقت از خانه
+W|l'enquête|تحقیقات
+W|le témoin|شاهد
+W|la victime|قربانی
+W|la preuve|دلیل
+W|l'inspecteur|بازرس
+P|Le voleur est entré par la fenêtre|دزد از پنجره وارد شد
+P|Le témoin a vu l'homme|شاهد مرد را دید
+P|L'inspecteur cherchait des preuves|بازرس دنبال دلیل می‌گشت
+@day|قصه
+N|«Il était une fois» شروع همه‌ی قصه‌های فرانسوی است، یعنی «روزی روزگاری». قصه‌ها معمولاً با imparfait و passé composé یا passé simple نوشته می‌شوند.
+W|il était une fois|روزی روزگاری
+W|le roi|شاه
+W|la reine|ملکه
+W|le prince|شاهزاده
+W|la princesse|شاهزاده خانم
+W|le dragon|اژدها
+W|la sorcière|جادوگر
+P|Il était une fois un roi très sage|روزی روزگاری شاهی بسیار خردمند بود
+P|La princesse vivait dans un château|شاهزاده خانم در قصری زندگی می‌کرد
+P|Le dragon dormait dans la grotte|اژدها در غار خوابیده بود
+@day|ماجرا و شوخی
+N|«Une anecdote» یعنی حکایتی کوتاه از تجربه‌ی شخصی و «une blague» یعنی لطیفه. «Le hasard» یعنی تصادف.
+W|l'anecdote|حکایت
+W|la blague|لطیفه
+W|la surprise|شگفتی
+W|la peur|ترس
+W|le hasard|تصادف
+W|le malheur|بدبختی
+W|le bonheur|خوشبختی
+P|Je vais te raconter une anecdote|می‌خواهم یک حکایت برایت تعریف کنم
+P|Par hasard j'ai rencontré mon ami|اتفاقی دوستم را دیدم
+P|Quelle bonne surprise|چه سورپرایز خوبی
+@day|حس‌های گذشته
+N|«Avoir peur» یعنی ترسیدن و «s'inquiéter» یعنی نگران شدن. «Se fâcher» یعنی عصبانی شدن. «Soupirer» یعنی آه کشیدن.
+W|avoir peur|ترسیدن
+W|s'inquiéter|نگران شدن
+W|se fâcher|عصبانی شدن
+W|pleurer|گریه کردن
+W|sourire|لبخند زدن
+W|crier|فریاد زدن
+W|soupirer|آه کشیدن
+P|Elle a eu très peur|او خیلی ترسید
+P|Il a souri en me voyant|او با دیدن من لبخند زد
+P|Les enfants ont crié de joie|بچه‌ها از شادی فریاد کشیدند
+@day|پیوندها
+N|«Pourtant» و «cependant» هر دو «اما / با این حال» معنا می‌دهند. «Car» یعنی «چون» (نوشتاری) و «donc» یعنی «پس». «En effet» یعنی «در واقع».
+W|pourtant|با این حال
+W|cependant|اما
+W|donc|پس
+W|car|زیرا
+W|puisque|از آنجا که
+W|en effet|در واقع
+W|néanmoins|با وجود این
+P|Il faisait froid pourtant je suis sorti|هوا سرد بود با این حال بیرون رفتم
+P|Il était tard donc nous sommes rentrés|دیر شده بود پس برگشتیم
+P|Elle était malade car elle avait mangé trop|او مریض بود زیرا زیاد خورده بود
+@day|هم‌زمانی با en + ing
+N|«En + participe présent» (-ant) یعنی «در حین»: en marchant (هنگام راه رفتن)، en parlant (هنگام صحبت). پایانش -ant است.
+W|en arrivant|هنگام رسیدن
+W|en partant|هنگام رفتن
+W|en rentrant|هنگام برگشتن
+W|en sortant|هنگام بیرون رفتن
+W|en marchant|هنگام راه رفتن
+W|en parlant|هنگام صحبت
+W|en mangeant|هنگام خوردن
+P|En arrivant j'ai vu mon ami|هنگام رسیدن دوستم را دیدم
+P|Elle chante en cuisinant|او هنگام آشپزی آواز می‌خواند
+P|Il est tombé en descendant l'escalier|او هنگام پایین آمدن از پله‌ها افتاد
+@day|از کی؟ چند وقت؟
+N|«Depuis» برای کاری که هنوز ادامه دارد: j'habite ici depuis trois ans (سه سال است اینجا زندگی می‌کنم). «Il y a» برای کار تمام‌شده.
+W|depuis|از (مدتی که ادامه دارد)
+W|depuis longtemps|از مدت‌ها پیش
+W|il y a longtemps|مدت‌ها پیش
+W|ça fait|مدتی می‌شود
+W|longtemps|مدت طولانی
+W|dès|از همان
+W|il y a peu|به‌تازگی
+P|J'habite ici depuis trois ans|سه سال است اینجا زندگی می‌کنم
+P|Ça fait deux heures que j'attends|دو ساعت است که منتظرم
+P|Je ne l'ai pas vu depuis longtemps|مدت‌هاست او را ندیده‌ام
+@unit|31|وجه شرطی|ادب، آرزو، حسرت و فرض|💭|B1
+@day|ساختن conditionnel
+N|شرطی = ریشه‌ی آینده + پایان‌های imparfait: je parlerais، tu parlerais، il parlerait، nous parlerions، vous parleriez، ils parleraient.
+W|je parlerais|صحبت می‌کردم (شرطی)
+W|tu parlerais|صحبت می‌کردی (شرطی)
+W|il parlerait|او صحبت می‌کرد (شرطی)
+W|nous parlerions|صحبت می‌کردیم (شرطی)
+W|vous parleriez|صحبت می‌کردید (شرطی)
+W|ils parleraient|صحبت می‌کردند (شرطی)
+W|le conditionnel|وجه شرطی
+P|Je parlerais avec lui si je pouvais|اگر می‌توانستم با او صحبت می‌کردم
+P|Nous mangerions au restaurant|ما در رستوران غذا می‌خوردیم
+P|Elle chanterait mieux avec un micro|او با میکروفون بهتر آواز می‌خواند
+@day|مؤدبانه خواستن
+N|شرطی برای درخواست مؤدبانه است: «Pourriez-vous m'aider؟» از «Pouvez-vous» مؤدبانه‌تر است. «J'aimerais» از «je veux» نرم‌تر.
+W|j'aimerais|دوست دارم (مؤدبانه)
+W|pourriez-vous|آیا می‌توانید (مؤدبانه)
+W|auriez-vous|آیا دارید (مؤدبانه)
+W|serait-il possible|آیا ممکن است
+W|je souhaiterais|آرزو دارم
+W|ça vous dérange|مزاحم شما است
+W|je me demandais|می‌خواستم بپرسم
+P|Pourriez-vous m'aider s'il vous plaît|می‌توانید به من کمک کنید لطفاً؟
+P|J'aimerais réserver une table|دوست دارم یک میز رزرو کنم
+P|Serait-il possible de changer de chambre|ممکن است اتاق عوض کنیم؟
+@day|ریشه‌های ویژه
+N|ریشه‌های ویژه‌ی آینده در شرطی هم می‌آیند: je serais، j'aurais، j'irais، je ferais، je viendrais، je pourrais، je devrais.
+W|je serais|می‌بودم
+W|j'aurais|می‌داشتم
+W|j'irais|می‌رفتم
+W|je ferais|انجام می‌دادم
+W|je viendrais|می‌آمدم
+W|je pourrais|می‌توانستم
+W|je devrais|باید می‌کردم
+P|J'irais volontiers avec toi|با کمال میل با تو می‌رفتم
+P|Je pourrais t'aider demain|فردا می‌توانستم کمکت کنم
+P|Tu devrais te reposer|تو باید استراحت کنی
+@day|اگر + استمراری
+N|«Si + imparfait» → conditionnel: Si j'avais de l'argent، je voyagerais. برای موقعیت‌های خیالی یا غیرمحتمل در حال یا آینده است.
+W|si j'avais de l'argent|اگر پول داشتم
+W|si je pouvais|اگر می‌توانستم
+W|si j'étais riche|اگر ثروتمند بودم
+W|si tu venais|اگر می‌آمدی
+W|si nous avions le temps|اگر وقت داشتیم
+W|si c'était possible|اگر ممکن بود
+W|si j'étais toi|اگر جای تو بودم
+P|Si j'avais de l'argent je voyagerais|اگر پول داشتم سفر می‌کردم
+P|Si j'étais toi je resterais ici|اگر جای تو بودم اینجا می‌ماندم
+P|Si nous avions le temps nous visiterions Rome|اگر وقت داشتیم رم را می‌دیدیم
+@day|توصیه کردن
+N|برای توصیه: «Tu devrais» (باید)، «il vaudrait mieux» (بهتر است)، «tu pourrais» (می‌توانی). «À ta place» یعنی «به جای تو».
+W|à ta place|به جای تو
+W|tu devrais|تو باید
+W|il vaudrait mieux|بهتر است
+W|il faudrait|لازم بود
+W|tu pourrais|تو می‌توانی
+W|je te conseille|به تو توصیه می‌کنم
+W|je te suggère|به تو پیشنهاد می‌کنم
+P|À ta place je ne partirais pas|به جای تو نمی‌رفتم
+P|Tu devrais dormir plus|تو باید بیشتر بخوابی
+P|Je te conseille ce restaurant|این رستوران را به تو توصیه می‌کنم
+@day|رؤیا و ثروت
+N|«La loterie» لاتاری است و «la fortune» ثروت. «Le tour du monde» سفر دور دنیا. این‌ها لغات رؤیاهای ما در جملات شرطی‌اند.
+W|la loterie|لاتاری
+W|la fortune|ثروت
+W|le millionnaire|میلیونر
+W|la villa|ویلا
+W|le tour du monde|سفر دور دنیا
+W|le luxe|تجمل
+W|la liberté|آزادی
+P|Si je gagnais à la loterie je ferais le tour du monde|اگر در لاتاری برنده می‌شدم دور دنیا را می‌گشتم
+P|Il aimerait une villa près de la mer|او ویلایی کنار دریا دوست دارد
+P|La liberté est plus importante que l'argent|آزادی از پول مهم‌تر است
+@day|فرض و شرط
+N|«Au cas où» + شرطی: au cas où il pleuvrait. «Sinon» یعنی «وگرنه». «À moins que» + subjonctif یعنی «مگر اینکه».
+W|au cas où|در صورتی که
+W|sinon|وگرنه
+W|à moins que|مگر اینکه
+W|imaginer|تصور کردن
+W|supposer|فرض کردن
+W|dans ce cas|در این صورت
+W|autrement|در غیر این صورت
+P|Prends un parapluie au cas où il pleuvrait|چتر بردار برای اینکه شاید باران بیاید
+P|Imaginons que nous gagnions beaucoup d'argent|فرض کنیم پول زیادی برنده شویم
+P|Dépêche-toi sinon tu seras en retard|عجله کن وگرنه دیر می‌کنی
+@day|حسرت
+N|«J'aurais dû» یعنی «باید می‌کردم (ولی نکردم)». «J'aurais pu» یعنی «می‌توانستم». «Quel dommage» یعنی «چه حیف!».
+W|j'aurais dû|باید می‌کردم (و نکردم)
+W|j'aurais pu|می‌توانستم (و نکردم)
+W|j'aurais aimé|دوست داشتم (و نشد)
+W|si seulement|کاش
+W|quel dommage|چه حیف
+W|hélas|افسوس
+W|trop tard|خیلی دیر
+P|J'aurais dû étudier davantage|باید بیشتر درس می‌خواندم
+P|Si seulement j'avais su|کاش می‌دانستم
+P|Hélas il est trop tard|افسوس خیلی دیر است
+@day|نقل از دیگران
+N|«Selon» و «d'après» یعنی «به گفته‌ی». «Il paraît que» یعنی «می‌گویند». شرطی هم برای خبر تأییدنشده در رسانه‌ها به کار می‌رود.
+W|selon|بر اساس
+W|d'après|به گفته‌ی
+W|il paraît que|به نظر می‌رسد که
+W|on dit que|می‌گویند که
+W|apparemment|ظاهراً
+W|il semble que|به نظر می‌رسد
+W|soi-disant|به اصطلاح
+P|Selon la météo il pleuvra demain|بر اساس پیش‌بینی هوا فردا باران خواهد بارید
+P|On dit que ce restaurant est excellent|می‌گویند این رستوران عالی است
+P|Apparemment le train est en retard|ظاهراً قطار تأخیر دارد
+@unit|32|وجه التزامی|خواسته، احساس، تردید و ضرورت|🧠|B1
+@day|چه وقت التزامی؟
+N|«Subjonctif» بعد از «que» می‌آید و حالت ذهنی دارد: خواسته، ضرورت، احساس، شک. بعد از «il faut que» حتماً التزامی بیاید.
+W|il faut que|لازم است که
+W|je veux que|می‌خواهم که
+W|pour que|برای اینکه
+W|bien que|اگرچه
+W|avant que|پیش از اینکه
+W|afin que|به‌منظور اینکه
+W|jusqu'à ce que|تا اینکه
+P|Il faut que je parte maintenant|باید همین حالا بروم
+P|Je veux que tu viennes avec nous|می‌خواهم تو با ما بیایی
+P|Bien qu'il soit fatigué il travaille|اگرچه خسته است کار می‌کند
+@day|ساختن subjonctif
+N|ریشه‌ی ils در حال + e، es، e، ions، iez، ent: que je parle، que tu parles، qu'il parle، que nous parlions، que vous parliez، qu'ils parlent.
+W|que je parle|که من صحبت کنم
+W|que tu parles|که تو صحبت کنی
+W|qu'il parle|که او صحبت کند
+W|que nous parlions|که ما صحبت کنیم
+W|que vous parliez|که شما صحبت کنید
+W|qu'ils parlent|که آن‌ها صحبت کنند
+W|le subjonctif|وجه التزامی
+P|Il faut que tu parles plus lentement|باید آهسته‌تر صحبت کنی
+P|Je veux que vous mangiez bien|می‌خواهم خوب غذا بخورید
+P|Il faut qu'ils finissent aujourd'hui|باید امروز تمام کنند
+@day|ریشه‌های بی‌قاعده
+N|بعضی فعل‌ها ریشه‌ی التزامی ویژه دارند: être ← sois، avoir ← aie، aller ← aille، faire ← fasse، pouvoir ← puisse، vouloir ← veuille، savoir ← sache.
+W|que je sois|که من باشم
+W|que j'aie|که من داشته باشم
+W|que j'aille|که من بروم
+W|que je fasse|که من انجام دهم
+W|que je puisse|که من بتوانم
+W|que je veuille|که من بخواهم
+W|que je sache|که من بدانم
+P|Il faut que je sois à l'heure|باید به‌موقع باشم
+P|Il faut que j'aille à la banque|باید به بانک بروم
+P|Je veux que tu fasses tes devoirs|می‌خواهم تکالیفت را انجام دهی
+@day|احساسات
+N|بعد از احساسات (خوشحالی، ترس، تأسف) التزامی می‌آید: je suis content que tu sois là. اگر فاعل یکی باشد مصدر می‌آید: je suis content d'être ici.
+W|je suis content que|خوشحالم که
+W|je suis triste que|ناراحتم که
+W|j'ai peur que|می‌ترسم که
+W|c'est dommage que|حیف است که
+W|ça m'étonne que|تعجب می‌کنم که
+W|je regrette que|متأسفم که
+W|je suis désolé que|متأسفم که (عذرخواهی)
+P|Je suis content que tu sois là|خوشحالم که تو اینجایی
+P|C'est dommage que tu ne puisses pas venir|حیف است که نمی‌توانی بیایی
+P|J'ai peur qu'il soit malade|می‌ترسم که او بیمار باشد
+@day|ضرورت
+N|عبارت‌های بی‌شخص مثل «il est nécessaire que»، «il est important que»، «il vaut mieux que» همه التزامی می‌گیرند.
+W|il est nécessaire que|ضروری است که
+W|il est important que|مهم است که
+W|il vaut mieux que|بهتر است که
+W|il est possible que|ممکن است که
+W|il est essentiel que|اساسی است که
+W|il est temps que|وقت آن است که
+W|il est regrettable que|جای تأسف است که
+P|Il est important que tu sois honnête|مهم است که صادق باشی
+P|Il vaut mieux que nous partions tôt|بهتر است زود برویم
+P|Il est temps que tu dormes|وقت آن است که بخوابی
+@day|شک
+N|وقتی مطمئن نیستی، التزامی می‌آید: je doute que، je ne crois pas que. اما «je pense que» (مثبت) با حال ساده می‌آید.
+W|je doute que|شک دارم که
+W|je ne crois pas que|باور ندارم که
+W|il est peu probable que|بعید است که
+W|il se peut que|امکان دارد که
+W|je ne pense pas que|فکر نمی‌کنم که
+W|il est impossible que|غیرممکن است که
+W|je ne suis pas sûr que|مطمئن نیستم که
+P|Je doute qu'il vienne|شک دارم که او بیاید
+P|Je ne pense pas que ce soit possible|فکر نمی‌کنم این ممکن باشد
+P|Il se peut qu'il pleuve ce soir|ممکن است امشب باران ببارد
+@day|خواسته و دستور
+N|فعل‌های خواسته و دستور هم التزامی می‌خواهند: je souhaite que، j'exige que، je préfère que، j'attends que.
+W|je souhaite que|آرزو دارم که
+W|j'exige que|اصرار دارم که
+W|je préfère que|ترجیح می‌دهم که
+W|j'aimerais que|دوست دارم که
+W|je demande que|درخواست می‌کنم که
+W|je propose que|پیشنهاد می‌کنم که
+W|j'attends que|منتظرم که
+P|Je préfère que tu restes ici|ترجیح می‌دهم تو اینجا بمانی
+P|J'attends que le train arrive|منتظرم قطار برسد
+P|Je propose que nous partions demain|پیشنهاد می‌کنم فردا برویم
+@day|التزامی یا مصدر؟
+N|اگر فاعل دو فعل یکی باشد، مصدر با «de/pour/avant de» می‌آید: je pars avant de manger. اگر فرق کند، «que» + التزامی.
+W|afin de|برای
+W|sans que|بدون اینکه
+W|à moins de|مگر اینکه (مصدر)
+W|de peur que|از ترس اینکه
+W|de peur de|از ترس
+W|de manière que|به نحوی که
+W|en attendant que|تا زمانی که
+P|Il sort sans que je le sache|او بیرون می‌رود بدون اینکه من بدانم
+P|Je parle lentement afin de mieux me faire comprendre|آهسته صحبت می‌کنم تا بهتر فهمیده شوم
+P|Il travaille de peur de perdre son poste|او از ترس از دست دادن کارش کار می‌کند
+@day|عبارت‌های ثابت
+N|«Pourvu que» یعنی «به شرط اینکه / امیدوارم که». «Quoi que» یعنی «هر چه». «Quel que soit» یعنی «هر چه که باشد».
+W|pourvu que|به شرط اینکه
+W|quoi que|هر چه
+W|qui que|هر کس
+W|où que|هر جا که
+W|que ce soit|چه باشد
+W|quel que soit|هر چه باشد
+W|coûte que coûte|به هر قیمتی
+P|Pourvu qu'il fasse beau demain|امیدوارم فردا هوا خوب باشد
+P|Quoi que tu fasses je serai là|هر کاری بکنی من هستم
+P|Où que tu ailles je viendrai|هر جا بروی می‌آیم
+@unit|33|ضمیرهای y و en و موصولی|حذف تکرار و ساختن جمله‌های پیچیده|🧵|B1
+@day|ضمیر y
+N|«Y» جای «à + چیز / مکان» را می‌گیرد: je vais à Paris ← j'y vais. «Allons-y!» یعنی «بریم!». «Y» قبل از فعل می‌آید.
+W|j'y vais|من آنجا می‌روم
+W|j'y habite|آنجا زندگی می‌کنم
+W|j'y pense|به آن فکر می‌کنم
+W|allons-y|برویم
+W|il y est|او آنجاست
+W|tu y es allé|تو آنجا رفتی
+W|nous y serons|ما آنجا خواهیم بود
+P|Tu vas à la bibliothèque J'y vais aussi|به کتابخانه می‌روی؟ من هم آنجا می‌روم
+P|Je pense à mon voyage j'y pense souvent|به سفرم فکر می‌کنم اغلب به آن فکر می‌کنم
+P|Allons-y il est tard|برویم دیر شده است
+@day|ضمیر en برای مقدار
+N|«En» جای «de + اسم» (مقدار) را می‌گیرد: j'ai deux frères ← j'en ai deux. در منفی: je n'en ai pas.
+W|j'en veux|از آن می‌خواهم
+W|j'en ai|از آن دارم
+W|j'en prends|از آن می‌گیرم
+W|il y en a|از آن وجود دارد
+W|je n'en ai pas|از آن ندارم
+W|j'en mange|از آن می‌خورم
+W|nous en avons|ما از آن داریم
+P|Tu veux du thé Oui j'en veux|چای می‌خواهی؟ بله می‌خواهم
+P|Il y en a trois sur la table|سه تا از آن روی میز هست
+P|Je n'en ai plus|دیگر از آن ندارم
+@day|ضمیر en برای de
+N|«En» جای هر «de + چیز» را می‌گیرد: je viens de Paris ← j'en viens. «S'occuper de» ← je m'en occupe.
+W|j'en viens|من از آنجا می‌آیم
+W|je m'en souviens|آن را به یاد دارم
+W|je m'en occupe|از آن مراقبت می‌کنم
+W|il en parle|او درباره‌ی آن صحبت می‌کند
+W|elle en a besoin|او به آن نیاز دارد
+W|j'en suis fier|به آن افتخار می‌کنم
+W|tu en as envie|تو هوسش را داری
+P|J'ai besoin d'un stylo J'en ai besoin maintenant|به یک خودکار نیاز دارم همین حالا نیاز دارم
+P|Il parle de son voyage il en parle toujours|او درباره‌ی سفرش حرف می‌زند همیشه درباره‌اش حرف می‌زند
+P|Je m'en occupe demain|فردا خودم رسیدگی می‌کنم
+@day|ضمایر موصولی
+N|ضمیرهای نسبی: qui (فاعل)، que (مفعول)، où (مکان/زمان)، dont (با de). «Ce qui» و «ce que» یعنی «آنچه».
+W|ce qui|آنچه (فاعل)
+W|ce dont|آنچه (با de)
+W|celui qui|کسی که
+W|tout ce que|هر آنچه
+W|dont|که (با de)
+W|lequel|کدام یک
+W|auquel|که به آن
+P|Voici ce qui m'intéresse|این چیزی است که برایم جالب است
+P|C'est le livre dont je t'ai parlé|این کتابی است که درباره‌اش به تو گفتم
+P|Dis-moi tout ce que tu sais|هر آنچه می‌دانی به من بگو
+@day|ساختن جمله با موصول
+N|مثال‌ها: la ville où j'habite (شهری که در آن زندگی می‌کنم)، la personne dont je parle، le livre que je lis، l'homme qui travaille ici.
+W|la ville où|شهری که در آن
+W|la personne dont|شخصی که درباره‌اش
+W|le livre que|کتابی که
+W|l'homme qui|مردی که
+W|la chose dont|چیزی که درباره‌اش
+W|le jour où|روزی که
+W|la raison pour laquelle|دلیلی که به خاطرش
+P|C'est la ville où je suis né|این شهری است که در آن به دنیا آمدم
+P|Voici la raison pour laquelle je suis ici|این دلیلی است که به خاطرش اینجا هستم
+P|Le jour où je suis arrivé il pleuvait|روزی که رسیدم باران می‌بارید
+@day|ضمایر نامعین
+N|«Quelqu'un» یعنی کسی و «quelque chose» یعنی چیزی. «N'importe quoi» یعنی هر چیزی (یا چرند). «Chacun» یعنی هر کس.
+W|quelqu'un|کسی
+W|quelque chose|چیزی
+W|chacun|هر کس
+W|certains|برخی
+W|n'importe quoi|هر چیزی
+W|n'importe qui|هر کسی
+W|n'importe où|هر جایی
+P|Quelqu'un a frappé à la porte|کسی در زد
+P|Chacun a son opinion|هر کس نظر خودش را دارد
+P|Il dit n'importe quoi|او هر چیزی می‌گوید
+@day|مکان و موقعیت
+N|«Ailleurs» یعنی جای دیگر. «Autour» یعنی دور تا دور. «Au milieu» وسط. «À l'intérieur» داخل و «à l'extérieur» بیرون.
+W|ailleurs|جای دیگر
+W|autour|اطراف
+W|au milieu|وسط
+W|au-dessus|بالای
+W|au-dessous|زیر
+W|à l'intérieur|داخل
+W|à l'extérieur|بیرون
+P|Il y a un parc au milieu de la ville|در وسط شهر پارکی هست
+P|Les enfants jouent à l'extérieur|بچه‌ها بیرون بازی می‌کنند
+P|Je voudrais vivre ailleurs|دوست دارم جای دیگری زندگی کنم
+@day|پیوندهای سخن
+N|«En fait» یعنی در واقع. «Par contre» یعنی در مقابل. «Bref» یعنی خلاصه. «C'est-à-dire» یعنی «یعنی». «D'ailleurs» یعنی «تازه».
+W|d'ailleurs|تازه
+W|par exemple|برای مثال
+W|c'est-à-dire|یعنی
+W|en fait|در واقع
+W|en revanche|در مقابل
+W|par contre|در عوض
+W|bref|خلاصه
+P|Je n'aime pas le sport en revanche j'adore la lecture|ورزش را دوست ندارم اما مطالعه را خیلی دوست دارم
+P|En fait je ne suis pas d'accord|در واقع من موافق نیستم
+P|Bref nous avons passé une belle soirée|خلاصه شب خوبی گذراندیم
+@day|به‌سبب و علی‌رغم
+N|«Malgré» یعنی با وجود. «Grâce à» یعنی به لطف (مثبت). «À cause de» یعنی به‌خاطر (منفی). «Au lieu de» یعنی «به‌جای».
+W|malgré|با وجود
+W|grâce à|به لطف
+W|à cause de|به خاطر (علت منفی)
+W|en raison de|به دلیل
+W|au lieu de|به‌جای
+W|en dépit de|علی‌رغم
+W|quant à|اما درباره‌ی
+P|Malgré la pluie nous sommes sortis|با وجود باران بیرون رفتیم
+P|J'ai réussi grâce à toi|به لطف تو موفق شدم
+P|Le vol est annulé à cause de la neige|پرواز به خاطر برف لغو شده است
+@unit|34|نظر و بحث|دفاع از نظر، موافقت و مخالفت|🗣|B1
+@day|نظر دادن
+N|«Je pense que» و «je crois que» + حال ساده. «À mon avis» و «selon moi» یعنی به نظر من. این‌ها شروع‌کننده‌ی هر بحث‌اند.
+W|je pense que|فکر می‌کنم که
+W|je crois que|باور دارم که
+W|à mon avis|به نظر من
+W|selon moi|بر اساس نظر من
+W|je trouve que|به نظرم که
+W|d'après moi|از نظر من
+W|je suis convaincu que|متقاعدم که
+P|À mon avis c'est une bonne idée|به نظر من ایده‌ی خوبی است
+P|Je trouve que ce film est trop long|به نظرم این فیلم زیادی طولانی است
+P|Je suis convaincu que tu as raison|متقاعدم که حق با توست
+@day|موافق و مخالف
+N|«Je suis pour» یعنی موافقم و «je suis contre» یعنی مخالفم. «Tu as raison» حق با توست و «tu as tort» اشتباه می‌کنی. «Au contraire» یعنی «برعکس».
+W|absolument|کاملاً
+W|précisément|دقیقاً
+W|au contraire|برعکس
+W|je suis pour|من موافقم
+W|je suis contre|من مخالفم
+W|tu as raison|حق با توست
+W|tu as tort|اشتباه می‌کنی
+P|Tu as raison je suis d'accord|حق با توست موافقم
+P|Au contraire je pense que c'est facile|برعکس فکر می‌کنم آسان است
+P|Je suis contre cette idée|من با این ایده مخالفم
+@day|دلیل و مثال
+N|«Un argument» دلیل یا استدلال است. «Une conclusion» نتیجه‌گیری. «Un exemple» مثال. «Un fait» یک واقعیت.
+W|l'argument|استدلال
+W|la raison|دلیل
+W|la conclusion|نتیجه‌گیری
+W|l'exemple|مثال
+W|le fait|واقعیت
+W|la thèse|فرضیه‌ی اصلی
+W|l'opinion|عقیده
+P|Voici mon premier argument|این اولین استدلال من است
+P|Donnez-moi un exemple s'il vous plaît|لطفاً یک مثال بزنید
+P|C'est un fait pas une opinion|این یک واقعیت است نه یک عقیده
+@day|مرتب کردن استدلال
+N|برای سازماندهی سخن: premièrement، deuxièmement، d'une part ... d'autre part، de plus، en outre، en conclusion.
+W|premièrement|اول
+W|deuxièmement|دوم
+W|d'une part|از یک سو
+W|d'autre part|از سوی دیگر
+W|en conclusion|در نتیجه
+W|de plus|علاوه بر این
+W|en outre|به‌علاوه
+P|Premièrement il faut être patient|اول باید صبور بود
+P|D'une part c'est cher d'autre part c'est loin|از یک سو گران است از سوی دیگر دور است
+P|En conclusion je suis d'accord avec vous|در نتیجه با شما موافقم
+@day|نرم کردن نظر
+N|«Certes ... mais» یعنی «درست است که ... ولی». «Toutefois» یعنی «با این حال». «Il me semble que» یعنی «به نظرم می‌رسد».
+W|certes|البته
+W|toutefois|با این همه
+W|il est vrai que|درست است که
+W|il faut reconnaître que|باید اذعان کرد که
+W|il me semble que|به نظرم می‌رسد که
+W|relativement|نسبتاً
+W|dans une certaine mesure|تا حدی
+P|Certes c'est cher mais c'est de bonne qualité|البته گران است اما با کیفیت است
+P|Il me semble que tu exagères|به نظرم اغراق می‌کنی
+P|Dans une certaine mesure vous avez raison|تا حدی حق با شماست
+@day|فعل‌های بحث
+N|«Discuter» به معنی گفتگو کردن و «débattre» یعنی بحث و جدل. «Convaincre» یعنی متقاعد کردن و «persuader» یعنی راضی کردن.
+W|débattre|بحث کردن
+W|discuter|گفتگو کردن
+W|défendre|دفاع کردن
+W|contester|اعتراض کردن
+W|convaincre|متقاعد کردن
+W|persuader|قانع کردن
+W|réfuter|رد کردن (استدلال)
+P|Nous avons discuté pendant deux heures|ما دو ساعت گفتگو کردیم
+P|Il défend son opinion|او از عقیده‌اش دفاع می‌کند
+P|Elle a réussi à me convaincre|او موفق شد مرا متقاعد کند
+@day|مفاهیم اجتماعی
+N|«La loi» قانون و «le citoyen» شهروند است. «La démocratie» دموکراسی و «l'égalité» برابری. «Liberté، égalité، fraternité» شعار فرانسه است.
+W|l'égalité|برابری
+W|la justice|عدالت
+W|la loi|قانون
+W|le citoyen|شهروند
+W|la démocratie|دموکراسی
+W|la responsabilité|مسئولیت
+W|le débat|مناظره
+P|Tous les citoyens sont égaux devant la loi|همه‌ی شهروندان پیش قانون برابرند
+P|La liberté d'expression est un droit|آزادی بیان یک حق است
+P|Le débat commence à vingt heures|مناظره ساعت بیست شروع می‌شود
+@day|اخلاق
+N|«Honnête» یعنی صادق و درستکار. «Juste» هم «عادلانه» هم «فقط» است. «Équitable» یعنی منصفانه. «Tolérant» یعنی بردبار.
+W|le bien|نیکی
+W|honnête|صادق
+W|juste|عادل
+W|injuste|ناعادلانه
+W|tolérant|بردبار
+W|respectueux|محترم
+W|équitable|منصفانه
+P|Il est honnête et respectueux|او صادق و محترم است
+P|Cette décision est injuste|این تصمیم ناعادلانه است
+P|Il faut être tolérant avec les autres|باید با دیگران بردبار بود
+@day|واکنش‌های عاطفی
+N|«Ça me choque» یعنی «مرا شوکه می‌کند». «Ça m'énerve» یعنی «عصبانیم می‌کند». «Ça me touche» یعنی «مرا تحت تأثیر قرار می‌دهد».
+W|ça me révolte|مرا برمی‌آشوبد
+W|ça me choque|مرا شوکه می‌کند
+W|ça m'inquiète|نگرانم می‌کند
+W|ça me touche|مرا متأثر می‌کند
+W|ça m'étonne|مرا متعجب می‌کند
+W|ça me fait plaisir|خوشحالم می‌کند
+W|ça m'énerve|عصبانیم می‌کند
+P|Cette nouvelle me choque|این خبر مرا شوکه می‌کند
+P|Ça me fait plaisir de te voir|از دیدنت خوشحالم
+P|Ton histoire me touche beaucoup|داستان تو مرا خیلی متأثر می‌کند
+@unit|35|خبر و جامعه|رسانه، سیاست، اقتصاد و جهان|📰|B1
+@day|رسانه‌ها
+N|«Le journal» هم روزنامه است هم خبر تلویزیونی (le journal télévisé). «L'actualité» یعنی رویدادهای روز. «Le titre» تیتر خبر است.
+W|le journal|روزنامه
+W|la presse|مطبوعات
+W|la radio|رادیو
+W|l'information|اطلاعات / خبر
+W|l'actualité|رویدادهای روز
+W|le reportage|گزارش
+W|le titre|تیتر
+P|Je lis le journal chaque matin|هر صبح روزنامه می‌خوانم
+P|J'écoute la radio dans la voiture|در ماشین رادیو گوش می‌دهم
+P|Quel est le titre de cet article|تیتر این مقاله چیست؟
+@day|سیاست
+N|«Le gouvernement» دولت است و «le président» رئیس‌جمهور. «Voter» یعنی رأی دادن و «l'élection» انتخابات. در فرانسه رأی دادن از ۱۸ سالگی است.
+W|le gouvernement|دولت
+W|le président|رئیس‌جمهور
+W|le ministre|وزیر
+W|l'élection|انتخابات
+W|le vote|رأی
+W|le parti|حزب
+W|la politique|سیاست
+P|Les élections ont lieu en mai|انتخابات در ماه مه برگزار می‌شود
+P|Le ministre parle à la télévision|وزیر در تلویزیون صحبت می‌کند
+P|Voter est un droit|رأی دادن یک حق است
+@day|اقتصاد
+N|«La croissance» رشد اقتصادی است. «L'inflation» تورم. «L'impôt» مالیات. «La crise» بحران. همه‌ی این‌ها در اخبار اقتصادی تکرار می‌شوند.
+W|la croissance|رشد
+W|l'inflation|تورم
+W|l'impôt|مالیات
+W|la crise|بحران
+W|le commerce|تجارت
+W|l'investissement|سرمایه‌گذاری
+W|le budget|بودجه
+P|L'inflation augmente chaque mois|تورم هر ماه بالا می‌رود
+P|Le gouvernement réduit les impôts|دولت مالیات‌ها را کاهش می‌دهد
+P|La crise touche beaucoup de familles|بحران بسیاری از خانواده‌ها را تحت تأثیر قرار می‌دهد
+@day|جامعه
+N|«Le logement» مسکن است و «l'inégalité» نابرابری. «Le bénévole» داوطلب و «l'association» انجمن غیرانتفاعی. در فرانسه انجمن‌های داوطلبانه خیلی فعال‌اند.
+W|l'éducation|آموزش
+W|le logement|مسکن
+W|la pauvreté|فقر
+W|l'inégalité|نابرابری
+W|la solidarité|همبستگی
+W|l'association|انجمن
+W|le bénévole|داوطلب
+P|Le logement est un grand problème|مسکن یک مشکل بزرگ است
+P|Elle est bénévole dans une association|او در یک انجمن داوطلب است
+P|L'éducation est gratuite en France|آموزش در فرانسه رایگان است
+@day|رویدادهای ناگهانی
+N|«Un incendie» آتش‌سوزی است و «une inondation» سیل. «Un séisme» زلزله. «Une manifestation» تظاهرات. «Un blessé» مجروح.
+W|l'incident|حادثه
+W|l'incendie|آتش‌سوزی
+W|l'inondation|سیل
+W|le séisme|زلزله
+W|la manifestation|تظاهرات
+W|le blessé|مجروح
+W|le sinistre|فاجعه
+P|Un incendie a éclaté cette nuit|امشب آتش‌سوزی شروع شد
+P|Il y a eu plusieurs blessés|چندین مجروح وجود داشت
+P|Des milliers de personnes ont manifesté|هزاران نفر تظاهرات کردند
+@day|علم و پیشرفت
+N|«La découverte» کشف و «l'invention» اختراع است. «Le scientifique» دانشمند. «Le progrès» پیشرفت. «L'étude» پژوهش یا مطالعه.
+W|la découverte|کشف
+W|l'invention|اختراع
+W|la technologie|فناوری
+W|le scientifique|دانشمند
+W|l'innovation|نوآوری
+W|le progrès|پیشرفت
+W|l'étude|پژوهش
+P|Cette découverte change tout|این کشف همه‌چیز را تغییر می‌دهد
+P|Les scientifiques font des progrès|دانشمندان پیشرفت می‌کنند
+P|Une nouvelle étude montre que le sport est utile|پژوهشی جدید نشان می‌دهد ورزش مفید است
+@day|جهان
+N|«La paix» یعنی صلح و «la guerre» یعنی جنگ. «Un sommet» نشست سران. «L'ONU» سازمان ملل. «L'Union européenne» اتحادیه‌ی اروپا.
+W|la guerre|جنگ
+W|la paix|صلح
+W|le cessez-le-feu|آتش‌بس
+W|le traité|پیمان
+W|le sommet|نشست سران
+W|l'Union européenne|اتحادیه‌ی اروپا
+W|l'ONU|سازمان ملل
+P|Tout le monde souhaite la paix|همه صلح می‌خواهند
+P|Les deux pays ont signé un accord|دو کشور توافقی را امضا کردند
+P|Le sommet a lieu à Bruxelles|نشست سران در بروکسل برگزار می‌شود
+@day|فعل‌های خبر
+N|«Annoncer» اعلام کردن، «déclarer» اظهار کردن، «affirmer» تأکید کردن، «dénoncer» افشا یا محکوم کردن، «soutenir» حمایت کردن، «adopter» تصویب کردن.
+W|annoncer|اعلام کردن
+W|déclarer|اظهار کردن
+W|affirmer|تأیید کردن
+W|dénoncer|محکوم کردن
+W|soutenir|حمایت کردن
+W|adopter|تصویب کردن
+W|rejeter|رد کردن (پیشنهاد)
+P|Le ministre a annoncé une nouvelle loi|وزیر قانون جدیدی را اعلام کرد
+P|Le parlement a adopté le texte|پارلمان متن را تصویب کرد
+P|Il affirme qu'il n'a rien fait|او تأکید می‌کند که کاری نکرده است
+@day|خواندن مقاله
+N|«Un sondage» نظرسنجی است و «un pourcentage» درصد. «Une source» منبع خبر. «Une rumeur» شایعه؛ قبل از باور کردن همیشه منبع را بررسی کن.
+W|l'éditorial|سرمقاله
+W|le sondage|نظرسنجی
+W|la statistique|آمار
+W|le pourcentage|درصد
+W|la source|منبع
+W|la rumeur|شایعه
+W|la nouvelle|خبر
+P|Selon un sondage soixante pour cent sont d'accord|طبق یک نظرسنجی شصت درصد موافق‌اند
+P|Quelle est la source de cette nouvelle|منبع این خبر چیست؟
+P|Ce n'est qu'une rumeur|این فقط یک شایعه است
+@unit|36|محیط زیست و شهر|اکولوژی، انرژی و زندگی شهری|🌍|B1
+@day|اکولوژی
+N|«Le réchauffement climatique» گرم شدن زمین است. «La planète» سیاره و «l'environnement» محیط زیست. «La biodiversité» تنوع زیستی.
+W|l'environnement|محیط زیست
+W|l'écologie|بوم‌شناسی
+W|la planète|سیاره
+W|le climat|اقلیم
+W|la pollution|آلودگی
+W|le réchauffement|گرم شدن
+W|la biodiversité|تنوع زیستی
+P|Nous devons protéger l'environnement|ما باید از محیط زیست محافظت کنیم
+P|La pollution est un grand problème|آلودگی مشکل بزرگی است
+P|Le climat change rapidement|اقلیم به سرعت تغییر می‌کند
+@day|انرژی
+N|«L'énergie renouvelable» انرژی تجدیدپذیر است. «Un panneau solaire» پنل خورشیدی و «une éolienne» توربین بادی. فرانسه برق هسته‌ای زیادی دارد.
+W|l'énergie|انرژی
+W|le pétrole|نفت
+W|l'électricité|برق
+W|le panneau solaire|پنل خورشیدی
+W|l'éolienne|توربین بادی
+W|le charbon|زغال‌سنگ
+W|le nucléaire|هسته‌ای
+P|L'électricité est chère en hiver|برق در زمستان گران است
+P|Nous installons des panneaux solaires|ما پنل خورشیدی نصب می‌کنیم
+P|Le pétrole pollue beaucoup|نفت خیلی آلودگی ایجاد می‌کند
+@day|زباله
+N|«Trier» یعنی دسته‌بندی کردن زباله. «Recycler» بازیافت. «Jeter» دور انداختن. در فرانسه سطل‌ها چند رنگ‌اند: زرد برای پلاستیک و کاغذ.
+W|le déchet|زباله
+W|la poubelle|سطل زباله
+W|le recyclage|بازیافت
+W|recycler|بازیافت کردن
+W|jeter|دور انداختن
+W|trier|تفکیک کردن
+W|le plastique|پلاستیک
+P|Il faut trier les déchets|باید زباله را تفکیک کرد
+P|Je jette le papier dans la poubelle jaune|کاغذ را در سطل زرد می‌اندازم
+P|Le plastique se recycle|پلاستیک بازیافت می‌شود
+@day|آب و هوا
+N|«La sécheresse» خشکسالی است. «Le gaspillage» هدر دادن. «Économiser» صرفه‌جویی کردن. «Polluer» آلوده کردن. «Protéger» محافظت کردن.
+W|la ressource|منبع طبیعی
+W|l'air|هوا
+W|la sécheresse|خشکسالی
+W|le gaspillage|اتلاف
+W|économiser|صرفه‌جویی کردن
+W|polluer|آلوده کردن
+W|protéger|محافظت کردن
+P|Il faut économiser l'eau|باید در مصرف آب صرفه‌جویی کرد
+P|L'air est pollué en ville|هوا در شهر آلوده است
+P|La sécheresse touche le sud|خشکسالی جنوب را تحت تأثیر قرار می‌دهد
+@day|شهر پایدار
+N|«Le covoiturage» یعنی سوار شدن چند نفر در یک ماشین. «Une zone piétonne» منطقه‌ی عابر پیاده. «L'espace vert» فضای سبز.
+W|le transport en commun|حمل‌ونقل عمومی
+W|le covoiturage|هم‌سفری با ماشین
+W|la voiture électrique|ماشین برقی
+W|l'espace vert|فضای سبز
+W|la zone piétonne|منطقه‌ی عابر پیاده
+W|le tri sélectif|تفکیک زباله
+W|le vélo électrique|دوچرخه‌ی برقی
+P|Le centre-ville est une zone piétonne|مرکز شهر منطقه‌ی عابر پیاده است
+P|Je préfère prendre les transports en commun|ترجیح می‌دهم حمل‌ونقل عمومی استفاده کنم
+P|Il faut plus d'espaces verts|فضاهای سبز بیشتری لازم است
+@day|ساختار شهر
+N|«La banlieue» حومه‌ی شهر است. «Un immeuble» ساختمان آپارتمانی. «Un gratte-ciel» آسمان‌خراش. «Le périphérique» کمربندی شهر.
+W|l'immeuble|ساختمان آپارتمانی
+W|la banlieue|حومه
+W|le gratte-ciel|آسمان‌خراش
+W|le centre commercial|مرکز خرید
+W|la zone industrielle|منطقه‌ی صنعتی
+W|le périphérique|کمربندی
+W|le boulevard|بلوار
+P|J'habite en banlieue parisienne|من در حومه‌ی پاریس زندگی می‌کنم
+P|Il y a un grand centre commercial près de chez moi|نزدیک خانه‌ام یک مرکز خرید بزرگ هست
+P|Le périphérique est souvent bloqué|کمربندی اغلب بسته است
+@day|ادارات شهر
+N|«La mairie» شهرداری. «Le commissariat» کلانتری. «La caserne» پادگان آتش‌نشانی. «La crèche» مهدکودک. «Le tribunal» دادگاه.
+W|la mairie|شهرداری
+W|le commissariat|کلانتری
+W|la caserne|پادگان
+W|la crèche|مهدکودک
+W|le tribunal|دادگاه
+W|la préfecture|استانداری
+W|le cimetière|قبرستان
+P|La mairie est ouverte jusqu'à dix-sept heures|شهرداری تا ساعت هفده باز است
+P|Je dois aller au commissariat|باید به کلانتری بروم
+P|Les enfants vont à la crèche|بچه‌ها به مهدکودک می‌روند
+@day|کشاورزی
+N|«L'agriculteur» کشاورز است. «La ferme» مزرعه. «Le champ» زمین کشاورزی. «Le potager» باغچه‌ی سبزی.
+W|l'agriculteur|کشاورز
+W|la ferme|مزرعه
+W|le champ|زمین کشاورزی
+W|la récolte|برداشت
+W|le tracteur|تراکتور
+W|le bétail|دام
+W|le potager|باغچه‌ی سبزی
+P|L'agriculteur travaille dans ses champs|کشاورز در زمین‌هایش کار می‌کند
+P|La récolte a lieu en automne|برداشت در پاییز انجام می‌شود
+P|Mon grand-père avait un potager|پدربزرگم یک باغچه‌ی سبزی داشت
+@day|اقدام کردن
+N|«Agir» یعنی عمل کردن. «Sensibiliser» یعنی آگاه کردن. «Réduire» کم کردن. «Réutiliser» دوباره استفاده کردن. «Planter» کاشتن.
+W|agir|اقدام کردن
+W|préserver|حفظ کردن
+W|sensibiliser|آگاه کردن
+W|réduire|کاهش دادن
+W|réutiliser|دوباره استفاده کردن
+W|planter|کاشتن
+W|s'engager|متعهد شدن
+P|Il faut agir maintenant|باید همین حالا اقدام کرد
+P|Nous voulons réduire notre consommation|ما می‌خواهیم مصرفمان را کاهش دهیم
+P|Elle plante un arbre chaque année|او هر سال یک درخت می‌کارد
+@unit|37|احساس و روابط|دوستی، عشق، دعوا و آشتی|❤|B1
+@day|عشق
+N|«Tomber amoureux» یعنی عاشق شدن. «Un baiser» بوسه. «La rupture» جدایی. «L'amoureux» عاشق (مرد).
+W|l'amour|عشق
+W|tomber amoureux|عاشق شدن
+W|le baiser|بوسه
+W|la tendresse|لطافت
+W|la passion|شور
+W|l'amoureux|عاشق
+W|la rupture|جدایی
+P|Il est tombé amoureux d'elle|او عاشقش شد
+P|L'amour rend heureux|عشق انسان را خوشبخت می‌کند
+P|Elle parle avec tendresse|او با لطافت صحبت می‌کند
+@day|دوستی
+N|«Fidèle» وفادار، «sincère» صادق، «loyal» وفادار و درستکار، «jaloux» حسود یا رشک‌ورز. «La confiance» اعتماد.
+W|l'amitié|دوستی
+W|la confiance|اعتماد
+W|fidèle|وفادار
+W|sincère|صمیمی (صادق)
+W|loyal|جوانمرد
+W|jaloux|حسود
+W|la jalousie|حسادت
+P|Une vraie amitié est précieuse|دوستی واقعی ارزشمند است
+P|J'ai confiance en lui|به او اعتماد دارم
+P|Elle est une amie sincère|او دوست صمیمی است
+@day|احساسات پیچیده
+N|«La honte» یعنی شرم و «la fierté» یعنی غرور مثبت. «La nostalgie» دلتنگی برای گذشته. «La solitude» تنهایی.
+W|la joie|شادی
+W|la colère|خشم
+W|l'angoisse|دلهره
+W|la honte|شرم
+W|la fierté|افتخار
+W|la nostalgie|دلتنگی گذشته
+W|la solitude|تنهایی
+P|Il pleure de joie|او از شادی گریه می‌کند
+P|J'ai de la nostalgie pour mon enfance|من برای کودکی‌ام دلتنگی دارم
+P|Elle ressent beaucoup de fierté|او احساس افتخار زیادی دارد
+@day|شخصیت
+N|«Têtu» یعنی لجباز. «Égoïste» یعنی خودخواه. «Généreux» یعنی بخشنده. «Courageux» یعنی شجاع. «Curieux» یعنی کنجکاو.
+W|courageux|شجاع
+W|patient|صبور
+W|généreux|بخشنده
+W|égoïste|خودخواه
+W|têtu|لجباز
+W|curieux|کنجکاو
+W|sérieux|جدی
+P|Mon grand-père est très généreux|پدربزرگم خیلی بخشنده است
+P|Il est têtu comme un mulet|او مثل قاطر لجباز است
+P|Les enfants sont souvent curieux|بچه‌ها اغلب کنجکاو هستند
+@day|اختلاف
+N|«Se disputer» دعوا کردن. «Se réconcilier» آشتی کردن. «Pardonner» بخشیدن. «S'excuser» عذرخواهی کردن. «Un malentendu» سوءتفاهم.
+W|la dispute|دعوا
+W|se disputer|دعوا کردن
+W|se réconcilier|آشتی کردن
+W|pardonner|بخشیدن
+W|s'excuser|عذرخواهی کردن
+W|le malentendu|سوءتفاهم
+W|le conflit|درگیری
+P|Nous nous sommes disputés hier soir|دیشب با هم دعوا کردیم
+P|Je m'excuse pour mon erreur|بابت اشتباهم عذرخواهی می‌کنم
+P|Ils se sont réconciliés|آن‌ها آشتی کردند
+@day|حمایت از دیگران
+N|«Consoler» تسلی دادن. «Encourager» تشویق کردن. «Rassurer» آرام کردن. «Se confier» یعنی راز دل گفتن. «Le soutien» یعنی پشتیبانی.
+W|consoler|تسلی دادن
+W|encourager|تشویق کردن
+W|rassurer|اطمینان دادن
+W|se confier|درددل کردن
+W|le conseil|توصیه
+W|le soutien|پشتیبانی
+W|la compréhension|درک
+P|Mes amis m'ont beaucoup soutenu|دوستانم خیلی از من حمایت کردند
+P|Elle encourage son fils|او پسرش را تشویق می‌کند
+P|J'ai besoin de ton conseil|به توصیه‌ی تو نیاز دارم
+@day|رشد و سن
+N|«Grandir» بزرگ شدن. «Élever» تربیت کردن. «L'adolescence» نوجوانی. «La maturité» پختگی. «La vieillesse» پیری. «La fratrie» خواهر و برادرها.
+W|grandir|بزرگ شدن
+W|élever|بزرگ کردن (فرزند)
+W|l'adolescence|نوجوانی
+W|la maturité|پختگی
+W|la vieillesse|پیری
+W|l'attachement|دلبستگی
+W|la fratrie|خواهر و برادرها
+P|Les enfants grandissent vite|بچه‌ها زود بزرگ می‌شوند
+P|Ils ont élevé trois enfants|آن‌ها سه فرزند بزرگ کرده‌اند
+P|L'attachement entre frère et sœur est fort|دلبستگی بین برادر و خواهر قوی است
+@day|ازدواج و جدایی
+N|«Se marier» ازدواج کردن. «Divorcer» طلاق گرفتن. «La lune de miel» ماه عسل. «Le conjoint» همسر (بدون جنسیت). «Les fiançailles» نامزدی.
+W|se marier|ازدواج کردن
+W|divorcer|طلاق گرفتن
+W|se séparer|جدا شدن
+W|la lune de miel|ماه عسل
+W|le conjoint|همسر
+W|les fiançailles|نامزدی
+W|le veuf|مرد بیوه
+P|Ils se marient en juin|آن‌ها در ژوئن ازدواج می‌کنند
+P|Leur lune de miel était à Venise|ماه عسل آن‌ها در ونیز بود
+P|Il vit seul depuis son divorce|او از زمان طلاق تنها زندگی می‌کند
+@day|نوشتن نامه‌ی دوستانه
+N|شروع: «Cher Paul» (مذکر) یا «Chère Marie». پایان: «Amicalement»، «À très bientôt»، «Je t'embrasse» (دوستانه)، «Bises» (محاوره).
+W|cher ami|دوست عزیز
+W|chère amie|دوست عزیز (زن)
+W|amicalement|با دوستی
+W|je t'embrasse|می‌بوسمت
+W|bises|بوسه‌ها
+W|à très bientôt|به‌زودی می‌بینمت
+W|avec toute mon amitié|با تمام دوستی‌ام
+P|Cher Paul merci pour ta lettre|پل عزیز ممنون از نامه‌ات
+P|Je t'embrasse fort|محکم می‌بوسمت
+P|À très bientôt chez moi|به‌زودی خانه‌ی من
+@unit|38|سلامت و سبک زندگی|تغذیه سالم، ورزش، آرامش و پزشکی|🥗|B1
+@day|تغذیه سالم
+N|«Une alimentation équilibrée» یعنی رژیم متعادل. «Les protéines» پروتئین‌ها و «les vitamines» ویتامین‌ها‌اند. «Bio» یعنی ارگانیک.
+W|l'équilibre|تعادل
+W|la protéine|پروتئین
+W|la vitamine|ویتامین
+W|la calorie|کالری
+W|le gras|چربی
+W|le bio|محصول ارگانیک
+W|le complément|مکمل
+P|Il faut manger équilibré|باید متعادل غذا خورد
+P|Ces fruits sont riches en vitamines|این میوه‌ها سرشار از ویتامین هستند
+P|Je préfère les produits bio|من محصولات ارگانیک را ترجیح می‌دهم
+@day|ورزش و تناسب اندام
+N|«La musculation» بدنسازی است. «L'étirement» کشش عضله. «L'endurance» استقامت. «Le souffle» یعنی نفس؛ «être à bout de souffle» یعنی نفس‌نفس زدن.
+W|l'endurance|استقامت
+W|la musculation|بدنسازی
+W|l'étirement|کشش
+W|le muscle|ماهیچه
+W|l'entraînement|تمرین
+W|la forme|فرم بدنی
+W|le souffle|نفس
+P|Je fais de la musculation trois fois par semaine|من هفته‌ای سه بار بدنسازی می‌کنم
+P|L'étirement est important après le sport|کشش بعد از ورزش مهم است
+P|Il est à bout de souffle|او نفس‌نفس می‌زند
+@day|استرس و آرامش
+N|«Le stress» استرس. «L'épuisement» فرسودگی. «La détente» آرامش. «La méditation» مراقبه. «L'insomnie» بی‌خوابی. اگر مشکل جدی بود با پزشک مشورت کن.
+W|le stress|استرس
+W|la fatigue|خستگی
+W|l'insomnie|بی‌خوابی
+W|la relaxation|آرام‌سازی
+W|la méditation|مراقبه
+W|l'épuisement|فرسودگی
+W|la détente|آرامش
+P|Le stress fatigue beaucoup|استرس خیلی خسته می‌کند
+P|La méditation m'aide à dormir|مراقبه به من کمک می‌کند بخوابم
+P|J'ai besoin de détente|به آرامش نیاز دارم
+@day|عادت‌های زندگی
+N|«Fumer» سیگار کشیدن. «Arrêter» ترک کردن یا متوقف شدن. «Éviter» دوری کردن. «Limiter» محدود کردن. «Une habitude» عادت.
+W|fumer|سیگار کشیدن
+W|le tabac|تنباکو
+W|la cigarette|سیگار
+W|arrêter|ترک کردن
+W|éviter|پرهیز کردن
+W|limiter|محدود کردن
+W|l'habitude|عادت
+P|Il faut arrêter de fumer|باید سیگار را ترک کرد
+P|J'évite le sucre le soir|شب‌ها از شکر پرهیز می‌کنم
+P|C'est une mauvaise habitude|این عادت بدی است
+@day|پزشکی مدرن
+N|«Le vaccin» واکسن. «La prévention» پیشگیری. «Le dépistage» غربالگری. «La radiographie» رادیولوژی. «L'opération» جراحی.
+W|le vaccin|واکسن
+W|la prévention|پیشگیری
+W|le dépistage|غربالگری
+W|l'analyse|آزمایش
+W|la radiographie|رادیوگرافی
+W|l'opération|عمل جراحی
+W|la clinique|کلینیک
+P|Le vaccin est gratuit pour les enfants|واکسن برای کودکان رایگان است
+P|Le médecin demande une analyse de sang|پزشک آزمایش خون می‌خواهد
+P|La prévention est très importante|پیشگیری خیلی مهم است
+@day|اعضای داخلی
+N|«Le cœur» قلب. «Le poumon» ریه. «Le cerveau» مغز. «Le sang» خون. «La peau» پوست. «L'os» استخوان. «Le foie» کبد.
+W|le cœur|قلب
+W|le poumon|ریه
+W|le cerveau|مغز
+W|le sang|خون
+W|la peau|پوست
+W|l'os|استخوان
+W|le foie|کبد
+P|Le cœur pompe le sang|قلب خون را پمپ می‌کند
+P|Le cerveau est un organe complexe|مغز عضوی پیچیده است
+P|La peau protège le corps|پوست از بدن محافظت می‌کند
+@day|گزارش علائم
+N|«Le symptôme» نشانه‌ی بیماری. «La blessure» زخم یا آسیب. «L'infection» عفونت. «Soulager» تسکین دادن. «Se blesser» آسیب دیدن.
+W|le symptôme|علامت
+W|la blessure|زخم
+W|l'infection|عفونت
+W|soulager|تسکین دادن
+W|saigner|خون آمدن
+W|se blesser|آسیب دیدن
+W|enflé|ورم‌کرده
+P|Quels sont vos symptômes|علائم شما چیست؟
+P|Je me suis blessé au genou|زانویم آسیب دید
+P|Ce médicament soulage la douleur|این دارو درد را تسکین می‌دهد
+@day|بهزیستی
+N|«Le bien-être» یعنی رفاه و سلامت روحی. «Le yoga» یوگا. «La marche» پیاده‌روی. «Se ressourcer» یعنی انرژی تازه گرفتن. «Prendre soin de» یعنی مراقبت کردن از.
+W|le bien-être|بهزیستی
+W|le massage|ماساژ
+W|le yoga|یوگا
+W|la marche|پیاده‌روی
+W|se ressourcer|انرژی گرفتن
+W|prendre soin de|مراقبت کردن از
+W|la vitalité|سرزندگی
+P|La marche est bonne pour le bien-être|پیاده‌روی برای بهزیستی خوب است
+P|Prenez soin de vous|مراقب خودتان باشید
+P|Je fais du yoga pour me ressourcer|برای انرژی گرفتن یوگا می‌کنم
+@day|سبک زندگی
+N|«Sédentaire» یعنی کم‌تحرک. «Actif» پرتحرک. «Sain» سالم. «L'hygiène de vie» یعنی عادت‌های سلامتی. «Le rythme» ریتم زندگی.
+W|l'hygiène de vie|سبک زندگی سالم
+W|le rythme|ریتم
+W|la routine|روال
+W|équilibré|متعادل
+W|sain|سالم
+W|sédentaire|کم‌تحرک
+W|actif|فعال
+P|Une bonne hygiène de vie est essentielle|سبک زندگی سالم ضروری است
+P|Mon travail est sédentaire|کار من کم‌تحرک است
+P|Il mène une vie saine|او زندگی سالمی دارد
+@unit|39|زبان محیط حرفه‌ای|جلسه، ایمیل رسمی، مذاکره و کارآفرینی|🏢|B1
+@day|جلسه
+N|«L'ordre du jour» دستور جلسه. «Le compte rendu» صورت‌جلسه. «Le diaporama» اسلایدشو. «La présentation» ارائه. «Le résumé» خلاصه.
+W|l'ordre du jour|دستور جلسه
+W|le compte rendu|صورت‌جلسه
+W|le rapport|گزارش
+W|la présentation|ارائه
+W|le diaporama|اسلایدشو
+W|la proposition|پیشنهاد
+W|le résumé|خلاصه
+P|Voici l'ordre du jour de la réunion|این دستور جلسه است
+P|Je prépare une présentation pour le client|من یک ارائه برای مشتری آماده می‌کنم
+P|Pouvez-vous écrire le compte rendu|می‌توانید صورت‌جلسه را بنویسید؟
+@day|نامه‌ی رسمی
+N|شروع: «Madame، Monsieur،». پایان: «Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées» یا کوتاه‌تر: «Cordialement».
+W|ci-joint|پیوست
+W|suite à|در پی
+W|veuillez agréer|لطفاً بپذیرید
+W|dans l'attente de|در انتظار
+W|je me permets de|اجازه می‌گیرم که
+W|à ce sujet|در این باره
+W|cordialement|با احترام
+P|Veuillez trouver ci-joint mon CV|لطفاً رزومه‌ام را پیوست ملاحظه کنید
+P|Suite à votre appel je vous écris|در پی تماس شما برایتان می‌نویسم
+P|Je reste à votre disposition|در خدمت شما هستم
+@day|مذاکره
+N|«Le devis» برآورد قیمت. «Le délai» مهلت. «Le compromis» مصالحه. «Négocier» مذاکره کردن. «L'offre» پیشنهاد قیمت.
+W|négocier|مذاکره کردن
+W|proposer|پیشنهاد دادن
+W|l'offre|پیشنهاد قیمت
+W|la demande|تقاضا
+W|le compromis|مصالحه
+W|le devis|برآورد قیمت
+W|le délai|مهلت
+P|Nous voulons négocier le prix|ما می‌خواهیم قیمت را مذاکره کنیم
+P|Pouvez-vous m'envoyer un devis|می‌توانید برایم برآورد قیمت بفرستید؟
+P|Le délai est trop court|مهلت خیلی کوتاه است
+@day|مالی شرکت
+N|«Le chiffre d'affaires» گردش مالی. «Le bénéfice» سود. «La perte» زیان. «Le coût» هزینه. «La dépense» خرج. «L'investisseur» سرمایه‌گذار.
+W|le chiffre d'affaires|گردش مالی
+W|le bénéfice|سود
+W|la perte|زیان
+W|le coût|هزینه
+W|la dépense|خرج
+W|l'investisseur|سرمایه‌گذار
+W|le capital|سرمایه
+P|Le chiffre d'affaires augmente|گردش مالی بالا می‌رود
+P|L'entreprise fait des bénéfices|شرکت سود می‌کند
+P|Les coûts sont trop élevés|هزینه‌ها خیلی بالا هستند
+@day|مدیریت
+N|«Diriger» اداره کردن. «Déléguer» تفویض کردن. «Motiver» انگیزه دادن. «Encadrer» هدایت کردن. «Évaluer» ارزیابی کردن. «Former» آموزش دادن.
+W|diriger|رهبری کردن
+W|déléguer|تفویض کردن
+W|motiver|انگیزه دادن
+W|encadrer|سرپرستی کردن
+W|évaluer|ارزیابی کردن
+W|former|آموزش دادن
+W|le manager|مدیر
+P|Un bon manager sait déléguer|یک مدیر خوب می‌داند چگونه تفویض کند
+P|Elle dirige une équipe de dix personnes|او یک تیم ده‌نفره را اداره می‌کند
+P|Nous formons les nouveaux employés|ما کارمندان جدید را آموزش می‌دهیم
+@day|مدیریت پروژه
+N|«La tâche» وظیفه. «L'échéance» سررسید. «Le planning» برنامه‌ی زمانی. «L'étape» مرحله. «La priorité» اولویت. «Le risque» ریسک.
+W|la tâche|وظیفه
+W|l'échéance|سررسید
+W|le planning|برنامه‌ی زمان‌بندی
+W|l'étape|مرحله
+W|la priorité|اولویت
+W|le risque|ریسک
+W|le livrable|تحویلی پروژه
+P|La prochaine échéance est vendredi|سررسید بعدی جمعه است
+P|Nous devons respecter le planning|باید برنامه‌ی زمانی را رعایت کنیم
+P|Quelle est la priorité du projet|اولویت پروژه چیست؟
+@day|استخدام
+N|«Recruter» و «embaucher» هر دو استخدام کردن‌اند. «Licencier» اخراج کردن. «Démissionner» استعفا دادن. «La candidature» درخواست استخدام.
+W|recruter|جذب کردن
+W|embaucher|استخدام کردن
+W|licencier|اخراج کردن
+W|démissionner|استعفا دادن
+W|l'augmentation|افزایش حقوق
+W|le candidat|متقاضی
+W|la candidature|درخواست شغلی
+P|Nous cherchons à recruter un ingénieur|ما می‌خواهیم یک مهندس جذب کنیم
+P|J'ai envoyé ma candidature hier|دیروز درخواست شغلی‌ام را فرستادم
+P|Il a démissionné la semaine dernière|او هفته‌ی پیش استعفا داد
+@day|بازاریابی
+N|«La publicité» تبلیغات. «La campagne» کمپین. «La clientèle» مشتریان. «La concurrence» رقابت. «Le slogan» شعار تبلیغاتی.
+W|la publicité|تبلیغات
+W|la campagne publicitaire|کمپین تبلیغاتی
+W|la clientèle|مشتریان
+W|la concurrence|رقابت
+W|le produit|محصول
+W|la vente|فروش
+W|le slogan|شعار
+P|Cette publicité est très efficace|این تبلیغ خیلی مؤثر است
+P|La concurrence est forte dans ce secteur|رقابت در این بخش شدید است
+P|Nous lançons une nouvelle campagne|ما کمپین جدیدی راه می‌اندازیم
+@day|کارآفرینی
+N|«Une start-up» شرکت نوپا. «Lancer» راه‌اندازی کردن. «Créer» ایجاد کردن. «Le fondateur» بنیان‌گذار. «Le financement» تأمین مالی.
+W|l'entrepreneur|کارآفرین
+W|la start-up|شرکت نوپا
+W|créer|ایجاد کردن
+W|lancer|راه‌اندازی کردن
+W|le fondateur|بنیان‌گذار
+W|l'idée|ایده
+W|le financement|تأمین مالی
+P|Il veut créer sa propre entreprise|او می‌خواهد شرکت خودش را بسازد
+P|Cette start-up cherche un financement|این شرکت نوپا به‌دنبال تأمین مالی است
+P|J'ai une bonne idée|ایده‌ی خوبی دارم
+@unit|40|اصطلاحات و پایان مسیر|ضرب‌المثل‌ها، محاوره و جمع‌بندی|🏁|B1
+@day|اصطلاحات رنگارنگ (۱)
+N|اصطلاحات معنای تحت‌اللفظی ندارند: «avoir le cafard» (غمگین بودن، نه «سوسک داشتن»)، «avoir la pêche» (سرحال بودن).
+W|avoir le cafard|دلتنگ و غمگین بودن
+W|avoir la pêche|سرحال بودن
+W|un coup de foudre|عشق در نگاه اول
+W|poser un lapin|سر قرار نیامدن
+W|casser les pieds|اذیت کردن
+W|coûter les yeux de la tête|خیلی گران بودن
+W|tomber dans les pommes|غش کردن
+P|Aujourd'hui j'ai la pêche|امروز سرحال هستم
+P|Ce sac coûte les yeux de la tête|این کیف خیلی گران است
+P|Il m'a posé un lapin|او سر قرار نیامد
+@day|اصطلاحات رنگارنگ (۲)
+N|«Il pleut des cordes» یعنی شدید باران می‌بارد. «Revenons à nos moutons» یعنی «برگردیم سر اصل مطلب».
+W|il pleut des cordes|سیل‌آسا باران می‌بارد
+W|revenons à nos moutons|برگردیم سر اصل مطلب
+W|c'est du gâteau|خیلی آسان است
+W|mettre son grain de sel|دخالت بی‌جا کردن
+W|avoir un chat dans la gorge|گلو گرفته بودن
+W|prendre le taureau par les cornes|با جرأت اقدام کردن
+W|ça marche|باشد
+P|Ce test est du gâteau|این آزمون خیلی آسان است
+P|Il pleut des cordes aujourd'hui|امروز سیل‌آسا باران می‌بارد
+P|Revenons à nos moutons|برگردیم سر اصل مطلب
+@day|زبان محاوره
+N|فرانسوی محاوره‌ای: «le boulot» (کار)، «la bouffe» (غذا)، «bosser» (کار کردن)، «un truc» (یک چیز)، «le mec» (پسر). در نوشتار رسمی استفاده نکن!
+W|le boulot|کار (محاوره)
+W|la bouffe|غذا (محاوره)
+W|bosser|کار کردن (محاوره)
+W|un truc|یک چیز
+W|le mec|آقا / پسر
+W|la fringue|لباس (محاوره)
+W|le fric|پول (محاوره)
+P|Je dois aller au boulot|باید به سر کار بروم
+P|La bouffe est super ici|غذا اینجا عالی است
+P|Passe-moi ce truc|آن چیز را به من بده
+@day|ورلان (زبان جوانان)
+N|«Verlan» یعنی برعکس کردن هجاها: «femme» ← «meuf»، «fou» ← «ouf»، «lourd» ← «relou». جوانان فرانسه از آن زیاد استفاده می‌کنند.
+W|la meuf|زن (ورلان)
+W|ouf|دیوانه (ورلان)
+W|relou|اعصاب‌خردکن
+W|chelou|مشکوک (ورلان)
+W|cimer|مرسی (ورلان)
+W|la teuf|مهمانی
+W|zarbi|عجیب
+P|C'est ouf cette histoire|این داستان دیوانه‌کننده است
+P|Il est vraiment relou|او واقعاً اعصاب‌خردکن است
+P|On fait une teuf ce soir|امشب مهمانی می‌گیریم
+@day|ضرب‌المثل‌ها
+N|«Petit à petit l'oiseau fait son nid» یعنی قطره قطره دریا می‌شود. «Mieux vaut tard que jamais» یعنی «دیر بهتر از هرگز است».
+W|petit à petit l'oiseau fait son nid|قطره قطره دریا می‌شود
+W|mieux vaut tard que jamais|دیر رسیدن بهتر از هرگز نیست
+W|l'habit ne fait pas le moine|لباس معیار شخصیت نیست
+W|qui vivra verra|زنده بمانی می‌بینی
+W|chacun son goût|سلیقه‌ها فرق دارند
+W|tel père tel fils|پسر کو ندارد نشان از پدر
+W|rien ne sert de courir|شتاب فایده ندارد
+P|Mieux vaut tard que jamais|دیر بهتر از هرگز است
+P|Petit à petit l'oiseau fait son nid|قطره قطره دریا می‌شود
+P|Chacun son goût|هر کس سلیقه‌ی خودش را دارد
+@day|ادب پیشرفته
+N|«Je vous en prie» یعنی «خواهش می‌کنم». «Veuillez m'excuser» یعنی «لطفاً مرا ببخشید» (رسمی). «Sauf votre respect» یعنی «با کمال احترام».
+W|je vous en prie|خواهش می‌کنم
+W|il n'y a pas de quoi|قابلی ندارد
+W|avec tout mon respect|با تمام احترام
+W|veuillez m'excuser|لطفاً مرا ببخشید
+W|sauf votre respect|با اجازه‌ی شما
+W|permettez-moi de|اجازه بدهید
+W|je suis à votre disposition|در خدمت شما هستم
+P|Veuillez m'excuser pour le retard|لطفاً بابت تأخیر مرا ببخشید
+P|Permettez-moi de me présenter|اجازه بدهید خودم را معرفی کنم
+P|Il n'y a pas de quoi|قابلی ندارد
+@day|واکنش‌ها
+N|«Quelle surprise» چه شگفتی! «C'est incroyable» باورنکردنی است. «Pas possible» یعنی «امکان ندارد». «Ça alors» یعنی «عجب!».
+W|quelle surprise|چه سورپرایزی
+W|c'est incroyable|باورنکردنی است
+W|pas possible|امکان ندارد
+W|tu plaisantes|شوخی می‌کنی
+W|j'hallucine|باورم نمی‌شود
+W|ça alors|عجب
+W|mince alors|ای وای
+P|Tu plaisantes c'est incroyable|شوخی می‌کنی باورنکردنی است
+P|Ça alors je ne m'y attendais pas|عجب انتظارش را نداشتم
+P|Pas possible tu as gagné|امکان ندارد تو برنده شدی
+@day|وقتی نمی‌فهمی
+N|عبارت‌های نجات‌دهنده برای وقتی نمی‌فهمی: «Je n'ai pas compris»، «Pouvez-vous répéter», «Comment ça s'écrit», «Que signifie ce mot».
+W|je n'ai pas compris|متوجه نشدم
+W|comment ça s'écrit|چطور نوشته می‌شود
+W|je ne sais pas comment dire|نمی‌دانم چطور بگویم
+W|parlez plus lentement|آهسته‌تر صحبت کنید
+W|j'apprends le français|من فرانسوی یاد می‌گیرم
+W|je suis iranien|من ایرانی هستم
+W|pouvez-vous m'aider|می‌توانید کمکم کنید
+P|Je n'ai pas compris pouvez-vous répéter|متوجه نشدم می‌توانید تکرار کنید؟
+P|Comment ça s'écrit en français|این در فرانسوی چطور نوشته می‌شود؟
+P|J'apprends le français depuis un an et demi|یک سال و نیم است فرانسوی یاد می‌گیرم
+@day|آفرین! مسیر را تمام کردی
+N|تو چهار صد روز فرانسوی خواندی و از حرف سلام تا اصطلاحات رسیدی. حالا با فرانسوی‌زبان‌ها حرف بزن، فیلم ببین، کتاب بخوان. ادامه بده!
+W|félicitations pour tout|برای همه‌چیز تبریک
+W|bonne continuation|ادامه‌ی خوبی داشته باشی
+W|à toi de jouer|نوبت توست
+W|continue comme ça|همین‌طور ادامه بده
+W|tu as réussi|موفق شدی
+W|la fin|پایان
+W|le début|آغاز
+P|Tu parles bien français maintenant|حالا فرانسوی را خوب صحبت می‌کنی
+P|À toi de jouer continue comme ça|نوبت توست همین‌طور ادامه بده
+P|Au revoir et bonne chance|خداحافظ و موفق باشی

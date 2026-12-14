@@ -1,0 +1,327 @@
+@unit|35|خبر و جامعه|رسانه، سیاست، اقتصاد و جهان|📰|B1
+@day|رسانه‌ها
+N|«Le journal» هم روزنامه است هم خبر تلویزیونی (le journal télévisé). «L'actualité» یعنی رویدادهای روز. «Le titre» تیتر خبر است.
+W|le journal|روزنامه
+W|la presse|مطبوعات
+W|la radio|رادیو
+W|l'information|اطلاعات / خبر
+W|l'actualité|رویدادهای روز
+W|le reportage|گزارش
+W|le titre|تیتر
+P|Je lis le journal chaque matin|هر صبح روزنامه می‌خوانم
+P|J'écoute la radio dans la voiture|در ماشین رادیو گوش می‌دهم
+P|Quel est le titre de cet article|تیتر این مقاله چیست؟
+@day|سیاست
+N|«Le gouvernement» دولت است و «le président» رئیس‌جمهور. «Voter» یعنی رأی دادن و «l'élection» انتخابات. در فرانسه رأی دادن از ۱۸ سالگی است.
+W|le gouvernement|دولت
+W|le président|رئیس‌جمهور
+W|le ministre|وزیر
+W|l'élection|انتخابات
+W|le vote|رأی
+W|le parti|حزب
+W|la politique|سیاست
+P|Les élections ont lieu en mai|انتخابات در ماه مه برگزار می‌شود
+P|Le ministre parle à la télévision|وزیر در تلویزیون صحبت می‌کند
+P|Voter est un droit|رأی دادن یک حق است
+@day|اقتصاد
+N|«La croissance» رشد اقتصادی است. «L'inflation» تورم. «L'impôt» مالیات. «La crise» بحران. همه‌ی این‌ها در اخبار اقتصادی تکرار می‌شوند.
+W|la croissance|رشد
+W|l'inflation|تورم
+W|l'impôt|مالیات
+W|la crise|بحران
+W|le commerce|تجارت
+W|l'investissement|سرمایه‌گذاری
+W|le budget|بودجه
+P|L'inflation augmente chaque mois|تورم هر ماه بالا می‌رود
+P|Le gouvernement réduit les impôts|دولت مالیات‌ها را کاهش می‌دهد
+P|La crise touche beaucoup de familles|بحران بسیاری از خانواده‌ها را تحت تأثیر قرار می‌دهد
+@day|جامعه
+N|«Le logement» مسکن است و «l'inégalité» نابرابری. «Le bénévole» داوطلب و «l'association» انجمن غیرانتفاعی. در فرانسه انجمن‌های داوطلبانه خیلی فعال‌اند.
+W|l'éducation|آموزش
+W|le logement|مسکن
+W|la pauvreté|فقر
+W|l'inégalité|نابرابری
+W|la solidarité|همبستگی
+W|l'association|انجمن
+W|le bénévole|داوطلب
+P|Le logement est un grand problème|مسکن یک مشکل بزرگ است
+P|Elle est bénévole dans une association|او در یک انجمن داوطلب است
+P|L'éducation est gratuite en France|آموزش در فرانسه رایگان است
+@day|رویدادهای ناگهانی
+N|«Un incendie» آتش‌سوزی است و «une inondation» سیل. «Un séisme» زلزله. «Une manifestation» تظاهرات. «Un blessé» مجروح.
+W|l'incident|حادثه
+W|l'incendie|آتش‌سوزی
+W|l'inondation|سیل
+W|le séisme|زلزله
+W|la manifestation|تظاهرات
+W|le blessé|مجروح
+W|le sinistre|فاجعه
+P|Un incendie a éclaté cette nuit|امشب آتش‌سوزی شروع شد
+P|Il y a eu plusieurs blessés|چندین مجروح وجود داشت
+P|Des milliers de personnes ont manifesté|هزاران نفر تظاهرات کردند
+@day|علم و پیشرفت
+N|«La découverte» کشف و «l'invention» اختراع است. «Le scientifique» دانشمند. «Le progrès» پیشرفت. «L'étude» پژوهش یا مطالعه.
+W|la découverte|کشف
+W|l'invention|اختراع
+W|la technologie|فناوری
+W|le scientifique|دانشمند
+W|l'innovation|نوآوری
+W|le progrès|پیشرفت
+W|l'étude|پژوهش
+P|Cette découverte change tout|این کشف همه‌چیز را تغییر می‌دهد
+P|Les scientifiques font des progrès|دانشمندان پیشرفت می‌کنند
+P|Une nouvelle étude montre que le sport est utile|پژوهشی جدید نشان می‌دهد ورزش مفید است
+@day|جهان
+N|«La paix» یعنی صلح و «la guerre» یعنی جنگ. «Un sommet» نشست سران. «L'ONU» سازمان ملل. «L'Union européenne» اتحادیه‌ی اروپا.
+W|la guerre|جنگ
+W|la paix|صلح
+W|le cessez-le-feu|آتش‌بس
+W|le traité|پیمان
+W|le sommet|نشست سران
+W|l'Union européenne|اتحادیه‌ی اروپا
+W|l'ONU|سازمان ملل
+P|Tout le monde souhaite la paix|همه صلح می‌خواهند
+P|Les deux pays ont signé un accord|دو کشور توافقی را امضا کردند
+P|Le sommet a lieu à Bruxelles|نشست سران در بروکسل برگزار می‌شود
+@day|فعل‌های خبر
+N|«Annoncer» اعلام کردن، «déclarer» اظهار کردن، «affirmer» تأکید کردن، «dénoncer» افشا یا محکوم کردن، «soutenir» حمایت کردن، «adopter» تصویب کردن.
+W|annoncer|اعلام کردن
+W|déclarer|اظهار کردن
+W|affirmer|تأیید کردن
+W|dénoncer|محکوم کردن
+W|soutenir|حمایت کردن
+W|adopter|تصویب کردن
+W|rejeter|رد کردن (پیشنهاد)
+P|Le ministre a annoncé une nouvelle loi|وزیر قانون جدیدی را اعلام کرد
+P|Le parlement a adopté le texte|پارلمان متن را تصویب کرد
+P|Il affirme qu'il n'a rien fait|او تأکید می‌کند که کاری نکرده است
+@day|خواندن مقاله
+N|«Un sondage» نظرسنجی است و «un pourcentage» درصد. «Une source» منبع خبر. «Une rumeur» شایعه؛ قبل از باور کردن همیشه منبع را بررسی کن.
+W|l'éditorial|سرمقاله
+W|le sondage|نظرسنجی
+W|la statistique|آمار
+W|le pourcentage|درصد
+W|la source|منبع
+W|la rumeur|شایعه
+W|la nouvelle|خبر
+P|Selon un sondage soixante pour cent sont d'accord|طبق یک نظرسنجی شصت درصد موافق‌اند
+P|Quelle est la source de cette nouvelle|منبع این خبر چیست؟
+P|Ce n'est qu'une rumeur|این فقط یک شایعه است
+@unit|36|محیط زیست و شهر|اکولوژی، انرژی و زندگی شهری|🌍|B1
+@day|اکولوژی
+N|«Le réchauffement climatique» گرم شدن زمین است. «La planète» سیاره و «l'environnement» محیط زیست. «La biodiversité» تنوع زیستی.
+W|l'environnement|محیط زیست
+W|l'écologie|بوم‌شناسی
+W|la planète|سیاره
+W|le climat|اقلیم
+W|la pollution|آلودگی
+W|le réchauffement|گرم شدن
+W|la biodiversité|تنوع زیستی
+P|Nous devons protéger l'environnement|ما باید از محیط زیست محافظت کنیم
+P|La pollution est un grand problème|آلودگی مشکل بزرگی است
+P|Le climat change rapidement|اقلیم به سرعت تغییر می‌کند
+@day|انرژی
+N|«L'énergie renouvelable» انرژی تجدیدپذیر است. «Un panneau solaire» پنل خورشیدی و «une éolienne» توربین بادی. فرانسه برق هسته‌ای زیادی دارد.
+W|l'énergie|انرژی
+W|le pétrole|نفت
+W|l'électricité|برق
+W|le panneau solaire|پنل خورشیدی
+W|l'éolienne|توربین بادی
+W|le charbon|زغال‌سنگ
+W|le nucléaire|هسته‌ای
+P|L'électricité est chère en hiver|برق در زمستان گران است
+P|Nous installons des panneaux solaires|ما پنل خورشیدی نصب می‌کنیم
+P|Le pétrole pollue beaucoup|نفت خیلی آلودگی ایجاد می‌کند
+@day|زباله
+N|«Trier» یعنی دسته‌بندی کردن زباله. «Recycler» بازیافت. «Jeter» دور انداختن. در فرانسه سطل‌ها چند رنگ‌اند: زرد برای پلاستیک و کاغذ.
+W|le déchet|زباله
+W|la poubelle|سطل زباله
+W|le recyclage|بازیافت
+W|recycler|بازیافت کردن
+W|jeter|دور انداختن
+W|trier|تفکیک کردن
+W|le plastique|پلاستیک
+P|Il faut trier les déchets|باید زباله را تفکیک کرد
+P|Je jette le papier dans la poubelle jaune|کاغذ را در سطل زرد می‌اندازم
+P|Le plastique se recycle|پلاستیک بازیافت می‌شود
+@day|آب و هوا
+N|«La sécheresse» خشکسالی است. «Le gaspillage» هدر دادن. «Économiser» صرفه‌جویی کردن. «Polluer» آلوده کردن. «Protéger» محافظت کردن.
+W|la ressource|منبع طبیعی
+W|l'air|هوا
+W|la sécheresse|خشکسالی
+W|le gaspillage|اتلاف
+W|économiser|صرفه‌جویی کردن
+W|polluer|آلوده کردن
+W|protéger|محافظت کردن
+P|Il faut économiser l'eau|باید در مصرف آب صرفه‌جویی کرد
+P|L'air est pollué en ville|هوا در شهر آلوده است
+P|La sécheresse touche le sud|خشکسالی جنوب را تحت تأثیر قرار می‌دهد
+@day|شهر پایدار
+N|«Le covoiturage» یعنی سوار شدن چند نفر در یک ماشین. «Une zone piétonne» منطقه‌ی عابر پیاده. «L'espace vert» فضای سبز.
+W|le transport en commun|حمل‌ونقل عمومی
+W|le covoiturage|هم‌سفری با ماشین
+W|la voiture électrique|ماشین برقی
+W|l'espace vert|فضای سبز
+W|la zone piétonne|منطقه‌ی عابر پیاده
+W|le tri sélectif|تفکیک زباله
+W|le vélo électrique|دوچرخه‌ی برقی
+P|Le centre-ville est une zone piétonne|مرکز شهر منطقه‌ی عابر پیاده است
+P|Je préfère prendre les transports en commun|ترجیح می‌دهم حمل‌ونقل عمومی استفاده کنم
+P|Il faut plus d'espaces verts|فضاهای سبز بیشتری لازم است
+@day|ساختار شهر
+N|«La banlieue» حومه‌ی شهر است. «Un immeuble» ساختمان آپارتمانی. «Un gratte-ciel» آسمان‌خراش. «Le périphérique» کمربندی شهر.
+W|l'immeuble|ساختمان آپارتمانی
+W|la banlieue|حومه
+W|le gratte-ciel|آسمان‌خراش
+W|le centre commercial|مرکز خرید
+W|la zone industrielle|منطقه‌ی صنعتی
+W|le périphérique|کمربندی
+W|le boulevard|بلوار
+P|J'habite en banlieue parisienne|من در حومه‌ی پاریس زندگی می‌کنم
+P|Il y a un grand centre commercial près de chez moi|نزدیک خانه‌ام یک مرکز خرید بزرگ هست
+P|Le périphérique est souvent bloqué|کمربندی اغلب بسته است
+@day|ادارات شهر
+N|«La mairie» شهرداری. «Le commissariat» کلانتری. «La caserne» پادگان آتش‌نشانی. «La crèche» مهدکودک. «Le tribunal» دادگاه.
+W|la mairie|شهرداری
+W|le commissariat|کلانتری
+W|la caserne|پادگان
+W|la crèche|مهدکودک
+W|le tribunal|دادگاه
+W|la préfecture|استانداری
+W|le cimetière|قبرستان
+P|La mairie est ouverte jusqu'à dix-sept heures|شهرداری تا ساعت هفده باز است
+P|Je dois aller au commissariat|باید به کلانتری بروم
+P|Les enfants vont à la crèche|بچه‌ها به مهدکودک می‌روند
+@day|کشاورزی
+N|«L'agriculteur» کشاورز است. «La ferme» مزرعه. «Le champ» زمین کشاورزی. «Le potager» باغچه‌ی سبزی.
+W|l'agriculteur|کشاورز
+W|la ferme|مزرعه
+W|le champ|زمین کشاورزی
+W|la récolte|برداشت
+W|le tracteur|تراکتور
+W|le bétail|دام
+W|le potager|باغچه‌ی سبزی
+P|L'agriculteur travaille dans ses champs|کشاورز در زمین‌هایش کار می‌کند
+P|La récolte a lieu en automne|برداشت در پاییز انجام می‌شود
+P|Mon grand-père avait un potager|پدربزرگم یک باغچه‌ی سبزی داشت
+@day|اقدام کردن
+N|«Agir» یعنی عمل کردن. «Sensibiliser» یعنی آگاه کردن. «Réduire» کم کردن. «Réutiliser» دوباره استفاده کردن. «Planter» کاشتن.
+W|agir|اقدام کردن
+W|préserver|حفظ کردن
+W|sensibiliser|آگاه کردن
+W|réduire|کاهش دادن
+W|réutiliser|دوباره استفاده کردن
+W|planter|کاشتن
+W|s'engager|متعهد شدن
+P|Il faut agir maintenant|باید همین حالا اقدام کرد
+P|Nous voulons réduire notre consommation|ما می‌خواهیم مصرفمان را کاهش دهیم
+P|Elle plante un arbre chaque année|او هر سال یک درخت می‌کارد
+@unit|37|احساس و روابط|دوستی، عشق، دعوا و آشتی|❤|B1
+@day|عشق
+N|«Tomber amoureux» یعنی عاشق شدن. «Un baiser» بوسه. «La rupture» جدایی. «L'amoureux» عاشق (مرد).
+W|l'amour|عشق
+W|tomber amoureux|عاشق شدن
+W|le baiser|بوسه
+W|la tendresse|لطافت
+W|la passion|شور
+W|l'amoureux|عاشق
+W|la rupture|جدایی
+P|Il est tombé amoureux d'elle|او عاشقش شد
+P|L'amour rend heureux|عشق انسان را خوشبخت می‌کند
+P|Elle parle avec tendresse|او با لطافت صحبت می‌کند
+@day|دوستی
+N|«Fidèle» وفادار، «sincère» صادق، «loyal» وفادار و درستکار، «jaloux» حسود یا رشک‌ورز. «La confiance» اعتماد.
+W|l'amitié|دوستی
+W|la confiance|اعتماد
+W|fidèle|وفادار
+W|sincère|صمیمی (صادق)
+W|loyal|جوانمرد
+W|jaloux|حسود
+W|la jalousie|حسادت
+P|Une vraie amitié est précieuse|دوستی واقعی ارزشمند است
+P|J'ai confiance en lui|به او اعتماد دارم
+P|Elle est une amie sincère|او دوست صمیمی است
+@day|احساسات پیچیده
+N|«La honte» یعنی شرم و «la fierté» یعنی غرور مثبت. «La nostalgie» دلتنگی برای گذشته. «La solitude» تنهایی.
+W|la joie|شادی
+W|la colère|خشم
+W|l'angoisse|دلهره
+W|la honte|شرم
+W|la fierté|افتخار
+W|la nostalgie|دلتنگی گذشته
+W|la solitude|تنهایی
+P|Il pleure de joie|او از شادی گریه می‌کند
+P|J'ai de la nostalgie pour mon enfance|من برای کودکی‌ام دلتنگی دارم
+P|Elle ressent beaucoup de fierté|او احساس افتخار زیادی دارد
+@day|شخصیت
+N|«Têtu» یعنی لجباز. «Égoïste» یعنی خودخواه. «Généreux» یعنی بخشنده. «Courageux» یعنی شجاع. «Curieux» یعنی کنجکاو.
+W|courageux|شجاع
+W|patient|صبور
+W|généreux|بخشنده
+W|égoïste|خودخواه
+W|têtu|لجباز
+W|curieux|کنجکاو
+W|sérieux|جدی
+P|Mon grand-père est très généreux|پدربزرگم خیلی بخشنده است
+P|Il est têtu comme un mulet|او مثل قاطر لجباز است
+P|Les enfants sont souvent curieux|بچه‌ها اغلب کنجکاو هستند
+@day|اختلاف
+N|«Se disputer» دعوا کردن. «Se réconcilier» آشتی کردن. «Pardonner» بخشیدن. «S'excuser» عذرخواهی کردن. «Un malentendu» سوءتفاهم.
+W|la dispute|دعوا
+W|se disputer|دعوا کردن
+W|se réconcilier|آشتی کردن
+W|pardonner|بخشیدن
+W|s'excuser|عذرخواهی کردن
+W|le malentendu|سوءتفاهم
+W|le conflit|درگیری
+P|Nous nous sommes disputés hier soir|دیشب با هم دعوا کردیم
+P|Je m'excuse pour mon erreur|بابت اشتباهم عذرخواهی می‌کنم
+P|Ils se sont réconciliés|آن‌ها آشتی کردند
+@day|حمایت از دیگران
+N|«Consoler» تسلی دادن. «Encourager» تشویق کردن. «Rassurer» آرام کردن. «Se confier» یعنی راز دل گفتن. «Le soutien» یعنی پشتیبانی.
+W|consoler|تسلی دادن
+W|encourager|تشویق کردن
+W|rassurer|اطمینان دادن
+W|se confier|درددل کردن
+W|le conseil|توصیه
+W|le soutien|پشتیبانی
+W|la compréhension|درک
+P|Mes amis m'ont beaucoup soutenu|دوستانم خیلی از من حمایت کردند
+P|Elle encourage son fils|او پسرش را تشویق می‌کند
+P|J'ai besoin de ton conseil|به توصیه‌ی تو نیاز دارم
+@day|رشد و سن
+N|«Grandir» بزرگ شدن. «Élever» تربیت کردن. «L'adolescence» نوجوانی. «La maturité» پختگی. «La vieillesse» پیری. «La fratrie» خواهر و برادرها.
+W|grandir|بزرگ شدن
+W|élever|بزرگ کردن (فرزند)
+W|l'adolescence|نوجوانی
+W|la maturité|پختگی
+W|la vieillesse|پیری
+W|l'attachement|دلبستگی
+W|la fratrie|خواهر و برادرها
+P|Les enfants grandissent vite|بچه‌ها زود بزرگ می‌شوند
+P|Ils ont élevé trois enfants|آن‌ها سه فرزند بزرگ کرده‌اند
+P|L'attachement entre frère et sœur est fort|دلبستگی بین برادر و خواهر قوی است
+@day|ازدواج و جدایی
+N|«Se marier» ازدواج کردن. «Divorcer» طلاق گرفتن. «La lune de miel» ماه عسل. «Le conjoint» همسر (بدون جنسیت). «Les fiançailles» نامزدی.
+W|se marier|ازدواج کردن
+W|divorcer|طلاق گرفتن
+W|se séparer|جدا شدن
+W|la lune de miel|ماه عسل
+W|le conjoint|همسر
+W|les fiançailles|نامزدی
+W|le veuf|مرد بیوه
+P|Ils se marient en juin|آن‌ها در ژوئن ازدواج می‌کنند
+P|Leur lune de miel était à Venise|ماه عسل آن‌ها در ونیز بود
+P|Il vit seul depuis son divorce|او از زمان طلاق تنها زندگی می‌کند
+@day|نوشتن نامه‌ی دوستانه
+N|شروع: «Cher Paul» (مذکر) یا «Chère Marie». پایان: «Amicalement»، «À très bientôt»، «Je t'embrasse» (دوستانه)، «Bises» (محاوره).
+W|cher ami|دوست عزیز
+W|chère amie|دوست عزیز (زن)
+W|amicalement|با دوستی
+W|je t'embrasse|می‌بوسمت
+W|bises|بوسه‌ها
+W|à très bientôt|به‌زودی می‌بینمت
+W|avec toute mon amitié|با تمام دوستی‌ام
+P|Cher Paul merci pour ta lettre|پل عزیز ممنون از نامه‌ات
+P|Je t'embrasse fort|محکم می‌بوسمت
+P|À très bientôt chez moi|به‌زودی خانه‌ی من

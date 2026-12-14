@@ -1,0 +1,436 @@
+@unit|5|خانواده و دوستان|اعضای خانواده، دوستان و آشنایی‌ها|👨‍👩‍👧|A1
+@day|خانواده‌ی نزدیک
+N|بیشتر کلمه‌های خانواده جنس دارند: le père (پدر) مذکر و la mère (مادر) مؤنث. «Les parents» یعنی پدر و مادر، نه فامیل!
+W|la famille|خانواده
+W|le père|پدر
+W|la mère|مادر
+W|le frère|برادر
+W|la sœur|خواهر
+W|les parents|پدر و مادر
+W|l'enfant|کودک / فرزند
+P|Voici ma famille|این خانواده‌ی من است
+P|Mon père et ma mère sont ici|پدر و مادرم اینجا هستند
+P|J'ai un frère et une sœur|من یک برادر و یک خواهر دارم
+@day|فامیل
+N|«Oncle» و «tante» مثل فارسی بین پدری و مادری فرقی نمی‌گذارند: tante یعنی عمه یا خاله و oncle یعنی عمو یا دایی.
+W|le grand-père|پدربزرگ / پدربزرگ مادری
+W|la grand-mère|مادربزرگ
+W|les grands-parents|پدربزرگ و مادربزرگ
+W|l'oncle|عمو یا دایی
+W|la tante|عمه یا خاله
+W|le cousin|پسرعمو / پسرخاله / پسردایی
+W|la cousine|دخترعمو / دخترخاله / دخترداییم
+P|Mon grand-père habite à Paris|پدربزرگم در پاریس زندگی می‌کند
+P|Ma tante s'appelle Marie|اسم خاله‌ام ماری است
+P|Mon oncle est médecin|دایی‌ام پزشک است
+@day|دوستان و همسایه‌ها
+N|«Un ami» یعنی دوست پسر یا دوست مرد و «une amie» دوست زن. «Mon petit ami» به معنای دوست‌پسر (رابطه‌ی عاطفی) است، پس مراقب باش.
+W|l'ami|دوست (مرد)
+W|l'amie|دوست (زن)
+W|le copain|رفیق (مرد)
+W|la copine|رفیق (زن)
+W|le voisin|همسایه (مرد)
+W|la voisine|همسایه (زن)
+W|le collègue|همکار
+P|Voici mon ami Paul|این دوستم پل است
+P|Ma voisine est très gentille|همسایه‌ام خیلی مهربان است
+P|Mon collègue est ici|همکارم اینجاست
+@day|مال من، مال تو
+N|صفت ملکی با اسمِ بعد از خودش مطابقت دارد، نه با صاحبش: mon frère، ma sœur، mes parents. قبل از اسم مؤنثی که با مصوت شروع می‌شود هم «mon» می‌آید: mon amie.
+W|mon|مال من (مذکر)
+W|ma|مال من (مؤنث)
+W|mes|مال من (جمع)
+W|ton|مال تو (مذکر)
+W|ta|مال تو (مؤنث)
+W|notre|مال ما (مفرد)
+W|votre|مال شما (مفرد)
+P|Mon frère et ma sœur|برادرم و خواهرم
+P|Ta mère est ici|مادرت اینجاست
+P|Notre famille est grande|خانواده‌ی ما بزرگ است
+@day|مال او، مال آن‌ها
+N|«Son/sa/ses» هم «مال او (مرد)» هم «مال او (زن)» است؛ جنس صاحب مهم نیست، جنس چیزِ مالکیت مهم است: son frère = برادرش (هر دو).
+W|son|مال او (مذکر)
+W|sa|مال او (مؤنث)
+W|ses|مال او (جمع)
+W|leur|مال آن‌ها (مفرد)
+W|leurs|مال آن‌ها (جمع)
+W|tes|مال تو (جمع)
+W|vos|مال شما (جمع)
+P|Son frère s'appelle Paul|برادرش پل نام دارد
+P|Leurs enfants sont ici|فرزندانشان اینجا هستند
+P|Sa sœur habite en Suisse|خواهرش در سوئیس زندگی می‌کند
+@day|مرد، زن، پسر، دختر
+N|«Fille» دو معنی دارد: دختر (در برابر پسر) و دختر (در برابر پدر و مادر). «Fils» یعنی پسر و s آخرش تلفظ می‌شود: «فیس».
+W|l'homme|مرد
+W|la femme|زن
+W|le garçon|پسر بچه
+W|la fille|دختر
+W|le fils|پسر (فرزند)
+W|le bébé|نوزاد
+W|l'adulte|بزرگسال
+P|Le garçon et la fille sont frère et sœur|پسر و دختر برادر و خواهرند
+P|J'ai un fils et une fille|من یک پسر و یک دختر دارم
+P|La femme est ma mère|آن زن مادر من است
+@day|زوج‌ها و رابطه‌ها
+N|«Le mari» شوهر و «l'épouse» یا «la femme» همسر زن است. «Jumeau» و «jumelle» دوقلوی پسر و دختر هستند.
+W|le mari|شوهر
+W|l'épouse|همسر (زن)
+W|le couple|زوج
+W|le fiancé|نامزد (مرد)
+W|la fiancée|نامزد (زن)
+W|le jumeau|دوقلو (پسر)
+W|la jumelle|دوقلو (دختر)
+P|Voici mon mari et mes enfants|این شوهرم و فرزندانم هستند
+P|Elle est ma fiancée|او نامزد من است
+P|Ils sont jumeaux|آن‌ها دوقلو هستند
+@day|سن و ترتیب تولد
+N|«Aîné» بزرگ‌ترین فرزند و «cadet» کوچک‌ترین است؛ برای مؤنث e می‌گیرند: ma sœur aînée، ma sœur cadette.
+W|l'âge|سن
+W|jeune|جوان
+W|vieux|پیر
+W|aîné|بزرگ‌تر (فرزند)
+W|cadet|کوچک‌تر (فرزند)
+W|l'adolescent|نوجوان
+W|la naissance|تولد
+P|Mon frère aîné a trente ans|برادر بزرگم سی سال دارد
+P|Ma sœur cadette est jeune|خواهر کوچکم جوان است
+P|Mon grand-père est vieux|پدربزرگم پیر است
+@day|آشنا شدن
+N|«Connaître» برای آدم‌ها و جاهایی است که می‌شناسی: je connais Paul. «Rencontrer» یعنی برای اولین بار دیدن یا ملاقات کردن.
+W|rencontrer|ملاقات کردن
+W|présenter|معرفی کردن
+W|inviter|دعوت کردن
+W|connaître|شناختن
+W|retrouver|دوباره دیدن
+W|l'invité|مهمان
+W|le rendez-vous|قرار ملاقات
+P|Je voudrais vous présenter ma famille|می‌خواهم خانواده‌ام را به شما معرفی کنم
+P|Nous invitons nos amis|ما دوستانمان را دعوت می‌کنیم
+P|J'ai rendez-vous avec mon cousin|من با پسرعمویم قرار دارم
+@unit|6|رنگ‌ها و توصیف|توصیف آدم‌ها و چیزها|🎨|A1
+@day|رنگ‌های اصلی
+N|رنگ‌ها صفت‌اند و بعد از اسم می‌آیند: une voiture rouge. اگر اسم مؤنث باشد معمولاً e می‌گیرند: vert ← verte.
+W|rouge|قرمز
+W|bleu|آبی
+W|vert|سبز
+W|jaune|زرد
+W|noir|سیاه
+W|blanc|سفید
+W|gris|خاکستری
+P|Le ciel est bleu|آسمان آبی است
+P|La pomme est rouge|سیب قرمز است
+P|Le café est noir|قهوه سیاه است
+@day|رنگ‌های بیشتر
+N|رنگ‌هایی که از اسم آمده‌اند مثل «orange» و «marron» ثابت‌اند و جمع هم نمی‌گیرند: des chaussures marron.
+W|orange|نارنجی
+W|rose|صورتی
+W|violet|بنفش
+W|marron|قهوه‌ای
+W|beige|کرم
+W|doré|طلایی
+W|argenté|نقره‌ای
+P|Ma voiture est grise|ماشین من خاکستری است
+P|Le livre est marron|کتاب قهوه‌ای است
+P|La banane est jaune|موز زرد است
+@day|اندازه و شکل
+N|«Grand» هم بزرگ و هم بلندقد است. مؤنث بیشتر صفت‌ها با e ساخته می‌شود: grand ← grande، petit ← petite.
+W|grand|بزرگ / بلند
+W|petit|کوچک
+W|long|دراز
+W|court|کوتاه
+W|large|پهن
+W|étroit|باریک
+W|énorme|غول‌پیکر
+P|La maison est grande|خانه بزرگ است
+P|Le livre est court|کتاب کوتاه است
+P|La table est large|میز پهن است
+@day|ظاهر
+N|«Beau» برای مؤنث «belle» می‌شود و قبل از اسم مذکرِ مصوت‌دار «bel»: un bel homme. «Gros» اگر برای آدم‌ها گفته شود ممکن است توهین‌آمیز باشد.
+W|beau|زیبا (مذکر)
+W|joli|قشنگ
+W|laid|زشت
+W|mince|لاغر
+W|gros|چاق / درشت
+W|fort|قوی
+W|élégant|شیک
+P|Elle est belle|او زیبا است
+P|Il est grand et fort|او بلندقد و قوی است
+P|Le jardin est joli|باغ قشنگ است
+@day|شخصیت
+N|بیشتر صفت‌هایی که به e ختم می‌شوند برای مذکر و مؤنث یکی‌اند: drôle، timide، sympa. «Sympa» محاوره‌ای است و تغییر نمی‌کند.
+W|gentil|مهربان
+W|méchant|بدجنس
+W|sympa|دوست‌داشتنی
+W|timide|خجالتی
+W|drôle|بامزه
+W|intelligent|باهوش
+W|paresseux|تنبل
+P|Il est très gentil|او خیلی مهربان است
+P|Elle est timide|او خجالتی است
+P|Mon ami est drôle|دوستم بامزه است
+@day|حال و احساس
+N|«Être» + صفت حال را می‌گوید: je suis fatigué. برای زن e اضافه می‌کنیم: je suis fatiguée؛ تلفظش فرقی نمی‌کند.
+W|content|راضی
+W|triste|غمگین
+W|fatigué|خسته
+W|heureux|خوشبخت
+W|calme|آرام
+W|nerveux|عصبی
+W|surpris|متعجب
+P|Je suis fatigué|من خسته‌ام
+P|Elle est contente|او راضی است
+P|Nous sommes tristes|ما غمگین هستیم
+@day|ویژگی‌های روزمره
+N|«Facile» و «difficile» برای مذکر و مؤنث یکی‌اند. «Ancien» وقتی قبل از اسم بیاید یعنی «سابق» و بعد از اسم یعنی «قدیمی».
+W|nouveau|جدید
+W|ancien|قدیمی
+W|propre|تمیز
+W|sale|کثیف
+W|facile|آسان
+W|difficile|سخت
+W|important|مهم
+P|La leçon est facile|درس آسان است
+P|Le livre est nouveau|کتاب جدید است
+P|La table est propre|میز تمیز است
+@day|قیدهای شدت
+N|«Très» قبل از صفت می‌آید: très grand. «Trop» یعنی بیش از اندازه و حس منفی دارد؛ «assez» یعنی «کافی» یا «نسبتاً».
+W|trop|بیش از حد
+W|assez|نسبتاً
+W|vraiment|واقعاً
+W|tout à fait|کاملاً
+W|pas du tout|اصلاً
+W|presque|تقریباً
+W|plutôt|بیشتر
+P|Le café est trop chaud|قهوه بیش از حد داغ است
+P|Elle est assez grande|او نسبتاً بلندقد است
+P|Je ne suis pas du tout fatigué|من اصلاً خسته نیستم
+@day|این است، آن است
+N|«C'est» یعنی «این است» و برای معرفی چیزها به کار می‌رود: c'est un livre. «Il est» برای توصیف: il est grand. «Mais» اما و «ou» یا است.
+W|c'est|این است
+W|ce n'est pas|این نیست
+W|mais|اما
+W|ou|یا
+W|avec|با
+W|sans|بدون
+W|pour|برای
+P|C'est un grand garçon|او پسر قدبلندی است
+P|Ce n'est pas facile mais c'est intéressant|آسان نیست اما جالب است
+P|Un café avec du lait ou sans sucre|یک قهوه با شیر یا بدون شکر
+@unit|7|روزها، ماه‌ها و ساعت|هفته، سال، فصل‌ها و ساعت|📅|A1
+@day|روزهای هفته
+N|در فرانسه هفته از دوشنبه شروع می‌شود (در ایران از شنبه). نام روزها و ماه‌ها با حرف کوچک نوشته می‌شود. «Le lundi» یعنی «دوشنبه‌ها».
+W|lundi|دوشنبه
+W|mardi|سه‌شنبه
+W|mercredi|چهارشنبه
+W|jeudi|پنجشنبه
+W|vendredi|جمعه
+W|samedi|شنبه
+W|dimanche|یکشنبه
+P|Aujourd'hui c'est lundi|امروز دوشنبه است
+P|Demain c'est mardi|فردا سه‌شنبه است
+P|Je suis ici le jeudi|من پنجشنبه‌ها اینجا هستم
+@day|امروز، فردا، دیروز
+N|«Hier c'était dimanche» یعنی «دیروز یکشنبه بود». برای گذشته معمولاً از c'était استفاده می‌کنیم. «Après-demain» یعنی پس‌فردا.
+W|aujourd'hui|امروز
+W|demain|فردا
+W|hier|دیروز
+W|après-demain|پس‌فردا
+W|avant-hier|پریروز
+W|la semaine|هفته
+W|le week-end|آخر هفته
+P|Hier c'était dimanche|دیروز یکشنبه بود
+P|Après-demain c'est jeudi|پس‌فردا پنجشنبه است
+P|La semaine commence lundi|هفته از دوشنبه شروع می‌شود
+@day|ماه‌ها (۱)
+N|نام ماه‌ها مثل فارسی نیست و ترکیب «en + ماه» می‌گوییم: en mars. «Mars» آخرش s تلفظ می‌شود: «مارس».
+W|janvier|ژانویه
+W|février|فوریه
+W|mars|مارس
+W|avril|آوریل
+W|mai|مه
+W|juin|ژوئن
+W|juillet|ژوئیه
+P|Mon anniversaire est en mars|تولد من در مارس است
+P|Le mois de février est court|ماه فوریه کوتاه است
+P|Nous voyageons en juin|ما در ژوئن سفر می‌کنیم
+@day|ماه‌ها (۲)
+N|برای تاریخ از عدد معمولی استفاده می‌کنیم و فقط روز اول ماه «premier» است: le premier mai، le deux mai.
+W|août|اوت
+W|septembre|سپتامبر
+W|octobre|اکتبر
+W|novembre|نوامبر
+W|décembre|دسامبر
+W|le mois|ماه (واحد زمان)
+W|l'année|سال
+P|L'année finit en décembre|سال در دسامبر تمام می‌شود
+P|Octobre est un bon mois|اکتبر ماه خوبی است
+P|Nous partons en août|ما در اوت می‌رویم
+@day|فصل‌ها
+N|«L'été» تابستان و «l'hiver» زمستان است. با فصل‌ها «en» به کار می‌رود، جز بهار: au printemps، en été، en automne، en hiver.
+W|le printemps|بهار
+W|l'été|تابستان
+W|l'automne|پاییز
+W|l'hiver|زمستان
+W|la saison|فصل
+W|la date|تاریخ
+W|le jour|روز
+P|L'été est chaud|تابستان گرم است
+P|J'aime le printemps|من بهار را دوست دارم
+P|Quelle saison préférez-vous|کدام فصل را ترجیح می‌دهید؟
+@day|ساعت
+N|«Il est midi» ظهر و «il est minuit» نیمه‌شب است. فرانسوی‌ها «heure» را حتی وقتی ساعت یک است جمع نمی‌بندند: une heure، ولی deux heures.
+W|l'heure|ساعت (زمان)
+W|la minute|دقیقه
+W|la seconde|ثانیه
+W|midi|ظهر
+W|minuit|نیمه‌شب
+W|le quart d'heure|ربع ساعت
+W|la montre|ساعت مچی
+P|Quelle heure est-il|ساعت چند است؟
+P|Il est midi|ظهر است
+P|Il est dix heures et quart|ساعت ده و ربع است
+@day|ساعت را بگو
+N|«Et demie» یعنی «و نیم» و «moins le quart» یعنی «به ربع مانده»: il est trois heures moins le quart = ساعت سه‌ونیم به ربع مانده، یعنی ۲:۴۵.
+W|et demie|و نیم
+W|moins le quart|به ربع مانده
+W|pile|سر ساعت
+W|en retard|دیر
+W|en avance|زود رسیده
+W|à l'heure|به‌موقع
+W|tôt|زود
+P|Il est trois heures et demie|ساعت سه و نیم است
+P|Je suis en retard|من دیر کرده‌ام
+P|Le train arrive à huit heures pile|قطار سر ساعت هشت می‌رسد
+@day|بخش‌های روز
+N|«Le matin» یعنی صبح و «la matinée» یعنی تمام مدت صبح؛ همین فرق بین «le soir» و «la soirée»، «le jour» و «la journée» هم هست.
+W|le matin|صبح
+W|l'après-midi|بعدازظهر
+W|le soir|عصر / شب
+W|la nuit|شب (تاریکی)
+W|la journée|طول روز
+W|la soirée|طول شب
+W|tous les jours|هر روز
+P|Je travaille le matin|من صبح‌ها کار می‌کنم
+P|Nous mangeons à midi|ما ظهر غذا می‌خوریم
+P|Le soir je lis un livre|شب‌ها کتاب می‌خوانم
+@day|چه وقت؟
+N|قیدهای تکرار بعد از فعل می‌آیند: je vais souvent au marché. «Ne ... jamais» مثل «ne ... pas» منفی ساز است.
+W|quand|کی
+W|à quelle heure|ساعت چند
+W|souvent|اغلب
+W|parfois|گاهی
+W|toujours|همیشه
+W|jamais|هرگز
+W|déjà|قبلاً
+P|Quand est ton anniversaire|تولدت کی است؟
+P|À quelle heure commence le cours|کلاس ساعت چند شروع می‌شود؟
+P|Je ne suis jamais en retard|من هرگز دیر نمی‌کنم
+@unit|8|شهر و آدرس|راه پرسیدن و جاهای شهر|🏙|A1
+@day|شهر و خیابان
+N|«Ville» شهر و «village» روستا است. «Centre-ville» یعنی مرکز شهر و همیشه با خط تیره نوشته می‌شود.
+W|la ville|شهر
+W|la rue|خیابان
+W|la place|میدان
+W|le quartier|محله
+W|le centre-ville|مرکز شهر
+W|le village|روستا
+W|le pont|پل
+P|J'habite dans une petite ville|من در یک شهر کوچک زندگی می‌کنم
+P|La place est très belle|میدان خیلی زیبا است
+P|Le village est calme|روستا آرام است
+@day|ساختمان‌های مهم
+N|«La poste» یعنی اداره‌ی پست. «L'hôpital» با h بی‌صدا شروع می‌شود، پس «l'» می‌گیرد: l'hôpital.
+W|l'école|مدرسه
+W|la banque|بانک
+W|la poste|اداره‌ی پست
+W|l'hôpital|بیمارستان
+W|la pharmacie|داروخانه
+W|le restaurant|رستوران
+W|l'hôtel|هتل
+P|Où est la poste|اداره‌ی پست کجاست؟
+P|La pharmacie est ici|داروخانه اینجاست
+P|L'hôtel est grand|هتل بزرگ است
+@day|مغازه‌ها
+N|اغلب پسوند «-erie» فروشگاه را نشان می‌دهد: boulangerie (نانوایی)، boucherie (قصابی)، librairie (کتاب‌فروشی). «Librairie» کتاب‌فروشی است نه کتابخانه!
+W|la boulangerie|نانوایی
+W|la boucherie|قصابی
+W|le supermarché|سوپرمارکت
+W|le marché|بازار
+W|la librairie|کتاب‌فروشی
+W|la boutique|مغازه‌ی کوچک
+W|le magasin|فروشگاه
+P|Je vais à la boulangerie|من به نانوایی می‌روم
+P|Le supermarché est ouvert|سوپرمارکت باز است
+P|Où est la librairie|کتاب‌فروشی کجاست؟
+@day|وسیله‌ی نقلیه
+N|با وسیله‌ی عمومی «prendre» می‌گوییم: je prends le bus. برای دوچرخه و پا حرف اضافه «à» می‌آید: à vélo، à pied.
+W|le bus|اتوبوس
+W|le métro|مترو
+W|le tram|تراموا
+W|la voiture|ماشین
+W|le vélo|دوچرخه
+W|le taxi|تاکسی
+W|l'arrêt|ایستگاه (توقف)
+P|Je prends le bus|من اتوبوس می‌گیرم
+P|L'arrêt de bus est ici|ایستگاه اتوبوس اینجاست
+P|Il va au travail à vélo|او با دوچرخه سر کار می‌رود
+@day|چپ و راست
+N|«À gauche» چپ و «à droite» راست است. «Tout droit» یعنی مستقیم و همیشه جدا نوشته می‌شود.
+W|à gauche|سمت چپ
+W|à droite|سمت راست
+W|tout droit|مستقیم
+W|devant|جلوی
+W|derrière|پشت
+W|à côté de|کنار
+W|en face de|روبه‌روی
+P|La banque est à droite|بانک سمت راست است
+P|La poste est en face de l'école|اداره‌ی پست روبه‌روی مدرسه است
+P|Continuez tout droit|مستقیم ادامه بدهید
+@day|نزدیک و دور
+N|بعد از «de» اگر «le» بیاید «du» می‌شود: près du centre. اگر «les» بیاید «des» می‌شود: près des magasins.
+W|près de|نزدیک
+W|loin de|دور از
+W|entre|بین
+W|sur|روی
+W|sous|زیر
+W|dans|داخل
+W|au coin de|سر گوشه‌ی
+P|Le restaurant est près de la gare|رستوران نزدیک ایستگاه قطار است
+P|L'hôtel est loin du centre|هتل از مرکز دور است
+P|Le café est entre la banque et la poste|کافه بین بانک و اداره‌ی پست است
+@day|فعل رفتن
+N|«Aller» بی‌قاعده است: je vais، tu vas، il va، nous allons، vous allez، ils vont. با آن آینده‌ی نزدیک هم می‌سازیم: je vais manger.
+W|aller|رفتن
+W|je vais|من می‌روم
+W|tu vas|تو می‌روی
+W|il va|او می‌رود
+W|nous allons|ما می‌رویم
+W|vous allez|شما می‌روید
+W|ils vont|آن‌ها می‌روند
+P|Je vais au marché|من به بازار می‌روم
+P|Nous allons à la pharmacie|ما به داروخانه می‌رویم
+P|Où allez-vous|شما کجا می‌روید؟
+@day|به، در، نزد
+N|«À + le» می‌شود «au» و «à + les» می‌شود «aux»: je vais au cinéma، nous allons aux États-Unis. «Chez» یعنی «خانه‌ی کسی».
+W|au|به (مذکر)
+W|à la|به (مؤنث)
+W|à l'|به (پیش از مصوت)
+W|aux|به (جمع)
+W|chez|خانه‌ی / نزد
+W|en ville|در شهر
+W|à pied|پیاده
+P|Je vais chez mon ami|من به خانه‌ی دوستم می‌روم
+P|Nous allons au cinéma à pied|ما پیاده به سینما می‌رویم
+P|Elle va à l'école en bus|او با اتوبوس به مدرسه می‌رود
+@day|راه پرسیدن
+N|برای راه پرسیدن با «Excusez-moi» شروع کن. دستورها صیغه‌ی «vous» امری‌اند: tournez، traversez، continuez.
+W|tourner|پیچیدن
+W|traverser|عبور کردن
+W|continuer|ادامه دادن
+W|le feu|چراغ راهنما
+W|le carrefour|چهارراه
+W|le plan|نقشه
+W|la direction|جهت
+P|Excusez-moi où est la gare|ببخشید، ایستگاه قطار کجاست؟
+P|Tournez à gauche au carrefour|در چهارراه به چپ بپیچید
+P|Traversez la rue puis continuez tout droit|از خیابان رد شوید و بعد مستقیم ادامه دهید

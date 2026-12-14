@@ -86,43 +86,69 @@ object Gen {
 
     fun match(items: List<Item>): Ex.Match = Ex.Match(items.first().id, items)
 
-    /** Builds the exercises for one lesson (about 13–14 questions). */
-    fun buildLesson(def: LessonDef): List<Ex> {
-        val unit = Course.units[def.unit - 1]
-        return if (def.phraseLesson) {
+    /** One random exercise for a word or phrase the learner already met. */
+    fun single(item: Item): Ex {
+        val unit = Course.unit(item.unit)
+        return if (item.phrase) {
             val pool = unit.phrases
-            val a = def.items.map { frToFa(it, pool) }.shuffled()
-            val b = def.items.map { tiles(it, pool) }.shuffled()
-            val c = def.items.shuffled().take(2).map { listen(it, pool) }
-            a + b + c
+            if (Random.nextBoolean()) tiles(item, pool) else frToFa(item, pool)
         } else {
             val pool = unit.vocab
-            val a = def.items.map { frToFa(it, pool) }.shuffled()
-            val b = def.items.mapIndexed { i, item ->
-                if (i % 2 == 0) listen(item, pool) else faToFr(item, pool)
-            }.shuffled()
-            a + match(def.items.take(5)) + b
+            when (Random.nextInt(3)) {
+                0 -> frToFa(item, pool)
+                1 -> faToFr(item, pool)
+                else -> listen(item, pool)
+            }
         }
+    }
+
+    /** Builds one daily lesson (about 16 questions plus up to 3 review questions). */
+    fun buildLesson(def: LessonDef): List<Ex> {
+        if (def.review) return buildReviewDay(def)
+        val unit = Course.unit(def.unit)
+        val vp = unit.vocab
+        val pp = unit.phrases
+        val w = def.words
+        val p = def.phrases
+        val out = mutableListOf<Ex>()
+
+        out.addAll(w.map { frToFa(it, vp) }.shuffled())
+        if (w.size >= 4) out.add(match(w.shuffled().take(5)))
+        out.addAll(w.shuffled().take(4).mapIndexed { i, item ->
+            if (i % 2 == 0) listen(item, vp) else faToFr(item, vp)
+        })
+        out.addAll(p.map { tiles(it, pp) }.shuffled())
+        if (p.isNotEmpty()) out.add(listen(p.random(), pp))
+
+        // A few questions from earlier days keep old words fresh.
+        Progress.practiceItems(8)
+            .filter { it.day != def.day }
+            .take(3)
+            .forEach { out.add(single(it)) }
+        return out
+    }
+
+    /** Every 10th day: a mixed review of the whole unit. */
+    private fun buildReviewDay(def: LessonDef): List<Ex> {
+        val unit = Course.unit(def.unit)
+        val vp = unit.vocab
+        val pp = unit.phrases
+        val words = vp.shuffled().take(10)
+        val phrases = pp.shuffled().take(4)
+        val out = mutableListOf<Ex>()
+        out.addAll(words.take(5).map { frToFa(it, vp) })
+        out.addAll(words.drop(5).mapIndexed { i, item ->
+            if (i % 2 == 0) listen(item, vp) else faToFr(item, vp)
+        })
+        out.shuffle()
+        if (words.size >= 4) out.add(minOf(out.size, 4), match(words.shuffled().take(5)))
+        out.addAll(phrases.map { tiles(it, pp) })
+        return out
     }
 
     /** A review session built from words the learner already met. */
     fun buildPractice(items: List<Item>): List<Ex> {
-        val out = mutableListOf<Ex>()
-        for (item in items) {
-            if (item.phrase) {
-                val samePhrases = Course.units[item.unit - 1].phrases
-                out.add(if (Random.nextBoolean()) tiles(item, samePhrases) else frToFa(item, samePhrases))
-            } else {
-                val pool = Course.units[item.unit - 1].vocab
-                out.add(
-                    when (Random.nextInt(3)) {
-                        0 -> frToFa(item, pool)
-                        1 -> faToFr(item, pool)
-                        else -> listen(item, pool)
-                    }
-                )
-            }
-        }
+        val out = items.map { single(it) }.toMutableList()
         out.shuffle()
         val vocab = items.filter { !it.phrase }
         if (vocab.size >= 4) {

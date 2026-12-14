@@ -1,0 +1,327 @@
+@unit|29|گذشته‌ی استمراری|توصیف گذشته، عادت‌ها و کودکی|📖|B1
+@day|ساختن imparfait
+N|ریشه: صیغه‌ی nous حال بدون «ons» + پایان‌های -ais، -ais، -ait، -ions، -iez، -aient. مثلاً nous parlons ← je parlais. «Imparfait» برای گذشته‌ی استمراری و توصیف است.
+W|je parlais|صحبت می‌کردم
+W|tu parlais|صحبت می‌کردی
+W|il parlait|او صحبت می‌کرد
+W|nous parlions|صحبت می‌کردیم
+W|vous parliez|صحبت می‌کردید
+W|ils parlaient|آن‌ها صحبت می‌کردند
+W|l'imparfait|گذشته‌ی استمراری
+P|Quand j'étais petit je parlais persan|وقتی کوچک بودم فارسی صحبت می‌کردم
+P|Nous habitions à Téhéran|ما در تهران زندگی می‌کردیم
+P|Elle travaillait dans une école|او در یک مدرسه کار می‌کرد
+@day|être و avoir در گذشته
+N|«Être» تنها فعلی است که ریشه‌اش در imparfait تغییر می‌کند: ét-. بقیه‌ی پایان‌ها یکسان‌اند: j'étais، tu étais، il était، nous étions، vous étiez، ils étaient.
+W|j'étais|بودم
+W|tu étais|بودی
+W|il était|او بود
+W|nous étions|بودیم
+W|vous étiez|بودید
+W|ils étaient|بودند
+W|j'avais|داشتم
+P|J'étais très timide à l'école|در مدرسه خیلی خجالتی بودم
+P|Nous avions un grand jardin|ما باغ بزرگی داشتیم
+P|Ils étaient contents|آن‌ها راضی بودند
+@day|عادت‌های گذشته
+N|قیدهای زمانی مثل «à cette époque» و «dans le temps» همیشه با imparfait می‌آیند چون از وضعیت یا عادتی در گذشته می‌گویند.
+W|à cette époque|در آن دوره
+W|en ce temps-là|در آن زمان
+W|jadis|در قدیم
+W|dans le temps|در گذشته
+W|à l'époque|آن موقع
+W|quand j'étais petit|وقتی کوچک بودم
+W|chaque été|هر تابستان
+P|À cette époque je ne travaillais pas|در آن دوره کار نمی‌کردم
+P|Chaque été nous allions chez ma grand-mère|هر تابستان خانه‌ی مادربزرگم می‌رفتیم
+P|Dans le temps les gens écrivaient des lettres|قدیم‌ها مردم نامه می‌نوشتند
+@day|توصیف گذشته
+N|برای توصیف هوا و صحنه در گذشته فقط از imparfait استفاده می‌شود: il faisait beau، il pleuvait، c'était، il y avait.
+W|il faisait beau|هوا خوب بود
+W|il pleuvait|باران می‌بارید
+W|c'était|این بود
+W|il y avait|وجود داشت
+W|il faisait froid|هوا سرد بود
+W|il neigeait|برف می‌بارید
+W|il y avait du vent|باد می‌وزید
+P|Il faisait beau ce jour-là|آن روز هوا خوب بود
+P|Il y avait beaucoup de monde|آدم‌های زیادی بودند
+P|C'était un très bon repas|غذای خیلی خوبی بود
+@day|فعل‌های حالت
+N|فعل‌های ذهنی و حالتی (penser، vouloir، savoir، croire، pouvoir، devoir) معمولاً در imparfait می‌آیند چون حالتی طولانی‌اند.
+W|je pensais|فکر می‌کردم
+W|je voulais|می‌خواستم
+W|je savais|می‌دانستم
+W|je croyais|باور داشتم
+W|je pouvais|می‌توانستم
+W|je devais|باید می‌شدم
+W|je venais|می‌آمدم
+P|Je pensais que tu étais malade|فکر می‌کردم بیمار هستی
+P|Il voulait devenir pilote|او می‌خواست خلبان شود
+P|Nous ne savions pas la réponse|ما جواب را نمی‌دانستیم
+@day|کودکی
+N|«L'enfance» یعنی دوران کودکی. «Le jouet» اسباب‌بازی. «La cour de récréation» حیاط مدرسه. در فرانسه معمولاً «la maternelle» پیش‌دبستانی است.
+W|l'enfance|کودکی
+W|la jeunesse|جوانی
+W|le jouet|اسباب‌بازی
+W|la poupée|عروسک
+W|la cour de récréation|حیاط مدرسه
+W|le grenier|اتاق زیرشیروانی
+W|la berceuse|لالایی
+P|Dans mon enfance je jouais dehors|در کودکی‌ام بیرون بازی می‌کردم
+P|Ma mère chantait une berceuse|مادرم لالایی می‌خواند
+P|Nous avions beaucoup de jouets|ما اسباب‌بازی زیادی داشتیم
+@day|قبل و حالا
+N|«Avant» یعنی پیش‌تر و «maintenant» یعنی حالا. «De nos jours» یعنی امروزه. «Évoluer» یعنی تحول یافتن.
+W|avant|پیش‌تر
+W|maintenant|اکنون
+W|de nos jours|امروزه
+W|à présent|در حال حاضر
+W|désormais|از این پس
+W|évoluer|تحول یافتن
+W|la génération|نسل
+P|Avant je n'aimais pas le café|پیش‌تر قهوه را دوست نداشتم
+P|De nos jours tout le monde a un téléphone|امروزه همه تلفن دارند
+P|Les choses ont beaucoup évolué|اوضاع خیلی تغییر کرده است
+@day|منفی در گذشته
+N|منفی در imparfait ساده است: je ne savais pas، il n'était pas là. «Je n'avais jamais» یعنی «هرگز نداشتم».
+W|je ne savais pas|نمی‌دانستم
+W|tu ne venais pas|نمی‌آمدی
+W|il n'était pas là|او آنجا نبود
+W|nous n'avions pas|ما نداشتیم
+W|vous ne pouviez pas|نمی‌توانستید
+W|ils ne voulaient pas|آن‌ها نمی‌خواستند
+W|je n'avais jamais|هرگز نداشتم
+P|Je n'avais jamais vu la mer|من هرگز دریا را ندیده بودم
+P|Il n'y avait pas de métro|مترو وجود نداشت
+P|Ils ne voulaient pas partir|آن‌ها نمی‌خواستند بروند
+@day|در حال انجام
+N|«Être en train de» یعنی «مشغول ... بودن». «Venir de» + مصدر یعنی «تازه ... کرده». «Aller» + مصدر در گذشته یعنی «می‌خواستم ... کنم».
+W|j'étais en train de|مشغول ... بودم
+W|il était en train de|او مشغول ... بود
+W|je venais de|تازه ... کرده بودم
+W|il venait de|او تازه ... کرده بود
+W|j'allais partir|می‌خواستم بروم
+W|elle allait sortir|او می‌خواست بیرون برود
+W|nous étions sur le point de|نزدیک بود که ما
+P|J'étais en train de manger quand tu as appelé|وقتی زنگ زدی مشغول غذا خوردن بودم
+P|Il venait d'arriver|او تازه رسیده بود
+P|J'allais partir à ce moment-là|در آن لحظه می‌خواستم بروم
+@unit|30|گذشته‌ی نقلی یا استمراری؟|روایت داستان با دو زمان گذشته|🎬|B1
+@day|ناگهان
+N|رویدادهای ناگهانی با گذشته‌ی نقلی می‌آیند و با این کلمه‌ها همراه‌اند: soudain، tout à coup، un jour، ce jour-là.
+W|tout à coup|ناگهان
+W|un jour|یک روز
+W|ce jour-là|آن روز
+W|alors|پس / آنگاه
+W|à ce moment-là|در آن لحظه
+W|tout d'un coup|یک‌باره
+W|brusquement|ناگهانی
+P|Tout à coup le téléphone a sonné|ناگهان تلفن زنگ زد
+P|Un jour nous avons visité Rome|یک روز رم را دیدیم
+P|Ce jour-là il pleuvait beaucoup|آن روز باران زیادی می‌بارید
+@day|رویدادها
+N|«Pendant que je dormais, quelqu'un a frappé à la porte»: خواب (imparfait) در پس‌زمینه و کوبیدن در (passé composé) رویداد است.
+W|sonner|زنگ زدن
+W|frapper|در زدن / کوبیدن
+W|éclater|منفجر شدن
+W|se produire|رخ دادن
+W|survenir|ناگهان رخ دادن
+W|casser|شکستن
+W|heurter|برخورد کردن
+P|Pendant que je dormais quelqu'un a frappé|وقتی خواب بودم کسی در زد
+P|Le verre s'est cassé|لیوان شکست
+P|Un accident s'est produit hier|دیروز تصادفی رخ داد
+@day|داستان پلیسی
+N|«Le témoin» شاهد است و «la preuve» دلیل. «L'enquête» یعنی تحقیقات پلیس. این واژه‌ها در گزارش‌های خبری فراوان‌اند.
+W|le voleur|دزد
+W|le cambriolage|سرقت از خانه
+W|l'enquête|تحقیقات
+W|le témoin|شاهد
+W|la victime|قربانی
+W|la preuve|دلیل
+W|l'inspecteur|بازرس
+P|Le voleur est entré par la fenêtre|دزد از پنجره وارد شد
+P|Le témoin a vu l'homme|شاهد مرد را دید
+P|L'inspecteur cherchait des preuves|بازرس دنبال دلیل می‌گشت
+@day|قصه
+N|«Il était une fois» شروع همه‌ی قصه‌های فرانسوی است، یعنی «روزی روزگاری». قصه‌ها معمولاً با imparfait و passé composé یا passé simple نوشته می‌شوند.
+W|il était une fois|روزی روزگاری
+W|le roi|شاه
+W|la reine|ملکه
+W|le prince|شاهزاده
+W|la princesse|شاهزاده خانم
+W|le dragon|اژدها
+W|la sorcière|جادوگر
+P|Il était une fois un roi très sage|روزی روزگاری شاهی بسیار خردمند بود
+P|La princesse vivait dans un château|شاهزاده خانم در قصری زندگی می‌کرد
+P|Le dragon dormait dans la grotte|اژدها در غار خوابیده بود
+@day|ماجرا و شوخی
+N|«Une anecdote» یعنی حکایتی کوتاه از تجربه‌ی شخصی و «une blague» یعنی لطیفه. «Le hasard» یعنی تصادف.
+W|l'anecdote|حکایت
+W|la blague|لطیفه
+W|la surprise|شگفتی
+W|la peur|ترس
+W|le hasard|تصادف
+W|le malheur|بدبختی
+W|le bonheur|خوشبختی
+P|Je vais te raconter une anecdote|می‌خواهم یک حکایت برایت تعریف کنم
+P|Par hasard j'ai rencontré mon ami|اتفاقی دوستم را دیدم
+P|Quelle bonne surprise|چه سورپرایز خوبی
+@day|حس‌های گذشته
+N|«Avoir peur» یعنی ترسیدن و «s'inquiéter» یعنی نگران شدن. «Se fâcher» یعنی عصبانی شدن. «Soupirer» یعنی آه کشیدن.
+W|avoir peur|ترسیدن
+W|s'inquiéter|نگران شدن
+W|se fâcher|عصبانی شدن
+W|pleurer|گریه کردن
+W|sourire|لبخند زدن
+W|crier|فریاد زدن
+W|soupirer|آه کشیدن
+P|Elle a eu très peur|او خیلی ترسید
+P|Il a souri en me voyant|او با دیدن من لبخند زد
+P|Les enfants ont crié de joie|بچه‌ها از شادی فریاد کشیدند
+@day|پیوندها
+N|«Pourtant» و «cependant» هر دو «اما / با این حال» معنا می‌دهند. «Car» یعنی «چون» (نوشتاری) و «donc» یعنی «پس». «En effet» یعنی «در واقع».
+W|pourtant|با این حال
+W|cependant|اما
+W|donc|پس
+W|car|زیرا
+W|puisque|از آنجا که
+W|en effet|در واقع
+W|néanmoins|با وجود این
+P|Il faisait froid pourtant je suis sorti|هوا سرد بود با این حال بیرون رفتم
+P|Il était tard donc nous sommes rentrés|دیر شده بود پس برگشتیم
+P|Elle était malade car elle avait mangé trop|او مریض بود زیرا زیاد خورده بود
+@day|هم‌زمانی با en + ing
+N|«En + participe présent» (-ant) یعنی «در حین»: en marchant (هنگام راه رفتن)، en parlant (هنگام صحبت). پایانش -ant است.
+W|en arrivant|هنگام رسیدن
+W|en partant|هنگام رفتن
+W|en rentrant|هنگام برگشتن
+W|en sortant|هنگام بیرون رفتن
+W|en marchant|هنگام راه رفتن
+W|en parlant|هنگام صحبت
+W|en mangeant|هنگام خوردن
+P|En arrivant j'ai vu mon ami|هنگام رسیدن دوستم را دیدم
+P|Elle chante en cuisinant|او هنگام آشپزی آواز می‌خواند
+P|Il est tombé en descendant l'escalier|او هنگام پایین آمدن از پله‌ها افتاد
+@day|از کی؟ چند وقت؟
+N|«Depuis» برای کاری که هنوز ادامه دارد: j'habite ici depuis trois ans (سه سال است اینجا زندگی می‌کنم). «Il y a» برای کار تمام‌شده.
+W|depuis|از (مدتی که ادامه دارد)
+W|depuis longtemps|از مدت‌ها پیش
+W|il y a longtemps|مدت‌ها پیش
+W|ça fait|مدتی می‌شود
+W|longtemps|مدت طولانی
+W|dès|از همان
+W|il y a peu|به‌تازگی
+P|J'habite ici depuis trois ans|سه سال است اینجا زندگی می‌کنم
+P|Ça fait deux heures que j'attends|دو ساعت است که منتظرم
+P|Je ne l'ai pas vu depuis longtemps|مدت‌هاست او را ندیده‌ام
+@unit|31|وجه شرطی|ادب، آرزو، حسرت و فرض|💭|B1
+@day|ساختن conditionnel
+N|شرطی = ریشه‌ی آینده + پایان‌های imparfait: je parlerais، tu parlerais، il parlerait، nous parlerions، vous parleriez، ils parleraient.
+W|je parlerais|صحبت می‌کردم (شرطی)
+W|tu parlerais|صحبت می‌کردی (شرطی)
+W|il parlerait|او صحبت می‌کرد (شرطی)
+W|nous parlerions|صحبت می‌کردیم (شرطی)
+W|vous parleriez|صحبت می‌کردید (شرطی)
+W|ils parleraient|صحبت می‌کردند (شرطی)
+W|le conditionnel|وجه شرطی
+P|Je parlerais avec lui si je pouvais|اگر می‌توانستم با او صحبت می‌کردم
+P|Nous mangerions au restaurant|ما در رستوران غذا می‌خوردیم
+P|Elle chanterait mieux avec un micro|او با میکروفون بهتر آواز می‌خواند
+@day|مؤدبانه خواستن
+N|شرطی برای درخواست مؤدبانه است: «Pourriez-vous m'aider؟» از «Pouvez-vous» مؤدبانه‌تر است. «J'aimerais» از «je veux» نرم‌تر.
+W|j'aimerais|دوست دارم (مؤدبانه)
+W|pourriez-vous|آیا می‌توانید (مؤدبانه)
+W|auriez-vous|آیا دارید (مؤدبانه)
+W|serait-il possible|آیا ممکن است
+W|je souhaiterais|آرزو دارم
+W|ça vous dérange|مزاحم شما است
+W|je me demandais|می‌خواستم بپرسم
+P|Pourriez-vous m'aider s'il vous plaît|می‌توانید به من کمک کنید لطفاً؟
+P|J'aimerais réserver une table|دوست دارم یک میز رزرو کنم
+P|Serait-il possible de changer de chambre|ممکن است اتاق عوض کنیم؟
+@day|ریشه‌های ویژه
+N|ریشه‌های ویژه‌ی آینده در شرطی هم می‌آیند: je serais، j'aurais، j'irais، je ferais، je viendrais، je pourrais، je devrais.
+W|je serais|می‌بودم
+W|j'aurais|می‌داشتم
+W|j'irais|می‌رفتم
+W|je ferais|انجام می‌دادم
+W|je viendrais|می‌آمدم
+W|je pourrais|می‌توانستم
+W|je devrais|باید می‌کردم
+P|J'irais volontiers avec toi|با کمال میل با تو می‌رفتم
+P|Je pourrais t'aider demain|فردا می‌توانستم کمکت کنم
+P|Tu devrais te reposer|تو باید استراحت کنی
+@day|اگر + استمراری
+N|«Si + imparfait» → conditionnel: Si j'avais de l'argent، je voyagerais. برای موقعیت‌های خیالی یا غیرمحتمل در حال یا آینده است.
+W|si j'avais de l'argent|اگر پول داشتم
+W|si je pouvais|اگر می‌توانستم
+W|si j'étais riche|اگر ثروتمند بودم
+W|si tu venais|اگر می‌آمدی
+W|si nous avions le temps|اگر وقت داشتیم
+W|si c'était possible|اگر ممکن بود
+W|si j'étais toi|اگر جای تو بودم
+P|Si j'avais de l'argent je voyagerais|اگر پول داشتم سفر می‌کردم
+P|Si j'étais toi je resterais ici|اگر جای تو بودم اینجا می‌ماندم
+P|Si nous avions le temps nous visiterions Rome|اگر وقت داشتیم رم را می‌دیدیم
+@day|توصیه کردن
+N|برای توصیه: «Tu devrais» (باید)، «il vaudrait mieux» (بهتر است)، «tu pourrais» (می‌توانی). «À ta place» یعنی «به جای تو».
+W|à ta place|به جای تو
+W|tu devrais|تو باید
+W|il vaudrait mieux|بهتر است
+W|il faudrait|لازم بود
+W|tu pourrais|تو می‌توانی
+W|je te conseille|به تو توصیه می‌کنم
+W|je te suggère|به تو پیشنهاد می‌کنم
+P|À ta place je ne partirais pas|به جای تو نمی‌رفتم
+P|Tu devrais dormir plus|تو باید بیشتر بخوابی
+P|Je te conseille ce restaurant|این رستوران را به تو توصیه می‌کنم
+@day|رؤیا و ثروت
+N|«La loterie» لاتاری است و «la fortune» ثروت. «Le tour du monde» سفر دور دنیا. این‌ها لغات رؤیاهای ما در جملات شرطی‌اند.
+W|la loterie|لاتاری
+W|la fortune|ثروت
+W|le millionnaire|میلیونر
+W|la villa|ویلا
+W|le tour du monde|سفر دور دنیا
+W|le luxe|تجمل
+W|la liberté|آزادی
+P|Si je gagnais à la loterie je ferais le tour du monde|اگر در لاتاری برنده می‌شدم دور دنیا را می‌گشتم
+P|Il aimerait une villa près de la mer|او ویلایی کنار دریا دوست دارد
+P|La liberté est plus importante que l'argent|آزادی از پول مهم‌تر است
+@day|فرض و شرط
+N|«Au cas où» + شرطی: au cas où il pleuvrait. «Sinon» یعنی «وگرنه». «À moins que» + subjonctif یعنی «مگر اینکه».
+W|au cas où|در صورتی که
+W|sinon|وگرنه
+W|à moins que|مگر اینکه
+W|imaginer|تصور کردن
+W|supposer|فرض کردن
+W|dans ce cas|در این صورت
+W|autrement|در غیر این صورت
+P|Prends un parapluie au cas où il pleuvrait|چتر بردار برای اینکه شاید باران بیاید
+P|Imaginons que nous gagnions beaucoup d'argent|فرض کنیم پول زیادی برنده شویم
+P|Dépêche-toi sinon tu seras en retard|عجله کن وگرنه دیر می‌کنی
+@day|حسرت
+N|«J'aurais dû» یعنی «باید می‌کردم (ولی نکردم)». «J'aurais pu» یعنی «می‌توانستم». «Quel dommage» یعنی «چه حیف!».
+W|j'aurais dû|باید می‌کردم (و نکردم)
+W|j'aurais pu|می‌توانستم (و نکردم)
+W|j'aurais aimé|دوست داشتم (و نشد)
+W|si seulement|کاش
+W|quel dommage|چه حیف
+W|hélas|افسوس
+W|trop tard|خیلی دیر
+P|J'aurais dû étudier davantage|باید بیشتر درس می‌خواندم
+P|Si seulement j'avais su|کاش می‌دانستم
+P|Hélas il est trop tard|افسوس خیلی دیر است
+@day|نقل از دیگران
+N|«Selon» و «d'après» یعنی «به گفته‌ی». «Il paraît que» یعنی «می‌گویند». شرطی هم برای خبر تأییدنشده در رسانه‌ها به کار می‌رود.
+W|selon|بر اساس
+W|d'après|به گفته‌ی
+W|il paraît que|به نظر می‌رسد که
+W|on dit que|می‌گویند که
+W|apparemment|ظاهراً
+W|il semble que|به نظر می‌رسد
+W|soi-disant|به اصطلاح
+P|Selon la météo il pleuvra demain|بر اساس پیش‌بینی هوا فردا باران خواهد بارید
+P|On dit que ce restaurant est excellent|می‌گویند این رستوران عالی است
+P|Apparemment le train est en retard|ظاهراً قطار تأخیر دارد
