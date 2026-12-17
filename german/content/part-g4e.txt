@@ -1,0 +1,327 @@
+@unit|38|سلامت و سبک زندگی|تغذیه، خواب، استرس، بیمه و نوبت پزشک|🏃|B1
+@day|تغذیه‌ی سالم
+N|«Ausgewogen» یعنی متعادل. «Die Ernährung» تغذیه است. توصیه‌ی رایج در سوئیس: «fünf Portionen Obst und Gemüse am Tag» (پنج وعده میوه و سبزی در روز).
+W|die Ernährung|تغذیه
+W|ausgewogen|متعادل
+W|die Portion|وعده
+W|die Vitamine|ویتامین‌ها
+W|der Zucker|شکر
+W|das Fett|چربی
+W|die Ballaststoffe|فیبر غذایی
+P|Eine ausgewogene Ernährung ist wichtig|تغذیه‌ی متعادل مهم است
+P|Ich esse täglich fünf Portionen Gemüse|هر روز پنج وعده سبزی می‌خورم
+P|Zu viel Zucker ist ungesund|شکر زیاد ناسالم است
+@day|رژیم و عادت‌ها
+N|«Abnehmen» لاغر شدن و «zunehmen» چاق شدن (فعل‌های جداشدنی). «Die Gewohnheit» یعنی عادت و «sich gewöhnen an» یعنی عادت کردن به.
+W|abnehmen|وزن کم کردن
+W|zunehmen|وزن اضافه کردن
+W|die Schlankheitskur|رژیم لاغری
+W|die Gewohnheit|عادت
+W|fasten|روزه گرفتن
+W|das Gewicht|وزن
+W|übergewichtig|دارای اضافه‌وزن
+P|Ich möchte fünf Kilo abnehmen|می‌خواهم پنج کیلو وزن کم کنم
+P|Gesunde Gewohnheiten brauchen Zeit|عادت‌های سالم به زمان نیاز دارند
+P|Er achtet auf sein Gewicht|او مراقب وزنش است
+@day|ورزش و تناسب
+N|«Die Kondition» توان بدنی و «der Muskel» ماهیچه. سوئیسی‌ها اغلب آخر هفته به کوه می‌روند و این فعالیتی عالی برای تناسب اندام است.
+W|die Kondition|آمادگی جسمانی
+W|der Muskel|ماهیچه
+W|das Training|تمرین
+W|die Ausdauer|استقامت
+W|dehnen|کشش دادن
+W|trainieren|تمرین کردن
+W|fit|سرحال
+P|Ich trainiere dreimal pro Woche|هفته‌ای سه بار تمرین می‌کنم
+P|Wandern verbessert die Kondition|کوه‌پیمایی آمادگی جسمانی را بهتر می‌کند
+P|Nach dem Training dehne ich mich|بعد از تمرین کشش می‌دهم
+@day|خواب
+N|«Der Schlaf» خواب، «einschlafen» به خواب رفتن، «durchschlafen» یک‌سره خوابیدن. بزرگسالان معمولاً به هفت تا نه ساعت خواب نیاز دارند.
+W|der Schlaf|خواب
+W|eindösen|چرت زدن
+W|durchschlafen|یک‌سره خوابیدن
+W|die Schlaflosigkeit|بی‌خوابی
+W|der Albtraum|کابوس
+W|die Bettdecke|لحاف
+W|ausgeschlafen|خوب‌خوابیده
+P|Ich kann abends nicht einschlafen|شب‌ها نمی‌توانم بخوابم
+P|Gestern habe ich gut durchgeschlafen|دیشب خوب و یک‌سره خوابیدم
+P|Heute bin ich völlig ausgeschlafen|امروز کاملاً خوب‌خوابیده‌ام
+@day|استرس
+N|«Der Stress» استرس. «Entspannung» آرامش. «Das Burnout» فرسودگی شغلی. «Abschalten» یعنی ذهن را خاموش کردن (جداشدنی).
+W|der Stress|استرس
+W|abschalten|ذهن را آرام کردن
+W|die Entspannung|آرامش
+W|das Burnout|فرسودگی شغلی
+W|überfordert|ناتوان از پس‌برآمدن
+W|die Belastung|فشار
+W|die Meditation|مدیتیشن
+P|Bei der Arbeit habe ich viel Stress|سر کار استرس زیادی دارم
+P|Am Wochenende kann ich gut abschalten|آخر هفته خوب می‌توانم ذهنم را آرام کنم
+P|Eine Pause tut dir sicher gut|یک استراحت قطعاً به تو خوب است
+@day|بیمه‌ی درمانی
+N|در سوئیس بیمه‌ی درمانی (Krankenkasse) اجباری است و هر شهروند خودش آن را می‌خرد. «Die Franchise» مبلغ اولیه‌ای است که خودت می‌پردازی. «Die Prämie» حق بیمه ماهانه.
+W|die Grundversicherung|بیمه‌ی پایه
+W|die Prämie|حق بیمه
+W|die Zusatzversicherung|بیمه‌ی مکمل
+W|die Kostenbeteiligung|مشارکت در هزینه
+W|der Versicherte|بیمه‌شده
+W|die Police|بیمه‌نامه
+W|die Rückerstattung der Kasse|بازپرداخت بیمه
+P|In der Schweiz ist die Krankenkasse obligatorisch|در سوئیس بیمه‌ی درمانی اجباری است
+P|Die Prämie steigt jedes Jahr|حق بیمه هر سال بالا می‌رود
+P|Wie hoch ist Ihre Franchise|مبلغ مشارکت اولیه‌ی شما چقدر است؟
+@day|نوبت و درمانگاه
+N|«Der Hausarzt» پزشک خانوادگی و «der Facharzt» متخصص. «Einen Termin vereinbaren» یعنی نوبت گرفتن. «Die Apotheke» داروخانه و «das Rezept» نسخه.
+W|der Allgemeinmediziner|پزشک عمومی (رسمی)
+W|der Facharzt|متخصص
+W|einen Termin vereinbaren|نوبت گرفتن
+W|die Verordnung|دستور درمان
+W|die Überweisung|ارجاع
+W|die Sprechstunde|ساعت پذیرش
+W|das Wartezimmer|اتاق انتظار
+P|Ich möchte einen Termin beim Hausarzt vereinbaren|می‌خواهم از پزشک خانوادگی نوبت بگیرم
+P|Der Arzt gab mir ein Rezept|پزشک به من نسخه داد
+P|Im Wartezimmer sassen viele Patienten|در اتاق انتظار بیماران زیادی نشسته بودند
+@day|توضیح علائم
+N|برای توصیف درد: «Ich habe Schmerzen im...» (درد در...). «Seit wann?» یعنی از کی؟. «Wie lange?» یعنی تا کی؟. پزشک این‌ها را می‌پرسد.
+W|das Stechen|درد نیش‌زننده
+W|die Mandelentzündung|التهاب لوزه
+W|die Heiserkeit|گرفتگی صدا
+W|der Ausschlag|جوش‌ها
+W|die Übelkeit|تهوع
+W|der Schwindel|سرگیجه
+W|geschwollen|ورم‌کرده
+P|Ich habe seit drei Tagen Fieber|سه روز است که تب دارم
+P|Mir ist schwindlig und übel|سرگیجه و تهوع دارم
+P|Die Schmerzen sind sehr stark|دردها خیلی شدیدند
+@day|درمان و بهبود
+N|«Die Behandlung» درمان و «die Besserung» بهبود. «Gute Besserung!» یعنی «زود خوب شوی». «Sich erholen» یعنی بهبود یافتن.
+W|die Behandlung|درمان
+W|die Besserung|بهبود
+W|die Kapsel|کپسول
+W|die Salbe|پماد
+W|die Spritze|آمپول
+W|der Verband|باندپیچی
+W|die Genesung|شفا
+P|Gute Besserung und erhol dich gut|زود خوب شوی و خوب بهبود یابی
+P|Nehmen Sie die Tabletten dreimal täglich|قرص‌ها را سه بار در روز بخورید
+P|Die Genesung dauert ein paar Wochen|بهبودی چند هفته طول می‌کشد
+@unit|39|آلمانی حرفه‌ای|رزومه، مصاحبه، ایمیل رسمی و مذاکره|📝|B1
+@day|رزومه
+N|«Der Lebenslauf» رزومه است و در سوئیس معمولاً عکس و تاریخ تولد هم دارد. «Die Berufserfahrung» تجربه‌ی کاری و «die Ausbildung» آموزش حرفه‌ای.
+W|das Curriculum Vitae|سابقه‌ی تحصیلی و کاری
+W|die Berufserfahrung|تجربه‌ی کاری
+W|der Fortbildungskurs|دوره‌ی تکمیلی
+W|die Qualifikation|صلاحیت
+W|die Referenz|معرف
+W|die Kenntnisse|مهارت‌ها
+W|die Muttersprache|زبان مادری
+P|Mein Lebenslauf ist auf dem neuesten Stand|رزومه‌ام به‌روز است
+P|Ich habe fünf Jahre Berufserfahrung|من پنج سال تجربه‌ی کاری دارم
+P|Meine Muttersprache ist Persisch|زبان مادری‌ام فارسی است
+@day|درخواست کار
+N|«Die Bewerbung» درخواست استخدام و «das Motivationsschreiben» نامه‌ی انگیزه. شروع نامه‌ی رسمی: «Sehr geehrte Damen und Herren». پایان: «Mit freundlichen Grüssen».
+W|die Bewerbung|درخواست استخدام
+W|das Motivationsschreiben|نامه‌ی انگیزه
+W|sich bewerben|درخواست دادن
+W|die Stellenanzeige|آگهی استخدام
+W|die Unterlagen|مدارک
+W|beilegen|پیوست کردن
+W|die Bewerbungsfrist|مهلت درخواست
+P|Ich bewerbe mich um die Stelle als Informatiker|برای شغل برنامه‌نویس درخواست می‌دهم
+P|Anbei finden Sie meine Unterlagen|پیوست مدارکم را مشاهده می‌کنید
+P|Mit freundlichen Grüssen|با احترام
+@day|مصاحبه‌ی شغلی
+N|«Das Vorstellungsgespräch» مصاحبه است. معمول است که بپرسند: «Erzählen Sie etwas über sich». دقیق و صادق باش و وقت‌شناس.
+W|das Bewerbungsgespräch|مصاحبه‌ی استخدام
+W|die Stärke|نقطه‌ی قوت
+W|die Schwäche|نقطه‌ی ضعف
+W|das Gehalt|حقوق
+W|die Probezeit|دوره‌ی آزمایشی
+W|das Team|تیم
+W|die Aufgabe|وظیفه
+P|Erzählen Sie etwas über sich|کمی از خودتان بگویید
+P|Meine Stärke ist die Zuverlässigkeit|نقطه‌ی قوتم قابل اعتماد بودن است
+P|Warum möchten Sie bei uns arbeiten|چرا می‌خواهید نزد ما کار کنید؟
+@day|ایمیل رسمی
+N|ایمیل رسمی: «Sehr geehrte Frau Müller»، متن، «Freundliche Grüsse». در سوئیس «Freundliche Grüsse» رایج‌تر از «Mit freundlichen Grüssen» است.
+W|sehr geehrte|بسیار محترم
+W|betreffend|در خصوص
+W|bezüglich|با اشاره به
+W|anbei|پیوست
+W|freundliche Grüsse|با احترام (سوئیسی)
+W|Ihre Antwort|پاسخ شما
+W|ich freue mich auf|مشتاق هستم
+P|Sehr geehrter Herr Meier ich schreibe Ihnen bezüglich Ihrer Anzeige|جناب آقای مایر درباره‌ی آگهی شما برایتان می‌نویسم
+P|Ich freue mich auf Ihre Antwort|منتظر پاسخ شما هستم
+P|Bei Fragen stehe ich gerne zur Verfügung|برای هر سؤالی در خدمت هستم
+@day|جلسه
+N|«Die Sitzung» یا «das Meeting» جلسه. «Das Protokoll» صورت‌جلسه و «die Tagesordnung» دستور کار. «Traktandum» در سوئیس به‌جای «Tagesordnungspunkt» می‌گویند.
+W|die Besprechung|نشست
+W|die Tagesordnung|دستور جلسه
+W|das Protokoll|صورت‌جلسه
+W|das Traktandum|بند دستور (سوئیسی)
+W|der Vorsitz|ریاست
+W|der Beschluss|مصوبه
+W|der Zeitpunkt|زمان‌بندی
+P|Die Sitzung beginnt um neun Uhr|جلسه ساعت نه شروع می‌شود
+P|Wir haben drei Traktanden|ما سه بند دستور داریم
+P|Wer führt das Protokoll|چه کسی صورت‌جلسه را می‌نویسد؟
+@day|مذاکره
+N|«Verhandeln» مذاکره کردن. «Ein Angebot machen» یعنی پیشنهاد دادن و «ablehnen» رد کردن. «Entgegenkommen» یعنی ملایمت نشان دادن.
+W|verhandeln|مذاکره کردن
+W|das Angebot machen|پیشنهاد دادن
+W|einwilligen|رضایت دادن
+W|entgegenkommen|مدارا کردن
+W|die Vereinbarung|توافق
+W|die Klausel|بند قرارداد
+W|die Bedingung|شرط
+P|Wir müssen noch über den Preis verhandeln|باید هنوز درباره‌ی قیمت مذاکره کنیم
+P|Der Vertrag wird nächste Woche unterschrieben|قرارداد هفته‌ی بعد امضا می‌شود
+P|Unter dieser Bedingung bin ich einverstanden|با این شرط موافقم
+@day|مهارت‌های حرفه‌ای
+N|«Teamfähig» یعنی توانایی کار تیمی. «Belastbar» یعنی مقاوم در برابر فشار. «Flexibel» انعطاف‌پذیر. این‌ها در آگهی‌ها زیاد می‌آیند.
+W|teamfähig|توانا در کار گروهی
+W|belastbar|مقاوم در برابر فشار
+W|flexibel|انعطاف‌پذیر
+W|gewissenhaft|وظیفه‌شناس
+W|selbstständig|مستقل
+W|engagiert|پرتلاش
+W|kommunikativ|اهل ارتباط
+P|Ich arbeite gerne im Team|دوست دارم در تیم کار کنم
+P|Er ist sehr zuverlässig und selbstständig|او خیلی قابل اعتماد و مستقل است
+P|Wir suchen eine motivierte Mitarbeiterin|ما دنبال همکاری باانگیزه (زن) هستیم
+@day|پایان کار
+N|«Kündigen» یعنی استعفا دادن یا اخراج کردن. «Die Kündigungsfrist» مهلت اعلام که معمولاً سه ماه است. «Das Arbeitszeugnis» گواهی کار.
+W|kündigen|استعفا دادن
+W|die Kündigungsfrist|مهلت اعلام
+W|das Arbeitszeugnis|گواهی کار
+W|die Abfindung|غرامت پایان کار
+W|der Nachfolger|جانشین
+W|übergeben|تحویل دادن
+W|der Abschied|وداع
+P|Ich habe meine Stelle gekündigt|من از کارم استعفا دادم
+P|Die Kündigungsfrist beträgt drei Monate|مهلت اعلام سه ماه است
+P|Zum Abschied gab es ein kleines Fest|برای خداحافظی جشن کوچکی بود
+@day|تماس تلفنی کاری
+N|در تماس تلفنی رسمی اول خودت را معرفی کن: «Hier spricht Maria Keller». اگر مسئول نبود بگو: «Könnten Sie mich bitte verbinden». «Die Durchwahl» شماره‌ی داخلی است.
+W|das Telefonat|مکالمه‌ی تلفنی
+W|weiterverbinden|وصل کردن (تلفن)
+W|rückmelden|خبر دادن
+W|die Durchwahl|شماره‌ی داخلی
+W|die Zentrale|مرکز تلفن
+W|nicht erreichbar|در دسترس نیست
+W|die Mailbox|پیام‌گیر
+P|Einen Moment bitte ich verbinde Sie weiter|یک لحظه لطفاً شما را وصل می‌کنم
+P|Könnten Sie mich bitte später zurückrufen|ممکن است لطفاً بعداً با من تماس بگیرید؟
+P|Ich rufe wegen der Stelle an|درباره‌ی شغل تماس می‌گیرم
+@unit|40|اصطلاحات و جمع‌بندی|ضرب‌المثل، لغات سوئیسی و مرور نهایی|🏁|B1
+@day|ضرب‌المثل‌های آلمانی
+N|«Übung macht den Meister» یعنی تمرین استاد می‌سازد. «Aller Anfang ist schwer» یعنی هر آغازی سخت است. «Ohne Fleiss kein Preis» یعنی بدون زحمت پاداشی نیست.
+W|das Sprichwort|ضرب‌المثل
+W|Übung macht den Meister|تمرین استاد می‌سازد
+W|aller Anfang ist schwer|هر آغازی سخت است
+W|ohne Fleiss kein Preis|بدون کوشش پاداشی نیست
+W|Zeit ist Geld|وقت طلاست
+W|Probieren geht über Studieren|آزمودن بهتر از مطالعه است
+W|in der Kürze liegt die Würze|کوتاهی چاشنی است
+P|Übung macht den Meister|تمرین استاد می‌سازد
+P|Aller Anfang ist schwer aber gib nicht auf|هر آغازی سخت است ولی تسلیم نشو
+P|Das ist ein altes Sprichwort|این یک ضرب‌المثل قدیمی است
+@day|اصطلاحات رایج
+N|«Daumen drücken» یعنی برای کسی آرزوی موفقیت کردن (انگشت شست را فشار می‌دهیم). «Schwein haben» یعنی خوش‌شانس بودن. «Tomaten auf den Augen haben» یعنی چیزی را ندیدن.
+W|Daumen drücken|برای کسی آرزوی موفقیت کردن
+W|Schwein haben|خوش‌شانس بودن
+W|Tomaten auf den Augen haben|متوجه نشدن
+W|auf dem Schlauch stehen|گیج بودن
+W|Bahnhof verstehen|چیزی نفهمیدن
+W|jemandem auf die Nerven gehen|رو اعصاب رفتن
+W|den Nagel auf den Kopf treffen|دقیقاً درست گفتن
+P|Ich drücke dir die Daumen|برایت آرزوی موفقیت می‌کنم
+P|Da habe ich echt Schwein gehabt|واقعاً خوش‌شانس بودم
+P|Du hast den Nagel auf den Kopf getroffen|دقیقاً درست گفتی
+@day|اصطلاحات بدن
+N|بسیاری از اصطلاحات با بدن‌اند: «Ich bin ganz Ohr» یعنی کاملاً گوش می‌دهم. «Die Nase voll haben» یعنی خسته و سیر شدن. «Mir fällt ein Stein vom Herzen» یعنی آسوده شدم.
+W|ganz Ohr sein|کاملاً گوش دادن
+W|die Nase voll haben|سیر شدن (خسته)
+W|ein Stein fällt vom Herzen|دل آسوده شدن
+W|ins Auge fassen|در نظر گرفتن
+W|Hals über Kopf|با عجله
+W|jemanden auf Händen tragen|سر دست بردن
+W|von Kopf bis Fuss|سراپا
+P|Erzähl mir alles ich bin ganz Ohr|همه‌چیز را برایم بگو من کاملاً گوشم
+P|Ich habe die Nase voll von diesem Wetter|از این هوا خسته شده‌ام
+P|Mir fiel ein Stein vom Herzen|دلم آسوده شد
+@day|لغات سوئیسی
+N|سوئیسی‌ها در Hochdeutsch کلمه‌های خاصی دارند (Helvetismen): «das Rüebli» هویج، «das Poulet» مرغ، «das Glace» بستنی، «der Coiffeur» آرایشگر، «das Zmittag» ناهار، «das Spital» بیمارستان. قبلاً Velo، Billett و Perron را هم دیدی.
+W|das Rüebli|هویج (سوئیسی)
+W|das Poulet|مرغ (سوئیسی)
+W|das Glace|بستنی (سوئیسی)
+W|der Coiffeur|آرایشگر (سوئیسی)
+W|das Zmittag|ناهار (سوئیسی)
+W|das Spital|بیمارستان (سوئیسی)
+W|der Kehricht|زباله (سوئیسی)
+P|Ich fahre mit dem Velo zur Arbeit|با دوچرخه سر کار می‌روم
+P|Das Billett kostet vier Franken|بلیط چهار فرانک است
+P|Der Zug fährt auf Perron drei ab|قطار از سکوی سه حرکت می‌کند
+@day|لغات سوئیسی بیشتر
+N|«Adieu» خداحافظی سوئیسی است (از فرانسوی). «Danke vielmal» یعنی خیلی ممنون در گویش. «Grüezi» و «Merci» و «Uf Wiederluege» را هم در سوئیس زیاد می‌شنوی. این‌ها گویش (Mundart) هستند.
+W|Adieu|خداحافظ (سوئیسی)
+W|Danke vielmal|ممنون خیلی (گویشی)
+W|Uf Wiederluege|خداحافظ (گویشی)
+W|Ciao|سلام یا خداحافظ
+W|das Sackgeld|پول‌توجیبی (سوئیسی)
+W|der Rank|پیچ (سوئیسی)
+W|der Zmorge|صبحانه (سوئیسی)
+P|Grüezi mitenand|سلام به همگی
+P|Merci vielmal für alles|برای همه‌چیز خیلی ممنون
+P|Wir gehen zum Zmorge ins Café|برای صبحانه به کافه می‌رویم
+@day|هوخ‌دویچ و گویش
+N|«Hochdeutsch» آلمانی معیار است و «Schweizerdeutsch» مجموعه‌ی گویش‌هاست. سوئیسی‌ها در مدرسه Hochdeutsch می‌نویسند ولی در گفتار همیشه گویش خودشان را به‌کار می‌برند.
+W|das Hochdeutsch|آلمانی معیار
+W|das Schweizerdeutsch|آلمانی سوئیسی
+W|der Dialekt|گویش
+W|die Mundart|گویش بومی
+W|der Akzent|لهجه
+W|die Schriftsprache|زبان نوشتاری
+W|begreifen|درک کردن
+P|In der Schweiz spricht man Dialekt|در سوئیس گویش صحبت می‌کنند
+P|Können Sie bitte Hochdeutsch sprechen|ممکن است لطفاً آلمانی معیار صحبت کنید؟
+P|Dieser Akzent ist schwer zu verstehen|فهمیدن این لهجه سخت است
+@day|گفتگوی سفر
+N|این روز مرور سفر است: «Ich war in...»، «Wir haben besucht...»، «Es hat mir gefallen». سفر تعریف کردن بهترین تمرین ترکیبی است.
+W|die Reiseerinnerung|خاطره‌ی سفر
+W|die Besichtigungstour|تور بازدید
+W|das Mitbringsel|سوغاتی
+W|das Städtchen|شهر کوچک
+W|empfehlenswert|قابل توصیه
+W|das Fotoalbum|آلبوم عکس
+W|der Reisebericht|سفرنامه
+P|Letztes Jahr haben wir einen Ausflug ins Tessin gemacht|سال گذشته به تسینو سفر کوتاه کردیم
+P|Diese Stadt ist sehr empfehlenswert|این شهر بسیار توصیه می‌شود
+P|Ich habe ein Souvenir für dich mitgebracht|برایت یک سوغات آورده‌ام
+@day|فرهنگ همنشینی سوئیسی
+N|در سوئیس بعد از کار «Apéro» رایج است: نوشیدنی سبک و تنقلات. «Der Stammtisch» میز ثابت دوستان در رستوران و «der Feierabend» پایان کار روز.
+W|der Apéro|آپریتیف
+W|der Arbeitsschluss|پایان ساعت کاری
+W|der Stammtisch|گردهمایی ثابت
+W|der Fondueabend|شب فوندو
+W|die Raclette|راکلت
+W|der Umtrunk|دورهمی نوشیدنی
+W|der Brunch|برانچ
+P|Nach der Arbeit gehen wir an den Apéro|بعد از کار به آپریتیف می‌رویم
+P|Im Winter essen wir gern Fondue|در زمستان دوست داریم فوندو بخوریم
+P|Am Sonntag gibt es einen Brunch|یکشنبه برانچ داریم
+@day|مرور نهایی
+N|مبارک! ۴۰۰ روز آلمانی خواندی. حالا می‌توانی بخوانی، بنویسی و با مردم سوئیس صحبت کنی. ادامه بده: کتاب بخوان، اخبار SRF ببین و با آدم‌ها حرف بزن.
+W|der Fortschritt|پیشرفت
+W|die Bilanz|حاصل کار
+W|die Geduld|صبر
+W|die Ausdauer des Lernens|پشتکار یادگیری
+W|das Selbstvertrauen|اعتمادبه‌نفس
+W|der Erfolg|موفقیت
+W|weitermachen|ادامه دادن
+P|Ich habe viel Deutsch gelernt|من آلمانی زیادی یاد گرفته‌ام
+P|Jetzt spreche ich mit mehr Selbstvertrauen|حالا با اعتمادبه‌نفس بیشتر صحبت می‌کنم
+P|Ich mache auf jeden Fall weiter|در هر صورت ادامه می‌دهم

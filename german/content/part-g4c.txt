@@ -1,0 +1,327 @@
+@unit|32|جمله‌های وابسته|weil، dass، obwohl، damit و فعل در آخر جمله|⚡|B1
+@day|weil و denn
+N|«Weil» یعنی «چون» و فعل را به آخر می‌فرستد: «Ich bleibe zu Hause, weil ich krank bin». «Denn» هم یعنی «چون» ولی ترتیب جمله را عوض نمی‌کند.
+W|weil|چون (فعل آخر)
+W|da|از آنجا که
+W|deshalb|به همین دلیل
+W|darum|برای همین
+W|der Grund|دلیل
+W|aus diesem Grund|به این دلیل
+W|wegen|به‌خاطر
+P|Ich bleibe zu Hause weil ich krank bin|در خانه می‌مانم چون بیمارم
+P|Er kommt nicht denn er hat keine Zeit|او نمی‌آید چون وقت ندارد
+P|Wegen des Regens bleiben wir drinnen|به‌خاطر باران داخل می‌مانیم
+@day|حرف ربط dass
+N|«Dass» (با دو s) یعنی «که» و بعد از فعل‌هایی مثل «sagen، glauben، wissen، hoffen» می‌آید. فعل در آخر جمله‌ی وابسته است.
+W|dass|که
+W|ich weiss dass|می‌دانم که
+W|ich glaube dass|فکر می‌کنم که
+W|ich denke dass|گمان می‌کنم که
+W|ich finde dass|به نظرم که
+W|ich sage dass|می‌گویم که
+W|es ist wichtig dass|مهم است که
+P|Ich weiss dass er heute kommt|می‌دانم که او امروز می‌آید
+P|Ich finde dass die Stadt schön ist|به نظرم شهر زیباست
+P|Es ist wichtig dass du pünktlich bist|مهم است که وقت‌شناس باشی
+@day|حرف ربط obwohl
+N|«Obwohl» یعنی «با اینکه» و مثل «weil» فعل را به آخر می‌برد. «Trotzdem» یعنی «با این حال» و ترتیب عادی دارد.
+W|obwohl|با اینکه
+W|trotzdem|با این حال
+W|dennoch|با این همه
+W|zwar|درست است که
+W|hingegen|در مقابل
+W|indessen|در این میان
+W|jedoch|هرچند
+P|Obwohl es regnet gehen wir spazieren|با اینکه باران می‌بارد قدم می‌زنیم
+P|Er ist müde trotzdem arbeitet er weiter|او خسته است با این حال به کار ادامه می‌دهد
+P|Es ist teuer aber es ist gut|گران است ولی خوب است
+@day|damit و um zu
+N|«Damit» یعنی «تا» و فاعل جمله‌ی وابسته می‌تواند فرق کند. «Um ... zu + مصدر» وقتی فاعل یکی است: «Ich lerne Deutsch, um in Zürich zu arbeiten».
+W|damit|تا اینکه
+W|um zu|برای اینکه
+W|der Vorsatz|عزم
+W|der Zweck|منظور
+W|deswegen|از این رو
+W|so dass|به‌طوری که
+W|dafür|برای آن
+P|Ich lerne Deutsch um in der Schweiz zu arbeiten|آلمانی یاد می‌گیرم تا در سوئیس کار کنم
+P|Ich spare Geld damit wir reisen können|پول پس‌انداز می‌کنم تا بتوانیم سفر کنیم
+P|Er geht früh ins Bett um fit zu sein|او زود می‌خوابد تا سرحال باشد
+@day|حرف ربط ob
+N|«Ob» یعنی «آیا» در جمله‌ی وابسته و برای پرسش بله/نه: «Ich weiss nicht, ob er kommt». فعل به آخر می‌رود.
+W|ob|آیا (وابسته)
+W|ich weiss nicht ob|نمی‌دانم که آیا
+W|ich frage mich ob|از خودم می‌پرسم که آیا
+W|ich bin nicht sicher ob|مطمئن نیستم که آیا
+W|wissen Sie ob|می‌دانید که آیا
+W|es kommt darauf an ob|بستگی دارد که آیا
+W|ich möchte wissen ob|می‌خواهم بدانم که آیا
+P|Ich weiss nicht ob er Zeit hat|نمی‌دانم که او وقت دارد یا نه
+P|Können Sie mir sagen ob der Zug Verspätung hat|می‌توانید بگویید که آیا قطار تأخیر دارد؟
+P|Ich frage mich ob das stimmt|از خودم می‌پرسم که آیا این درست است
+@day|پرسش‌های وابسته
+N|کلمات پرسشی در جمله‌ی وابسته هم فعل را به آخر می‌فرستند: «Ich weiss nicht, wann der Zug kommt». ترتیب جمله‌ی اصلی بدون تغییر.
+W|ich weiss nicht wann|نمی‌دانم کی
+W|ich weiss nicht wo|نمی‌دانم کجا
+W|ich weiss nicht wie|نمی‌دانم چطور
+W|ich weiss nicht warum|نمی‌دانم چرا
+W|ich weiss nicht was|نمی‌دانم چه
+W|ich weiss nicht wer|نمی‌دانم چه کسی
+W|ich weiss nicht wohin|نمی‌دانم کجا (به کجا)
+P|Ich weiss nicht wann der Zug kommt|نمی‌دانم قطار کی می‌رسد
+P|Kannst du mir sagen wo das Café ist|می‌توانی بگویی کافه کجاست؟
+P|Ich verstehe nicht warum er so wütend ist|نمی‌فهمم چرا او این‌قدر عصبانی است
+@day|جمله‌ی وابسته مقدم
+N|وقتی جمله‌ی وابسته اول می‌آید، فعل جمله‌ی اصلی بلافاصله بعد از ویرگول می‌آید: «Wenn es regnet, bleibe ich zu Hause» (فعل در جایگاه اول).
+W|wenn es regnet|اگر باران ببارد
+W|weil es kalt ist|چون هوا سرد است
+W|obwohl er müde ist|با اینکه او خسته است
+W|damit alles klappt|تا همه‌چیز درست شود
+W|dass du kommst|که تو می‌آیی
+W|wie du weisst|همان‌طور که می‌دانی
+W|soweit ich weiss|تا آنجا که می‌دانم
+P|Weil es kalt ist bleibe ich zu Hause|چون هوا سرد است در خانه می‌مانم
+P|Obwohl er müde ist arbeitet er weiter|با اینکه او خسته است به کارش ادامه می‌دهد
+P|Wenn du Zeit hast komm doch vorbei|اگر وقت داری سر بزن
+@day|فعل‌های جداشدنی در جمله‌ی وابسته
+N|در جمله‌ی وابسته فعل جداشدنی دوباره یکی می‌شود: «..., weil er früh aufsteht». «Aufstehen» در جمله‌ی عادی «Er steht auf» است.
+W|weil er aufsteht|چون او بیدار می‌شود
+W|weil ich einkaufe|چون خرید می‌کنم
+W|dass wir ankommen|که ما می‌رسیم
+W|obwohl sie anruft|با اینکه او (زن) تلفن می‌کند
+W|damit du mitkommst|تا تو همراه بیایی
+W|wenn er zurückkommt|وقتی او برمی‌گردد
+W|dass ihr abfahrt|که شما حرکت می‌کنید
+P|Ich bin müde weil ich früh aufstehe|خسته‌ام چون زود بیدار می‌شوم
+P|Ich hoffe dass du bald zurückkommst|امیدوارم زود برگردی
+P|Sie ruft an damit wir nicht warten|او (زن) تلفن می‌زند که منتظر نمانیم
+@day|وابسته با فعل وجهی
+N|در جمله‌ی وابسته با فعل وجهی، فعل وجهی آخر از همه می‌آید: «..., weil ich arbeiten muss». ترتیب: مصدر + فعل وجهی.
+W|weil ich arbeiten muss|چون باید کار کنم
+W|dass er kommen kann|که او می‌تواند بیاید
+W|obwohl wir lernen müssen|با اینکه باید یاد بگیریم
+W|weil sie nicht gehen darf|چون او (زن) اجازه‌ی رفتن ندارد
+W|dass ich helfen will|که می‌خواهم کمک کنم
+W|damit wir reden können|تا بتوانیم صحبت کنیم
+W|wenn du mitkommen willst|اگر می‌خواهی همراه بیایی
+P|Ich bleibe weil ich noch arbeiten muss|می‌مانم چون هنوز باید کار کنم
+P|Ich weiss dass du mir helfen kannst|می‌دانم که می‌توانی به من کمک کنی
+P|Sie ist traurig weil sie nicht kommen darf|او (زن) غمگین است چون اجازه‌ی آمدن ندارد
+@unit|33|جمله‌های موصولی|ضمیر موصولی، zu + مصدر و ترکیب جمله|🔗|B1
+@day|ضمیر موصولی فاعلی
+N|ضمیر موصولی (Relativpronomen) جنس و تعداد را از اسم قبلی می‌گیرد: «der Mann, der dort steht». «Der» برای مذکر، «die» مؤنث، «das» خنثی.
+W|der Mann der|مردی که
+W|die Frau die|زنی که
+W|das Kind das|کودکی که
+W|die Leute die|مردمی که
+W|das Haus das|خانه‌ای که
+W|der Zug der|قطاری که
+W|die Stadt die|شهری که
+P|Der Mann der dort steht ist mein Lehrer|مردی که آنجا ایستاده معلم من است
+P|Das ist die Frau die ich kenne|این زنی است که می‌شناسم
+P|Das Haus das ich suche ist rot|خانه‌ای که دنبالش هستم قرمز است
+@day|ضمیر موصولی مفعولی
+N|در حالت مفعولی فقط مذکر عوض می‌شود: «den». «Der Mann, den ich sehe». مؤنث و خنثی مثل قبل: die و das.
+W|den ich sehe|که می‌بینم (مذکر)
+W|den ich kenne|که می‌شناسم (مذکر)
+W|den wir brauchen|که نیاز داریم (مذکر)
+W|die ich mag|که دوست دارم (مؤنث)
+W|das ich lese|که می‌خوانم (خنثی)
+W|die ich kaufe|که می‌خرم (جمع)
+W|das ich suche|که دنبالش هستم
+P|Das ist der Film den ich gestern gesehen habe|این فیلمی است که دیروز دیدم
+P|Die Tasche die ich kaufte war teuer|کیفی که خریدم گران بود
+P|Das Buch das ich lese ist spannend|کتابی که می‌خوانم جذاب است
+@day|ضمیر موصولی رایی
+N|در Dativ: «dem» (مذکر و خنثی)، «der» (مؤنث)، «denen» (جمع). «Die Frau, der ich helfe». «Der Mann, dem das Auto gehört».
+W|dem ich helfe|که کمکش می‌کنم (مذکر)
+W|der ich helfe|که کمکش می‌کنم (مؤنث)
+W|denen ich danke|که از آن‌ها تشکر می‌کنم
+W|dem das Auto gehört|که ماشین مال اوست
+W|mit dem ich spreche|که با او صحبت می‌کنم
+W|mit der ich arbeite|که با او (زن) کار می‌کنم
+W|bei dem ich wohne|که نزد او زندگی می‌کنم
+P|Das ist der Mann dem das Haus gehört|این مردی است که خانه مال اوست
+P|Die Frau mit der ich arbeite ist nett|زنی که با او کار می‌کنم مهربان است
+P|Das sind die Freunde denen ich helfe|این‌ها دوستانی هستند که به آن‌ها کمک می‌کنم
+@day|موصولی با حرف اضافه
+N|حرف اضافه قبل از ضمیر موصولی می‌آید: «Das ist die Stadt, in der ich wohne». حرف اضافه حالتی را که ضمیر می‌گیرد، تعیین می‌کند.
+W|in der ich wohne|که در آن زندگی می‌کنم
+W|auf den ich warte|که منتظرش هستم
+W|an die ich denke|که به او فکر می‌کنم
+W|von dem ich spreche|که درباره‌اش صحبت می‌کنم
+W|für den ich arbeite|که برایش کار می‌کنم
+W|über das ich lache|که به آن می‌خندم
+W|durch den wir fahren|که از آن عبور می‌کنیم
+P|Das ist die Stadt in der ich wohne|این شهری است که در آن زندگی می‌کنم
+P|Der Zug auf den ich warte hat Verspätung|قطاری که منتظرش هستم تأخیر دارد
+P|Das ist der Chef für den ich arbeite|این رئیسی است که برایش کار می‌کنم
+@day|مصدر با zu
+N|«Zu + مصدر» بعد از بسیاری از فعل‌ها و صفت‌ها: «Ich versuche, Deutsch zu lernen». با فعل جداشدنی zu وسط می‌آید: «aufzustehen».
+W|zu lernen|یاد گرفتن
+W|zu arbeiten|کار کردن
+W|zu schlafen|خوابیدن
+W|aufzustehen|بیدار شدن
+W|anzurufen|تلفن زدن
+W|mitzukommen|همراه آمدن
+W|einzukaufen|خرید کردن
+P|Ich versuche jeden Tag Deutsch zu lernen|هر روز تلاش می‌کنم آلمانی یاد بگیرم
+P|Es ist schwer früh aufzustehen|بیدار شدن زود سخت است
+P|Vergiss nicht mich anzurufen|فراموش نکن به من زنگ بزنی
+@day|فعل‌های با zu
+N|بعد از «anfangen، aufhören، versuchen، vergessen، beginnen، Lust haben، Zeit haben» همیشه zu + مصدر می‌آید.
+W|anfangen|شروع کردن
+W|aufhören|دست کشیدن
+W|versuchen|سعی کردن
+W|vergessen|فراموش کردن
+W|beginnen|آغاز کردن
+W|Spass machen|لذت‌بخش بودن
+W|wichtig sein|مهم بودن
+P|Ich fange an Gitarre zu spielen|شروع می‌کنم به گیتار زدن
+P|Er hört auf zu rauchen|او سیگار را ترک می‌کند
+P|Es macht Spass Neues zu lernen|یاد گرفتن چیزهای تازه لذت‌بخش است
+@day|um zu و ohne zu
+N|«Um ... zu» یعنی «برای»، «ohne ... zu» یعنی «بدون اینکه»، «statt ... zu» یعنی «به‌جای اینکه». هر کدام یک مصدر با zu می‌گیرند.
+W|um zu helfen|برای کمک کردن
+W|ohne zu fragen|بدون پرسیدن
+W|statt zu schlafen|به‌جای خوابیدن
+W|ohne ein Wort zu sagen|بدون گفتن حرفی
+W|um Geld zu sparen|برای پس‌انداز پول
+W|statt zu arbeiten|به‌جای کار کردن
+W|um pünktlich zu sein|برای وقت‌شناس بودن
+P|Er ging weg ohne ein Wort zu sagen|او رفت بدون اینکه کلمه‌ای بگوید
+P|Ich nehme das Velo um Geld zu sparen|دوچرخه می‌گیرم تا پول پس‌انداز کنم
+P|Statt zu lernen schaut er fern|به‌جای درس خواندن تلویزیون تماشا می‌کند
+@day|قید ضمیری
+N|«Darauf، davon، dafür، damit، daran» جایگزین «حرف اضافه + چیز» می‌شوند: «Ich warte auf den Bus ← Ich warte darauf».
+W|darauf|بر آن
+W|davon|از آن
+W|dagegen|در برابر آن
+W|dabei|در آن حین
+W|daran|به آن
+W|darüber|درباره‌ی آن
+W|darin|در آن
+P|Ich freue mich darauf|من مشتاق آن هستم
+P|Wir sprechen morgen darüber|فردا درباره‌ی آن صحبت می‌کنیم
+P|Daran habe ich nicht gedacht|به آن فکر نکرده بودم
+@day|ترکیب جمله‌ها
+N|با موصولی‌ها و zu می‌توانی جمله‌ها را ترکیب کنی: «Das ist das Buch, das ich dir empfehlen wollte, um besser zu lernen». تمرین کن!
+W|überdies|افزون بر این
+W|ausserdem noch|به‌علاوه
+W|ebenfalls|همچنین
+W|sowohl als auch|هم ... هم
+W|weder noch|نه ... نه
+W|entweder oder|یا ... یا
+W|nicht nur sondern auch|نه‌تنها بلکه
+P|Er spricht sowohl Deutsch als auch Englisch|او هم آلمانی هم انگلیسی صحبت می‌کند
+P|Ich trinke weder Kaffee noch Tee|من نه قهوه می‌خورم نه چای
+P|Entweder gehen wir ins Kino oder wir bleiben hier|یا به سینما می‌رویم یا اینجا می‌مانیم
+@unit|34|نظر و بحث|نظر دادن، موافقت، مخالفت و استدلال|🗣|B1
+@day|نظر دادن
+N|برای نظر: «Meiner Meinung nach»، «Ich bin der Ansicht, dass»، «Ich finde, dass». «Meiner Meinung nach» (به نظر من) رسمی و رایج است.
+W|meiner Meinung nach|به نظر من
+W|ich bin der Meinung|من بر این عقیده‌ام
+W|aus meiner Sicht|از دید من
+W|ich bin überzeugt|مطمئن هستم
+W|ich halte es für|من آن را ... می‌دانم
+W|mir scheint|به نظرم می‌رسد
+W|persönlich|شخصاً
+P|Meiner Meinung nach ist das richtig|به نظر من این درست است
+P|Ich bin der Meinung dass wir mehr sparen sollten|من معتقدم باید بیشتر پس‌انداز کنیم
+P|Aus meiner Sicht ist das ein Fehler|از دید من این اشتباه است
+@day|موافقت
+N|برای موافقت: «Da stimme ich dir zu»، «Genau»، «Das sehe ich auch so». «Zustimmen» جداشدنی است و با Dativ می‌آید: «Ich stimme dir zu».
+W|zustimmen|موافقت کردن
+W|das sehe ich auch so|من هم همین‌طور فکر می‌کنم
+W|exakt|درست
+W|da hast du recht|حق با توست
+W|einverstanden|موافقم
+W|selbstverständlich|بدیهی است
+W|ohne Zweifel|بی‌گمان
+P|Da stimme ich dir völlig zu|در آن کاملاً با تو موافقم
+P|Das sehe ich genauso|من هم دقیقاً همین‌طور می‌بینم
+P|Ja genau das meine ich auch|بله دقیقاً من هم همین را می‌گویم
+@day|مخالفت
+N|برای مخالفت مؤدبانه: «Da bin ich anderer Meinung»، «Das sehe ich anders». لحن نرم: «Ich verstehe dich aber...».
+W|widersprechen|مخالفت کردن
+W|ich bin anderer Meinung|نظر دیگری دارم
+W|das sehe ich anders|من این را متفاوت می‌بینم
+W|ich bin dagegen|من مخالفم
+W|keineswegs|به‌هیچ‌وجه
+W|im Gegenteil|برعکس
+W|das stimmt nicht|این درست نیست
+P|Da bin ich leider anderer Meinung|متأسفانه من نظر دیگری دارم
+P|Das sehe ich ganz anders|من این را کاملاً متفاوت می‌بینم
+P|Im Gegenteil es ist viel schwieriger|برعکس خیلی سخت‌تر است
+@day|پیوندهای استدلال
+N|«Einerseits ... andererseits» یعنی «از یک طرف ... از طرف دیگر». «Ausserdem» یعنی «به‌علاوه» و «allerdings» یعنی «ولی».
+W|einerseits|از یک طرف
+W|andererseits|از طرف دیگر
+W|allerdings|البته ولی
+W|zudem|به‌علاوه‌ی آن
+W|erstens|اول اینکه
+W|zweitens|دوم اینکه
+W|abschliessend|در پایان
+P|Einerseits ist es teuer andererseits ist es gut|از یک طرف گران است و از طرف دیگر خوب است
+P|Erstens habe ich keine Zeit zweitens habe ich kein Geld|اول اینکه وقت ندارم دوم اینکه پول ندارم
+P|Allerdings muss ich noch nachdenken|البته هنوز باید فکر کنم
+@day|دلیل و نتیجه
+N|«Deshalb» یعنی «به همین دلیل» و نتیجه را می‌گوید. «Folglich» رسمی‌تر. «Daher» هم «از این رو». فعل بعد از آن‌ها بلافاصله می‌آید.
+W|folglich|در نتیجه
+W|daher|از این رو
+W|somit|بدین ترتیب
+W|infolgedessen|به‌تبع آن
+W|aufgrund|بر اساس
+W|dank|به‌لطف
+W|angesichts|با توجه به
+P|Es regnete daher blieben wir zu Hause|باران می‌بارید از این رو در خانه ماندیم
+P|Dank deiner Hilfe habe ich es geschafft|به‌لطف کمک تو موفق شدم
+P|Aufgrund der Situation müssen wir warten|به‌خاطر وضعیت باید صبر کنیم
+@day|مثال و توضیح
+N|«Zum Beispiel» برای مثال. «Das heisst» یعنی «یعنی». «Mit anderen Worten» یعنی «به عبارت دیگر». این‌ها در بحث خیلی کاربرد دارند.
+W|zum Beispiel|برای مثال
+W|das heisst|یعنی
+W|mit anderen Worten|به عبارت دیگر
+W|beispielsweise|به‌طور مثال
+W|nämlich|یعنی (توضیحی)
+W|genauer gesagt|دقیق‌تر بگویم
+W|vor allem|به‌ویژه
+P|Viele Länder zum Beispiel die Schweiz sind teuer|بسیاری از کشورها مثلاً سوئیس گران هستند
+P|Das heisst wir müssen sparen|یعنی باید صرفه‌جویی کنیم
+P|Es gibt viele Gründe vor allem das Geld|دلایل زیادی هست به‌ویژه پول
+@day|پیشنهاد و راه‌حل
+N|«Vorschlag» یعنی پیشنهاد و «Lösung» راه‌حل. «Ich schlage vor, dass...» یعنی «پیشنهاد می‌کنم که...». «Ein Kompromiss» یعنی سازش.
+W|der Vorschlag|پیشنهاد
+W|die Lösung|راه‌حل
+W|der Kompromiss|سازش
+W|das Problem|مشکل
+W|die Alternative|جایگزین
+W|die Entscheidung|تصمیم
+W|ich schlage vor|پیشنهاد می‌کنم
+P|Ich habe einen guten Vorschlag|من یک پیشنهاد خوب دارم
+P|Wir müssen einen Kompromiss finden|باید سازشی پیدا کنیم
+P|Das ist eine gute Lösung für alle|این راه‌حل خوبی برای همه است
+@day|مناظره
+N|«Das Argument» دلیل و برهان است. «Die Debatte» مناظره. «Überzeugen» یعنی قانع کردن. «Widerlegen» یعنی رد کردن یک دلیل.
+W|das Argument|استدلال
+W|die Debatte|مناظره
+W|überzeugen|قانع کردن
+W|widerlegen|رد کردن (برهان)
+W|die These|فرضیه
+W|der Beweis|دلیل اثبات‌کننده
+W|die Behauptung|ادعا
+P|Dein Argument überzeugt mich nicht|استدلال تو مرا قانع نمی‌کند
+P|Die Debatte war sehr lebhaft|مناظره بسیار پرشور بود
+P|Das ist nur eine Behauptung|این فقط یک ادعاست
+@day|بحث مؤدبانه
+N|برای قطع کردن مؤدبانه: «Darf ich kurz etwas sagen». «Ausreden lassen» یعنی بگذار حرفش را تمام کند. در سوئیس بحث آرام و منطقی مهم است.
+W|ausreden lassen|اجازه‌ی تمام کردن دادن
+W|unterbrechen|حرف را قطع کردن
+W|zuhören|گوش دادن
+W|respektieren|احترام گذاشتن
+W|sachlich|منطقی
+W|höflich|مؤدب
+W|ruhig bleiben|آرام ماندن
+P|Darf ich kurz etwas sagen|اجازه هست کوتاه چیزی بگویم؟
+P|Bitte lass mich ausreden|لطفاً بگذار حرفم را تمام کنم
+P|Bleiben wir bitte sachlich|لطفاً منطقی بمانیم

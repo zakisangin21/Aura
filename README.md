@@ -22,3 +22,7 @@
 Kotlin + Jetpack Compose (Material 3)، minSdk 26. پیشرفت در حافظه‌ی خصوصی برنامه ذخیره می‌شود.
 Claude از طریق `https://api.anthropic.com/v1/messages` و مدل `claude-haiku-5-5` صدا زده می‌شود
 (مدل در بخش «من › پیشرفته» قابل تغییر است).
+
+## آلمانی‌یار (DeutschYar)
+برنامه‌ی آلمانی در پوشه‌ی `german/` است (آلمانی معیار با واژه‌ها و فرهنگ سوئیس، ۴۰۰ روز، A1 تا B1).
+فایل نصب آن در بخش **Releases** با نام `DeutschYar.apk` و برچسب `german-build-N` منتشر می‌شود.

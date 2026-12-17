@@ -1,0 +1,436 @@
+@unit|13|بدن و سلامتی|اعضای بدن، درد و رفتن پیش پزشک|🩺|A1
+@day|اعضای بدن
+N|«Der Arm» از شانه تا مچ است و «die Hand» کف دست و انگشتان. «Das Bein» پا از ران تا مچ و «der Fuss» از مچ به پایین است. «Fuss» را در سوئیس با ss می‌نویسیم.
+W|der Kopf|سر
+W|das Gesicht|صورت
+W|der Arm|بازو
+W|die Hand|دست
+W|das Bein|پا (ساق و ران)
+W|der Fuss|پا (کف)
+W|der Rücken|پشت
+P|Mein Kopf tut weh|سرم درد می‌کند
+P|Ich hebe die Hand|من دستم را بالا می‌برم
+P|Mein Fuss ist kalt|پایم سرد است
+@day|صورت
+N|«Das Auge» مفرد و «die Augen» جمع است. «Das Ohr» جمعش «die Ohren» است. در آلمانی بیشتر اسم‌های بدن جنس‌های مختلف دارند، پس حرف تعریف را همراهشان یاد بگیر.
+W|die Nase|بینی
+W|der Mund|دهان
+W|das Ohr|گوش
+W|der Hals|گردن
+W|der Zahn|دندان
+W|die Zunge|زبان (عضو)
+W|die Stirn|پیشانی
+P|Sie hat eine kleine Nase|او (زن) بینی کوچکی دارد
+P|Ich putze mir die Zähne|من دندان‌هایم را مسواک می‌زنم
+P|Mach bitte den Mund auf|لطفاً دهانت را باز کن
+@day|درد دارم
+N|«Weh tun» برای درد است: «Der Kopf tut weh». یا با «-schmerzen» می‌گوییم: «Ich habe Kopfschmerzen» (سردرد دارم)، «Ich habe Bauchschmerzen» (دل‌درد دارم).
+W|weh tun|درد کردن
+W|der Schmerz|درد
+W|der Bauch|شکم
+W|der Magen|معده
+W|das Knie|زانو
+W|die Schulter|شانه
+W|der Finger|انگشت
+P|Ich habe Bauchschmerzen|من دل‌درد دارم
+P|Wo tut es weh|کجایت درد می‌کند؟ (دوستانه)
+P|Mein Knie tut sehr weh|زانویم خیلی درد می‌کند
+@day|بیماری‌های ساده
+N|«Die Erkältung» سرماخوردگی و «die Grippe» آنفلوانزاست. «Krank sein» یعنی بیمار بودن و «gesund» یعنی سالم. آرزوی خوب: «Gute Besserung».
+W|die Erkältung|سرماخوردگی
+W|die Grippe|آنفلوانزا
+W|das Fieber|تب
+W|der Husten|سرفه
+W|krank|بیمار
+W|gesund|سالم
+W|der Schnupfen|آب‌ریزش بینی
+P|Ich habe Fieber und Husten|من تب و سرفه دارم
+P|Er ist seit Montag krank|او از دوشنبه بیمار است
+P|Gute Besserung|زود خوب شوی
+@day|پیش پزشک
+N|در سوئیس اول به «Hausarzt» (پزشک خانواده) مراجعه می‌کنی. «Das Rezept» نسخه است و داروخانه بدون آن بعضی داروها را نمی‌دهد.
+W|der Hausarzt|پزشک خانواده
+W|das Rezept|نسخه
+W|das Medikament|دارو
+W|die Tablette|قرص
+W|der Apotheker|داروساز
+W|der Notfall|اورژانس
+W|die Gesundheit|سلامتی
+P|Ich muss zum Hausarzt gehen|من باید پیش پزشک خانواده بروم
+P|Hier ist Ihr Rezept|این نسخه‌ی شماست
+P|Nehmen Sie die Tablette zweimal am Tag|قرص را دو بار در روز بخورید
+@day|کمک!
+N|شماره‌های اضطراری در سوئیس: ۱۴۴ آمبولانس، ۱۱۷ پلیس، ۱۱۸ آتش‌نشانی و ۱۱۲ شماره‌ی اروپایی. «Hilfe» را فریاد بزن برای کمک.
+W|Hilfe|کمک
+W|anrufen|تماس گرفتن
+W|der Krankenwagen|آمبولانس
+W|die Feuerwehr|آتش‌نشانی
+W|die Gefahr|خطر
+W|dringend|فوری
+W|die Notrufnummer|شماره‌ی اضطراری
+P|Rufen Sie bitte einen Krankenwagen|لطفاً آمبولانس خبر کنید
+P|Das ist ein Notfall|این اورژانس است
+P|Ich brauche dringend Hilfe|من فوراً کمک لازم دارم
+@day|بیمه و وقت
+N|در سوئیس همه باید «Krankenkasse» (بیمه‌ی درمانی) داشته باشند. «Franchise» یعنی مبلغی که اول سال خودت می‌پردازی و «Selbstbehalt» ده درصد باقی‌مانده.
+W|die Krankenkasse|بیمه‌ی درمانی
+W|die Versicherung|بیمه
+W|die Franchise|فرانشیز
+W|der Selbstbehalt|سهم بیمار
+W|die Versichertenkarte|کارت بیمه
+W|der Termin|وقت ملاقات
+W|die Praxis|مطب
+P|Ich habe morgen einen Termin|من فردا وقت ملاقات دارم
+P|Haben Sie Ihre Versichertenkarte dabei|کارت بیمه‌تان همراهتان است؟
+P|Die Praxis ist um acht Uhr offen|مطب ساعت هشت باز است
+@day|حواس
+N|«Sehen» (دیدن)، «hören» (شنیدن)، «riechen» (بو کردن)، «schmecken» (مزه کردن)، «fühlen» (احساس کردن). «Der Geruch» بو و «das Geräusch» صدا است.
+W|sehen|دیدن
+W|riechen|بو کردن
+W|fühlen|حس کردن
+W|berühren|لمس کردن
+W|der Geruch|بو
+W|das Geräusch|صدا
+W|der Geschmack|مزه
+P|Ich sehe nichts|من چیزی نمی‌بینم
+P|Es riecht hier sehr gut|اینجا بوی خیلی خوبی می‌آید
+P|Ich höre ein lautes Geräusch|من صدای بلندی می‌شنوم
+@day|بهداشت شخصی
+N|«Die Zahnbürste» (مسواک) از «Zahn» و «Bürste» ساخته شده. در داروخانه (Apotheke) و دروگری (Drogerie) این‌ها را می‌خری؛ دروگری مثل Müller یا DM است.
+W|die Zahnbürste|مسواک
+W|die Zahnpasta|خمیردندان
+W|das Shampoo|شامپو
+W|der Kamm|شانه‌ی مو
+W|der Rasierer|ریش‌تراش
+W|die Creme|کرم
+W|das Parfüm|عطر
+P|Ich brauche eine neue Zahnbürste|من به یک مسواک جدید نیاز دارم
+P|Wo finde ich Shampoo|شامپو را کجا پیدا کنم؟
+P|Sie benutzt jeden Tag Creme|او (زن) هر روز کرم می‌زند
+@unit|14|برنامه‌ی روزانه|از صبح تا شب و فعل‌های جداشدنی|⏰|A1
+@day|فعل‌های جداشدنی
+N|بعضی فعل‌ها دو بخش دارند: «aufstehen» (بلند شدن). در جمله بخش دوم می‌رود آخر جمله: «Ich stehe um sieben Uhr auf». این‌ها را «trennbare Verben» می‌گویند.
+W|aufstehen|بلند شدن
+W|aufwachen|بیدار شدن
+W|einschlafen|به خواب رفتن
+W|anziehen|پوشیدن
+W|ausziehen|درآوردن
+W|zuziehen|کشیدن (پرده)
+W|abholen|دنبال کسی رفتن
+P|Ich stehe um sieben Uhr auf|من ساعت هفت بلند می‌شوم
+P|Er wacht früh auf|او زود بیدار می‌شود
+P|Sie zieht den Mantel an|او (زن) پالتو را می‌پوشد
+@day|صرف جداشدنی
+N|بخش اول فعل در جای دوم صرف می‌شود و بخش دوم در آخر جمله می‌ماند: «Wir stehen auf», «Du stehst auf». در پرسش هم همین: «Stehst du auf».
+W|ich stehe auf|من بلند می‌شوم
+W|du stehst auf|تو بلند می‌شوی
+W|er steht auf|او بلند می‌شود
+W|wir stehen auf|ما بلند می‌شویم
+W|ihr steht auf|شما (جمع) بلند می‌شوید
+W|sie stehen auf|آن‌ها بلند می‌شوند
+W|ich wache auf|من بیدار می‌شوم
+P|Wann stehst du auf|کی بلند می‌شوی؟
+P|Wir stehen um sechs Uhr auf|ما ساعت شش بلند می‌شویم
+P|Ich wache oft sehr früh auf|من اغلب خیلی زود بیدار می‌شوم
+@day|فعل‌های انعکاسی
+N|فعل‌های انعکاسی ضمیر «sich» دارند: «ich wasche mich», «du wäschst dich», «er wäscht sich». یعنی کار روی خود فاعل انجام می‌شود.
+W|sich waschen|خود را شستن
+W|sich anziehen|لباس پوشیدن
+W|sich duschen|دوش گرفتن
+W|sich rasieren|اصلاح کردن
+W|sich beeilen|عجله کردن
+W|sich kämmen|شانه کردن
+W|sich schminken|آرایش کردن
+P|Ich wasche mich am Morgen|من صبح خودم را می‌شویم
+P|Er rasiert sich jeden Tag|او هر روز اصلاح می‌کند
+P|Wir beeilen uns|ما عجله می‌کنیم
+@day|وعده‌های غذایی
+N|در سوئیس بعد از صبحانه «Znüni» (میان‌وعده‌ی ساعت ۹) و بعد از ناهار «Zvieri» (میان‌وعده‌ی ساعت ۴) رایج است. این کلمه‌ها لهجه‌ی سوئیسی‌اند ولی همه می‌فهمند.
+W|die Mahlzeit|وعده‌ی غذایی
+W|das Znüni|میان‌وعده‌ی صبح (سوئیسی)
+W|das Zvieri|میان‌وعده‌ی عصر (سوئیسی)
+W|die Pause|استراحت
+W|der Imbiss|لقمه‌ی سبک
+W|das Abendbrot|شام ساده
+W|die Kantine|رستوران شرکت
+P|Das Mittagessen ist um zwölf Uhr|ناهار ساعت دوازده است
+P|Wir machen eine kurze Pause|ما یک استراحت کوتاه می‌کنیم
+P|In der Kantine essen wir zusammen|ما در رستوران شرکت با هم غذا می‌خوریم
+@day|روز کاری
+N|«Der Feierabend» یعنی پایان کار روزانه؛ آلمانی‌زبان‌ها آن را خیلی جدی می‌گیرند و بعد از آن دیگر کاری نمی‌کنند. «Schönen Feierabend» بگو به همکار.
+W|die Arbeit|کار
+W|der Arbeitsweg|مسیر رفت‌وآمد
+W|die Sitzung|جلسه
+W|der Stundenplan|برنامه‌ی هفتگی
+W|das Programm|برنامه
+W|die Arbeitszeit|ساعت کاری
+W|der Feierabend|پایان کار روزانه
+P|Mein Arbeitsweg dauert dreissig Minuten|مسیر کارم سی دقیقه طول می‌کشد
+P|Ich habe um zehn Uhr eine Sitzung|من ساعت ده جلسه دارم
+P|Schönen Feierabend|پایان روز کاری خوبی داشته باشی
+@day|کارهای خانه
+N|در سوئیس نظافت خانه و رعایت «Ruhezeiten» (ساعت‌های سکوت) مهم است؛ شب‌ها بعد از ۲۲ و یکشنبه‌ها نباید ماشین لباس‌شویی یا مته کار کند.
+W|putzen|تمیز کردن
+W|aufräumen|مرتب کردن
+W|abwaschen|ظرف شستن
+W|waschen|شستن (لباس)
+W|bügeln|اتو کردن
+W|einkaufen|خرید کردن
+W|staubsaugen|جاروبرقی کشیدن
+P|Am Samstag putze ich die Wohnung|شنبه آپارتمان را تمیز می‌کنم
+P|Er wäscht nach dem Essen ab|او بعد از غذا ظرف می‌شوید
+P|Wir kaufen am Freitag ein|ما جمعه خرید می‌کنیم
+@day|چند بار؟
+N|«Einmal pro Woche» یعنی هفته‌ای یک بار و «zweimal pro Monat» ماهی دو بار. «Immer» همیشه، «oft» اغلب، «selten» به‌ندرت، «meistens» بیشتر وقت‌ها.
+W|immer|همیشه
+W|oft|اغلب
+W|meistens|بیشتر وقت‌ها
+W|selten|به‌ندرت
+W|jeden Tag|هر روز
+W|einmal pro Woche|هفته‌ای یک بار
+W|normalerweise|معمولاً
+P|Normalerweise stehe ich um sieben Uhr auf|معمولاً ساعت هفت بلند می‌شوم
+P|Ich gehe zweimal pro Woche schwimmen|من هفته‌ای دو بار شنا می‌روم
+P|Jeden Morgen trinke ich Kaffee|هر صبح قهوه می‌نوشم
+@day|شب و سرگرمی
+N|«Fernsehen» یعنی تلویزیون تماشا کردن و فعل جداشدنی است: «Ich sehe fern». «Das Spiel» بازی است و «das Buch» کتاب.
+W|der Film|فیلم
+W|die Serie|سریال
+W|das Spiel|بازی
+W|die Musik|موسیقی
+W|fernsehen|تلویزیون تماشا کردن
+W|das Bad|حمام (وان)
+W|das Buch|کتاب
+P|Am Abend sehe ich eine Serie|شب‌ها یک سریال می‌بینم
+P|Ich lese gern vor dem Schlafen|من دوست دارم قبل از خواب بخوانم
+P|Wir spielen ein Kartenspiel|ما یک بازی ورق بازی می‌کنیم
+@day|آخر هفته
+N|«Spazieren gehen» یعنی قدم زدن. «Ausschlafen» یعنی تا دیروقت خوابیدن؛ آخر هفته‌ها آلمانی‌زبان‌ها دوست دارند «ausschlafen».
+W|spazieren|قدم زدن
+W|sich ausruhen|استراحت کردن
+W|sich entspannen|آرامش گرفتن
+W|sich treffen|همدیگر را دیدن
+W|sich amüsieren|خوش گذراندن
+W|sich langweilen|حوصله‌ی کسی سر رفتن
+W|ausschlafen|تا دیروقت خوابیدن
+P|Am Wochenende schlafe ich aus|آخر هفته تا دیروقت می‌خوابم
+P|Die Kinder amüsieren sich im Park|بچه‌ها در پارک خوش می‌گذرانند
+P|Wir treffen uns am Sonntag|ما یکشنبه همدیگر را می‌بینیم
+@unit|15|فعل‌های کمکی و قوی|can، must، will و فعل‌های با تغییر مصوت|🔑|A2
+@day|فعل können
+N|«Können» یعنی توانستن و برای اجازه‌ی غیررسمی هم به‌کار می‌رود. فعل دوم به‌شکل مصدر می‌آید و در آخر جمله: «Ich kann schwimmen».
+W|können|توانستن
+W|ich kann|من می‌توانم
+W|du kannst|تو می‌توانی
+W|er kann|او می‌تواند
+W|wir können|ما می‌توانیم
+W|ihr könnt|شما (جمع) می‌توانید
+W|sie können|آن‌ها می‌توانند
+P|Ich kann gut schwimmen|من خوب شنا می‌کنم
+P|Kannst du mir bitte helfen|می‌توانی لطفاً به من کمک کنی؟
+P|Wir können morgen kommen|ما فردا می‌توانیم بیاییم
+@day|فعل müssen
+N|«Müssen» یعنی باید (اجبار). «Nicht müssen» یعنی لازم نیست، نه «نباید»! برای «نباید» از «nicht dürfen» استفاده می‌کنیم.
+W|müssen|باید
+W|ich muss|من باید
+W|du musst|تو باید
+W|er muss|او باید
+W|wir müssen|ما باید
+W|ihr müsst|شما (جمع) باید
+W|sie müssen|آن‌ها باید
+P|Ich muss heute arbeiten|من امروز باید کار کنم
+P|Du musst nicht kommen|لازم نیست بیایی
+P|Wir müssen früh aufstehen|ما باید زود بلند شویم
+@day|فعل wollen
+N|«Wollen» یعنی خواستن و قاطع‌تر از «möchten» است. برای مؤدب بودن «ich möchte» بهتر است. «Wollen» بیشتر بین دوستان به‌کار می‌رود.
+W|wollen|خواستن
+W|ich will|من می‌خواهم
+W|du willst|تو می‌خواهی
+W|er will|او می‌خواهد
+W|wir wollen|ما می‌خواهیم
+W|ihr wollt|شما (جمع) می‌خواهید
+W|sie wollen|آن‌ها می‌خواهند
+P|Ich will Deutsch lernen|من می‌خواهم آلمانی یاد بگیرم
+P|Willst du einen Kaffee|آیا قهوه می‌خواهی؟
+P|Sie wollen in die Schweiz ziehen|آن‌ها می‌خواهند به سوئیس نقل مکان کنند
+@day|فعل‌های dürfen و sollen
+N|«Dürfen» یعنی اجازه داشتن و «sollen» یعنی باید (توصیه یا دستور دیگران). «Du sollst» مثل «تو باید» که کس دیگری گفته است.
+W|dürfen|اجازه داشتن
+W|du darfst|تو اجازه داری
+W|er darf|او اجازه دارد
+W|sollen|باید (توصیه)
+W|ich soll|من باید (که گفته‌اند)
+W|du sollst|تو باید (که گفته‌اند)
+W|wir sollen|ما باید (که گفته‌اند)
+P|Hier darf man nicht rauchen|اینجا نباید سیگار کشید
+P|Du sollst mehr Wasser trinken|تو باید آب بیشتری بنوشی
+P|Darf ich hier sitzen|اجازه هست اینجا بنشینم؟
+@day|فعل‌های a به ä
+N|بعضی فعل‌ها در «du» و «er» مصوت «a» را به «ä» تبدیل می‌کنند: «fahren» ← «du fährst»، «er fährt». «Schlafen» ← «du schläfst».
+W|ich fahre|من می‌روم (با وسیله)
+W|du fährst|تو می‌روی (با وسیله)
+W|er fährt|او می‌رود (با وسیله)
+W|schlafen|خوابیدن
+W|du schläfst|تو می‌خوابی
+W|er schläft|او می‌خوابد
+W|du trägst|تو می‌پوشی
+P|Ich fahre mit dem Zug nach Bern|من با قطار به برن می‌روم
+P|Er schläft noch tief|او هنوز عمیق خواب است
+P|Du fährst sehr vorsichtig|تو خیلی با احتیاط رانندگی می‌کنی
+@day|فعل‌های e به i
+N|«Geben» ← «du gibst، er gibt»؛ «nehmen» ← «du nimmst، er nimmt». توجه: در «nehmen» حرف «h» هم حذف می‌شود و «mm» می‌شود.
+W|geben|دادن
+W|du gibst|تو می‌دهی
+W|er gibt|او می‌دهد
+W|nehmen|گرفتن
+W|du nimmst|تو می‌گیری
+W|er nimmt|او می‌گیرد
+W|du sprichst|تو صحبت می‌کنی
+P|Er gibt mir ein Buch|او یک کتاب به من می‌دهد
+P|Du nimmst immer den Bus|تو همیشه اتوبوس می‌گیری
+P|Sprichst du Italienisch|آیا ایتالیایی صحبت می‌کنی؟
+@day|فعل‌های e به ie
+N|«Sehen» ← «du siehst، er sieht»؛ «lesen» ← «du liest، er liest». «Empfehlen» هم همین‌طور: «du empfiehlst».
+W|du siehst|تو می‌بینی
+W|er sieht|او می‌بیند
+W|lesen|خواندن
+W|du liest|تو می‌خوانی
+W|er liest|او می‌خواند
+W|du empfiehlst|تو توصیه می‌کنی
+W|er empfiehlt|او توصیه می‌کند
+P|Du siehst müde aus|تو خسته به نظر می‌رسی
+P|Er liest jeden Abend ein Buch|او هر شب یک کتاب می‌خواند
+P|Was empfiehlst du mir|چه چیزی به من توصیه می‌کنی؟
+@day|فعل کمکی و مصدر
+N|فعل کمکی صرف می‌شود و فعل اصلی به شکل مصدر در آخر جمله می‌آید: «Ich will morgen früh aufstehen». برای فعل‌های جداشدنی هم همین.
+W|mitkommen|همراه آمدن
+W|mitbringen|با خود آوردن
+W|einladen|دعوت کردن
+W|zumachen|بستن
+W|aufmachen|باز کردن
+W|mitnehmen|با خود بردن
+W|ausgehen|بیرون رفتن
+P|Willst du morgen mitkommen|می‌خواهی فردا همراه بیایی؟
+P|Ich muss noch Brot mitbringen|من هنوز باید نان بیاورم
+P|Darf ich das Fenster aufmachen|اجازه هست پنجره را باز کنم؟
+@day|گفتگوهای کوتاه
+N|برای درخواست مؤدبانه: «Könnten Sie mir helfen» (شما می‌توانید به من کمک کنید؟). در محاوره‌ی دوستانه: «Kannst du mir helfen».
+W|Kannst du mir helfen|می‌توانی به من کمک کنی؟
+W|Muss ich bezahlen|آیا باید پرداخت کنم؟
+W|Willst du mitkommen|می‌خواهی همراه بیایی؟
+W|Soll ich helfen|آیا کمک کنم؟
+W|Darf ich hereinkommen|اجازه هست داخل بیایم؟
+W|Was willst du|چه می‌خواهی؟
+W|Musst du arbeiten|آیا باید کار کنی؟
+P|Kannst du bitte das Fenster schliessen|لطفاً می‌توانی پنجره را ببندی؟
+P|Ich muss leider schon gehen|متأسفانه باید همین الان بروم
+P|Möchtest du etwas trinken|آیا چیزی می‌نوشی؟
+@unit|16|حمل‌ونقل و سفر|قطار، هواپیما، ماشین و ایستگاه|🚆|A2
+@day|ایستگاه قطار
+N|در سوئیس «das Billett» (بلیت) و «der Perron» (سکو) را می‌شنوی؛ در آلمان می‌گویند «die Fahrkarte» و «das Gleis». «SBB» نام راه‌آهن سوئیس است و بسیار دقیق است.
+W|der Zug|قطار
+W|das Gleis|ریل / سکو
+W|der Perron|سکو (سوئیسی)
+W|das Billett|بلیت (سوئیسی)
+W|die Fahrkarte|بلیت
+W|der Fahrplan|جدول زمانی
+W|der Schalter|باجه
+P|Wann fährt der Zug nach Luzern|قطار لوسرن کی حرکت می‌کند؟
+P|Der Zug fährt auf Gleis vier ab|قطار از سکوی چهار حرکت می‌کند
+P|Ich möchte ein Billett nach Bern|من یک بلیت به برن می‌خواهم
+@day|انواع بلیت
+N|«Einfach» یعنی یک‌طرفه و «retour» یعنی رفت‌وبرگشت (در سوئیس). «Halbtax» کارتی است که نصف قیمت بلیت می‌دهد و «GA» (Generalabonnement) سفر نامحدود.
+W|die einfache Fahrt|سفر یک‌طرفه
+W|retour|رفت و برگشت
+W|das Halbtax|کارت نیم‌قیمت
+W|das Generalabonnement|اشتراک عمومی
+W|die Klasse|درجه
+W|der Fahrkartenautomat|دستگاه بلیت
+W|die Gültigkeit|اعتبار
+P|Einmal einfach nach Zürich bitte|یک بلیت یک‌طرفه به زوریخ لطفاً
+P|Ich habe ein Halbtax|من کارت نیم‌قیمت دارم
+P|Ein Retourbillett nach Genf bitte|یک بلیت رفت و برگشت به ژنو لطفاً
+@day|حمل‌ونقل عمومی
+N|«Das Tram» تراموا و «das Postauto» اتوبوس زرد پست در مناطق کوهستانی است. «Die S-Bahn» قطار شهری است و «die Linie» شماره‌ی خط.
+W|das Tram|تراموا
+W|der Bus|اتوبوس
+W|die S-Bahn|قطار شهری
+W|die Fähre|کشتی
+W|das Postauto|اتوبوس پستی
+W|der Fahrgast|مسافر
+W|die Linie|خط
+P|Die Linie fünf fährt zum Bahnhof|خط پنج به ایستگاه می‌رود
+P|Wir nehmen das Tram zum Zentrum|ما تراموا را تا مرکز می‌گیریم
+P|Die Fähre fährt über den See|کشتی از روی دریاچه می‌رود
+@day|فرودگاه
+N|در فرودگاه «Check-in» می‌کنی و بعد «Passkontrolle». «Der Koffer» چمدان بزرگ است و «das Handgepäck» بار دستی.
+W|das Flugzeug|هواپیما
+W|der Flug|پرواز
+W|der Flughafen|فرودگاه
+W|der Pass|گذرنامه
+W|der Koffer|چمدان
+W|die Passkontrolle|کنترل گذرنامه
+W|der Abflug|پرواز (حرکت)
+P|Mein Flug geht um zehn Uhr|پرواز من ساعت ده است
+P|Wo ist die Passkontrolle|کنترل گذرنامه کجاست؟
+P|Ich habe meinen Koffer verloren|من چمدانم را گم کرده‌ام
+@day|رانندگی
+N|در سوئیس برای رانندگی در اتوبان باید «Vignette» (برچسب سالانه) داشته باشی. «Der Stau» یعنی راه‌بندان. حد مجاز سرعت اتوبان ۱۲۰ است.
+W|das Auto|ماشین
+W|das Benzin|بنزین
+W|der Parkplatz|پارکینگ
+W|der Führerschein|گواهینامه
+W|der Stau|راه‌بندان
+W|die Autobahn|اتوبان
+W|die Vignette|ویگنت (برچسب اتوبان)
+P|Ich habe keinen Führerschein|من گواهینامه ندارم
+P|Auf der Autobahn gibt es einen Stau|در اتوبان راه‌بندان هست
+P|Wo kann ich parken|کجا می‌توانم پارک کنم؟
+@day|تأخیر و حرکت
+N|«Die Verspätung» تأخیر است. در سوئیس قطارها خیلی وقت‌شناس‌اند و تأخیر ۳ دقیقه هم می‌تواند خبرساز باشد. «Anschluss» یعنی اتصال به قطار بعدی.
+W|die Verspätung|تأخیر
+W|die Abfahrt|حرکت
+W|die Ankunft|رسیدن
+W|ausfallen|لغو شدن
+W|umsteigen|تعویض کردن (وسیله)
+W|der Anschluss|اتصال (به وسیله‌ی بعدی)
+W|die Durchsage|اطلاعیه
+P|Der Zug hat zehn Minuten Verspätung|قطار ده دقیقه تأخیر دارد
+P|Ich muss in Olten umsteigen|من باید در اولتن عوض کنم
+P|Der Flug fällt leider aus|متأسفانه پرواز لغو می‌شود
+@day|پیاده و دوچرخه
+N|در سوئیس «Velo» (دوچرخه) را همه می‌گویند. «Der Fussgängerstreifen» خط عابر پیاده و «das Trottoir» پیاده‌رو است.
+W|das Velo|دوچرخه
+W|das Fahrrad|دوچرخه (استاندارد)
+W|der Helm|کلاه ایمنی
+W|der Fussgänger|عابر پیاده
+W|der Fussgängerstreifen|خط عابر پیاده
+W|der Veloweg|مسیر دوچرخه
+W|das Motorrad|موتورسیکلت
+P|Ich fahre jeden Tag mit dem Velo|من هر روز با دوچرخه می‌روم
+P|Man muss einen Helm tragen|باید کلاه ایمنی پوشید
+P|Der Fussgänger geht über die Strasse|عابر پیاده از خیابان رد می‌شود
+@day|فعل‌های سفر
+N|«Einsteigen» سوار شدن و «aussteigen» پیاده شدن است و هر دو جداشدنی‌اند: «Ich steige in Bern aus». «Anschnallen» یعنی کمربند بستن.
+W|einsteigen|سوار شدن
+W|aussteigen|پیاده شدن
+W|abfahren|حرکت کردن
+W|landen|فرود آمدن
+W|starten|بلند شدن (هواپیما)
+W|sich anschnallen|کمربند بستن
+W|weiterfahren|ادامه دادن (سفر)
+P|Ich steige in Bern aus|من در برن پیاده می‌شوم
+P|Das Flugzeug landet um acht Uhr|هواپیما ساعت هشت فرود می‌آید
+P|Bitte schnallen Sie sich an|لطفاً کمربندتان را ببندید
+@day|مشکلات سفر
+N|«Der Streik» اعتصاب است ولی در سوئیس خیلی نادر است. «Die Störung» اختلال فنی و «gesperrt» یعنی مسدود است.
+W|die Panne|خرابی
+W|der Unfall|تصادف
+W|der Streik|اعتصاب
+W|gesperrt|مسدود
+W|besetzt|پر (جا)
+W|verloren|گم‌شده
+W|die Störung|اختلال
+P|Unser Auto hat eine Panne|ماشین ما خراب شده است
+P|Es gab einen Unfall auf der Autobahn|در اتوبان تصادفی رخ داد
+P|Die Strasse ist gesperrt|خیابان مسدود است

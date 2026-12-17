@@ -1,0 +1,436 @@
+@unit|19|کار و شغل|شغل‌ها، محل کار، استخدام و تلفن|💼|A2
+@day|شغل‌های بیشتر
+N|بیشتر شغل‌ها برای زنان با پسوند «-in» ساخته می‌شوند: der Ingenieur ← die Ingenieurin. «Der Pfleger» پرستار مرد و «die Krankenschwester» پرستار زن است.
+W|der Ingenieur|مهندس
+W|der Anwalt|وکیل
+W|die Krankenschwester|پرستار (زن)
+W|der Pfleger|پرستار (مرد)
+W|der Klempner|لوله‌کش
+W|der Elektriker|برق‌کار
+W|der Bäcker|نانوا
+P|Mein Vater ist Ingenieur|پدرم مهندس است
+P|Meine Schwester ist Krankenschwester|خواهرم پرستار است
+P|Der Elektriker kommt morgen|برق‌کار فردا می‌آید
+@day|محل کار
+N|«Die Firma» در سوئیس خیلی رایج است. «Das Unternehmen» رسمی‌تر است. «Das Büro» دفتر کار. «Der Chef» رئیس و «die Chefin» رئیس زن.
+W|das Unternehmen|شرکت (رسمی)
+W|die Firma|شرکت
+W|die Fabrik|کارخانه
+W|die Werkstatt|کارگاه
+W|das Büro|دفتر کار
+W|die Baustelle|کارگاه ساختمانی
+W|der Chef|رئیس
+P|Er arbeitet in einer grossen Firma|او در یک شرکت بزرگ کار می‌کند
+P|Die Fabrik liegt ausserhalb der Stadt|کارخانه بیرون شهر است
+P|Unser Team ist sehr nett|تیم ما خیلی خوب است
+@day|پیدا کردن کار
+N|در سوئیس حقوق را «der Lohn» می‌گویند و در آلمان «das Gehalt». «Das Vorstellungsgespräch» مصاحبه‌ی کاری است و «der Lebenslauf» رزومه.
+W|der Lebenslauf|رزومه
+W|das Bewerbungsschreiben|نامه‌ی درخواست کار
+W|das Vorstellungsgespräch|مصاحبه‌ی کاری
+W|die Stelle|شغل (موقعیت)
+W|der Lohn|حقوق
+W|der Vertrag|قرارداد
+W|das Stelleninserat|آگهی استخدام
+P|Ich schicke morgen meinen Lebenslauf|من فردا رزومه‌ام را می‌فرستم
+P|Ich habe am Montag ein Vorstellungsgespräch|من دوشنبه مصاحبه‌ی کاری دارم
+P|Ich suche eine Stelle als Koch|من دنبال کار آشپزی هستم
+@day|مدیر و همکار
+N|«Der Kollege» همکار مرد و «die Kollegin» همکار زن است. «Der Praktikant» کارآموز و «der Angestellte» کارمند است.
+W|der Direktor|مدیر (مرد)
+W|die Direktorin|مدیر (زن)
+W|der Vorgesetzte|مافوق
+W|der Praktikant|کارآموز
+W|der Angestellte|کارمند
+W|der Kollege|همکار (مرد)
+W|die Kollegin|همکار (زن)
+P|Der Direktor ist in einer Sitzung|مدیر در جلسه است
+P|Meine Kollegin spricht vier Sprachen|همکارم (زن) چهار زبان صحبت می‌کند
+P|Er ist Praktikant in unserer Firma|او در شرکت ما کارآموز است
+@day|وظایف
+N|«Leiten» یعنی اداره کردن و «prüfen» بررسی کردن. «Schicken» یعنی فرستادن و در سوئیس «senden» رسمی‌تر است.
+W|leiten|اداره کردن
+W|prüfen|بررسی کردن
+W|schicken|فرستادن
+W|beantworten|پاسخ دادن (به سؤال)
+W|drucken|چاپ کردن
+W|ausfüllen|پر کردن
+W|planen|برنامه‌ریزی کردن
+P|Ich muss dieses Dokument prüfen|من باید این سند را بررسی کنم
+P|Können Sie die E-Mail heute schicken|می‌توانید ایمیل را امروز بفرستید؟
+P|Sie leitet ein Team von zehn Personen|او (زن) یک تیم ده‌نفره را اداره می‌کند
+@day|لوازم اداری
+N|«Der Bildschirm» صفحه‌نمایش و «die Tastatur» صفحه‌کلید است. «Der Ordner» پوشه‌ی کاغذی یا دیجیتال است.
+W|der Drucker|چاپگر
+W|die Akte|پرونده
+W|das Dokument|سند
+W|der Bildschirm|صفحه‌نمایش
+W|die Tastatur|صفحه‌کلید
+W|der Ordner|پوشه
+W|der Terminkalender|دفتر قرارها
+P|Der Drucker funktioniert nicht|چاپگر کار نمی‌کند
+P|Die Akte liegt auf meinem Schreibtisch|پرونده روی میز کار من است
+P|Ich schaue in meinen Terminkalender|به دفتر قرارهایم نگاه می‌کنم
+@day|ساعت و مرخصی
+N|در سوئیس مرخصی را «Ferien» می‌گویند و در آلمان «Urlaub». معمولاً چهار تا پنج هفته مرخصی سالانه هست. «Pensionierung» یعنی بازنشستگی.
+W|die Vollzeit|تمام‌وقت
+W|die Teilzeit|نیمه‌وقت
+W|die Ferien|تعطیلات (سوئیسی)
+W|der Urlaub|مرخصی
+W|die Pensionierung|بازنشستگی
+W|die Arbeitslosigkeit|بیکاری
+W|die Überstunde|اضافه‌کاری
+P|Ich arbeite in Teilzeit|من نیمه‌وقت کار می‌کنم
+P|Nächste Woche habe ich Ferien|هفته‌ی بعد تعطیلات دارم
+P|Mein Vater geht bald in Pension|پدرم به‌زودی بازنشسته می‌شود
+@day|تلفن اداری
+N|«Abheben» یعنی گوشی را برداشتن و «auflegen» یعنی قطع کردن. «Grüezi, hier ist ...» شروع معمول تماس در سوئیس است.
+W|abheben|گوشی را برداشتن
+W|auflegen|قطع کردن
+W|die Leitung|خط
+W|die Nachricht|پیام
+W|zurückrufen|دوباره زنگ زدن
+W|verbinden|وصل کردن
+W|der Anrufbeantworter|پیام‌گیر
+P|Ich rufe Sie morgen zurück|فردا به شما زنگ می‌زنم (رسمی)
+P|Einen Moment bitte ich verbinde Sie|یک لحظه لطفاً وصل می‌کنم
+P|Können Sie eine Nachricht hinterlassen|می‌توانید پیام بگذارید؟
+@day|مهارت‌ها
+N|«Die Erfahrung» تجربه و «die Fähigkeit» توانایی است. «Die Weiterbildung» یعنی آموزش ضمن کار که در سوئیس خیلی رایج است.
+W|die Fähigkeit|توانایی
+W|die Erfahrung|تجربه
+W|das Diplom|مدرک
+W|die Weiterbildung|آموزش تکمیلی
+W|motiviert|با انگیزه
+W|zuverlässig|قابل اعتماد
+W|kompetent|شایسته
+P|Ich habe drei Jahre Erfahrung|من سه سال تجربه دارم
+P|Sie ist sehr zuverlässig|او (زن) خیلی قابل اعتماد است
+P|Er hat ein Diplom als Ingenieur|او مدرک مهندسی دارد
+@unit|20|درس و دانشگاه|مدرسه، کارآموزی، امتحان و کتابخانه|🎓|A2
+@day|مدرسه و دانشگاه
+N|در سوئیس مدرسه‌ی ابتدایی «Primarschule» و بعد «Sekundarschule» و سپس «Gymnasium» یا «Berufsschule» است. «ETH» دانشگاه فنی معروف زوریخ است.
+W|die Universität|دانشگاه
+W|die Primarschule|دبستان
+W|die Sekundarschule|راهنمایی
+W|das Gymnasium|دبیرستان دانشگاهی
+W|die Fachhochschule|دانشکده‌ی کاربردی
+W|die ETH|دانشگاه فنی زوریخ
+W|der Campus|محوطه‌ی دانشگاه
+P|Sie studiert an der Universität Bern|او (زن) در دانشگاه برن درس می‌خواند
+P|Mein Bruder geht ins Gymnasium|برادرم به دبیرستان می‌رود
+P|Die ETH ist sehr bekannt|ای‌تی‌اچ خیلی معروف است
+@day|درس‌ها (۱)
+N|نام درس‌ها معمولاً با حرف تعریف مؤنث «die» می‌آیند: die Mathematik، die Physik، die Chemie. «Die Geschichte» هم تاریخ است و هم داستان!
+W|die Mathematik|ریاضیات
+W|die Geschichte|تاریخ
+W|die Geografie|جغرافیا
+W|die Physik|فیزیک
+W|die Chemie|شیمی
+W|die Biologie|زیست‌شناسی
+W|die Philosophie|فلسفه
+P|Ich mag Mathematik sehr|من ریاضی را خیلی دوست دارم
+P|Sie studiert Chemie an der Universität|او (زن) در دانشگاه شیمی می‌خواند
+P|Geschichte finde ich spannend|تاریخ را جذاب می‌دانم
+@day|درس‌ها (۲)
+N|«Die Informatik» علوم کامپیوتر است و «die Wirtschaft» اقتصاد. «Das Recht» حقوق (به‌عنوان رشته‌ی دانشگاهی) است.
+W|die Literatur|ادبیات
+W|die Informatik|علوم کامپیوتر
+W|die Wirtschaft|اقتصاد
+W|das Recht|حقوق
+W|die Medizin|پزشکی
+W|die Kunst|هنر
+W|der Sport|ورزش
+P|Ich möchte Informatik studieren|می‌خواهم علوم کامپیوتر بخوانم
+P|Persische Literatur ist berühmt|ادبیات فارسی معروف است
+P|Er studiert Recht in Zürich|او در زوریخ حقوق می‌خواند
+@day|کارآموزی و حرفه‌آموزی
+N|در سوئیس بیش از نصف جوانان بعد از مدرسه «Lehre» (کارآموزی حرفه‌ای) می‌کنند: سه یا چهار سال کار در شرکت و یک تا دو روز در هفته مدرسه.
+W|die Lehre|دوره‌ی کارآموزی
+W|der Lehrling|کارآموز
+W|die Berufsschule|مدرسه‌ی حرفه‌ای
+W|die Matura|دیپلم دبیرستان
+W|das Praktikum|کارورزی
+W|die Ausbildung|آموزش حرفه‌ای
+W|der Abschluss|مدرک پایان
+P|Er macht eine Lehre als Koch|او دوره‌ی آشپزی را می‌گذراند
+P|Nach der Schule beginnt sie ein Praktikum|بعد از مدرسه او (زن) کارورزی را شروع می‌کند
+P|Die Ausbildung dauert drei Jahre|آموزش سه سال طول می‌کشد
+@day|در کلاس
+N|«Die Tafel» تخته است و «der Radiergummi» پاک‌کن. «Der Rucksack» کوله‌پشتی که بچه‌ها در سوئیس به مدرسه می‌برند و معمولاً بسیار رنگی است.
+W|die Tafel|تخته
+W|die Kreide|گچ
+W|der Rucksack|کوله‌پشتی
+W|das Lineal|خط‌کش
+W|der Bleistift|مداد
+W|der Radiergummi|پاک‌کن
+W|der Taschenrechner|ماشین‌حساب
+P|Der Lehrer schreibt an die Tafel|معلم روی تخته می‌نویسد
+P|Ich habe keinen Bleistift|من مداد ندارم
+P|Kannst du mir einen Radiergummi leihen|می‌توانی یک پاک‌کن به من قرض بدهی؟
+@day|امتحان
+N|در سوئیس نمره از ۱ تا ۶ است و ۶ بهترین و ۴ حداقل قبولی است؛ برعکس آلمان که ۱ بهترین است! «Bestehen» یعنی قبول شدن.
+W|die Prüfung|امتحان
+W|die Note|نمره
+W|bestehen|قبول شدن
+W|durchfallen|رد شدن
+W|das Ergebnis|نتیجه
+W|die Hausaufgabe|تکلیف
+W|der Test|آزمون
+P|Ich habe morgen eine Prüfung|من فردا امتحان دارم
+P|Sie hat die Prüfung bestanden|او (زن) امتحان را قبول شد
+P|Er hat in Mathe eine Fünf|او در ریاضی نمره‌ی پنج دارد
+@day|یادگیری
+N|«Üben» تمرین کردن و «sich merken» به خاطر سپردن است. «Auswendig lernen» یعنی از بر کردن. «Nachschlagen» یعنی در فرهنگ لغت یا کتاب نگاه کردن.
+W|üben|تمرین کردن
+W|sich merken|به خاطر سپردن
+W|erklären|توضیح دادن
+W|korrigieren|تصحیح کردن
+W|übersetzen|ترجمه کردن
+W|nachschlagen|جست‌وجو کردن (در کتاب)
+W|auswendig lernen|از بر کردن
+P|Ich übe jeden Tag zehn Minuten|من هر روز ده دقیقه تمرین می‌کنم
+P|Können Sie diesen Satz erklären|می‌توانید این جمله را توضیح دهید؟
+P|Ich schlage das Wort nach|من کلمه را جست‌وجو می‌کنم
+@day|زبان‌آموزی
+N|«Die Grammatik» دستور زبان و «der Wortschatz» دایره‌ی لغات است. «Das Substantiv» اسم و «das Adjektiv» صفت است. «Die Lektion» درس هر فصل کتاب.
+W|die Grammatik|دستور زبان
+W|der Wortschatz|دایره‌ی لغات
+W|die Rechtschreibung|املا
+W|das Verb|فعل
+W|das Substantiv|اسم
+W|das Adjektiv|صفت
+W|die Lektion|درس
+P|Die deutsche Grammatik ist schwer|دستور زبان آلمانی سخت است
+P|Ich möchte meinen Wortschatz verbessern|می‌خواهم دایره‌ی لغاتم را بهتر کنم
+P|Wie schreibt man das Wort|این کلمه را چطور می‌نویسند؟
+@day|کتابخانه
+N|«Ausleihen» یعنی قرض گرفتن از کتابخانه و «zurückgeben» پس دادن. در کتابخانه‌ی سوئیس معمولاً با «Bibliothekskarte» کتاب می‌گیری و هزینه‌ی تأخیر را باید بپردازی.
+W|ausleihen|قرض گرفتن
+W|zurückgeben|پس دادن
+W|die Recherche|پژوهش
+W|der Artikel|مقاله
+W|die Zeitschrift|مجله
+W|das Wörterbuch|فرهنگ لغت
+W|der Lesesaal|سالن مطالعه
+P|Ich leihe zwei Bücher aus|من دو کتاب قرض می‌گیرم
+P|Man muss das Buch am Montag zurückgeben|باید کتاب را دوشنبه پس داد
+P|Ich suche ein Wörterbuch Deutsch Persisch|دنبال یک فرهنگ لغت آلمانی فارسی می‌گردم
+@unit|21|گذشته‌ی نقلی با haben|حرف زدن درباره‌ی دیروز و هفته‌ی پیش|⏪|A2
+@day|ساختن Perfekt
+N|Perfekt = haben + Partizip II در آخر جمله. فعل‌های منظم: ge + ریشه + t، مثلاً «lernen ← gelernt». «Ich habe Deutsch gelernt».
+W|das Partizip|اسم مفعول
+W|ich habe gelernt|یاد گرفتم
+W|du hast gesagt|گفتی
+W|er hat gekauft|او خرید
+W|wir haben gespielt|ما بازی کردیم
+W|ihr habt gearbeitet|شما (جمع) کار کردید
+W|sie haben gemacht|آن‌ها انجام دادند
+P|Ich habe gestern Deutsch gelernt|دیروز آلمانی یاد گرفتم
+P|Wir haben Fussball gespielt|ما فوتبال بازی کردیم
+P|Er hat ein Auto gekauft|او یک ماشین خرید
+@day|اسم مفعول بی‌قاعده (۱)
+N|فعل‌های قوی اسم مفعول‌شان را با «ge-» و «-en» می‌سازند و گاهی مصوت عوض می‌شود: essen ← gegessen، trinken ← getrunken، sehen ← gesehen.
+W|ich habe gegessen|خوردم
+W|ich habe getrunken|نوشیدم
+W|ich habe gesehen|دیدم
+W|ich habe gelesen|خواندم
+W|ich habe geschrieben|نوشتم
+W|ich habe genommen|گرفتم
+W|ich habe gegeben|دادم
+P|Ich habe einen Film gesehen|من یک فیلم دیدم
+P|Wir haben Tee getrunken|ما چای نوشیدیم
+P|Sie hat einen Brief geschrieben|او (زن) یک نامه نوشت
+@day|اسم مفعول بی‌قاعده (۲)
+N|باز هم فعل‌هایی که باید حفظ کنی: finden ← gefunden، singen ← gesungen، schlafen ← geschlafen، sprechen ← gesprochen، helfen ← geholfen.
+W|ich habe gefunden|پیدا کردم
+W|ich habe gesungen|خواندم (آواز)
+W|ich habe geschlafen|خوابیدم
+W|ich habe gesprochen|صحبت کردم
+W|ich habe getragen|پوشیدم
+W|ich habe geholfen|کمک کردم
+W|ich habe getroffen|ملاقات کردم
+P|Ich habe meinen Schlüssel gefunden|من کلیدم را پیدا کردم
+P|Gestern habe ich lange geschlafen|دیروز مدت زیادی خوابیدم
+P|Wir haben mit dem Chef gesprochen|ما با رئیس صحبت کردیم
+@day|بدون ge-
+N|فعل‌هایی که با «be-، ver-، er-، ent-، zer-» شروع می‌شوند در اسم مفعول «ge-» نمی‌گیرند: bestellen ← bestellt، verstehen ← verstanden، erklären ← erklärt.
+W|ich habe bestellt|سفارش دادم
+W|ich habe besucht|دیدم (دیدار)
+W|ich habe verstanden|فهمیدم
+W|ich habe vergessen|فراموش کردم
+W|ich habe erzählt|تعریف کردم
+W|ich habe verkauft|فروختم
+W|ich habe erklärt|توضیح دادم
+P|Ich habe einen Kaffee bestellt|من یک قهوه سفارش دادم
+P|Er hat das nicht verstanden|او این را نفهمید
+P|Wir haben unsere Grosseltern besucht|ما پدربزرگ و مادربزرگمان را دیدیم
+@day|فعل‌های جداشدنی در گذشته
+N|برای فعل‌های جداشدنی «ge» وسط می‌آید: einkaufen ← eingekauft، aufräumen ← aufgeräumt، anrufen ← angerufen، mitbringen ← mitgebracht.
+W|ich habe eingekauft|خرید کردم
+W|ich habe aufgeräumt|مرتب کردم
+W|ich habe angerufen|تلفن زدم
+W|ich habe ausgemacht|خاموش کردم
+W|ich habe mitgebracht|با خود آوردم
+W|ich habe abgeholt|دنبالش رفتم
+W|ich habe eingeladen|دعوت کردم
+P|Ich habe gestern im Supermarkt eingekauft|دیروز در سوپرمارکت خرید کردم
+P|Sie hat ihre Mutter angerufen|او (زن) به مادرش زنگ زد
+P|Wir haben unsere Freunde eingeladen|ما دوستانمان را دعوت کردیم
+@day|تجربه و نفی
+N|«Schon einmal» یعنی تا به حال و «noch nie» یعنی هرگز. «Nichts» یعنی هیچ‌چیز و «niemand» یعنی هیچ‌کس. جمله با «nichts» منفی دوباره نمی‌خواهد.
+W|noch nie|هرگز
+W|schon einmal|یک بار قبلاً
+W|schon oft|بارها
+W|bisher|تا اکنون
+W|nichts|هیچ‌چیز
+W|niemand|هیچ‌کس
+W|überhaupt nicht|اصلاً
+P|Ich habe noch nie Fondue gegessen|من تا حالا فوندو نخورده‌ام
+P|Hast du schon einmal Ski gefahren|آیا تا به حال اسکی کرده‌ای؟
+P|Ich habe nichts gehört|من چیزی نشنیدم
+@day|زمان گذشته
+N|«Vor zwei Tagen» یعنی دو روز پیش. «Letzte Woche» هفته‌ی پیش و «letzten Monat» ماه پیش. «Vorhin» یعنی چند لحظه پیش.
+W|letzte Woche|هفته‌ی پیش
+W|letzten Monat|ماه پیش
+W|letztes Jahr|سال پیش
+W|heute Morgen|امروز صبح
+W|vor zwei Tagen|دو روز پیش
+W|vorhin|چند لحظه پیش
+W|kürzlich|به‌تازگی
+P|Letzte Woche waren wir in Luzern|هفته‌ی پیش ما در لوسرن بودیم
+P|Vor zwei Tagen habe ich dich gesehen|دو روز پیش تو را دیدم
+P|Ich habe heute Morgen früh gefrühstückt|امروز صبح زود صبحانه خوردم
+@day|سفر و تجربه
+N|«Besichtigen» یعنی بازدید کردن از چیزی مثل موزه یا کلیسا. «Entdecken» کشف کردن. «Buchen» یعنی رزرو کردن (بلیت و هتل).
+W|ich habe besichtigt|بازدید کردم
+W|ich habe gebucht|رزرو کردم
+W|ich habe fotografiert|عکس گرفتم
+W|ich habe entdeckt|کشف کردم
+W|ich habe gewandert|کوه‌پیمایی کردم
+W|ich habe gefeiert|جشن گرفتم
+W|ich habe gemietet|اجاره کردم
+P|Wir haben ein Auto gemietet|ما یک ماشین اجاره کردیم
+P|Ich habe viele Fotos gemacht|من عکس‌های زیادی گرفتم
+P|Wir haben das Schloss besichtigt|ما قصر را بازدید کردیم
+@day|روایت کردن
+N|برای ماجرا از این واژه‌ها استفاده کن: «am Anfang» (در آغاز)، «anschliessend» (سپس)، «schliesslich» (سرانجام)، «inzwischen» (در این میان).
+W|am Anfang|در آغاز
+W|anschliessend|پس از آن
+W|schliesslich|سرانجام
+W|ausserdem|به‌علاوه
+W|inzwischen|در این میان
+W|währenddessen|در همان حین
+W|zum Schluss|در پایان
+P|Am Anfang war es schwierig|در آغاز سخت بود
+P|Zum Schluss haben wir Kaffee getrunken|در پایان قهوه خوردیم
+P|Anschliessend sind wir nach Hause gegangen|پس از آن به خانه رفتیم
+@unit|22|گذشته‌ی نقلی با sein|فعل‌های حرکتی و انعکاسی|🧳|A2
+@day|فعل‌های حرکتی (۱)
+N|فعل‌های حرکت یا تغییر مکان با «sein» ساخته می‌شوند: «Ich bin nach Bern gefahren». در سوئیس و جنوب آلمان حتی «ich bin gesessen» و «ich bin gestanden» هم می‌شنوی.
+W|ich bin gegangen|رفتم
+W|ich bin gekommen|آمدم
+W|ich bin gefahren|رفتم (با وسیله)
+W|ich bin geblieben|ماندم
+W|ich bin geflogen|پرواز کردم
+W|ich bin gelaufen|دویدم
+W|ich bin gereist|سفر کردم
+P|Ich bin nach Bern gefahren|من به برن رفتم
+P|Er ist zu Hause geblieben|او در خانه ماند
+P|Wir sind zusammen gelaufen|ما با هم دویدیم
+@day|فعل‌های حرکتی (۲)
+N|فعل‌های جداشدنی که حرکت دارند هم با «sein» ساخته می‌شوند: aufstehen ← aufgestanden، ankommen ← angekommen، einsteigen ← eingestiegen.
+W|ich bin aufgestanden|بلند شدم
+W|ich bin eingestiegen|سوار شدم
+W|ich bin ausgestiegen|پیاده شدم
+W|ich bin angekommen|رسیدم
+W|ich bin abgefahren|حرکت کردم
+W|ich bin umgezogen|اسباب‌کشی کردم
+W|ich bin zurückgekommen|برگشتم
+P|Ich bin um sechs Uhr aufgestanden|من ساعت شش بلند شدم
+P|Wir sind in Zürich angekommen|ما در زوریخ رسیدیم
+P|Sie ist letztes Jahr umgezogen|او (زن) پارسال اسباب‌کشی کرد
+@day|تغییر وضعیت
+N|فعل‌های تغییر وضعیت هم با «sein»اند: einschlafen، aufwachen، werden. «Es ist passiert» یعنی اتفاق افتاد. «Ich bin gewesen» گذشته‌ی «sein» است.
+W|ich bin gewesen|بودم
+W|ich bin geworden|شدم
+W|es ist passiert|اتفاق افتاد
+W|ich bin eingeschlafen|به خواب رفتم
+W|ich bin aufgewacht|بیدار شدم
+W|ich bin gefallen|افتادم
+W|ich bin geboren|به دنیا آمده‌ام
+P|Ich bin in Teheran geboren|من در تهران به دنیا آمده‌ام
+P|Er ist müde eingeschlafen|او خسته به خواب رفت
+P|Was ist passiert|چه اتفاقی افتاد؟
+@day|haben یا sein؟
+N|قاعده‌ی ساده: حرکت از جایی به جایی یا تغییر وضعیت = «sein». بقیه = «haben». استثناها: «bleiben» و «sein» با «sein» ساخته می‌شوند.
+W|das Hilfsverb|فعل کمکی
+W|die Bewegung|حرکت
+W|die Veränderung|تغییر
+W|der Zustand|وضعیت
+W|die Regel|قاعده
+W|die Ausnahme|استثنا
+W|die Endung|پایان (فعل)
+P|Das Hilfsverb ist hier sein|فعل کمکی اینجا sein است
+P|Es gibt viele Ausnahmen|استثناهای زیادی هست
+P|Welche Regel gilt hier|کدام قاعده اینجا صدق می‌کند؟
+@day|فعل‌های انعکاسی در گذشته
+N|فعل‌های انعکاسی همیشه با «haben» ساخته می‌شوند: «Ich habe mich gewaschen». ضمیر انعکاسی بعد از فعل کمکی می‌آید.
+W|ich habe mich gewaschen|خودم را شستم
+W|du hast dich angezogen|لباس پوشیدی
+W|er hat sich beeilt|او عجله کرد
+W|wir haben uns getroffen|ما همدیگر را دیدیم
+W|ihr habt euch gefreut|شما (جمع) خوشحال شدید
+W|sie haben sich gestritten|آن‌ها دعوا کردند
+W|ich habe mich erinnert|به یاد آوردم
+P|Ich habe mich schnell angezogen|من سریع لباس پوشیدم
+P|Wir haben uns lange nicht gesehen|ما مدت‌هاست همدیگر را ندیده‌ایم
+P|Sie haben sich sehr gefreut|آن‌ها خیلی خوشحال شدند
+@day|ساده‌ی گذشته‌ی sein و haben
+N|برای «sein» و «haben» در گذشته معمولاً «Präteritum» به جای «Perfekt» استفاده می‌کنیم: «ich war» و «ich hatte». ساده‌تر و خیلی رایج‌اند.
+W|ich war|من بودم (گذشته‌ی ساده)
+W|du warst|بودی
+W|er war|او بود
+W|wir waren|ما بودیم
+W|ihr wart|شما (جمع) بودید
+W|ich hatte|داشتم
+W|du hattest|داشتی
+P|Gestern war ich zu Hause|دیروز من در خانه بودم
+P|Wir hatten kein Glück|ما شانس نداشتیم
+P|Wo warst du letzte Woche|هفته‌ی پیش کجا بودی؟
+@day|فعل‌های کمکی در گذشته
+N|فعل‌های کمکی هم در گذشته «Präteritum» می‌شوند: «ich konnte»، «ich musste»، «ich wollte». این‌ها معمولاً به‌جای Perfekt به‌کار می‌روند.
+W|ich konnte|توانستم
+W|ich musste|مجبور شدم
+W|ich wollte|خواستم
+W|ich durfte|اجازه داشتم
+W|ich sollte|باید می‌کردم
+W|wir konnten|ما توانستیم
+W|wir mussten|ما مجبور شدیم
+P|Ich konnte nicht kommen|من نتوانستم بیایم
+P|Wir mussten lange warten|ما مجبور شدیم مدت زیادی صبر کنیم
+P|Er wollte nach Hause gehen|او می‌خواست به خانه برود
+@day|زمان دقیق گذشته
+N|«Gestern Abend» یعنی دیشب و «letzten Samstag» یعنی شنبه‌ی پیش. «Dieses Wochenende» اگر به گذشته گفته شود یعنی همین آخر هفته.
+W|gestern Abend|دیشب
+W|gestern Morgen|دیروز صبح
+W|letzten Samstag|شنبه‌ی پیش
+W|letzten Sonntag|یکشنبه‌ی پیش
+W|letzten Sommer|تابستان پیش
+W|letzten Winter|زمستان پیش
+W|dieses Wochenende|این آخر هفته
+P|Gestern Abend sind wir ausgegangen|دیشب ما بیرون رفتیم
+P|Letzten Samstag war ich in Genf|شنبه‌ی پیش در ژنو بودم
+P|Letzten Sommer sind wir nach Italien gereist|تابستان پیش به ایتالیا سفر کردیم
+@day|تعطیلات و طبیعت
+N|«Die Wanderung» کوه‌پیمایی و «das Zelt» چادر است. در سوئیس «campieren» یعنی چادر زدن. «Der Schlafsack» کیسه‌ی خواب.
+W|die Wanderung|کوه‌پیمایی
+W|die Kreuzfahrt|سفر دریایی
+W|der Campingplatz|اردوگاه
+W|das Zelt|چادر
+W|der Schlafsack|کیسه‌ی خواب
+W|das Lagerfeuer|آتش اردو
+W|die Rundreise|گشت دور
+P|Wir haben eine schöne Wanderung gemacht|ما یک کوه‌پیمایی زیبا کردیم
+P|Sie haben im Zelt geschlafen|آن‌ها در چادر خوابیدند
+P|Die Rundreise war wunderbar|گشت دور فوق‌العاده بود

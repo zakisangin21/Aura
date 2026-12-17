@@ -1,0 +1,327 @@
+@unit|35|اخبار و جامعه|رسانه، سیاست سوئیس، اقتصاد و جمله‌ی مجهول|📰|B1
+@day|رسانه‌ها
+N|«Die Zeitung» روزنامه، «die Nachrichten» اخبار (همیشه جمع)، «die Tagesschau» برنامه‌ی خبری رایج. در سوئیس «SRF» تلویزیون و رادیوی عمومی آلمانی‌زبان است.
+W|die Zeitung|روزنامه
+W|die Nachrichten|اخبار
+W|die Schlagzeile|تیتر
+W|der Journalist|روزنامه‌نگار
+W|die Presse|مطبوعات
+W|das Fernsehen|تلویزیون
+W|das Radio|رادیو
+P|Ich lese jeden Morgen die Zeitung|هر صبح روزنامه می‌خوانم
+P|Die Nachrichten laufen um acht Uhr|اخبار ساعت هشت پخش می‌شود
+P|Die Schlagzeile war überraschend|تیتر غافلگیرکننده بود
+@day|خواندن خبر
+N|«Der Artikel» مقاله، «die Meldung» خبر کوتاه، «der Kommentar» تفسیر. «Berichten über» یعنی گزارش دادن درباره‌ی چیزی.
+W|der Leitartikel|سرمقاله
+W|die Meldung|خبر کوتاه
+W|berichten|گزارش دادن
+W|veröffentlichen|منتشر کردن
+W|aktuell|به‌روز
+W|die Quelle|منبع
+W|glaubwürdig|معتبر
+P|Die Zeitung berichtet über die Wahl|روزنامه درباره‌ی انتخابات گزارش می‌دهد
+P|Diese Quelle ist nicht glaubwürdig|این منبع معتبر نیست
+P|Der Artikel erscheint morgen|مقاله فردا منتشر می‌شود
+@day|دموکراسی سوئیسی
+N|سوئیس «direkte Demokratie» دارد: مردم چند بار در سال در «Volksabstimmung» رأی می‌دهند. «Die Initiative» پیشنهاد مردمی و «das Referendum» رأی‌گیری درباره‌ی قانون.
+W|die Volksabstimmung|همه‌پرسی
+W|die Initiative|ابتکار مردمی
+W|das Referendum|رفراندوم
+W|die Wahl|انتخابات
+W|abstimmen|رأی دادن
+W|der Stimmzettel|برگه‌ی رأی
+W|die Mehrheit|اکثریت
+P|In der Schweiz stimmt das Volk oft ab|در سوئیس مردم اغلب رأی می‌دهند
+P|Die Mehrheit hat Ja gesagt|اکثریت بله گفتند
+P|Heute ist Abstimmungssonntag|امروز یکشنبه‌ی رأی‌گیری است
+@day|ساختار سیاسی
+N|سوئیس ۲۶ «Kanton» (ایالت) دارد. هر «Gemeinde» (شهرداری) هم خودمختاری دارد. «Der Bundesrat» دولت فدرال با هفت عضو است.
+W|der Bundesstaat|ایالت فدرال
+W|das Gemeindehaus|ساختمان شهرداری
+W|der Bundesrat|شورای فدرال
+W|das Parlament|پارلمان
+W|die Regierung|دولت
+W|der Bund|فدراسیون
+W|das Gesetz|قانون
+P|Die Schweiz hat sechsundzwanzig Kantone|سوئیس بیست‌وشش ایالت دارد
+P|Die Gemeinde entscheidet über die Steuern|شهرداری درباره‌ی مالیات تصمیم می‌گیرد
+P|Der Bundesrat besteht aus sieben Mitgliedern|شورای فدرال از هفت عضو تشکیل شده است
+@day|مجهول حال
+N|مجهول (Passiv) = werden + اسم مفعول: «Das Haus wird gebaut». فاعل مهم نیست و اهمیت با خود کار است.
+W|es wird gebaut|ساخته می‌شود
+W|es wird gemacht|انجام می‌شود
+W|es wird gesagt|گفته می‌شود
+W|es wird gelesen|خوانده می‌شود
+W|es wird gesucht|جست‌وجو می‌شود
+W|hier wird geraucht|اینجا سیگار کشیده می‌شود
+W|Deutsch wird gesprochen|آلمانی صحبت می‌شود
+P|In der Schweiz wird viel Käse gegessen|در سوئیس پنیر زیاد خورده می‌شود
+P|Hier wird nicht geraucht|اینجا سیگار کشیده نمی‌شود
+P|Das Auto wird repariert|ماشین تعمیر می‌شود
+@day|مجهول گذشته
+N|مجهول گذشته = wurde + اسم مفعول: «Das Haus wurde gebaut». برای گزارش‌ها و داستان‌ها در گذشته.
+W|es wurde gebaut|ساخته شد
+W|es wurde gefunden|پیدا شد
+W|es wurde gesagt|گفته شد
+W|er wurde gewählt|او انتخاب شد
+W|sie wurden eingeladen|آن‌ها دعوت شدند
+W|das Gesetz wurde geändert|قانون تغییر کرد
+W|der Brief wurde geschrieben|نامه نوشته شد
+P|Die Brücke wurde im Jahr zweitausend gebaut|پل در سال دو هزار ساخته شد
+P|Der Dieb wurde gestern verhaftet|دزد دیروز دستگیر شد
+P|Das Gesetz wurde geändert|قانون تغییر داده شد
+@day|اقتصاد
+N|«Die Wirtschaft» اقتصاد، «der Markt» بازار، «die Inflation» تورم. سوئیس بانک‌ها، ساعت‌سازی و داروسازی معروف است.
+W|die Konjunktur|رونق اقتصادی
+W|die Börse|بورس
+W|die Inflation|تورم
+W|die Zentralbank|بانک مرکزی
+W|der Wechselkurs|نرخ ارز
+W|die Steuer|مالیات
+W|der Export|صادرات
+P|Die Schweizer Wirtschaft ist stark|اقتصاد سوئیس قوی است
+P|Die Preise steigen seit Monaten|قیمت‌ها از ماه‌ها پیش بالا می‌روند
+P|Die Schweiz exportiert Uhren und Medikamente|سوئیس ساعت و دارو صادر می‌کند
+@day|جامعه
+N|«Die Gesellschaft» یعنی جامعه. «Die Integration» ادغام اجتماعی و در سوئیس موضوع مهمی است. «Der Ausländer» خارجی و «der Schweizer» سوئیسی.
+W|die Gesellschaft|جامعه
+W|die Integration|ادغام
+W|die Gleichberechtigung|برابری حقوق
+W|die Minderheit|اقلیت
+W|der Zuwanderer|مهاجر تازه‌وارد
+W|die Staatsbürgerschaft|تابعیت
+W|die Herausforderung|چالش
+P|Die Integration braucht Zeit|ادغام اجتماعی به زمان نیاز دارد
+P|Viele Menschen aus verschiedenen Ländern leben hier|بسیاری از مردم از کشورهای مختلف اینجا زندگی می‌کنند
+P|Gleichberechtigung ist ein wichtiges Thema|برابری حقوق موضوع مهمی است
+@day|شغل و بیکاری
+N|«Die Arbeitslosigkeit» بیکاری. در سوئیس نرخ بیکاری پایین است. «Der Arbeitsmarkt» بازار کار و «die Stelle» جایگاه شغلی.
+W|die Erwerbslosigkeit|بی‌کاری (رسمی)
+W|der Arbeitsmarkt|بازار کار
+W|der Mindestlohn|حداقل دستمزد
+W|die Gewerkschaft|اتحادیه‌ی کارگری
+W|der Arbeitskampf|مبارزه‌ی کارگری
+W|die Rente|بازنشستگی
+W|die Krise|بحران
+P|Die Arbeitslosigkeit ist in der Schweiz niedrig|بیکاری در سوئیس پایین است
+P|Die Arbeiter streiken für höhere Löhne|کارگران برای دستمزد بالاتر اعتصاب می‌کنند
+P|Mit sechsundsechzig geht man in Rente|در شصت‌وشش‌سالگی بازنشسته می‌شوند
+@unit|36|محیط‌زیست و شهر|اقلیم، بازیافت و مشکلات شهر|🌍|B1
+@day|محیط‌زیست
+N|«Die Umwelt» محیط‌زیست و «der Umweltschutz» حفاظت از محیط است. سوئیسی‌ها به طبیعت و کوه‌ها بسیار اهمیت می‌دهند.
+W|die Umwelt|محیط‌زیست
+W|der Umweltschutz|حفاظت از محیط
+W|die Natur|طبیعت
+W|die Verschmutzung|آلودگی
+W|schützen|محافظت کردن
+W|die Luft|هوا
+W|sauber|پاکیزه
+P|Der Umweltschutz ist uns wichtig|حفاظت از محیط‌زیست برای ما مهم است
+P|Die Luft in den Bergen ist sehr sauber|هوای کوهستان بسیار پاکیزه است
+P|Wir müssen die Natur schützen|باید از طبیعت محافظت کنیم
+@day|تغییرات اقلیمی
+N|«Der Klimawandel» تغییر اقلیم و «die Erwärmung» گرم شدن. یخچال‌های سوئیس در حال آب شدن‌اند و این موضوع در رسانه‌ها زیاد مطرح است.
+W|der Klimawandel|تغییر اقلیم
+W|die Erwärmung|گرم شدن
+W|das Eis|یخ
+W|schmelzen|آب شدن
+W|die Dürre|خشکسالی
+W|die Überschwemmung|آب‌گرفتگی
+W|der Meeresspiegel|سطح دریا
+P|Die Gletscher schmelzen immer schneller|یخچال‌ها هرچه سریع‌تر آب می‌شوند
+P|Der Klimawandel ist ein grosses Problem|تغییر اقلیم مشکل بزرگی است
+P|Letzten Sommer gab es eine lange Dürre|تابستان گذشته خشکسالی درازی بود
+@day|انرژی
+N|«Die Energie» انرژی، «erneuerbar» تجدیدپذیر. در سوئیس برق بیشتر از آب (Wasserkraft) تولید می‌شود. «Die Solaranlage» نیروگاه خورشیدی.
+W|die Energie|انرژی
+W|die Wasserkraft|برق‌آبی
+W|die Sonnenenergie|انرژی خورشیدی
+W|erneuerbar|تجدیدپذیر
+W|der Strom|برق
+W|die Solaranlage|پنل خورشیدی
+W|das Kraftwerk|نیروگاه
+P|Die Schweiz nutzt viel Wasserkraft|سوئیس از برق‌آبی زیاد استفاده می‌کند
+P|Auf dem Dach haben wir eine Solaranlage|روی پشت‌بام پنل خورشیدی داریم
+P|Erneuerbare Energien sind die Zukunft|انرژی‌های تجدیدپذیر آینده‌اند
+@day|بازیافت
+N|بازیافت در سوئیس بسیار جدی است. «Der Müll» زباله، «das Recycling» بازیافت. «Der Güsel» یعنی زباله در گویش سوئیسی.
+W|der Müll|زباله
+W|das Recycling|بازیافت
+W|das Altglas|شیشه‌ی کهنه
+W|das Altpapier|کاغذ باطله
+W|der Abfallsack|کیسه‌ی زباله‌ی رسمی
+W|die Mülltrennung|تفکیک زباله
+W|die Deponie|محل دفن زباله
+P|In der Schweiz trennt man den Müll genau|در سوئیس زباله را دقیق تفکیک می‌کنند
+P|Das Altglas bringe ich zum Container|شیشه‌ی کهنه را به کانتینر می‌برم
+P|Für den Müll braucht man spezielle Säcke|برای زباله به کیسه‌ی مخصوص نیاز دارند
+@day|حمل‌ونقل سبز
+N|«Der öffentliche Verkehr» حمل‌ونقل عمومی. سوئیس شبکه‌ی عالی قطار و اتوبوس دارد و بسیاری از مردم ماشین ندارند. «Das Generalabonnement» (GA) بلیط سالانه‌ی کل کشور است.
+W|der öffentliche Verkehr|حمل‌ونقل عمومی
+W|das Abonnement|اشتراک
+W|die Mehrfahrtenkarte|کارت چندسفره
+W|das Elektroauto|ماشین برقی
+W|das E-Bike|دوچرخه‌ی برقی
+W|der Radweg|مسیر دوچرخه
+W|die Strassenbahn|تراموا
+P|Viele Schweizer haben kein Auto|بسیاری از سوئیسی‌ها ماشین ندارند
+P|Mit dem Generalabonnement fährt man überall|با GA همه‌جا می‌شود رفت
+P|Das Elektroauto wird immer beliebter|ماشین برقی هرچه محبوب‌تر می‌شود
+@day|مشکلات شهر
+N|«Der Lärm» سروصدا، «der Stau» ترافیک و «die Wohnungsnot» کمبود مسکن. در شهرهای بزرگ سوئیس مسکن بسیار گران است.
+W|der Lärm|سروصدا
+W|die Rushhour|ساعت شلوغی
+W|die Wohnungsnot|کمبود مسکن
+W|der Mietzins|اجاره‌بها
+W|die Kriminalität|جرم
+W|die Armut|فقر
+W|die Obdachlosigkeit|بی‌خانمانی
+P|In Zürich sind die Mieten sehr hoch|در زوریخ اجاره‌ها خیلی بالاست
+P|Der Lärm in der Stadt stört mich|سروصدای شهر مزاحم من است
+P|Im Stau stehe ich jeden Morgen|هر صبح در ترافیک می‌مانم
+@day|زندگی در شهر یا روستا
+N|«Auf dem Land» در روستا و «in der Stadt» در شهر. «Die Ruhe» آرامش روستا و «das Angebot» امکانات شهر.
+W|das Bauernhaus|خانه‌ی روستایی
+W|die Grossstadt|کلان‌شهر
+W|die Auswahl|گزینه‌ها
+W|der Vorteil|مزیت
+W|der Nachteil|عیب
+W|das Panorama|دورنما
+W|der Bauer|کشاورز
+P|Auf dem Land ist es ruhig|در روستا آرام است
+P|In der Stadt gibt es viele Angebote|در شهر امکانات زیادی هست
+P|Der Vorteil ist die Nähe zur Natur|مزیت آن نزدیکی به طبیعت است
+@day|کارهای شخصی برای محیط
+N|هر کس می‌تواند کمک کند: «Wasser sparen»، «Strom sparen»، «den Müll trennen». «Nachhaltig» یعنی پایدار.
+W|sparen|صرفه‌جویی کردن
+W|verbrauchen|مصرف کردن
+W|nachhaltig|پایدار
+W|wiederverwenden|دوباره استفاده کردن
+W|vermeiden|اجتناب کردن
+W|der Verbrauch|مصرف
+W|der Fussabdruck|ردپا
+P|Ich versuche Wasser zu sparen|سعی می‌کنم آب صرفه‌جویی کنم
+P|Wir leben möglichst nachhaltig|ما تا حد امکان پایدار زندگی می‌کنیم
+P|Plastik sollte man vermeiden|باید از پلاستیک پرهیز کرد
+@day|اقدام اجتماعی
+N|«Die Demonstration» تظاهرات، «die Petition» طومار، «sich engagieren» فعالانه همکاری کردن. سوئیسی‌ها با رأی دادن هم مؤثر هستند.
+W|die Demonstration|تظاهرات
+W|die Petition|طومار
+W|sich engagieren|فعال بودن
+W|der Freiwillige|داوطلب
+W|Geld sammeln|پول جمع کردن
+W|unterzeichnen|امضا کردن (رسمی)
+W|die Organisation|سازمان
+P|Ich habe die Petition unterschrieben|من طومار را امضا کرده‌ام
+P|Viele Freiwillige helfen bei der Aktion|بسیاری از داوطلبان در این اقدام کمک می‌کنند
+P|Wir engagieren uns für saubere Seen|ما برای دریاچه‌های پاک فعالیت می‌کنیم
+@unit|37|احساسات و روابط|حس‌ها، دوستی، عشق و فعل‌های بازتابی|❤|B1
+@day|احساسات مثبت
+N|«Sich freuen» یعنی خوشحال بودن و بازتابی است. «Ich freue mich auf...» یعنی مشتاق چیزی در آینده‌ام و «ich freue mich über...» یعنی از چیزی که شده شادم.
+W|sich freuen|شاد بودن
+W|beglückt|شادمان
+W|zufrieden|راضی
+W|begeistert|مشتاق
+W|dankbar|سپاسگزار
+W|stolz|مفتخر
+W|erleichtert|آسوده
+P|Ich freue mich auf den Urlaub|من مشتاق تعطیلاتم
+P|Ich bin sehr stolz auf dich|من به تو خیلی افتخار می‌کنم
+P|Wir sind mit dem Ergebnis zufrieden|ما از نتیجه راضی هستیم
+@day|احساسات منفی
+N|«Sich ärgern über» یعنی عصبانی شدن از چیزی. «Sich Sorgen machen» یعنی نگران بودن. «Enttäuscht sein» یعنی دلسرد شدن.
+W|traurig|غمگین
+W|wütend|عصبانی
+W|enttäuscht|ناامید
+W|besorgt|نگران
+W|nervös|عصبی
+W|einsam|تنها
+W|eifersüchtig|حسود
+P|Ich ärgere mich über den Lärm|از سروصدا عصبانی می‌شوم
+P|Sie ist enttäuscht von dem Ergebnis|او (زن) از نتیجه ناامید است
+P|Ich mache mir Sorgen um dich|برایت نگران هستم
+@day|فعل‌های بازتابی
+N|فعل بازتابی یک ضمیر بازتابی دارد: mich، dich، sich، uns، euch. «Ich wasche mich» یعنی خودم را می‌شویم.
+W|sich verirren|گم شدن
+W|sich erholen|بازیابی کردن
+W|sich erinnern|به یاد آوردن
+W|sich beruhigen|آرام شدن
+W|sich setzen|نشستن
+W|sich verabreden|قرار گذاشتن
+W|sich verabschieden|خداحافظی کردن
+P|Ich muss mich beeilen|باید عجله کنم
+P|Entspann dich ein bisschen|کمی آرام بگیر
+P|Wir treffen uns um acht Uhr|ساعت هشت همدیگر را می‌بینیم
+@day|دوستی
+N|«Der Freund» دوست پسر یا دوست مرد و «die Freundin» دوست دختر یا دوست زن. «Der beste Freund» بهترین دوست. «Befreundet sein» یعنی با هم دوست بودن.
+W|der Gefährte|همراه
+W|die Kameradin|رفیق (زن)
+W|der beste Freund|بهترین دوست
+W|die Verbundenheit|پیوند
+W|vertrauen|اعتماد کردن
+W|befreundet sein|دوست بودن
+W|der Kontakt|ارتباط
+P|Er ist mein bester Freund|او بهترین دوست من است
+P|Echte Freundschaft ist selten|دوستی واقعی کمیاب است
+P|Wir haben seit Jahren Kontakt|سال‌هاست با هم در ارتباطیم
+@day|عشق و ازدواج
+N|«Verliebt sein» یعنی عاشق بودن. «Der Partner» همسر یا شریک زندگی. در سوئیس خیلی‌ها پیش از ازدواج با هم زندگی می‌کنند.
+W|verliebt|عاشق
+W|die Zuneigung|محبت
+W|der Partner|شریک زندگی
+W|die Hochzeit|عروسی
+W|verlobt|نامزد
+W|das Paar|زوج
+W|die Partnerschaft|زندگی مشترک
+P|Sie sind seit zwei Jahren ein Paar|آن‌ها دو سال است که زوج هستند
+P|Die Hochzeit findet im Mai statt|عروسی در ماه مه برگزار می‌شود
+P|Eine gute Beziehung braucht Vertrauen|رابطه‌ی خوب به اعتماد نیاز دارد
+@day|اختلاف و آشتی
+N|«Der Streit» دعوا و «die Versöhnung» آشتی. «Sich entschuldigen» یعنی عذرخواهی کردن. «Verzeihen» یعنی بخشیدن.
+W|der Streit|دعوا
+W|streiten|دعوا کردن
+W|sich entschuldigen|عذرخواهی کردن
+W|verzeihen|بخشیدن
+W|sich versöhnen|آشتی کردن
+W|das Missverständnis|سوءتفاهم
+W|beleidigen|توهین کردن
+P|Wir hatten gestern einen Streit|دیروز با هم دعوا کردیم
+P|Ich möchte mich bei dir entschuldigen|می‌خواهم از تو عذرخواهی کنم
+P|Es war nur ein Missverständnis|فقط یک سوءتفاهم بود
+@day|خانواده و نسل‌ها
+N|«Die Generation» نسل. «Die Grosseltern» پدربزرگ و مادربزرگ. «Aufziehen» بزرگ کردن بچه. در فرهنگ ایرانی خانواده نقش بزرگی دارد.
+W|die Altersgruppe|گروه سنی
+W|der Angehörige|عضو خانواده
+W|der Neffe|برادرزاده (پسر)
+W|die Nichte|برادرزاده (دختر)
+W|der Cousin|پسرعمو
+W|die Cousine|دخترعمو
+W|der Schwager|برادرزن
+P|Meine Verwandten leben im Iran|خویشاوندانم در ایران زندگی می‌کنند
+P|Mein Cousin besucht uns im Sommer|پسرعمویم تابستان به دیدن ما می‌آید
+P|Familie ist für mich sehr wichtig|خانواده برای من خیلی مهم است
+@day|دلداری و تسلی
+N|«Trösten» یعنی دلداری دادن. «Mitgefühl» همدردی. «Das tut mir leid für dich» یعنی «برایت متأسفم». چنین جمله‌ها در لحظه‌های سخت مهم‌اند.
+W|trösten|دلداری دادن
+W|das Mitgefühl|همدردی
+W|die Hilfe|کمک
+W|die Unterstützung|پشتیبانی
+W|das Verständnis|درک
+W|beruhigen|آرام کردن
+W|umarmen|در آغوش گرفتن
+P|Ich bin immer für dich da|من همیشه برای تو هستم
+P|Das tut mir wirklich leid für dich|واقعاً برایت متأسفم
+P|Mach dir keine Sorgen es wird gut|نگران نباش درست می‌شود
+@day|گفت‌وگوی عاطفی
+N|برای ابراز احساسات از «Ich fühle mich...» استفاده کن: «Ich fühle mich einsam». «Mir geht es ...» هم برای حال: «Mir geht es gut».
+W|ich fühle mich|احساس می‌کنم
+W|mir geht es gut|حالم خوب است
+W|mir geht es schlecht|حالم بد است
+W|es geht mir besser|حالم بهتر است
+W|ich vermisse dich|دلتنگت هستم
+W|ich liebe dich|دوستت دارم
+W|ich vertraue dir|به تو اعتماد دارم
+P|Ich fühle mich heute sehr müde|امروز احساس خستگی زیادی می‌کنم
+P|Ich vermisse meine Familie|دلتنگ خانواده‌ام هستم
+P|Mir geht es heute viel besser|امروز حالم خیلی بهتر است

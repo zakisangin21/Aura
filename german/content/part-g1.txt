@@ -1,0 +1,875 @@
+@unit|1|سلام و احوال‌پرسی|اولین کلمه‌هایی که هر روز لازم داری|👋|A1
+@day|سلام و خداحافظی
+N|در سوئیس بیشتر «Grüezi» می‌شنوی که لهجه‌ی محلی است؛ در آلمانی استاندارد «Guten Tag» می‌گوییم. «Hallo» بین همه کار می‌کند.
+W|Hallo|سلام (دوستانه)
+W|Guten Tag|روز بخیر
+W|Guten Morgen|صبح بخیر
+W|Guten Abend|عصر بخیر
+W|Auf Wiedersehen|خداحافظ (رسمی)
+W|Tschüss|خداحافظ (دوستانه)
+W|bis bald|به زودی می‌بینمت
+P|Guten Tag Frau Müller|روز بخیر خانم مولر
+P|Hallo wie geht es dir|سلام حالت چطور است؟
+P|Auf Wiedersehen und bis bald|خداحافظ و به زودی می‌بینیم
+@day|سلام در سوئیس
+N|در سوئیس «Grüezi» را همه می‌گویند و می‌فهمند، اما برای نوشتن و امتحان همان «Guten Tag» استاندارد است. «Uf Wiederluege» لهجه‌ی محلی است و ما آن را یاد نمی‌گیریم.
+W|Grüezi|سلام (سوئیسی)
+W|Gute Nacht|شب بخیر
+W|bis morgen|فردا می‌بینمت
+W|bis später|تا بعد
+W|Willkommen|خوش آمدی
+W|die Schweiz|سوئیس
+W|der Gruss|درود
+P|Willkommen in der Schweiz|به سوئیس خوش آمدید
+P|Gute Nacht und bis morgen|شب بخیر و تا فردا
+P|Bis später Lukas|تا بعد لوکاس
+@day|حال و احوال
+N|«Wie geht es dir» برای دوست و «Wie geht es Ihnen» برای آدم‌های غریبه یا رسمی است. جواب معمول: «Gut danke und dir». سوئیسی‌ها معمولاً مودب و کمی محتاط جواب می‌دهند.
+W|wie|چطور
+W|gut|خوب
+W|schlecht|بد
+W|sehr gut|خیلی خوب
+W|so lala|متوسط
+W|und dir|و تو؟
+W|und Ihnen|و شما؟
+P|Wie geht es Ihnen|حال شما چطور است؟ (رسمی)
+P|Mir geht es gut danke|حالم خوب است ممنون
+P|Es geht mir nicht so gut|حالم چندان خوب نیست
+@day|تشکر و عذرخواهی
+N|در سوئیس «Merci» را مثل «danke» همه‌جا می‌گویند، چون فرانسه یکی از زبان‌های ملی است. «Bitte» هم یعنی «لطفاً» و هم «خواهش می‌کنم».
+W|danke|ممنون
+W|bitte|لطفاً
+W|vielen Dank|خیلی ممنون
+W|bitte schön|بفرمایید
+W|Merci|مرسی (سوئیسی)
+W|gern geschehen|خواهش می‌کنم
+W|Entschuldigung|ببخشید
+P|Vielen Dank für Ihre Hilfe|خیلی ممنون از کمک شما
+P|Entschuldigung das tut mir leid|ببخشید متأسفم
+P|Bitte schön Herr Keller|بفرمایید آقای کلر
+@day|تو یا شما؟
+N|«du» برای دوست، خانواده و بچه‌هاست و «Sie» برای غریبه‌ها و محیط رسمی. «Sie» همیشه با حرف بزرگ نوشته می‌شود. در محل کار سوئیسی‌ها زود به «du» می‌رسند.
+W|du|تو
+W|Sie|شما (رسمی)
+W|der Herr|آقا
+W|die Frau|خانم
+W|duzen|تو خطاب کردن
+W|siezen|شما خطاب کردن
+W|die Anrede|نحوه‌ی خطاب
+P|Darf ich du sagen|می‌توانم تو خطابت کنم؟
+P|Schön dich zu sehen|خوشحالم که می‌بینمت
+P|Frau Meier wie geht es Ihnen|خانم مایر حال شما چطور است؟
+@day|در کلاس زبان
+N|دو جمله‌ی نجات‌بخش: «Ich verstehe nicht» و «Noch einmal bitte». شرم نکن و بارها بگو؛ معلم‌ها دقیقاً همین را از تو انتظار دارند.
+W|verstehen|فهمیدن
+W|sprechen|صحبت کردن
+W|wiederholen|تکرار کردن
+W|langsam|آهسته
+W|noch einmal|یک بار دیگر
+W|die Frage|سؤال
+W|die Antwort|جواب
+P|Ich verstehe nicht|متوجه نمی‌شوم
+P|Noch einmal bitte|یک بار دیگر لطفاً
+P|Sprechen Sie bitte langsam|لطفاً آهسته صحبت کنید
+@day|پرسیدن در کلاس
+N|«man» یعنی «آدم، مردم» و فعل بعدش سوم‌شخص مفرد است: «Wie sagt man das». ترتیب جمله‌ی پرسشی: کلمه‌ی پرسشی، بعد فعل، بعد بقیه.
+W|sagen|گفتن
+W|schreiben|نوشتن
+W|bedeuten|معنی دادن
+W|das Wort|کلمه
+W|der Satz|جمله
+W|der Kurs|دوره‌ی آموزشی
+W|das Beispiel|مثال
+P|Was bedeutet das|این یعنی چه؟
+P|Wie sagt man das auf Deutsch|این را به آلمانی چطور می‌گویند؟
+P|Wie schreibt man das|این را چطور می‌نویسند؟
+@day|الفبا و تلفظ
+N|آلمانی سه حرف نقطه‌دار دارد: ä ö ü. در سوئیس حرف ویژه‌ی شبیه B هرگز نوشته نمی‌شود و همیشه «ss» می‌نویسند: Strasse، gross. «ch» در «ich» نرم و در «Buch» گلویی است.
+W|das Alphabet|الفبا
+W|der Buchstabe|حرف (نوشتاری)
+W|der Vokal|مصوت
+W|der Konsonant|صامت
+W|der Umlaut|اوملات
+W|die Aussprache|تلفظ
+W|der Laut|آوا
+P|Das ist ein Umlaut|این یک اوملات است
+P|Wie spricht man das aus|این را چطور تلفظ می‌کنند؟
+P|Das A ist ein Vokal|حرف A یک مصوت است
+@day|مرور و گفت‌وگوی کوتاه
+N|پاسخ‌های کوتاه مثل «Ja bitte» و «Nein danke» در هر مکالمه لازم می‌شوند. «Alles klar» در زندگی روزمره یعنی «باشه» یا «متوجه شدم».
+W|ja|بله
+W|nein|نه
+W|vielleicht|شاید
+W|genau|دقیقاً
+W|natürlich|البته
+W|alles klar|باشد
+W|kein Problem|مشکلی نیست
+P|Nein danke|نه ممنون
+P|Ja natürlich gern|بله البته با کمال میل
+P|Alles klar bis später|باشد تا بعد
+@unit|2|معرفی خود|من کیستم، اهل کجا هستم و چه می‌کنم|🙋|A1
+@day|ضمیرهای شخصی
+N|سه‌گانه‌ی سوم‌شخص: «er» مرد، «sie» زن و «es» چیز یا بچه. دقت کن «sie» با حرف کوچک یعنی «او (زن)» یا «آنها» و «Sie» با حرف بزرگ یعنی «شما (رسمی)».
+W|ich|من
+W|er|او (مرد)
+W|sie|او (زن)
+W|es|آن
+W|wir|ما
+W|ihr|شما (جمع، دوستانه)
+W|wer|چه کسی
+P|Ich bin Mina|من مینا هستم
+P|Sie ist Anna|او آنا است
+P|Wer ist das|این کیست؟
+@day|فعل sein
+N|«sein» یعنی «بودن» و بی‌قاعده‌ترین فعل آلمانی است، پس از همین امروز حفظش کن. «sie sind» و «Sie sind» یک شکل دارند، فقط حرف اول فرق می‌کند.
+W|sein|بودن
+W|ich bin|من هستم
+W|du bist|تو هستی
+W|er ist|او هست (مرد)
+W|wir sind|ما هستیم
+W|ihr seid|شما هستید (جمع، دوستانه)
+W|sie sind|آنها هستند
+W|Sie sind|شما هستید (رسمی)
+P|Sind Sie Herr Keller|آیا شما آقای کلر هستید؟
+P|Bist du Ali|تو علی هستی؟
+P|Wir sind in der Schweiz|ما در سوئیس هستیم
+@day|اسم و هجی کردن
+N|«heissen» با «ss» نوشته می‌شود و «ich heisse» می‌گوییم نه «ich bin heissen». هنگام هجی کردن در سوئیس اسم‌ها را حرف‌به‌حرف می‌گویند: «Wie schreibt man das» را در دفتر خدمات زیاد می‌شنوی.
+W|heissen|نامیده شدن
+W|ich heisse|اسمم است
+W|du heisst|اسمت است
+W|der Name|نام
+W|der Vorname|نام کوچک
+W|der Nachname|نام خانوادگی
+W|buchstabieren|هجی کردن
+P|Wie heisst du|اسمت چیست؟
+P|Wie heissen Sie|اسم شما چیست؟
+P|Ich heisse Mina Karimi|اسمم مینا کریمی است
+@day|اهل کجایی؟
+N|برای شهرها و کشورها بیشتر با «aus» می‌گوییم: «Ich komme aus Deutschland». کشورهایی مثل «der Iran» و «die Schweiz» همیشه مقاله دارند. «kommen» یعنی آمدن.
+W|kommen|آمدن
+W|woher|از کجا
+W|aus|از
+W|das Land|کشور
+W|der Iran|ایران
+W|Deutschland|آلمان
+W|Österreich|اتریش
+P|Woher kommen Sie|شما اهل کجا هستید؟
+P|Ich komme aus dem Iran|من اهل ایران هستم
+P|Ali kommt aus Afghanistan|علی اهل افغانستان است
+@day|زبان‌های سوئیس
+N|سوئیس چهار زبان ملی دارد: آلمانی، فرانسوی، ایتالیایی و رومانش. بیشتر مردم زوریخ و برن آلمانی‌زبان‌اند. اسم زبان‌ها با حرف بزرگ نوشته می‌شود.
+W|die Sprache|زبان
+W|Deutsch|آلمانی
+W|Französisch|فرانسوی
+W|Italienisch|ایتالیایی
+W|Rätoromanisch|رومانش
+W|Englisch|انگلیسی
+W|Persisch|فارسی
+P|Ich spreche Persisch und Deutsch|من فارسی و آلمانی صحبت می‌کنم
+P|Sprechen Sie Englisch|آیا انگلیسی صحبت می‌کنید؟
+P|Ich spreche ein bisschen Deutsch|من کمی آلمانی صحبت می‌کنم
+@day|ملیت‌ها
+N|برای ملیت، مذکر و مؤنث فرق دارند: «der Iraner» و «die Iranerin». برای زن اغلب «-in» اضافه می‌شود. در جمله بدون مقاله می‌گوییم: «Ich bin Iraner».
+W|der Schweizer|سوئیسی (مرد)
+W|die Schweizerin|سوئیسی (زن)
+W|der Iraner|ایرانی (مرد)
+W|die Iranerin|ایرانی (زن)
+W|der Afghane|افغان (مرد)
+W|die Afghanin|افغان (زن)
+W|der Ausländer|خارجی
+P|Ich bin Iraner|من ایرانی هستم (مرد)
+P|Sara ist Schweizerin|سارا سوئیسی است
+P|Sind Sie Afghane|آیا شما افغان هستید؟ (مرد، رسمی)
+@day|شغل‌ها
+N|در جمله شغل بدون مقاله می‌آید: «Ich bin Lehrer». برای زن «-in» می‌گیرد: «Lehrerin». در سوئیس بسیاری از جوانان اول یک «Lehre» (کارآموزی حرفه‌ای) می‌گذرانند.
+W|der Beruf|شغل
+W|der Lehrer|معلم (مرد)
+W|der Arzt|پزشک (مرد)
+W|die Ingenieurin|مهندس (زن)
+W|der Student|دانشجو (مرد)
+W|die Studentin|دانشجو (زن)
+W|der Koch|آشپز
+P|Was sind Sie von Beruf|شغل شما چیست؟
+P|Ich bin Student|من دانشجو هستم (مرد)
+P|Sara ist Lehrerin|سارا معلم است
+@day|زندگی کردن
+N|«wohnen» یعنی ساکن بودن و با «in» می‌آید: «Ich wohne in Bern». «wo» یعنی کجا و جای فعل بعد از آن است: «Wo wohnst du». سوئیسی‌ها اغلب اول نام «Gemeinde» (شهرداری محل) را می‌گویند.
+W|wohnen|زندگی کردن
+W|wo|کجا
+W|der Wohnort|محل سکونت
+W|die Stadt|شهر
+W|das Dorf|روستا
+W|hier|اینجا
+W|dort|آنجا
+P|Wo wohnen Sie|کجا زندگی می‌کنید؟
+P|Ich wohne in Zürich|من در زوریخ زندگی می‌کنم
+P|Ali wohnt in Bern|علی در برن زندگی می‌کند
+@day|پرسش‌ها و آشنایی
+N|کلمه‌های پرسشی W-Fragen: was، wer، wo، woher، wann، warum. همیشه اول جمله می‌آیند و فعل دوم است. «Freut mich» هنگام آشنایی می‌گوییم و کوتاه شده‌ی «Es freut mich» است.
+W|was|چه چیزی
+W|wann|کی
+W|warum|چرا
+W|welche|کدام
+W|nett|مهربان
+W|freut mich|خوشبختم
+W|das Gespräch|گفت‌وگو
+P|Freut mich Herr Keller|خوشبختم آقای کلر
+P|Warum lernen Sie Deutsch|چرا آلمانی یاد می‌گیرید؟
+P|Woher kommst du und wo wohnst du|اهل کجایی و کجا زندگی می‌کنی؟
+@unit|3|اعداد و سن|عددها، سن، شماره تلفن و پول سوئیس|🔢|A1
+@day|عددهای ۰ تا ۶
+N|شمردن را با «null» شروع می‌کنیم. «eins» وقتی تنها است «eins» می‌ماند، اما کنار اسم می‌شود «ein» یا «eine». «sechs» با «ch» و «s» تلفظ می‌شود: «zeks».
+W|null|صفر
+W|eins|یک
+W|zwei|دو
+W|drei|سه
+W|vier|چهار
+W|fünf|پنج
+W|sechs|شش
+P|Wir sind vier|ما چهار نفریم
+P|Zwei plus vier ist sechs|دو به‌اضافه‌ی چهار می‌شود شش
+P|Fünf minus drei ist zwei|پنج منهای سه می‌شود دو
+@day|عددهای ۷ تا ۱۲
+N|«sieben» با «z» نرم شروع می‌شود: «zieben». «zwölf» و «elf» عددهای ویژه‌اند و قاعده‌ی خاصی ندارند، فقط باید حفظ شوند. «zwei» در تلفن گاهی «zwo» گفته می‌شود تا با «drei» اشتباه نشود.
+W|sieben|هفت
+W|acht|هشت
+W|neun|نه
+W|zehn|ده
+W|elf|یازده
+W|zwölf|دوازده
+W|die Zahl|عدد (ریاضی)
+P|Das ist Zimmer zehn|این اتاق ده است
+P|Neun minus eins ist acht|نه منهای یک می‌شود هشت
+P|Sieben plus vier ist elf|هفت به‌اضافه‌ی چهار می‌شود یازده
+@day|عددهای ۱۳ تا ۲۰
+N|از سیزده تا نوزده، «zehn» به آخر عدد می‌چسبد: «drei + zehn». استثنا: «sechzehn» و «siebzehn» که «s» آخر «sechs» و «sieben» را از دست می‌دهند. «zwanzig» بیست است.
+W|dreizehn|سیزده
+W|vierzehn|چهارده
+W|fünfzehn|پانزده
+W|sechzehn|شانزده
+W|siebzehn|هفده
+W|achtzehn|هجده
+W|neunzehn|نوزده
+W|zwanzig|بیست
+P|Ich zähle bis zwanzig|من تا بیست می‌شمارم
+P|Dreizehn plus eins ist vierzehn|سیزده به‌اضافه‌ی یک می‌شود چهارده
+P|Zwanzig minus drei ist siebzehn|بیست منهای سه می‌شود هفده
+@day|دهگان‌ها
+N|در آلمانی اول یکان می‌آید بعد دهگان: ۲۱ می‌شود «einundzwanzig» (یک-و-بیست). «dreissig» در سوئیس همیشه با «ss» نوشته می‌شود. بقیه‌ی دهگان‌ها با «-zig» تمام می‌شوند.
+W|dreissig|سی
+W|vierzig|چهل
+W|fünfzig|پنجاه
+W|sechzig|شصت
+W|siebzig|هفتاد
+W|achtzig|هشتاد
+W|neunzig|نود
+W|hundert|صد
+P|Fünfundzwanzig plus fünf ist dreissig|بیست‌وپنج به‌اضافه‌ی پنج می‌شود سی
+P|Achtzig minus dreissig ist fünfzig|هشتاد منهای سی می‌شود پنجاه
+P|Hundert minus zehn ist neunzig|صد منهای ده می‌شود نود
+@day|صدها و هزار
+N|عددهای بزرگ بدون فاصله نوشته می‌شوند: «zweihundert» (دویست). بعد از صدگان هیچ «und» نمی‌آید، فقط پیش از دهگان: «zweihundertdreissig» (۲۳۰). «ungefähr» برای تخمین مفید است.
+W|zweihundert|دویست
+W|dreihundert|سیصد
+W|fünfhundert|پانصد
+W|siebenhundert|هفتصد
+W|neunhundert|نهصد
+W|tausend|هزار
+W|ungefähr|تقریباً
+P|Hundertzwanzig plus achtzig ist zweihundert|صد و بیست به‌اضافه‌ی هشتاد می‌شود دویست
+P|Tausend minus dreihundert ist siebenhundert|هزار منهای سیصد می‌شود هفتصد
+P|Das sind ungefähr zweihundert|این تقریباً دویست تا است
+@day|سن و فعل haben
+N|سن را با «sein» می‌گوییم نه «haben»: «Ich bin zwanzig Jahre alt» (برخلاف فارسی که «سال دارم» می‌گوییم). «haben» فعل مهم دوم است: ich habe، du hast، er hat.
+W|haben|داشتن
+W|ich habe|من دارم
+W|du hast|تو داری
+W|er hat|او دارد (مرد)
+W|alt|پیر (قدیمی)
+W|das Jahr|سال
+W|wie alt|چند ساله
+P|Wie alt bist du|تو چند سالته؟
+P|Ich bin einundzwanzig Jahre alt|من بیست و یک ساله‌ام
+P|Mina ist fünfundzwanzig Jahre alt|مینا بیست‌وپنج سال دارد
+@day|شماره تلفن
+N|شماره تلفن را رقم‌به‌رقم یا دورقمی می‌گویند. در سوئیس تلفن همراه را رسمی «das Handy» و قدیمی‌تر و محلی «das Natel» می‌نامند. شماره‌ها با ۰۷ شروع می‌شوند، مثلاً ۰۷۹.
+W|die Telefonnummer|شماره تلفن
+W|die Nummer|شماره
+W|das Handy|تلفن همراه
+W|das Natel|ناتل (تلفن همراه، سوئیسی)
+W|die Vorwahl|پیش‌شماره
+W|die Mobilnummer|شماره‌ی موبایل
+W|die Ziffer|رقم
+P|Wie ist Ihre Telefonnummer|شماره تلفن شما چیست؟
+P|Das ist meine Nummer|این شماره‌ی من است
+P|Die Vorwahl für die Schweiz ist einundvierzig|پیش‌شماره‌ی سوئیس چهل و یک است
+@day|فرانک و راپن
+N|پول سوئیس «der Franken» است و یک فرانک صد «Rappen» دارد. قیمت‌ها را اغلب مثل ۵.۵۰ می‌نویسند و می‌خوانند «fünf Franken fünfzig». در سوئیس یورو معمولاً قبول نمی‌شود.
+W|der Franken|فرانک
+W|der Rappen|راپن
+W|der Euro|یورو
+W|das Geld|پول
+W|der Preis|قیمت
+W|kosten|قیمت داشتن
+W|wie viel|چقدر
+P|Wie viel kostet das|این چند است؟
+P|Das kostet zwanzig Franken|این بیست فرانک است
+P|Das macht fünf Franken fünfzig|این پنج فرانک و پنجاه راپن می‌شود
+@day|مقدار و خرید
+N|مقدارها بدون جمع می‌آیند: «zwei Kilo Äpfel». «das Kilo» و «das Stück» در جمله جمع نمی‌شوند. در مغازه می‌پرسیم: «Wie viel macht das zusammen».
+W|das Kilo|کیلو
+W|das Gramm|گرم
+W|der Liter|لیتر
+W|das Stück|عدد
+W|die Packung|بسته
+W|die Menge|مقدار
+W|zusammen|روی هم
+P|Ein Kilo kostet vier Franken|یک کیلو چهار فرانک است
+P|Zwei Stück kosten drei Franken|دو عدد سه فرانک است
+P|Wie viel macht das zusammen|روی هم چقدر می‌شود؟
+@unit|4|خوراکی و نوشیدنی|از قهوه‌ی صبح تا فوندوی سوئیسی|🥐|A1
+@day|نوشیدنی‌ها
+N|اسم‌ها همیشه حرف بزرگ دارند: «der Kaffee»، «das Wasser»، «die Milch». آب شیر در سوئیس کاملاً قابل‌نوشیدن است و در رستوران‌ها هم می‌توانی «Hahnenwasser» بخواهی.
+W|der Kaffee|قهوه
+W|der Tee|چای
+W|das Wasser|آب
+W|die Milch|شیر
+W|der Orangensaft|آب پرتقال
+W|das Mineralwasser|آب معدنی
+W|die Limonade|لیموناد
+P|Kaffee oder Tee|قهوه یا چای؟
+P|Ein Mineralwasser bitte|یک آب معدنی لطفاً
+P|Die Milch ist kalt|شیر سرد است
+@day|صبحانه
+N|صبحانه را «das Frühstück» می‌گویند و در سوئیس هم «das Morgenessen» رایج است. صبحانه‌ی سوئیسی معمولاً نان، کره، مربا و پنیر دارد؛ «Müesli» هم محبوب است.
+W|das Frühstück|صبحانه
+W|das Morgenessen|صبحانه (سوئیسی)
+W|das Brot|نان
+W|die Butter|کره
+W|die Marmelade|مربا
+W|das Ei|تخم‌مرغ
+W|der Honig|عسل
+P|Das Frühstück ist fertig|صبحانه آماده است
+P|Brot mit Butter und Marmelade|نان با کره و مربا
+P|Ich esse ein Ei|من یک تخم‌مرغ می‌خورم
+@day|میوه و سبزی
+N|مقاله‌ی نامعین: «der Apfel» می‌شود «ein Apfel»، «die Banane» می‌شود «eine Banane» و «das Ei» می‌شود «ein Ei». «eine» فقط برای مؤنث است.
+W|der Apfel|سیب
+W|die Banane|موز
+W|die Orange|پرتقال
+W|die Tomate|گوجه‌فرنگی
+W|die Kartoffel|سیب‌زمینی
+W|die Gurke|خیار
+W|der Salat|سالاد
+P|Das ist ein Apfel|این یک سیب است
+P|Das ist eine Banane|این یک موز است
+P|Der Salat ist gut|سالاد خوب است
+@day|گوشت، ماهی و غذای اصلی
+N|برای کسی که غذای حلال می‌خورد: در سوئیس «Schweinefleisch» (گوشت خوک) خیلی رایج است. اسم «das Hähnchen» یا «das Rindfleisch» را حفظ کن و همیشه از فروشنده بپرس.
+W|das Fleisch|گوشت
+W|das Hähnchen|مرغ
+W|das Rindfleisch|گوشت گاو
+W|der Fisch|ماهی
+W|der Reis|برنج
+W|das Gemüse|سبزیجات
+W|die Suppe|سوپ
+P|Ich esse Reis mit Gemüse|من برنج با سبزیجات می‌خورم
+P|Der Fisch ist sehr gut|ماهی خیلی خوب است
+P|Die Suppe ist heiss|سوپ داغ است
+@day|فعل‌های essen و trinken
+N|«essen» در «du» و «er» تغییر می‌کند: du isst، er isst. «trinken» منظم است: du trinkst. در حالت مفعولی «der» می‌شود «den» و «ein» می‌شود «einen»: «Ich trinke einen Tee».
+W|essen|خوردن
+W|trinken|نوشیدن
+W|ich esse|من می‌خورم
+W|du isst|تو می‌خوری
+W|ich trinke|من می‌نوشم
+W|du trinkst|تو می‌نوشی
+W|ich nehme|من برمی‌دارم
+P|Ich trinke einen Tee|من یک چای می‌نوشم
+P|Was isst du|تو چه می‌خوری؟
+P|Ich nehme einen Kaffee|من یک قهوه می‌گیرم
+@day|möchten برای خواستن مؤدبانه
+N|«möchten» مؤدبانه‌تر از «wollen» است و در کافه و مغازه همیشه استفاده می‌شود: «Ich möchte einen Kaffee». برای «Sie» می‌گوییم «Möchten Sie noch etwas».
+W|möchten|مایل بودن
+W|ich möchte|من می‌خواهم (مؤدبانه)
+W|du möchtest|تو می‌خواهی
+W|Sie möchten|شما می‌خواهید (رسمی)
+W|noch|هنوز
+W|etwas|چیزی
+W|dazu|همراه آن
+P|Ich möchte einen Kaffee|من یک قهوه می‌خواهم
+P|Möchten Sie noch etwas|چیز دیگری می‌خواهید؟
+P|Möchtest du Brot dazu|نان هم همراهش می‌خواهی؟
+@day|دوست داشتن و مزه
+N|«gern» را بعد از فعل می‌گذاریم و یعنی «با میل»: «Ich esse gern Reis». «mögen» یعنی دوست داشتن و بی‌قاعده است: ich mag، du magst.
+W|mögen|دوست داشتن
+W|ich mag|من دوست دارم
+W|du magst|تو دوست داری
+W|gern|با میل
+W|lecker|خوشمزه
+W|schmecken|مزه دادن
+W|das Lieblingsessen|غذای مورد علاقه
+P|Ich mag Käse|من پنیر را دوست دارم
+P|Das schmeckt sehr lecker|این خیلی خوشمزه است
+P|Ich esse gern Reis|من دوست دارم برنج بخورم
+@day|خوراکی‌های سوئیسی
+N|سوئیس به پنیر و شکلات معروف است. «die Glace» (بستنی) را «گلاس» می‌خوانند. «Rösti» غذای سیب‌زمینی از شمال است و مرز فرهنگی آلمانی‌زبان و فرانسوی‌زبان را «Röstigraben» می‌نامند.
+W|der Käse|پنیر
+W|die Schokolade|شکلات
+W|das Fondue|فوندو
+W|die Rösti|روشتی
+W|das Raclette|راکلت
+W|die Glace|بستنی (سوئیسی)
+W|das Müesli|موزلی
+P|Ich möchte eine Glace|من یک بستنی می‌خواهم
+P|Die Rösti ist aus Kartoffeln|روشتی از سیب‌زمینی است
+P|Ich esse Fondue im Winter|من در زمستان فوندو می‌خورم
+@day|وعده‌های غذا و گرسنگی
+N|وعده‌های اصلی: «das Frühstück»، «das Mittagessen»، «das Abendessen». «Znüni» و «Znacht» لهجه‌ی سوئیسی‌اند و در متن استاندارد نمی‌آیند. با «Hunger» و «Durst» از «haben» استفاده می‌کنیم.
+W|das Essen|غذا
+W|das Getränk|نوشیدنی
+W|der Hunger|گرسنگی
+W|der Durst|تشنگی
+W|das Mittagessen|ناهار
+W|das Abendessen|شام
+W|satt|سیر
+P|Ich habe Hunger|من گرسنه‌ام
+P|Hast du Durst|تشنه‌ای؟
+P|Ich bin satt|من سیر شدم
+@unit|5|خانواده و دوستان|اعضای خانواده، دوست‌ها و ضمیرهای ملکی|👨‍👩‍👧|A1
+@day|اعضای نزدیک خانواده
+N|«die Eltern» همیشه جمع است و یعنی پدر و مادر. جمع بعضی کلمه‌ها شکل ویژه دارد: «der Bruder» می‌شود «die Brüder» و «die Mutter» می‌شود «die Mütter».
+W|die Familie|خانواده
+W|die Mutter|مادر
+W|der Vater|پدر
+W|die Eltern|والدین
+W|der Bruder|برادر
+W|die Schwester|خواهر
+W|das Kind|کودک
+P|Das ist meine Mutter|این مادر من است
+P|Mein Vater heisst Reza|اسم پدرم رضا است
+P|Ich habe einen Bruder|من یک برادر دارم
+@day|خانواده‌ی بزرگ‌تر
+N|آلمانی بین عمو و دایی و بین عمه و خاله فرقی نمی‌گذارد: «der Onkel» و «die Tante». «Grosi» و «Grossvater» در سوئیس هم می‌شنوی، اما استاندارد «Grossmutter» است.
+W|der Sohn|پسر
+W|die Tochter|دختر
+W|die Grossmutter|مادربزرگ
+W|der Grossvater|پدربزرگ
+W|die Grosseltern|پدربزرگ و مادربزرگ
+W|der Onkel|عمو یا دایی
+W|die Tante|عمه یا خاله
+P|Ich habe zwei Töchter|من دو دختر دارم
+P|Meine Grossmutter wohnt in Teheran|مادربزرگم در تهران زندگی می‌کند
+P|Mein Sohn ist acht Jahre alt|پسرم هشت ساله است
+@day|ازدواج و وضعیت تأهل
+N|در فرم‌های سوئیسی به‌جای «Familienstand» اغلب «Zivilstand» می‌بینی. گزینه‌ها: «ledig»، «verheiratet»، «geschieden». «der Mann» هم «مرد» است و هم «شوهر».
+W|der Mann|مرد
+W|die Ehefrau|همسر (زن)
+W|der Ehemann|همسر (مرد)
+W|verheiratet|متأهل
+W|ledig|مجرد
+W|geschieden|طلاق‌گرفته
+W|der Zivilstand|وضعیت تأهل (سوئیسی)
+P|Ich bin verheiratet|من متأهلم
+P|Sind Sie ledig|آیا شما مجردید؟ (رسمی)
+P|Meine Ehefrau heisst Sara|همسرم اسمش سارا است (او زن است)
+@day|ضمیرهای ملکی
+N|ضمیر ملکی مثل «ein» صرف می‌شود: «mein Vater» ولی «meine Mutter». «seine» برای مرد و «ihre» برای زن است: «seine Schwester» (خواهر او-مرد) و «ihre Schwester» (خواهر او-زن).
+W|mein|مال من
+W|dein|مال تو
+W|seine|مال او (مرد)
+W|ihre|مال او (زن)
+W|unser|مال ما
+W|euer|مال شما (جمع)
+W|Ihr|مال شما (رسمی)
+P|Das ist mein Vater|این پدر من است
+P|Wie heisst Ihr Sohn|اسم پسر شما چیست؟ (رسمی)
+P|Seine Schwester heisst Mina|خواهر او (مرد) اسمش مینا است
+@day|دوست‌ها و همسایه‌ها
+N|«der Freund» هم «دوست» است و هم «دوست‌پسر»؛ برای روشن‌شدن اغلب می‌گویند «mein guter Freund». همسایه‌ها در سوئیس مهم‌اند و سلام‌کردن به آنها در راه‌پله عادی است.
+W|der Freund|دوست (مرد)
+W|die Freundin|دوست (زن)
+W|der Nachbar|همسایه (مرد)
+W|die Nachbarin|همسایه (زن)
+W|der Bekannte|آشنا
+W|der Kumpel|رفیق
+W|die Freundschaft|دوستی
+P|Das ist mein Freund Paul|این دوست من پاول است
+P|Meine Nachbarin ist sehr nett|همسایه‌ام (زن) خیلی مهربان است
+P|Wir sind gute Freunde|ما دوست‌های خوبی هستیم
+@day|بچه‌ها و جمع اسم‌ها
+N|جمع اسم‌ها پنج الگو دارد: -e (Tage)، -er (Kinder)، -n یا -en (Schwestern)، -s (Babys) و بدون پسوند مثل «die Mädchen». هر اسم را همراه جمعش یاد بگیر. «das Mädchen» همیشه «das» است.
+W|das Mädchen|دختربچه
+W|der Junge|پسربچه
+W|das Baby|نوزاد
+W|die Geschwister|خواهر و برادرها
+W|die Leute|مردم
+W|die Person|شخص
+W|die Mehrzahl|جمع (دستوری)
+P|Ich habe zwei Geschwister|من دو خواهر یا برادر دارم
+P|Das Mädchen ist fünf Jahre alt|دختربچه پنج ساله است
+P|Wie viele Kinder haben Sie|چند فرزند دارید؟ (رسمی)
+@day|جمع اعضای خانواده
+N|بعضی جمع‌ها تغییر صدا می‌دهند: Bruder - Brüder، Sohn - Söhne، Tochter - Töchter. «die» برای همه‌ی جمع‌ها یکی است، چه مرد باشند چه زن. با اعداد: «zwei Brüder».
+W|die Brüder|برادرها
+W|die Schwestern|خواهرها
+W|die Söhne|پسرها
+W|die Töchter|دخترها
+W|die Kinder|بچه‌ها
+W|die Freunde|دوست‌ها
+W|die Väter|پدرها
+P|Wir sind drei Brüder|ما سه برادریم
+P|Sie hat zwei Söhne|او (زن) دو پسر دارد
+P|Wie viele Brüder hast du|چند برادر داری؟
+@day|فامیل و خانه
+N|در ایران فامیل بزرگ و دورهمی‌های مکرر عادی است؛ در سوئیس خانواده‌ها معمولاً کوچک‌ترند و فاصله‌ی شهرها زیاد. «besuchen» یعنی دیدن و رفتن پیش کسی.
+W|das Einzelkind|تک‌فرزند
+W|der Zwilling|دوقلو
+W|die Verwandten|فامیل
+W|die Grossfamilie|خانواده‌ی پرجمعیت
+W|der Haushalt|خانوار
+W|die Generation|نسل
+W|besuchen|ملاقات کردن
+P|Ich besuche meine Verwandten|من فامیلم را ملاقات می‌کنم
+P|Wir sind eine Grossfamilie|ما یک خانواده‌ی پرجمعیت هستیم
+P|Ich bin ein Einzelkind|من تک‌فرزندم
+@day|آشنا کردن و مرور
+N|«kennen» یعنی کسی یا جایی را شناختن و مفعولی می‌گیرد: «Kennst du meinen Bruder». برای معرفی کردن مؤدبانه می‌گوییم: «Darf ich vorstellen».
+W|vorstellen|معرفی کردن
+W|kennen|شناختن
+W|treffen|دیدن (قرار)
+W|lieben|عاشق بودن
+W|die Beziehung|رابطه
+W|gemeinsam|با هم
+W|die Liebe|عشق
+P|Darf ich meine Schwester vorstellen|اجازه هست خواهرم را معرفی کنم؟
+P|Kennst du meinen Bruder|برادرم را می‌شناسی؟
+P|Ich liebe meine Familie|من عاشق خانواده‌ام هستم
+@unit|6|رنگ‌ها و توصیف|رنگ، ظاهر و شخصیت با صفت‌های ساده|🎨|A1
+@day|رنگ‌های اصلی
+N|رنگ‌ها صفت‌اند و با حرف کوچک نوشته می‌شوند: «rot»، «weiss». پرچم سوئیس «rot und weiss» است. در جمله بعد از «ist» بدون پسوند می‌آیند: «Der Apfel ist rot».
+W|rot|قرمز
+W|blau|آبی
+W|grün|سبز
+W|gelb|زرد
+W|schwarz|سیاه
+W|weiss|سفید
+W|grau|خاکستری
+P|Der Apfel ist rot|سیب قرمز است
+P|Mein Handy ist schwarz|گوشی من سیاه است
+P|Der Himmel ist blau|آسمان آبی است
+@day|رنگ‌های بیشتر
+N|«orange» و «rosa» و «lila» پسوند نمی‌گیرند و ثابت می‌مانند. برای پرسیدن رنگ: «Welche Farbe hat ...». «bunt» یعنی چندرنگ.
+W|braun|قهوه‌ای
+W|orange|نارنجی
+W|rosa|صورتی
+W|lila|بنفش
+W|beige|بژ
+W|die Farbe|رنگ
+W|bunt|رنگارنگ
+P|Welche Farbe hat dein Auto|ماشین تو چه رنگی است؟
+P|Meine Lieblingsfarbe ist grün|رنگ مورد علاقه‌ام سبز است
+P|Die Tasche ist bunt|کیف رنگارنگ است
+@day|اندازه و شکل
+N|«gross» و «klein» ساده‌ترین صفت‌های اندازه‌اند. برای آدم‌ها «gross» یعنی بلندقد. «hoch» برای چیزهایی مثل کوه و ساختمان است. در سوئیس کوه‌ها خیلی مرتفع‌اند.
+W|gross|بزرگ
+W|klein|کوچک
+W|lang|دراز
+W|kurz|کوتاه
+W|dick|ضخیم
+W|dünn|نازک
+W|hoch|مرتفع
+P|Das Haus ist sehr gross|خانه خیلی بزرگ است
+P|Der Tisch ist klein|میز کوچک است
+P|Der Berg ist hoch|کوه مرتفع است
+@day|ظاهر آدم‌ها
+N|آلمانی‌زبان‌ها برای مدح ظاهر کسی کلمه‌های ملایمی می‌گویند: «schön»، «hübsch». «die Haare» و «die Augen» همیشه جمع‌اند. در جمله‌های ساده صفت بعد از «ist» می‌آید.
+W|schön|زیبا
+W|hübsch|ناز
+W|jung|جوان
+W|schlank|لاغر
+W|stark|قوی
+W|die Haare|مو
+W|die Augen|چشم‌ها
+P|Sie hat lange Haare|او (زن) موی بلند دارد
+P|Er hat blaue Augen|او (مرد) چشم‌های آبی دارد
+P|Mein Bruder ist gross und stark|برادرم بلندقد و قوی است
+@day|مو و صورت
+N|«hell» و «dunkel» با رنگ‌ها هم می‌آیند: «dunkle Haare»، «helle Haut». «blond» فقط برای مو است. «die Brille» (عینک) مفرد است ولی در فارسی هم مفرد می‌گوییم.
+W|blond|بلوند
+W|dunkel|تیره
+W|hell|روشن
+W|lockig|فرفری
+W|glatt|صاف
+W|der Bart|ریش
+W|die Brille|عینک
+P|Er hat einen Bart|او (مرد) ریش دارد
+P|Sara hat dunkle Haare|سارا موی تیره دارد
+P|Mein Freund ist blond|دوستم بلوند است
+@day|شخصیت
+N|سوئیسی‌ها معمولاً مؤدب و کمی محتاط‌اند، یعنی «zurückhaltend». «freundlich» یعنی خوش‌برخورد و «ruhig» یعنی آرام. این صفت‌ها در جمله با «sehr» قوی‌تر می‌شوند.
+W|freundlich|خوش‌برخورد
+W|lustig|بامزه
+W|ruhig|آرام
+W|fleissig|کوشا
+W|faul|تنبل
+W|klug|باهوش
+W|schüchtern|خجالتی
+P|Mein Lehrer ist sehr freundlich|معلم من خیلی خوش‌برخورد است
+P|Sie ist klug und fleissig|او (زن) باهوش و کوشا است
+P|Ali ist ein bisschen schüchtern|علی کمی خجالتی است
+@day|sehr و zu و ziemlich
+N|«sehr» یعنی خیلی (مثبت) و «zu» یعنی بیش از حد (منفی): «Der Kaffee ist zu heiss». «ziemlich» یعنی نسبتاً و «ein bisschen» یعنی کمی. این‌ها پیش از صفت می‌آیند.
+W|sehr|خیلی
+W|zu|بیش از حد
+W|ziemlich|نسبتاً
+W|ganz|کاملاً
+W|besonders|مخصوصاً
+W|wirklich|واقعاً
+W|ein bisschen|کمی
+P|Der Kaffee ist zu heiss|قهوه بیش از حد داغ است
+P|Das Essen ist ziemlich gut|غذا نسبتاً خوب است
+P|Ich bin wirklich müde|من واقعاً خسته‌ام
+@day|اما و و یا
+N|«aber»، «und»، «oder»، «denn» و «sondern» ترتیب کلمه‌ها را عوض نمی‌کنند؛ فعل بعد از فاعل می‌ماند. «aber» یعنی «اما» و «sondern» یعنی «بلکه» بعد از جمله‌ی منفی.
+W|aber|اما
+W|und|و
+W|oder|یا
+W|denn|زیرا
+W|auch|هم
+W|sondern|بلکه
+W|dann|سپس
+P|Das Haus ist klein aber schön|خانه کوچک اما زیبا است
+P|Möchtest du Tee oder Kaffee|چای می‌خواهی یا قهوه؟
+P|Mina ist jung und sehr klug|مینا جوان و خیلی باهوش است
+@day|ضدها و مرور
+N|ضدها را جفت یاد بگیر: neu و alt، billig و teuer، leicht و schwer. سوئیس کشوری گران است، برای همین «teuer» را زیاد می‌شنوی و «billig» کم‌تر.
+W|neu|نو
+W|billig|ارزان
+W|teuer|گران
+W|schnell|سریع
+W|leicht|سبک
+W|schwer|سنگین
+W|einfach|ساده
+P|Das Velo ist neu und schnell|دوچرخه نو و سریع است
+P|Das Leben in Zürich ist teuer|زندگی در زوریخ گران است
+P|Der Koffer ist sehr schwer|چمدان خیلی سنگین است
+@unit|7|روزها، ماه‌ها و ساعت|هفته، سال و ساعت به سبک سوئیسی|📅|A1
+@day|روزهای هفته
+N|همه‌ی روزهای هفته «der» دارند و هفته از دوشنبه شروع می‌شود. با روز از «am» استفاده می‌کنیم: «am Montag». در سوئیس یکشنبه روز استراحت است و بیشتر مغازه‌ها بسته‌اند.
+W|der Montag|دوشنبه
+W|der Dienstag|سه‌شنبه
+W|der Mittwoch|چهارشنبه
+W|der Donnerstag|پنجشنبه
+W|der Freitag|جمعه
+W|der Samstag|شنبه
+W|der Sonntag|یکشنبه
+P|Heute ist Montag|امروز دوشنبه است
+P|Morgen ist Dienstag|فردا سه‌شنبه است
+P|Wir haben am Freitag Deutschkurs|ما جمعه کلاس آلمانی داریم
+@day|امروز، فردا، دیروز
+N|«heute» امروز، «morgen» فردا، «gestern» دیروز. دقت کن «der Morgen» (صبح، اسم با حرف بزرگ) با «morgen» (فردا) فرق دارد. «das Wochenende» شنبه و یکشنبه را می‌گیرد.
+W|heute|امروز
+W|morgen|فردا
+W|gestern|دیروز
+W|übermorgen|پس‌فردا
+W|die Woche|هفته
+W|der Tag|روز
+W|das Wochenende|آخر هفته
+P|Die Woche hat sieben Tage|هفته هفت روز دارد
+P|Am Wochenende habe ich frei|آخر هفته من آزادم
+P|Übermorgen ist Donnerstag|پس‌فردا پنجشنبه است
+@day|ماه‌ها (۱)
+N|ماه‌ها در آلمانی نام لاتین دارند و همه «der» هستند. در سوئیس و آلمان «Januar» می‌گوییم؛ «Jänner» فقط در اتریش است. با ماه از «im» استفاده می‌کنیم: «im Mai».
+W|der Januar|ژانویه
+W|der Februar|فوریه
+W|der März|مارس
+W|der April|آوریل
+W|der Mai|مه
+W|der Juni|ژوئن
+W|der Monat|ماه
+P|Ein Monat hat dreissig Tage|یک ماه سی روز دارد
+P|Im Februar ist es kalt|در ماه فوریه هوا سرد است
+P|Im Mai ist es warm|در ماه مه هوا گرم است
+@day|ماه‌ها (۲)
+N|«der Geburtstag» از «Geburt» (تولد) و «Tag» ساخته شده است. پرسش: «Wann hast du Geburtstag». در سوئیس تولد را معمولاً با کیک و دوستان جشن می‌گیرند.
+W|der Juli|ژوئیه
+W|der August|اوت
+W|der September|سپتامبر
+W|der Oktober|اکتبر
+W|der November|نوامبر
+W|der Dezember|دسامبر
+W|der Geburtstag|تولد
+P|Der August ist heiss|ماه اوت داغ است
+P|Weihnachten ist im Dezember|کریسمس در دسامبر است
+P|Wann hast du Geburtstag|تولدت کی است؟
+@day|فصل‌ها
+N|در ایران نوروز آغاز بهار است (۲۰ مارس)؛ در آلمانی هم «der Frühling» با «im» می‌آید: «im Frühling». فصل‌ها همه «der» هستند. در زمستان در سوئیس مردم اسکی می‌کنند.
+W|der Frühling|بهار
+W|der Sommer|تابستان
+W|der Herbst|پاییز
+W|der Winter|زمستان
+W|die Jahreszeit|فصل
+W|der Kalender|تقویم
+W|das Datum|تاریخ
+P|Das Jahr hat vier Jahreszeiten|سال چهار فصل دارد
+P|Der Frühling ist meine Lieblingsjahreszeit|بهار فصل مورد علاقه‌ی من است
+P|Im Winter ist es sehr kalt|در زمستان هوا خیلی سرد است
+@day|تاریخ و عددهای ترتیبی
+N|عددهای ترتیبی با «-te» ساخته می‌شوند: vierte، fünfte. استثنا: erste، dritte، siebte. بعد از «am» پسوند «-en» می‌گیرند: «am dritten Mai». ۱ اوت روز ملی سوئیس است.
+W|erste|اول
+W|zweite|دوم
+W|dritte|سوم
+W|vierte|چهارم
+W|fünfte|پنجم
+W|siebte|هفتم
+W|zwanzigste|بیستم
+P|Heute ist der erste August|امروز اول اوت است
+P|Welches Datum ist heute|امروز چندم است؟
+P|Mein Geburtstag ist am dritten Mai|تولد من سوم مه است
+@day|ساعت چند است؟
+N|سوئیسی‌ها به وقت‌شناسی معروف‌اند: قطار، قرار و کلاس به‌موقع شروع می‌شوند. با «pünktlich» که یعنی سر وقت، همیشه رو‌به‌رو می‌شوی. «Wie spät ist es» یعنی ساعت چند است.
+W|die Uhr|ساعت (وسیله)
+W|die Stunde|ساعت (مدت)
+W|die Minute|دقیقه
+W|die Sekunde|ثانیه
+W|spät|دیر
+W|früh|زود
+W|pünktlich|سر وقت
+P|Wie spät ist es|ساعت چند است؟
+P|Es ist drei Uhr|ساعت سه است
+P|Ich bin immer pünktlich|من همیشه سر وقت هستم
+@day|ربع و نیم
+N|در آلمانی «halb vier» یعنی سه‌ونیم (نیم ساعت مانده به چهار)، نه چهار‌ونیم! «Viertel nach» ربع بعد و «Viertel vor» ربع قبل است. در برنامه‌ی قطارها ساعت ۲۴ ساعته می‌آید.
+W|halb|نیم
+W|nach|بعد از
+W|vor|قبل از
+W|das Viertel|ربع
+W|um|ساعت (در زمان)
+W|der Mittag|ظهر
+W|die Mitternacht|نیمه‌شب
+P|Es ist Viertel nach drei|ساعت سه و ربع است
+P|Es ist halb vier|ساعت سه و نیم است
+P|Es ist zehn vor acht|ساعت ده دقیقه به هشت است
+@day|بخش‌های روز و مرور
+N|«am Morgen»، «am Abend» اما «in der Nacht». «um wie viel Uhr» پرسش از ساعت دقیق است. «jetzt» یعنی الان.
+W|der Morgen|صبح
+W|der Vormittag|پیش از ظهر
+W|der Nachmittag|بعد از ظهر
+W|der Abend|عصر
+W|die Nacht|شب
+W|jetzt|الان
+W|um wie viel Uhr|چه ساعتی
+P|Der Kurs beginnt um neun Uhr|کلاس ساعت نه شروع می‌شود
+P|Um wie viel Uhr beginnt der Kurs|کلاس ساعت چند شروع می‌شود؟
+P|Am Nachmittag habe ich Zeit|بعد از ظهر وقت دارم
+@unit|8|شهر و آدرس|مکان‌های شهر، مسیر پرسیدن و شهرهای سوئیس|🏙|A1
+@day|جاهای مهم شهر
+N|برای پرسیدن جا از «Wo ist ...» استفاده کن و بعدش اسم با مقاله می‌آید: «Wo ist der Bahnhof». در سوئیس بیمارستان را اغلب «das Spital» می‌گویند، ولی در متن استاندارد «das Krankenhaus» است.
+W|der Bahnhof|ایستگاه قطار
+W|die Post|پست‌خانه
+W|die Bank|بانک
+W|das Krankenhaus|بیمارستان
+W|der Supermarkt|سوپرمارکت
+W|die Polizei|پلیس
+W|das Rathaus|شهرداری
+P|Wo ist der Bahnhof|ایستگاه قطار کجاست؟
+P|Die Post ist dort|پست‌خانه آنجا است
+P|Das Krankenhaus ist gross|بیمارستان بزرگ است
+@day|پارک، مسجد و مغازه
+N|در شهرهای بزرگ سوئیس مثل زوریخ و بازل مسجد و مرکز فرهنگی هم هست. «die Bäckerei» نانوایی است و «der Markt» بازار هفتگی؛ در بسیاری از شهرها شنبه‌ها بازار برگزار می‌شود.
+W|der Park|پارک
+W|die Kirche|کلیسا
+W|die Moschee|مسجد
+W|die Bibliothek|کتابخانه
+W|das Kino|سینما
+W|die Bäckerei|نانوایی
+W|der Markt|بازار
+P|Wo ist die Bäckerei|نانوایی کجاست؟
+P|Der Park ist sehr schön|پارک خیلی زیبا است
+P|Ist hier eine Moschee|آیا اینجا مسجدی هست؟
+@day|شهرهای سوئیس
+N|«Bern» پایتخت غیررسمی و رسمی‌اش «Bundesstadt» است. «Zürich» بزرگ‌ترین شهر، «Basel» کنار رود راین، «Genf» (فرانسوی‌زبان) و «Lugano» (ایتالیایی‌زبان) هستند. آلمانی «Genf» می‌گوید نه «Genève».
+W|Zürich|زوریخ
+W|Bern|برن
+W|Basel|بازل
+W|Genf|ژنو
+W|Luzern|لوسرن
+W|Lausanne|لوزان
+W|Lugano|لوگانو
+P|Luzern ist eine schöne Stadt|لوسرن شهر زیبایی است
+P|Die Hauptstadt ist Bern|پایتخت برن است
+P|Genf ist sehr international|ژنو خیلی بین‌المللی است
+@day|در کجا؟ حروف اضافه‌ی مکان
+N|پس از «wo» حروف اضافه‌ی مکان حالت «Dativ» می‌گیرند: «in der Stadt» (مؤنث)، «im Park» (مذکر)، «neben dem Kino» (خنثی). «im» یعنی «in dem». فعلاً عبارت‌ها را کامل حفظ کن.
+W|in|در (داخل)
+W|auf|روی
+W|an|کنار (چسبیده به)
+W|neben|پهلوی
+W|hinter|پشت
+W|zwischen|بین
+W|bei|نزد
+P|Das Café ist neben der Bank|کافه کنار بانک است
+P|Der Bahnhof ist in der Stadt|ایستگاه قطار در شهر است
+P|Das Kino ist hinter dem Park|سینما پشت پارک است
+@day|به کجا می‌روی؟
+N|«wo» برای جای ثابت و «wohin» برای حرکت است. «gehen» پیاده رفتن است و «fahren» با وسیله. «zu Fuss» یعنی پیاده (در سوئیس با دو s می‌نویسیم). بعد از «nach» نام شهر و کشور می‌آید.
+W|gehen|رفتن (پیاده)
+W|fahren|رفتن (با وسیله)
+W|wohin|به کجا
+W|zu Fuss|پیاده
+W|nach Hause|به خانه
+W|der Weg|راه
+W|dorthin|به آنجا
+P|Wohin gehst du|به کجا می‌روی؟
+P|Ich gehe zu Fuss|من پیاده می‌روم
+P|Ich fahre nach Bern|من به برن می‌روم (با وسیله)
+@day|چپ، راست و مستقیم
+N|مسیر را با فعل امری می‌گوییم: «Gehen Sie geradeaus» (رسمی). جهت‌ها: «links»، «rechts»، «geradeaus». «die Strasse» همان خیابان است؛ در سوئیس «ss» می‌نویسند.
+W|links|چپ
+W|rechts|راست
+W|geradeaus|مستقیم
+W|die Strasse|خیابان
+W|die Kreuzung|چهارراه
+W|die Ecke|گوشه
+W|die Ampel|چراغ راهنما
+P|Gehen Sie geradeaus|مستقیم بروید
+P|Gehen Sie nach links|به چپ بروید
+P|Die Post ist an der Ecke|پست‌خانه سر گوشه است
+@day|دور و نزدیک
+N|پیاده‌رو در سوئیس «das Trottoir» نام دارد؛ استانداردش «der Gehweg» است. «die Haltestelle» ایستگاه اتوبوس و تراموا است. «weit» و «nah» پاسخ سؤال «Ist es weit» هستند.
+W|weit|دور
+W|nah|نزدیک
+W|der Platz|میدان
+W|die Brücke|پل
+W|die Haltestelle|ایستگاه (اتوبوس)
+W|der Stadtplan|نقشه‌ی شهر
+W|das Trottoir|پیاده‌رو (سوئیسی)
+P|Ist es weit von hier|از اینجا دور است؟
+P|Die Haltestelle ist ganz nah|ایستگاه خیلی نزدیک است
+P|Gehen Sie über die Brücke|از روی پل بروید
+@day|راه را پرسیدن
+N|ادب مهم است: با «Entschuldigung» شروع کن و «Sie» بگو. «Wie komme ich zum Bahnhof» یعنی چطور به ایستگاه برسم. «zum» یعنی «zu dem»؛ فعلاً کل جمله را حفظ کن.
+W|fragen|پرسیدن
+W|suchen|جستجو کردن
+W|finden|پیدا کردن
+W|helfen|کمک کردن
+W|die Auskunft|اطلاعات
+W|das Ziel|مقصد
+W|ankommen|رسیدن
+P|Wie komme ich zum Bahnhof|چطور به ایستگاه قطار برسم؟
+P|Ich suche die Post|من دنبال پست‌خانه می‌گردم
+P|Können Sie mir bitte helfen|لطفاً می‌توانید کمکم کنید؟
+@day|آدرس و شهر قدیمی
+N|آدرس سوئیسی: نام خیابان و شماره‌ی خانه، بعد کد پستی چهاررقمی و شهر. هر شهر یک «Gemeinde» دارد و چند «Gemeinde» یک «Kanton» می‌سازند؛ سوئیس ۲۶ کانتون دارد.
+W|die Adresse|آدرس
+W|die Postleitzahl|کد پستی
+W|die Hausnummer|شماره‌ی خانه
+W|der Kanton|کانتون
+W|die Gemeinde|شهرداری محل
+W|die Altstadt|شهر قدیمی
+W|der See|دریاچه
+P|Wie ist Ihre Adresse|آدرس شما چیست؟
+P|Meine Hausnummer ist zwölf|شماره‌ی خانه‌ام دوازده است
+P|Ich wohne in der Altstadt|من در شهر قدیمی زندگی می‌کنم

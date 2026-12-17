@@ -1,0 +1,436 @@
+@unit|9|خانه و اتاق‌ها|اتاق‌ها، وسایل و اجاره‌ی خانه|🏠|A1
+@day|اتاق‌های خانه
+N|در سوئیس اندازه‌ی آپارتمان را با تعداد اتاق می‌گویند، مثلاً «3½-Zimmer-Wohnung» یعنی آپارتمان با سه اتاق و نیم؛ آشپزخانه و حمام شمرده نمی‌شوند.
+W|das Haus|خانه (ویلایی)
+W|die Wohnung|آپارتمان
+W|das Zimmer|اتاق
+W|das Wohnzimmer|اتاق پذیرایی
+W|das Schlafzimmer|اتاق خواب
+W|die Küche|آشپزخانه
+W|das Badezimmer|حمام
+P|Das ist meine neue Wohnung|این آپارتمان جدید من است
+P|Die Küche ist sehr gross|آشپزخانه خیلی بزرگ است
+P|Wir haben drei Zimmer|ما سه اتاق داریم
+@day|مبلمان
+N|«Der Tisch» مذکر، «die Lampe» مؤنث و «das Sofa» خنثی است. جنس اسم‌ها را همراه با حرف تعریف یاد بگیر، نه تنها.
+W|der Tisch|میز
+W|der Stuhl|صندلی
+W|das Sofa|مبل
+W|das Bett|تخت
+W|der Schrank|کمد
+W|das Regal|قفسه
+W|der Teppich|فرش
+P|Der Stuhl steht am Tisch|صندلی کنار میز است
+P|Das Bett ist im Schlafzimmer|تخت در اتاق خواب است
+P|Ich brauche ein neues Regal|من به یک قفسه‌ی جدید نیاز دارم
+@day|در آشپزخانه
+N|«Der Kühlschrank» از «kühl» (خنک) و «Schrank» (کمد) ساخته شده است. در آلمانی کلمه‌های ترکیبی مدام می‌سازند و همیشه جنس کلمه‌ی آخر را می‌گیرند.
+W|der Kühlschrank|یخچال
+W|der Herd|اجاق
+W|der Ofen|فر
+W|der Teller|بشقاب
+W|das Glas|لیوان
+W|der Löffel|قاشق
+W|die Gabel|چنگال
+P|Der Teller steht auf dem Tisch|بشقاب روی میز است
+P|Das Essen ist im Ofen|غذا در فر است
+P|Ich brauche eine Gabel und einen Löffel|من یک چنگال و یک قاشق لازم دارم
+@day|حمام و اتاق خواب
+N|«Das Handtuch» حوله است و «das Kissen» بالش. در سوئیس و آلمان «Duschgel» و «Shampoo» همان‌طور که فرانسوی‌ها می‌گویند به‌کار می‌روند.
+W|die Dusche|دوش
+W|die Seife|صابون
+W|das Handtuch|حوله
+W|der Spiegel|آینه
+W|das Kissen|بالش
+W|die Decke|پتو
+W|der Vorhang|پرده
+P|Das Handtuch hängt im Bad|حوله در حمام آویزان است
+P|Ich nehme eine warme Dusche|من یک دوش گرم می‌گیرم
+P|Der Spiegel ist an der Wand|آینه روی دیوار است
+@day|وسایل برقی
+N|در آلمان «der Aufzug» می‌گویند ولی در سوئیس «der Lift» رایج‌تر است. «Der Schlüssel» هم کلید است و در سوئیس مهم، چون باید قفل‌ها را با دقت ببندی.
+W|der Fernseher|تلویزیون
+W|der Computer|رایانه
+W|die Lampe|چراغ
+W|der Schlüssel|کلید
+W|der Lift|آسانسور
+W|die Waschmaschine|ماشین لباس‌شویی
+W|die Steckdose|پریز
+P|Wo ist mein Schlüssel|کلید من کجاست؟
+P|Der Lift funktioniert nicht|آسانسور کار نمی‌کند
+P|Die Waschmaschine ist im Keller|ماشین لباس‌شویی در زیرزمین است
+@day|اجزای ساختمان
+N|در سوئیس بیشتر ساختمان‌ها یک «Waschküche» مشترک دارند و برای استفاده‌اش جدول زمانی هست. این را از همسایه‌هایت بپرس.
+W|die Tür|در
+W|das Fenster|پنجره
+W|die Wand|دیوار
+W|das Dach|بام
+W|die Treppe|پله
+W|der Balkon|بالکن
+W|die Garage|پارکینگ
+P|Bitte schliess die Tür|لطفاً در را ببند (دوستانه)
+P|Das Fenster ist offen|پنجره باز است
+P|Wir wohnen im dritten Stock|ما در طبقه‌ی سوم زندگی می‌کنیم
+@day|هست و نیست
+N|«Es gibt» همیشه با مفعول (حالت اکوزاتیو) می‌آید: «Es gibt einen Balkon» (مذکر)، «Es gibt eine Küche» (مؤنث)، «Es gibt ein Bad» (خنثی).
+W|es gibt|وجود دارد
+W|nebenan|بغل
+W|oben|بالا
+W|überall|همه‌جا
+W|nirgends|هیچ‌جا
+W|drinnen|داخل
+W|draussen|بیرون
+P|Es gibt einen Balkon|یک بالکن وجود دارد
+P|Es gibt keinen Lift|آسانسور وجود ندارد
+P|Der Schlüssel liegt dort|کلید آنجاست
+@day|اجاره و جابه‌جایی
+N|در سوئیس باید معمولاً سه ماه «Mietkaution» (ودیعه) بپردازی و اجاره‌ی ماهانه را معمولاً «Nettomiete» به اضافه‌ی «Nebenkosten» می‌گویند.
+W|mieten|اجاره کردن
+W|die Miete|اجاره‌بها
+W|der Vermieter|موجر
+W|der Mieter|مستأجر
+W|umziehen|اسباب‌کشی کردن
+W|die Nebenkosten|هزینه‌های جانبی
+W|die Kaution|ودیعه
+P|Ich miete eine Wohnung in Zürich|من در زوریخ یک آپارتمان اجاره می‌کنم
+P|Die Miete ist zu hoch|اجاره خیلی زیاد است
+P|Wir ziehen im Mai um|ما در ماه مه اسباب‌کشی می‌کنیم
+@day|توصیف خانه
+N|«Möbliert» یعنی مبله و «unmöbliert» نامبله. در سوئیس بیشتر آپارتمان‌ها بدون مبل و حتی بدون آشپزخانه‌ی کامل اجاره داده می‌شوند.
+W|bequem|راحت
+W|geräumig|جادار
+W|gemütlich|دنج
+W|laut|پرسروصدا
+W|finster|تاریک (کاملاً)
+W|möbliert|مبله
+W|modern|مدرن
+P|Die Wohnung ist hell und ruhig|آپارتمان روشن و ساکت است
+P|Das Sofa ist sehr bequem|مبل خیلی راحت است
+P|Die Strasse ist ziemlich laut|خیابان نسبتاً پرسروصداست
+@unit|10|فعل‌های منظم|صرف فعل در زمان حال و جمله‌های ساده|✍️|A1
+@day|پایان‌های فعل
+N|فعل منظم را این‌طور صرف کن: ریشه + e، st، t، en، t، en. مثلاً «lernen» ریشه‌اش «lern» است: ich lerne، du lernst، er lernt، wir lernen، ihr lernt، sie lernen.
+W|lernen|یاد گرفتن
+W|ich lerne|من یاد می‌گیرم
+W|du lernst|تو یاد می‌گیری
+W|er lernt|او یاد می‌گیرد
+W|wir lernen|ما یاد می‌گیریم
+W|ihr lernt|شما (جمع) یاد می‌گیرید
+W|sie lernen|آن‌ها یاد می‌گیرند
+P|Ich lerne jeden Tag Deutsch|من هر روز آلمانی یاد می‌گیرم
+P|Du lernst sehr schnell|تو خیلی سریع یاد می‌گیری
+P|Wir lernen zusammen|ما با هم یاد می‌گیریم
+@day|کارهای روزانه
+N|«Sie» با S بزرگ یعنی «شما (رسمی)» و فعل با «sie» (آن‌ها) هم‌شکل است: Sie arbeiten = شما کار می‌کنید یا آن‌ها کار می‌کنند. موقعیت جمله معنی را مشخص می‌کند.
+W|arbeiten|کار کردن
+W|spielen|بازی کردن
+W|kochen|آشپزی کردن
+W|hören|گوش دادن
+W|tanzen|رقصیدن
+W|singen|آواز خواندن
+W|schauen|نگاه کردن
+P|Ich arbeite in einer Bank|من در بانک کار می‌کنم
+P|Sie kocht heute Reis|او (زن) امروز برنج می‌پزد
+P|Wir hören gern Musik|ما دوست داریم موسیقی گوش بدهیم
+@day|جست‌وجو و پیدا کردن
+N|فعل‌های «suchen» و «finden» مفعول مستقیم می‌خواهند و بعدشان حرف اضافه نمی‌آید: Ich suche meinen Schlüssel.
+W|verlieren|گم کردن
+W|zeigen|نشان دادن
+W|kaufen|خریدن
+W|brauchen|نیاز داشتن
+W|holen|رفتن و آوردن
+W|antworten|پاسخ دادن
+W|glauben|باور کردن
+P|Ich suche meinen Schlüssel|من دنبال کلیدم می‌گردم
+P|Er findet ein gutes Restaurant|او یک رستوران خوب پیدا می‌کند
+P|Sie fragt nach dem Weg|او (زن) راه را می‌پرسد
+@day|رفتن و ماندن
+N|«Gehen» برای رفتن پیاده یا کلی است. در پیاده‌روی یا گردش بیشتر «wandern» (کوهپیمایی) می‌گویند که در سوئیس خیلی محبوب است.
+W|lachen|خندیدن
+W|bleiben|ماندن
+W|reisen|سفر کردن
+W|begegnen|برخورد کردن
+W|wandern|کوهپیمایی کردن
+W|schwimmen|شنا کردن
+W|warten|منتظر ماندن
+P|Wir gehen ins Kino|ما به سینما می‌رویم
+P|Er bleibt zu Hause|او در خانه می‌ماند
+P|Ich besuche meine Grossmutter|من مادربزرگم را می‌بینم
+@day|املای ویژه‌ی صرف
+N|اگر ریشه به t یا d ختم شود، قبل از st و t یک e اضافه می‌شود: du arbeitest، er arbeitet، du findest، er findet. این برای تلفظ راحت‌تر است.
+W|du arbeitest|تو کار می‌کنی
+W|er arbeitet|او کار می‌کند
+W|ihr arbeitet|شما (جمع) کار می‌کنید
+W|du findest|تو پیدا می‌کنی
+W|er findet|او پیدا می‌کند
+W|du wartest|تو منتظر می‌مانی
+W|er wartet|او منتظر می‌ماند
+P|Du arbeitest sehr viel|تو خیلی کار می‌کنی
+P|Er wartet auf den Bus|او منتظر اتوبوس است
+P|Ihr findet den Weg|شما (جمع) راه را پیدا می‌کنید
+@day|نفی با nicht و kein
+N|«Nicht» فعل یا صفت را منفی می‌کند و «kein» اسمی را که «ein» دارد یا بدون حرف تعریف است: Ich habe kein Auto (ماشین ندارم).
+W|nicht|نه (نفی فعل)
+W|kein|هیچ (نفی اسم)
+W|nie|هرگز
+W|noch nicht|هنوز نه
+W|gar nicht|اصلاً
+W|nicht mehr|دیگر نه
+W|auch nicht|هم نه
+P|Ich arbeite heute nicht|من امروز کار نمی‌کنم
+P|Er hat kein Auto|او ماشین ندارد
+P|Wir kochen nicht gern|ما دوست نداریم آشپزی کنیم
+@day|سؤال بله و نه
+N|در سؤال بله/نه فعل می‌آید اول جمله: «Lernst du Deutsch» (آیا آلمانی یاد می‌گیری؟). جواب: «Ja ich lerne Deutsch» یا «Nein ich lerne Deutsch nicht».
+W|Lernst du|آیا یاد می‌گیری؟
+W|Kommst du|آیا می‌آیی؟
+W|Arbeitet er|آیا او کار می‌کند؟
+W|Spielt ihr|آیا شما (جمع) بازی می‌کنید؟
+W|Wohnt sie|آیا او (زن) زندگی می‌کند؟
+W|Gehen wir|آیا برویم؟
+W|Hörst du|آیا گوش می‌دهی؟
+P|Spielst du Fussball|آیا فوتبال بازی می‌کنی؟
+P|Kochst du heute Abend|آیا امشب آشپزی می‌کنی؟
+P|Arbeitet sie in Basel|آیا او (زن) در بازل کار می‌کند؟
+@day|ترتیب کلمه‌ها
+N|در جمله‌ی خبری فعل همیشه در جای دوم است. اگر قید زمان را اول بگذاری فاعل بعد از فعل می‌آید: «Zuerst lerne ich», «Dann arbeite ich».
+W|zuerst|اول
+W|danach|بعد از آن
+W|doch|ولی (تأکید)
+W|später|بعداً
+W|nur|فقط
+W|schon|قبلاً
+W|manchmal|گاهی
+P|Zuerst lerne ich Deutsch|اول آلمانی یاد می‌گیرم
+P|Danach gehe ich schlafen|بعد از آن می‌روم بخوابم
+P|Dann arbeite ich bis fünf|سپس تا ساعت پنج کار می‌کنم
+@day|گفتگوهای کوتاه
+N|«Was machst du» بیشتر برای پرسیدن «چه کار می‌کنی؟» است و کلی‌ترین سؤال برای فعالیت. در سوئیس اغلب می‌شنوی: «Was machst du am Wochenende».
+W|Was machst du|چه کار می‌کنی؟
+W|Wo arbeitest du|کجا کار می‌کنی؟
+W|Was kochst du|چه می‌پزی؟
+W|Was spielst du|چه می‌نوازی یا بازی می‌کنی؟
+W|Was hörst du|چه گوش می‌دهی؟
+W|Wohin gehst du|کجا می‌روی؟
+W|Wie lange bleibst du|چه مدت می‌مانی؟
+P|Ich koche heute Reis|من امروز برنج می‌پزم
+P|Wir spielen morgen Tennis|ما فردا تنیس بازی می‌کنیم
+P|Du lernst wirklich schnell|تو واقعاً سریع یاد می‌گیری
+@unit|11|خرید و لباس|لباس، اندازه، پول و پرداخت|🛍|A1
+@day|لباس‌ها
+N|«Das Hemd» پیراهن مردانه و «die Bluse» بلوز زنانه است. «Das Kleid» لباس زنانه‌ی یک‌تکه و «der Rock» دامن است؛ «Rock» با راک موسیقی فرق دارد!
+W|das Hemd|پیراهن
+W|die Hose|شلوار
+W|das Kleid|پیراهن زنانه
+W|der Rock|دامن
+W|der Pullover|پلیور
+W|der Mantel|پالتو
+W|die Jacke|کت
+P|Ich trage ein weisses Hemd|من پیراهن سفید پوشیده‌ام
+P|Sie kauft ein rotes Kleid|او (زن) یک لباس قرمز می‌خرد
+P|Der Mantel ist sehr warm|پالتو خیلی گرم است
+@day|کفش و متعلقات
+N|«Die Schuhe» جمع است و معمولاً جفت می‌خریم. در سوئیس معمولاً کفش را قبل از ورود به خانه در می‌آورند.
+W|der Schuh|کفش
+W|die Socke|جوراب
+W|die Mütze|کلاه
+W|der Schal|شال گردن
+W|der Handschuh|دستکش
+W|der Gürtel|کمربند
+W|die Tasche|کیف
+P|Ich brauche neue Schuhe|من به کفش جدید نیاز دارم
+P|Sie trägt einen grünen Schal|او (زن) شال گردن سبز دارد
+P|Die Tasche ist aus Leder|کیف از چرم است
+@day|اندازه و پرو
+N|«Die Grösse» اندازه‌ی لباس و «die Schuhgrösse» اندازه‌ی کفش است. اروپا اندازه‌ها را با عدد می‌گوید، مثلاً اندازه‌ی ۴۲ برای کفش.
+W|die Grösse|اندازه (لباس)
+W|die Schuhgrösse|اندازه‌ی کفش
+W|anprobieren|امتحان کردن
+W|eng|تنگ
+W|figurbetont|اندامی
+W|die Umkleidekabine|اتاق پرو
+W|das Etikett|برچسب
+P|Welche Grösse haben Sie|شما چه اندازه‌ای هستید؟ (رسمی)
+P|Kann ich diese Jacke anprobieren|می‌توانم این کت را امتحان کنم؟
+P|Die Hose ist zu eng|شلوار خیلی تنگ است
+@day|خرید و فروش
+N|«Der Verkäufer» مرد و «die Verkäuferin» زن است. بیشتر شغل‌ها با «-in» برای زنان ساخته می‌شوند: Lehrer ← Lehrerin.
+W|verkaufen|فروختن
+W|bezahlen|پرداخت کردن
+W|tragen|پوشیدن
+W|ausgeben|خرج کردن
+W|der Verkäufer|فروشنده (مرد)
+W|die Verkäuferin|فروشنده (زن)
+W|der Kunde|مشتری (مرد)
+P|Was kostet dieses Hemd|این پیراهن چقدر است؟
+P|Ich möchte mit Karte bezahlen|می‌خواهم با کارت پرداخت کنم
+P|Die Verkäuferin ist sehr freundlich|فروشنده (زن) خیلی مهربان است
+@day|پول و پرداخت
+N|در سوئیس پرداخت با کارت و «TWINT» (اپلیکیشن موبایلی) خیلی رایج است. «Bargeld» نقد است و پول خرد «Rückgeld» نام دارد.
+W|die Münze|سکه
+W|das Bargeld|پول نقد
+W|die Karte|کارت
+W|das Rückgeld|پول برگشتی
+W|die Quittung|رسید
+W|die Kasse|صندوق
+W|das Portemonnaie|کیف پول
+P|Ich zahle bar|من نقدی پرداخت می‌کنم
+P|Haben Sie Rückgeld|پول برگشتی دارید؟
+P|Die Kasse ist dort links|صندوق آنجا سمت چپ است
+@day|تخفیف و هدیه
+N|«Der Ausverkauf» و «die Aktion» هر دو تخفیف‌اند. در سوئیس «Aktion» یعنی تخفیف هفتگی فروشگاه‌ها مثل Migros و Coop.
+W|der Ausverkauf|حراج
+W|das Angebot|پیشنهاد
+W|der Rabatt|تخفیف
+W|gratis|مجانی
+W|das Geschenk|هدیه
+W|die Kundin|مشتری (زن)
+W|der Gutschein|کوپن
+P|Es gibt zwanzig Prozent Rabatt|بیست درصد تخفیف هست
+P|Das ist ein Geschenk für meine Mutter|این هدیه‌ای برای مادرم است
+P|Die Lieferung ist gratis|ارسال مجانی است
+@day|در فروشگاه
+N|برای درخواست مؤدبانه از «Haben Sie» یا «Könnten Sie» استفاده کن. «Ich suche» هم برای گفتن چیزی که دنبالش هستی خیلی طبیعی است.
+W|ich suche|دنبال ... می‌گردم
+W|haben Sie|آیا دارید؟
+W|kann ich|آیا می‌توانم؟
+W|darf ich|آیا اجازه دارم؟
+W|noch etwas|چیز دیگری
+W|das wäre alles|همین بود
+W|gerne|با کمال میل
+P|Ich suche einen blauen Pullover|دنبال یک پلیور آبی می‌گردم
+P|Haben Sie dieses Kleid in Rot|آیا این لباس را به رنگ قرمز دارید؟
+P|Das wäre alles danke|همین بود ممنون
+@day|پارچه و مد
+N|«Die Wolle» پشم است. «Die Baumwolle» پنبه و «die Seide» ابریشم. روی برچسب لباس‌ها همیشه جنس پارچه نوشته شده است.
+W|die Baumwolle|پنبه
+W|die Wolle|پشم
+W|das Leder|چرم
+W|die Seide|ابریشم
+W|die Mode|مد
+W|der Stil|سبک
+W|die Marke|برند
+P|Dieser Pullover ist aus Wolle|این پلیور از پشم است
+P|Das ist ein bekannter Stil|این سبک معروفی است
+P|Diese Marke ist sehr teuer|این برند خیلی گران است
+@day|این و کدام
+N|«Dieser» برای مذکر، «diese» برای مؤنث و جمع و «dieses» برای خنثی است. «Welcher/welche/welches» هم همان‌طور تغییر می‌کنند و یعنی «کدام».
+W|dieser|این (مذکر)
+W|diese|این (مؤنث و جمع)
+W|dieses|این (خنثی)
+W|welcher|کدام (مذکر)
+W|wessen|مال چه کسی
+W|welches|کدام (خنثی)
+W|der hier|این یکی
+P|Welcher Mantel gefällt dir|کدام پالتو به تو خوش می‌آید؟
+P|Ich nehme dieses Hemd|من این پیراهن را می‌گیرم
+P|Welche Schuhe sind billig|کدام کفش‌ها ارزان‌اند؟
+@unit|12|رستوران و کافه|سفارش، منو، گفتگو با پیشخدمت و صورت‌حساب|🍽|A1
+@day|سر میز
+N|در سوئیس معمولاً تا صورت‌حساب را نخواهی نمی‌آورند. «Zahlen bitte» یا «Die Rechnung bitte» یعنی «صورت‌حساب لطفاً». پیشخدمت را با «Entschuldigung» صدا کن.
+W|der Kellner|پیشخدمت (مرد)
+W|die Kellnerin|پیشخدمت (زن)
+W|die Speisekarte|منو
+W|das Menü|منوی ثابت
+W|die Reservierung|رزرو
+W|reservieren|رزرو کردن
+W|die Rechnung|صورت‌حساب
+P|Einen Tisch für zwei bitte|یک میز دونفره لطفاً
+P|Die Speisekarte bitte|منو لطفاً
+P|Die Rechnung bitte|صورت‌حساب لطفاً
+@day|ترتیب غذا
+N|وعده‌ی کامل: «Vorspeise» پیش‌غذا، «Hauptspeise» یا «Hauptgericht» غذای اصلی و «Dessert» یا «Nachspeise» دسر. «Menü» در سوئیس یعنی غذای ثابت.
+W|die Vorspeise|پیش‌غذا
+W|die Hauptspeise|غذای اصلی
+W|das Dessert|دسر
+W|die Brühe|آب‌گوشت
+W|der Brotkorb|سبد نان
+W|der Kuchen|کیک
+W|die Tagessuppe|سوپ روز
+P|Als Vorspeise nehme ich die Suppe|به‌عنوان پیش‌غذا سوپ می‌گیرم
+P|Was ist das Tagesmenü|منوی امروز چیست؟
+P|Zum Dessert möchte ich einen Kuchen|برای دسر یک کیک می‌خواهم
+@day|غذاهای گرم
+N|«Das Rösti» غذای سنتی سوئیسی از سیب‌زمینی رنده‌شده است. «Die Älplermagronen» ماکارونی سنتی کوهستان است با سیب‌زمینی و پنیر.
+W|der Thunfisch|تن‌ماهی
+W|die Nudeln|ماکارونی
+W|die Pommes|سیب‌زمینی سرخ‌کرده
+W|das Huhn|مرغ
+W|das Kalbfleisch|گوشت گوساله
+W|das Lamm|بره
+W|das Rösti|رشتی (سیب‌زمینی سرخ‌شده‌ی سوئیسی)
+P|Ich nehme das Huhn mit Reis|من مرغ با برنج می‌گیرم
+P|Wir mögen Nudeln|ما ماکارونی دوست داریم
+P|Das Lamm schmeckt hier sehr gut|گوشت بره اینجا خیلی خوشمزه است
+@day|مزه و دما
+N|«Scharf» یعنی تند (فلفلی) ولی در جمله‌ی دیگر یعنی «تیز». سوئیسی‌ها معمولاً غذای خیلی تند نمی‌خورند. اگر خواستی بگو «Nicht so scharf bitte».
+W|salzig|شور
+W|süss|شیرین
+W|scharf|تند
+W|bitter|تلخ
+W|sauer|ترش
+W|frisch|تازه
+W|knusprig|ترد
+P|Die Suppe ist zu salzig|سوپ زیادی شور است
+P|Ich mag keine süssen Sachen|من چیزهای شیرین دوست ندارم
+P|Der Fisch ist ganz frisch|ماهی کاملاً تازه است
+@day|سفارش دادن
+N|«Bestellen» سفارش دادن است و «bringen» آوردن. «Einen Kaffee bitte» برای سفارش کافی است؛ مؤدب‌تر: «Ich hätte gern einen Kaffee».
+W|bestellen|سفارش دادن
+W|bringen|آوردن
+W|probieren|امتحان کردن (مزه کردن)
+W|teilen|تقسیم کردن
+W|empfehlen|توصیه کردن
+W|zahlen|پرداخت کردن (در رستوران)
+W|ich hätte gern|می‌خواهم (مؤدبانه)
+P|Ich hätte gern einen Tee|لطفاً یک چای می‌خواهم
+P|Was können Sie empfehlen|چه چیزی توصیه می‌کنید؟
+P|Können Sie bitte Wasser bringen|می‌توانید لطفاً آب بیاورید؟
+@day|رژیم و حساسیت
+N|«Vegetarisch» یعنی بدون گوشت و «halal» حلال. در بیشتر شهرهای سوئیس رستوران حلال پیدا می‌شود. بپرس: «Ist das halal».
+W|vegetarisch|گیاه‌خوار
+W|halal|حلال
+W|glutenfrei|بدون گلوتن
+W|die Allergie|حساسیت
+W|die Erdnuss|بادام‌زمینی
+W|die Diät|رژیم
+W|die Zutat|ماده‌ی تشکیل‌دهنده
+P|Ist das halal|آیا این حلال است؟
+P|Ich bin Vegetarier und esse kein Fleisch|من گیاه‌خوارم و گوشت نمی‌خورم
+P|Sind Erdnüsse in diesem Gericht|آیا در این غذا بادام‌زمینی هست؟
+@day|وسایل سر میز
+N|«Die Serviette» دستمال سفره است و «das Trinkgeld» انعام. در سوئیس خدمات معمولاً حساب شده و انعام اجباری نیست، ولی گرد کردن حساب مرسوم است.
+W|die Serviette|دستمال سفره
+W|die Flasche|بطری
+W|die Karaffe|پارچ
+W|das Trinkgeld|انعام
+W|das Tablett|سینی
+W|der Strohhalm|نی
+W|die Schüssel|کاسه
+P|Eine Karaffe Wasser bitte|یک پارچ آب لطفاً
+P|Das Trinkgeld ist inbegriffen|انعام حساب شده است
+P|Ich brauche noch eine Serviette|به یک دستمال سفره‌ی دیگر نیاز دارم
+@day|نظر درباره‌ی غذا
+N|«Guten Appetit» بگو پیش از خوردن. سوئیسی‌ها اغلب به لهجه‌ی محلی «En Guete» می‌گویند که همان معنی را دارد.
+W|köstlich|لذیذ
+W|ausgezeichnet|عالی
+W|reichhaltig|پرحجم
+W|fettig|چرب
+W|Guten Appetit|نوش جان
+W|Zum Wohl|به سلامتی
+W|der Appetit|اشتها
+P|Das Essen schmeckt sehr lecker|غذا خیلی خوشمزه است
+P|Das ist ein leichtes Gericht|این غذای سبکی است
+P|Guten Appetit zusammen|نوش جان همگی
+@day|مشکلات و پرداخت
+N|«Getrennt» یعنی جداگانه و «zusammen» یعنی با هم. هنگام پرداخت از پیشخدمت می‌پرسند: «Zusammen oder getrennt».
+W|der Fehler|اشتباه
+W|leider|متأسفانه
+W|getrennt|جداگانه
+W|die Wartezeit|زمان انتظار
+W|flink|چابک
+W|fehlen|کم بودن
+W|hungrig|گرسنه
+P|In der Rechnung ist ein Fehler|در صورت‌حساب اشتباهی هست
+P|Wir zahlen getrennt|ما جداگانه پرداخت می‌کنیم
+P|Leider fehlt ein Getränk|متأسفانه یک نوشیدنی کم است

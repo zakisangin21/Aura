@@ -1,0 +1,327 @@
+@unit|29|گذشته‌ی ساده|Präteritum، خاطرات کودکی و توصیف در گذشته|📖|B1
+@day|Präteritum فعل‌های کمکی
+N|«Sein» و «haben» و فعل‌های وجهی معمولاً در گفتار هم با Präteritum به‌کار می‌روند: «Ich war müde»، «Ich hatte Zeit». این‌ها را اول یاد بگیر.
+W|es war nie|هرگز نبود
+W|sie war|او (زن) بود
+W|sie waren|آن‌ها بودند
+W|wir hatten|ما داشتیم
+W|ihr hattet|شما (جمع) داشتید
+W|sie hatte|او (زن) داشت
+W|sie hatten|آن‌ها داشتند
+P|Gestern war ich sehr müde|دیروز خیلی خسته بودم
+P|Wir hatten gestern keine Zeit|ما دیروز وقت نداشتیم
+P|Das Wetter war letzte Woche schön|هوا هفته‌ی پیش زیبا بود
+@day|Präteritum فعل‌های وجهی
+N|فعل وجهی در Präteritum اُملاوت را می‌اندازد: können ← konnte، müssen ← musste، wollen ← wollte، dürfen ← durfte. پایان‌ها مثل «war/hatte» است.
+W|du konntest|تو می‌توانستی
+W|du musstest|تو مجبور بودی
+W|du wolltest|تو می‌خواستی
+W|du durftest|تو اجازه داشتی
+W|er sollte|او قرار بود
+W|ihr musstet|شما (جمع) مجبور بودید
+W|sie konnten|آن‌ها می‌توانستند
+P|Als Kind konnte ich nicht schwimmen|در کودکی شنا بلد نبودم
+P|Ich musste früh aufstehen|مجبور بودم زود بیدار شوم
+P|Sie wollte früher nach Hause gehen|او (زن) می‌خواست زودتر به خانه برود
+@day|Präteritum فعل‌های منظم
+N|فعل منظم: ریشه + «-te»: machen ← machte، lernen ← lernte، spielen ← spielte. با «du»: «du machtest»؛ با «wir»: «wir machten».
+W|ich machte|انجام دادم
+W|ich lernte|یاد گرفتم
+W|er spielte|او بازی کرد
+W|sie wohnte|او (زن) ساکن بود
+W|wir arbeiteten|ما کار می‌کردیم
+W|ihr kauftet|شما (جمع) خریدید
+W|sie sagten|آن‌ها گفتند
+P|Früher wohnte ich in einem Dorf|قبلاً در یک روستا زندگی می‌کردم
+P|Sie spielte jeden Tag Klavier|او (زن) هر روز پیانو می‌نواخت
+P|Wir lernten damals Englisch|ما آن موقع انگلیسی یاد می‌گرفتیم
+@day|Präteritum فعل‌های قوی
+N|فعل‌های قوی بدون «-te» و با تغییر مصوت: gehen ← ging، sehen ← sah، kommen ← kam، schreiben ← schrieb. باید از بر باشند.
+W|ich ging|رفتم
+W|ich sah|دیدم
+W|ich kam|آمدم
+W|ich schrieb|نوشتم
+W|ich las|خواندم
+W|ich ass|خوردم
+W|ich trank|نوشیدم
+P|Gestern ging ich ins Kino|دیروز به سینما رفتم
+P|Ich sah einen guten Film|یک فیلم خوب دیدم
+P|Er schrieb mir einen langen Brief|او برایم نامه‌ی درازی نوشت
+@day|فعل‌های قوی بیشتر
+N|بقیه‌ی فعل‌های مهم: finden ← fand، nehmen ← nahm، geben ← gab، sprechen ← sprach، fahren ← fuhr، schlafen ← schlief. همه را با هم بخوان.
+W|ich fand|پیدا کردم
+W|ich nahm|گرفتم
+W|ich gab|دادم
+W|ich sprach|صحبت کردم
+W|ich fuhr|رفتم (با وسیله)
+W|ich schlief|خوابیدم
+W|ich stand|ایستادم
+P|Ich fand mein Handy nicht|گوشی‌ام را پیدا نکردم
+P|Wir fuhren mit dem Zug nach Basel|ما با قطار به بازل رفتیم
+P|Er sprach sehr leise|او خیلی آرام صحبت کرد
+@day|کودکی من
+N|«Früher» یعنی قدیم‌ها و کلید داستان‌های گذشته است. «Als Kind» یعنی در کودکی. «Damals» یعنی آن زمان.
+W|früher|قدیم‌ها
+W|damals|آن زمان
+W|als Kind|در کودکی
+W|die Kindheit|کودکی
+W|die Jugend|نوجوانی
+W|die Erinnerung|خاطره
+W|aufwachsen|بزرگ شدن
+P|Als Kind wuchs ich in Teheran auf|در کودکی در تهران بزرگ شدم
+P|Damals hatten wir kein Internet|آن زمان اینترنت نداشتیم
+P|An meine Kindheit erinnere ich mich gern|کودکی‌ام را با خوشی به یاد می‌آورم
+@day|توصیف در گذشته
+N|Präteritum برای توصیف حالت‌ها و عادت‌ها عالی است: «Es war warm»، «Die Strassen waren leer»، «Wir spielten oft draussen».
+W|es gab|وجود داشت
+W|es war|بود
+W|häufig|غالباً
+W|gelegentlich|گاهگاهی
+W|jeden Sommer|هر تابستان
+W|immer wieder|دوباره و دوباره
+W|nur ganz selten|بسیار به‌ندرت
+P|Es gab damals nur ein Kino|آن زمان فقط یک سینما بود
+P|Jeden Sommer fuhren wir ans Meer|هر تابستان به دریا می‌رفتیم
+P|Manchmal regnete es den ganzen Tag|گاهی تمام روز باران می‌بارید
+@day|خاطره‌های سفر
+N|برای تعریف سفر: «Wir reisten»، «Wir besichtigten»، «Wir übernachteten». «Unvergesslich» یعنی فراموش‌نشدنی.
+W|erkunden|کاوش کردن
+W|übernachten|شب ماندن
+W|verreisen|به سفر رفتن
+W|eintreffen|وارد شدن
+W|losfahren|راه افتادن
+W|unvergesslich|فراموش‌نشدنی
+W|ermüdend|خسته‌کننده
+P|Wir besichtigten die Altstadt von Luzern|ما شهر قدیمی لوسرن را دیدیم
+P|Wir übernachteten in einem kleinen Hotel|در یک هتل کوچک شب ماندیم
+P|Es war eine unvergessliche Reise|سفر فراموش‌نشدنی بود
+@day|تاریخ زندگی
+N|«Ich wurde 1990 geboren» یعنی در ۱۹۹۰ متولد شدم (مجهول گذشته). «Ich zog um» یعنی اسباب‌کشی کردم.
+W|geboren werden|متولد شدن
+W|den Wohnort wechseln|تغییر محل سکونت
+W|heiraten|ازدواج کردن
+W|sich scheiden lassen|طلاق گرفتن
+W|studieren|در دانشگاه درس خواندن
+W|auswandern|مهاجرت کردن
+W|ein Kind bekommen|بچه‌دار شدن
+P|Ich wurde in Isfahan geboren|من در اصفهان متولد شدم
+P|Vor fünf Jahren zog ich in die Schweiz|پنج سال پیش به سوئیس اسباب‌کشی کردم
+P|Er studierte drei Jahre in Zürich|او سه سال در زوریخ درس خواند
+@unit|30|روایت گذشته|Perfekt یا Präteritum، Plusquamperfekt و داستان‌گویی|🕰|B1
+@day|Perfekt یا Präteritum
+N|در گفتار (به‌ویژه در سوئیس) بیشتر Perfekt می‌شنوی و در نوشتن رسمی و داستان‌ها Präteritum. فعل‌های «sein»، «haben» و وجهی استثنا هستند و در گفتار هم Präteritum می‌گیرند.
+W|der Austausch|تبادل
+W|die Handlung|طرح داستان
+W|erzählen|تعریف کردن
+W|der Bericht|گزارش
+W|die Zeitform|زمان دستوری
+W|mündlich|شفاهی
+W|schriftlich|کتبی
+P|Im Gespräch benutzt man oft das Perfekt|در گفت‌وگو بیشتر از Perfekt استفاده می‌شود
+P|In Büchern liest man meistens das Präteritum|در کتاب‌ها بیشتر Präteritum می‌خوانیم
+P|Er erzählt eine spannende Geschichte|او داستان هیجان‌انگیزی تعریف می‌کند
+@day|گذشته‌ی کامل
+N|«Plusquamperfekt» = hatte/war + اسم مفعول. برای کاری که قبل از کار گذشته‌ی دیگری اتفاق افتاده: «Nachdem ich gegessen hatte, ging ich»...
+W|ich hatte gegessen|خورده بودم
+W|ich war gegangen|رفته بودم
+W|er hatte gesehen|او دیده بود
+W|wir waren angekommen|ما رسیده بودیم
+W|sie hatten gewartet|آن‌ها منتظر مانده بودند
+W|nachdem|بعد از اینکه
+W|vorher|قبلاً
+P|Nachdem ich gegessen hatte ging ich spazieren|بعد از اینکه غذا خورده بودم قدم زدم
+P|Wir waren schon abgefahren|ما قبلاً حرکت کرده بودیم
+P|Er hatte den Schlüssel vergessen|او کلید را فراموش کرده بود
+@day|ربط‌دهنده‌های داستان
+N|کلمات ربط داستان: «dann» (بعد)، «danach» (پس از آن)، «plötzlich» (ناگهان)، «schliesslich» (سرانجام). با «plötzlich» داستان هیجان می‌گیرد.
+W|anfangs|در آغاز
+W|hierauf|بعد از این
+W|im Anschluss|به‌دنبال آن
+W|plötzlich|ناگهان
+W|letztlich|در نهایت
+W|am Ende|در پایان
+W|unterdessen|در همین حین
+P|Zuerst assen wir dann gingen wir spazieren|اول غذا خوردیم و سپس قدم زدیم
+P|Plötzlich klingelte das Telefon|ناگهان تلفن زنگ زد
+P|Am Ende waren alle müde|در پایان همه خسته بودند
+@day|زمان‌ها در داستان
+N|«Als» برای یک رویداد در گذشته: «Als ich ankam, regnete es». «Wenn» برای تکرار: «Immer wenn es regnete, blieb ich zu Hause».
+W|ehe|پیش از آنکه
+W|immer wenn|هر وقت که
+W|seitdem|از آن وقت
+W|seit|از (زمان)
+W|sooft|هر بار که
+W|kaum|به‌سختی
+W|einmal|یک‌بار
+P|Als ich ankam war niemand zu Hause|وقتی رسیدم کسی در خانه نبود
+P|Immer wenn es regnete blieben wir drinnen|هر وقت باران می‌آمد داخل می‌ماندیم
+P|Seitdem wohne ich in Bern|از آن موقع در برن زندگی می‌کنم
+@day|داستان‌های قدیمی
+N|«Es war einmal» شروع همه‌ی قصه‌های آلمانی است، یعنی «روزی روزگاری». «Das Märchen» قصه‌ی پریان است. برادران گریم قصه‌های معروفی از آلمان دارند.
+W|das Märchen|قصه‌ی پریان
+W|der König|پادشاه
+W|die Königin|ملکه
+W|die Prinzessin|شاهزاده‌خانم
+W|der Drache|اژدها
+W|der Zauber|جادو
+W|glücklich|خوشحال
+P|Es war einmal ein König|روزی روزگاری پادشاهی بود
+P|Die Prinzessin lebte im Schloss|شاهزاده‌خانم در قصر زندگی می‌کرد
+P|Und sie lebten glücklich bis ans Ende|و تا آخر عمر در خوشی زندگی کردند
+@day|حادثه و اتفاق
+N|«Passieren» یعنی اتفاق افتادن و با «sein» ساخته می‌شود: «Was ist passiert». «Der Unfall» حادثه است.
+W|passieren|اتفاق افتادن
+W|geschehen|رخ دادن
+W|das Missgeschick|بدشانسی
+W|zum Glück|خوشبختانه
+W|bedauerlicherweise|متأسفانه
+W|zufällig|اتفاقی
+W|sich ereignen|روی دادن
+P|Was ist gestern passiert|دیروز چه اتفاقی افتاد؟
+P|Zum Glück wurde niemand verletzt|خوشبختانه کسی زخمی نشد
+P|Ich habe ihn zufällig getroffen|او را اتفاقی دیدم
+@day|گفتگوی داستانی
+N|برای نقل گفته‌ها: «Er sagte, dass...» یا «Sie fragte, ob...». «Antworten» پاسخ دادن و «flüstern» نجوا کردن.
+W|nachfragen|پی‌گیری کردن
+W|erwidern|پاسخ دادن (تند)
+W|flüstern|نجوا کردن
+W|rufen|صدا زدن
+W|schreien|فریاد زدن
+W|kichern|خنده‌ی ریز کردن
+W|weinen|گریه کردن
+P|Er fragte mich ob ich Hunger hätte|او از من پرسید که گرسنه‌ام هست یا نه
+P|Sie antwortete nicht|او (زن) جواب نداد
+P|Alle lachten laut|همه بلند خندیدند
+@day|مکان و زمان در داستان
+N|برای صحنه‌پردازی: «An einem Abend»، «In der Nacht»، «Am nächsten Morgen». «Plötzlich» و «dann» جمله را به هم می‌پیوندند.
+W|eines Abends|یک شب
+W|in der Nacht|در شب
+W|am nächsten Morgen|صبح روز بعد
+W|im selben Moment|در همان لحظه
+W|kurz darauf|اندکی بعد
+W|lange her|مدت‌ها پیش
+W|vor Jahren|سال‌ها پیش
+P|Eines Abends hörte ich ein Geräusch|یک شب صدایی شنیدم
+P|Am nächsten Morgen war alles anders|صبح روز بعد همه‌چیز فرق کرده بود
+P|Kurz darauf kam die Polizei|اندکی بعد پلیس آمد
+@day|داستان خودت
+N|بسیار خوب! حالا یک داستان کوتاه از خودت بنویس: اول (zuerst)، بعد (dann)، در پایان (am Ende). تمرین روزانه همین است.
+W|das Abenteuer|ماجرا
+W|der Zufall|تصادف
+W|die Wendung|چرخش داستان
+W|der Höhepunkt|اوج
+W|der Schluss|پایان
+W|die Moral|پیام اخلاقی
+W|das Ereignis|رویداد
+P|Das war ein grosses Abenteuer|این ماجرای بزرگی بود
+P|Am Schluss lernten wir viel daraus|در پایان از آن چیزهای زیادی یاد گرفتیم
+P|Ich werde diesen Tag nie vergessen|هرگز این روز را فراموش نخواهم کرد
+@unit|31|وجه شرطی|Konjunktiv II: آرزو، ادب و فرض|💭|B1
+@day|اگر داشتم
+N|«Hätte» (اگر داشتم) و «wäre» (اگر بودم) شکل Konjunktiv II هستند: «Wenn ich Zeit hätte, würde ich reisen».
+W|ich hätte|داشتم (فرضی)
+W|ich wäre|می‌بودم (فرضی)
+W|du hättest|داشتی (فرضی)
+W|du wärst|می‌بودی (فرضی)
+W|wir hätten|داشتیم (فرضی)
+W|wir wären|می‌بودیم (فرضی)
+W|sie wären|می‌بودند (فرضی)
+P|Wenn ich Zeit hätte würde ich reisen|اگر وقت داشتم سفر می‌کردم
+P|Ich wäre gern reich|دوست داشتم ثروتمند باشم
+P|Wenn wir mehr Geld hätten kauften wir ein Haus|اگر پول بیشتری داشتیم خانه می‌خریدیم
+@day|ساخت با würde
+N|«Würde + مصدر» ساده‌ترین راه ساخت Konjunktiv II است: «Ich würde gern reisen». فقط برای «sein»، «haben» و فعل‌های وجهی از شکل خودشان استفاده کن.
+W|ich würde|می‌کردم (فرضی)
+W|du würdest|می‌کردی (فرضی)
+W|er würde|او می‌کرد (فرضی)
+W|wir würden|می‌کردیم (فرضی)
+W|ich würde kommen|می‌آمدم
+W|ich würde gehen|می‌رفتم
+W|ich würde machen|انجام می‌دادم
+P|Ich würde gern nach Japan reisen|دوست دارم به ژاپن سفر کنم
+P|An deiner Stelle würde ich nicht gehen|جای تو بودم نمی‌رفتم
+P|Würdest du mir helfen|حاضری به من کمک کنی؟
+@day|درخواست مؤدبانه
+N|«Könnten Sie ...» و «Würden Sie ...» رسمی‌ترین و مؤدبانه‌ترین شکل درخواست‌اند. «Ich hätte gern» برای سفارش در رستوران عالی است.
+W|ich nähme|می‌گرفتم (مؤدبانه)
+W|ich würde gern|دوست دارم (مؤدبانه)
+W|könnten Sie|می‌توانستید (مؤدبانه)
+W|würden Sie|ممکن است شما (مؤدبانه)
+W|dürfte ich|ممکن است من (مؤدبانه)
+W|wäre es möglich|آیا ممکن است
+W|wären Sie so nett|لطف می‌کنید
+P|Könnten Sie mir bitte helfen|ممکن است لطفاً به من کمک کنید؟
+P|Ich hätte gern einen Kaffee|یک قهوه می‌خواستم
+P|Dürfte ich das Fenster öffnen|ممکن است پنجره را باز کنم؟
+@day|توصیه
+N|برای توصیه: «Ich würde dir raten...»، «An deiner Stelle würde ich...»، «Du solltest...». «Sollte» هم شکل نرم‌تر توصیه است.
+W|ich würde raten|توصیه می‌کنم
+W|du solltest|تو باید (توصیه)
+W|an deiner Stelle|جای تو
+W|ich empfehle|پیشنهاد می‌کنم
+W|an deiner Stelle würde ich|اگر جای تو بودم
+W|der Rat|توصیه
+W|der Tipp|نکته
+P|Du solltest mehr schlafen|باید بیشتر بخوابی
+P|Ich würde dir einen Arzt empfehlen|به تو دکتر را توصیه می‌کنم
+P|Ich gebe dir einen guten Tipp|یک نکته‌ی خوب به تو می‌گویم
+@day|آرزو
+N|«Ich wünschte, ...» و «Wenn doch ...» آرزوی غیرممکن را می‌گویند: «Wenn ich doch nur Zeit hätte!». «Doch nur» حس آرزو را قوی‌تر می‌کند.
+W|ich wünschte|آرزو داشتم
+W|wenn doch|کاش
+W|doch nur|فقط ای کاش
+W|leider nicht|متأسفانه نه
+W|bedauerlich|تأسف‌بار
+W|sehnsüchtig|مشتاقانه
+W|der Wunsch|آرزو
+P|Ich wünschte ich könnte fliegen|کاش می‌توانستم پرواز کنم
+P|Wenn ich doch nur mehr Zeit hätte|کاش وقت بیشتری داشتم
+P|Es wäre schön wenn du kämst|خوب می‌شد اگر می‌آمدی
+@day|فرضیه‌ها
+N|«Was wäre, wenn...» یعنی «چه می‌شد اگر...». برای فرضیه‌های غیرواقعی استفاده می‌شود و یک نوع بازی ذهنی است.
+W|was wäre wenn|چه می‌شد اگر
+W|angenommen|فرض کنیم
+W|stell dir vor|تصور کن
+W|womöglich|شاید (ادبی)
+W|gesetzt den Fall|فرض کنید که
+W|andernfalls|وگرنه
+W|sonst|وگرنه (محاوره)
+P|Was wäre wenn wir nach Spanien zögen|چه می‌شد اگر به اسپانیا می‌رفتیم؟
+P|Stell dir vor wir gewännen im Lotto|تصور کن در لاتاری برنده شویم
+P|Angenommen du hättest eine Million|فرض کن یک میلیون داشتی
+@day|ادب و احترام
+N|«Entschuldigen Sie» برای جلب توجه یا عذرخواهی. «Verzeihung» رسمی‌تر. «Es tut mir leid» برای ابراز تأسف عمیق‌تر.
+W|Pardon|پوزش (محاوره)
+W|Verzeihung|پوزش
+W|es tut mir leid|متأسفم
+W|keine Ursache|قابل نداشت
+W|nichts zu danken|چیزی نیست
+W|ich bedauere|تأسف می‌خورم
+W|mit Verlaub|با اجازه‌ی شما
+P|Es tut mir wirklich leid|واقعاً متأسفم
+P|Entschuldigen Sie die Verspätung|دیر رسیدن را ببخشید
+P|Vielen Dank das ist sehr nett von Ihnen|بسیار ممنون این از شما خیلی لطف است
+@day|شرط‌های غیرواقعی
+N|ساختار کامل: «Wenn + Konjunktiv II, würde + مصدر». مثال: «Wenn ich reich wäre, würde ich ein Boot kaufen». در بخش «wenn» فعل به آخر می‌رود.
+W|reich|ثروتمند
+W|arm|فقیر
+W|das Boot|قایق
+W|die Million|میلیون
+W|der Lotto-Gewinn|برد لاتاری
+W|spenden|بخشش کردن
+W|die Weltreise|سفر دور دنیا
+P|Wenn ich reich wäre würde ich die Welt bereisen|اگر ثروتمند بودم دنیا را سفر می‌کردم
+P|Ich würde viel Geld spenden|پول زیادی ایثار می‌کردم
+P|Was würdest du machen wenn du frei hättest|اگر وقت آزاد داشتی چه می‌کردی؟
+@day|گذشته‌ی فرضی
+N|برای گذشته: «Wenn ich gewusst hätte, wäre ich gekommen» یعنی اگر می‌دانستم می‌آمدم. «Hätte/wäre + اسم مفعول».
+W|ich hätte gewusst|می‌دانستم (فرضی)
+W|ich wäre gekommen|می‌آمدم (فرضی)
+W|ich hätte gemacht|انجام می‌دادم (فرضی)
+W|er wäre gefahren|او می‌رفت (فرضی)
+W|wir hätten gesehen|می‌دیدیم (فرضی)
+W|leider zu spät|متأسفانه خیلی دیر
+W|verpasst|از دست رفته
+P|Wenn ich es gewusst hätte wäre ich gekommen|اگر می‌دانستم می‌آمدم
+P|Ich hätte den Zug fast verpasst|نزدیک بود قطار را از دست بدهم
+P|Wir wären gern länger geblieben|دوست داشتیم بیشتر می‌ماندیم

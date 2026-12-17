@@ -1,0 +1,4363 @@
+@unit|1|سلام و احوال‌پرسی|اولین کلمه‌هایی که هر روز لازم داری|👋|A1
+@day|سلام و خداحافظی
+N|در سوئیس بیشتر «Grüezi» می‌شنوی که لهجه‌ی محلی است؛ در آلمانی استاندارد «Guten Tag» می‌گوییم. «Hallo» بین همه کار می‌کند.
+W|Hallo|سلام (دوستانه)
+W|Guten Tag|روز بخیر
+W|Guten Morgen|صبح بخیر
+W|Guten Abend|عصر بخیر
+W|Auf Wiedersehen|خداحافظ (رسمی)
+W|Tschüss|خداحافظ (دوستانه)
+W|bis bald|به زودی می‌بینمت
+P|Guten Tag Frau Müller|روز بخیر خانم مولر
+P|Hallo wie geht es dir|سلام حالت چطور است؟
+P|Auf Wiedersehen und bis bald|خداحافظ و به زودی می‌بینیم
+@day|سلام در سوئیس
+N|در سوئیس «Grüezi» را همه می‌گویند و می‌فهمند، اما برای نوشتن و امتحان همان «Guten Tag» استاندارد است. «Uf Wiederluege» لهجه‌ی محلی است و ما آن را یاد نمی‌گیریم.
+W|Grüezi|سلام (سوئیسی)
+W|Gute Nacht|شب بخیر
+W|bis morgen|فردا می‌بینمت
+W|bis später|تا بعد
+W|Willkommen|خوش آمدی
+W|die Schweiz|سوئیس
+W|der Gruss|درود
+P|Willkommen in der Schweiz|به سوئیس خوش آمدید
+P|Gute Nacht und bis morgen|شب بخیر و تا فردا
+P|Bis später Lukas|تا بعد لوکاس
+@day|حال و احوال
+N|«Wie geht es dir» برای دوست و «Wie geht es Ihnen» برای آدم‌های غریبه یا رسمی است. جواب معمول: «Gut danke und dir». سوئیسی‌ها معمولاً مودب و کمی محتاط جواب می‌دهند.
+W|wie|چطور
+W|gut|خوب
+W|schlecht|بد
+W|sehr gut|خیلی خوب
+W|so lala|متوسط
+W|und dir|و تو؟
+W|und Ihnen|و شما؟
+P|Wie geht es Ihnen|حال شما چطور است؟ (رسمی)
+P|Mir geht es gut danke|حالم خوب است ممنون
+P|Es geht mir nicht so gut|حالم چندان خوب نیست
+@day|تشکر و عذرخواهی
+N|در سوئیس «Merci» را مثل «danke» همه‌جا می‌گویند، چون فرانسه یکی از زبان‌های ملی است. «Bitte» هم یعنی «لطفاً» و هم «خواهش می‌کنم».
+W|danke|ممنون
+W|bitte|لطفاً
+W|vielen Dank|خیلی ممنون
+W|bitte schön|بفرمایید
+W|Merci|مرسی (سوئیسی)
+W|gern geschehen|خواهش می‌کنم
+W|Entschuldigung|ببخشید
+P|Vielen Dank für Ihre Hilfe|خیلی ممنون از کمک شما
+P|Entschuldigung das tut mir leid|ببخشید متأسفم
+P|Bitte schön Herr Keller|بفرمایید آقای کلر
+@day|تو یا شما؟
+N|«du» برای دوست، خانواده و بچه‌هاست و «Sie» برای غریبه‌ها و محیط رسمی. «Sie» همیشه با حرف بزرگ نوشته می‌شود. در محل کار سوئیسی‌ها زود به «du» می‌رسند.
+W|du|تو
+W|Sie|شما (رسمی)
+W|der Herr|آقا
+W|die Frau|خانم
+W|duzen|تو خطاب کردن
+W|siezen|شما خطاب کردن
+W|die Anrede|نحوه‌ی خطاب
+P|Darf ich du sagen|می‌توانم تو خطابت کنم؟
+P|Schön dich zu sehen|خوشحالم که می‌بینمت
+P|Frau Meier wie geht es Ihnen|خانم مایر حال شما چطور است؟
+@day|در کلاس زبان
+N|دو جمله‌ی نجات‌بخش: «Ich verstehe nicht» و «Noch einmal bitte». شرم نکن و بارها بگو؛ معلم‌ها دقیقاً همین را از تو انتظار دارند.
+W|verstehen|فهمیدن
+W|sprechen|صحبت کردن
+W|wiederholen|تکرار کردن
+W|langsam|آهسته
+W|noch einmal|یک بار دیگر
+W|die Frage|سؤال
+W|die Antwort|جواب
+P|Ich verstehe nicht|متوجه نمی‌شوم
+P|Noch einmal bitte|یک بار دیگر لطفاً
+P|Sprechen Sie bitte langsam|لطفاً آهسته صحبت کنید
+@day|پرسیدن در کلاس
+N|«man» یعنی «آدم، مردم» و فعل بعدش سوم‌شخص مفرد است: «Wie sagt man das». ترتیب جمله‌ی پرسشی: کلمه‌ی پرسشی، بعد فعل، بعد بقیه.
+W|sagen|گفتن
+W|schreiben|نوشتن
+W|bedeuten|معنی دادن
+W|das Wort|کلمه
+W|der Satz|جمله
+W|der Kurs|دوره‌ی آموزشی
+W|das Beispiel|مثال
+P|Was bedeutet das|این یعنی چه؟
+P|Wie sagt man das auf Deutsch|این را به آلمانی چطور می‌گویند؟
+P|Wie schreibt man das|این را چطور می‌نویسند؟
+@day|الفبا و تلفظ
+N|آلمانی سه حرف نقطه‌دار دارد: ä ö ü. در سوئیس حرف ویژه‌ی شبیه B هرگز نوشته نمی‌شود و همیشه «ss» می‌نویسند: Strasse، gross. «ch» در «ich» نرم و در «Buch» گلویی است.
+W|das Alphabet|الفبا
+W|der Buchstabe|حرف (نوشتاری)
+W|der Vokal|مصوت
+W|der Konsonant|صامت
+W|der Umlaut|اوملات
+W|die Aussprache|تلفظ
+W|der Laut|آوا
+P|Das ist ein Umlaut|این یک اوملات است
+P|Wie spricht man das aus|این را چطور تلفظ می‌کنند؟
+P|Das A ist ein Vokal|حرف A یک مصوت است
+@day|مرور و گفت‌وگوی کوتاه
+N|پاسخ‌های کوتاه مثل «Ja bitte» و «Nein danke» در هر مکالمه لازم می‌شوند. «Alles klar» در زندگی روزمره یعنی «باشه» یا «متوجه شدم».
+W|ja|بله
+W|nein|نه
+W|vielleicht|شاید
+W|genau|دقیقاً
+W|natürlich|البته
+W|alles klar|باشد
+W|kein Problem|مشکلی نیست
+P|Nein danke|نه ممنون
+P|Ja natürlich gern|بله البته با کمال میل
+P|Alles klar bis später|باشد تا بعد
+@unit|2|معرفی خود|من کیستم، اهل کجا هستم و چه می‌کنم|🙋|A1
+@day|ضمیرهای شخصی
+N|سه‌گانه‌ی سوم‌شخص: «er» مرد، «sie» زن و «es» چیز یا بچه. دقت کن «sie» با حرف کوچک یعنی «او (زن)» یا «آنها» و «Sie» با حرف بزرگ یعنی «شما (رسمی)».
+W|ich|من
+W|er|او (مرد)
+W|sie|او (زن)
+W|es|آن
+W|wir|ما
+W|ihr|شما (جمع، دوستانه)
+W|wer|چه کسی
+P|Ich bin Mina|من مینا هستم
+P|Sie ist Anna|او آنا است
+P|Wer ist das|این کیست؟
+@day|فعل sein
+N|«sein» یعنی «بودن» و بی‌قاعده‌ترین فعل آلمانی است، پس از همین امروز حفظش کن. «sie sind» و «Sie sind» یک شکل دارند، فقط حرف اول فرق می‌کند.
+W|sein|بودن
+W|ich bin|من هستم
+W|du bist|تو هستی
+W|er ist|او هست (مرد)
+W|wir sind|ما هستیم
+W|ihr seid|شما هستید (جمع، دوستانه)
+W|sie sind|آنها هستند
+W|Sie sind|شما هستید (رسمی)
+P|Sind Sie Herr Keller|آیا شما آقای کلر هستید؟
+P|Bist du Ali|تو علی هستی؟
+P|Wir sind in der Schweiz|ما در سوئیس هستیم
+@day|اسم و هجی کردن
+N|«heissen» با «ss» نوشته می‌شود و «ich heisse» می‌گوییم نه «ich bin heissen». هنگام هجی کردن در سوئیس اسم‌ها را حرف‌به‌حرف می‌گویند: «Wie schreibt man das» را در دفتر خدمات زیاد می‌شنوی.
+W|heissen|نامیده شدن
+W|ich heisse|اسمم است
+W|du heisst|اسمت است
+W|der Name|نام
+W|der Vorname|نام کوچک
+W|der Nachname|نام خانوادگی
+W|buchstabieren|هجی کردن
+P|Wie heisst du|اسمت چیست؟
+P|Wie heissen Sie|اسم شما چیست؟
+P|Ich heisse Mina Karimi|اسمم مینا کریمی است
+@day|اهل کجایی؟
+N|برای شهرها و کشورها بیشتر با «aus» می‌گوییم: «Ich komme aus Deutschland». کشورهایی مثل «der Iran» و «die Schweiz» همیشه مقاله دارند. «kommen» یعنی آمدن.
+W|kommen|آمدن
+W|woher|از کجا
+W|aus|از
+W|das Land|کشور
+W|der Iran|ایران
+W|Deutschland|آلمان
+W|Österreich|اتریش
+P|Woher kommen Sie|شما اهل کجا هستید؟
+P|Ich komme aus dem Iran|من اهل ایران هستم
+P|Ali kommt aus Afghanistan|علی اهل افغانستان است
+@day|زبان‌های سوئیس
+N|سوئیس چهار زبان ملی دارد: آلمانی، فرانسوی، ایتالیایی و رومانش. بیشتر مردم زوریخ و برن آلمانی‌زبان‌اند. اسم زبان‌ها با حرف بزرگ نوشته می‌شود.
+W|die Sprache|زبان
+W|Deutsch|آلمانی
+W|Französisch|فرانسوی
+W|Italienisch|ایتالیایی
+W|Rätoromanisch|رومانش
+W|Englisch|انگلیسی
+W|Persisch|فارسی
+P|Ich spreche Persisch und Deutsch|من فارسی و آلمانی صحبت می‌کنم
+P|Sprechen Sie Englisch|آیا انگلیسی صحبت می‌کنید؟
+P|Ich spreche ein bisschen Deutsch|من کمی آلمانی صحبت می‌کنم
+@day|ملیت‌ها
+N|برای ملیت، مذکر و مؤنث فرق دارند: «der Iraner» و «die Iranerin». برای زن اغلب «-in» اضافه می‌شود. در جمله بدون مقاله می‌گوییم: «Ich bin Iraner».
+W|der Schweizer|سوئیسی (مرد)
+W|die Schweizerin|سوئیسی (زن)
+W|der Iraner|ایرانی (مرد)
+W|die Iranerin|ایرانی (زن)
+W|der Afghane|افغان (مرد)
+W|die Afghanin|افغان (زن)
+W|der Ausländer|خارجی
+P|Ich bin Iraner|من ایرانی هستم (مرد)
+P|Sara ist Schweizerin|سارا سوئیسی است
+P|Sind Sie Afghane|آیا شما افغان هستید؟ (مرد، رسمی)
+@day|شغل‌ها
+N|در جمله شغل بدون مقاله می‌آید: «Ich bin Lehrer». برای زن «-in» می‌گیرد: «Lehrerin». در سوئیس بسیاری از جوانان اول یک «Lehre» (کارآموزی حرفه‌ای) می‌گذرانند.
+W|der Beruf|شغل
+W|der Lehrer|معلم (مرد)
+W|der Arzt|پزشک (مرد)
+W|die Ingenieurin|مهندس (زن)
+W|der Student|دانشجو (مرد)
+W|die Studentin|دانشجو (زن)
+W|der Koch|آشپز
+P|Was sind Sie von Beruf|شغل شما چیست؟
+P|Ich bin Student|من دانشجو هستم (مرد)
+P|Sara ist Lehrerin|سارا معلم است
+@day|زندگی کردن
+N|«wohnen» یعنی ساکن بودن و با «in» می‌آید: «Ich wohne in Bern». «wo» یعنی کجا و جای فعل بعد از آن است: «Wo wohnst du». سوئیسی‌ها اغلب اول نام «Gemeinde» (شهرداری محل) را می‌گویند.
+W|wohnen|زندگی کردن
+W|wo|کجا
+W|der Wohnort|محل سکونت
+W|die Stadt|شهر
+W|das Dorf|روستا
+W|hier|اینجا
+W|dort|آنجا
+P|Wo wohnen Sie|کجا زندگی می‌کنید؟
+P|Ich wohne in Zürich|من در زوریخ زندگی می‌کنم
+P|Ali wohnt in Bern|علی در برن زندگی می‌کند
+@day|پرسش‌ها و آشنایی
+N|کلمه‌های پرسشی W-Fragen: was، wer، wo، woher، wann، warum. همیشه اول جمله می‌آیند و فعل دوم است. «Freut mich» هنگام آشنایی می‌گوییم و کوتاه شده‌ی «Es freut mich» است.
+W|was|چه چیزی
+W|wann|کی
+W|warum|چرا
+W|welche|کدام
+W|nett|مهربان
+W|freut mich|خوشبختم
+W|das Gespräch|گفت‌وگو
+P|Freut mich Herr Keller|خوشبختم آقای کلر
+P|Warum lernen Sie Deutsch|چرا آلمانی یاد می‌گیرید؟
+P|Woher kommst du und wo wohnst du|اهل کجایی و کجا زندگی می‌کنی؟
+@unit|3|اعداد و سن|عددها، سن، شماره تلفن و پول سوئیس|🔢|A1
+@day|عددهای ۰ تا ۶
+N|شمردن را با «null» شروع می‌کنیم. «eins» وقتی تنها است «eins» می‌ماند، اما کنار اسم می‌شود «ein» یا «eine». «sechs» با «ch» و «s» تلفظ می‌شود: «zeks».
+W|null|صفر
+W|eins|یک
+W|zwei|دو
+W|drei|سه
+W|vier|چهار
+W|fünf|پنج
+W|sechs|شش
+P|Wir sind vier|ما چهار نفریم
+P|Zwei plus vier ist sechs|دو به‌اضافه‌ی چهار می‌شود شش
+P|Fünf minus drei ist zwei|پنج منهای سه می‌شود دو
+@day|عددهای ۷ تا ۱۲
+N|«sieben» با «z» نرم شروع می‌شود: «zieben». «zwölf» و «elf» عددهای ویژه‌اند و قاعده‌ی خاصی ندارند، فقط باید حفظ شوند. «zwei» در تلفن گاهی «zwo» گفته می‌شود تا با «drei» اشتباه نشود.
+W|sieben|هفت
+W|acht|هشت
+W|neun|نه
+W|zehn|ده
+W|elf|یازده
+W|zwölf|دوازده
+W|die Zahl|عدد (ریاضی)
+P|Das ist Zimmer zehn|این اتاق ده است
+P|Neun minus eins ist acht|نه منهای یک می‌شود هشت
+P|Sieben plus vier ist elf|هفت به‌اضافه‌ی چهار می‌شود یازده
+@day|عددهای ۱۳ تا ۲۰
+N|از سیزده تا نوزده، «zehn» به آخر عدد می‌چسبد: «drei + zehn». استثنا: «sechzehn» و «siebzehn» که «s» آخر «sechs» و «sieben» را از دست می‌دهند. «zwanzig» بیست است.
+W|dreizehn|سیزده
+W|vierzehn|چهارده
+W|fünfzehn|پانزده
+W|sechzehn|شانزده
+W|siebzehn|هفده
+W|achtzehn|هجده
+W|neunzehn|نوزده
+W|zwanzig|بیست
+P|Ich zähle bis zwanzig|من تا بیست می‌شمارم
+P|Dreizehn plus eins ist vierzehn|سیزده به‌اضافه‌ی یک می‌شود چهارده
+P|Zwanzig minus drei ist siebzehn|بیست منهای سه می‌شود هفده
+@day|دهگان‌ها
+N|در آلمانی اول یکان می‌آید بعد دهگان: ۲۱ می‌شود «einundzwanzig» (یک-و-بیست). «dreissig» در سوئیس همیشه با «ss» نوشته می‌شود. بقیه‌ی دهگان‌ها با «-zig» تمام می‌شوند.
+W|dreissig|سی
+W|vierzig|چهل
+W|fünfzig|پنجاه
+W|sechzig|شصت
+W|siebzig|هفتاد
+W|achtzig|هشتاد
+W|neunzig|نود
+W|hundert|صد
+P|Fünfundzwanzig plus fünf ist dreissig|بیست‌وپنج به‌اضافه‌ی پنج می‌شود سی
+P|Achtzig minus dreissig ist fünfzig|هشتاد منهای سی می‌شود پنجاه
+P|Hundert minus zehn ist neunzig|صد منهای ده می‌شود نود
+@day|صدها و هزار
+N|عددهای بزرگ بدون فاصله نوشته می‌شوند: «zweihundert» (دویست). بعد از صدگان هیچ «und» نمی‌آید، فقط پیش از دهگان: «zweihundertdreissig» (۲۳۰). «ungefähr» برای تخمین مفید است.
+W|zweihundert|دویست
+W|dreihundert|سیصد
+W|fünfhundert|پانصد
+W|siebenhundert|هفتصد
+W|neunhundert|نهصد
+W|tausend|هزار
+W|ungefähr|تقریباً
+P|Hundertzwanzig plus achtzig ist zweihundert|صد و بیست به‌اضافه‌ی هشتاد می‌شود دویست
+P|Tausend minus dreihundert ist siebenhundert|هزار منهای سیصد می‌شود هفتصد
+P|Das sind ungefähr zweihundert|این تقریباً دویست تا است
+@day|سن و فعل haben
+N|سن را با «sein» می‌گوییم نه «haben»: «Ich bin zwanzig Jahre alt» (برخلاف فارسی که «سال دارم» می‌گوییم). «haben» فعل مهم دوم است: ich habe، du hast، er hat.
+W|haben|داشتن
+W|ich habe|من دارم
+W|du hast|تو داری
+W|er hat|او دارد (مرد)
+W|alt|پیر (قدیمی)
+W|das Jahr|سال
+W|wie alt|چند ساله
+P|Wie alt bist du|تو چند سالته؟
+P|Ich bin einundzwanzig Jahre alt|من بیست و یک ساله‌ام
+P|Mina ist fünfundzwanzig Jahre alt|مینا بیست‌وپنج سال دارد
+@day|شماره تلفن
+N|شماره تلفن را رقم‌به‌رقم یا دورقمی می‌گویند. در سوئیس تلفن همراه را رسمی «das Handy» و قدیمی‌تر و محلی «das Natel» می‌نامند. شماره‌ها با ۰۷ شروع می‌شوند، مثلاً ۰۷۹.
+W|die Telefonnummer|شماره تلفن
+W|die Nummer|شماره
+W|das Handy|تلفن همراه
+W|das Natel|ناتل (تلفن همراه، سوئیسی)
+W|die Vorwahl|پیش‌شماره
+W|die Mobilnummer|شماره‌ی موبایل
+W|die Ziffer|رقم
+P|Wie ist Ihre Telefonnummer|شماره تلفن شما چیست؟
+P|Das ist meine Nummer|این شماره‌ی من است
+P|Die Vorwahl für die Schweiz ist einundvierzig|پیش‌شماره‌ی سوئیس چهل و یک است
+@day|فرانک و راپن
+N|پول سوئیس «der Franken» است و یک فرانک صد «Rappen» دارد. قیمت‌ها را اغلب مثل ۵.۵۰ می‌نویسند و می‌خوانند «fünf Franken fünfzig». در سوئیس یورو معمولاً قبول نمی‌شود.
+W|der Franken|فرانک
+W|der Rappen|راپن
+W|der Euro|یورو
+W|das Geld|پول
+W|der Preis|قیمت
+W|kosten|قیمت داشتن
+W|wie viel|چقدر
+P|Wie viel kostet das|این چند است؟
+P|Das kostet zwanzig Franken|این بیست فرانک است
+P|Das macht fünf Franken fünfzig|این پنج فرانک و پنجاه راپن می‌شود
+@day|مقدار و خرید
+N|مقدارها بدون جمع می‌آیند: «zwei Kilo Äpfel». «das Kilo» و «das Stück» در جمله جمع نمی‌شوند. در مغازه می‌پرسیم: «Wie viel macht das zusammen».
+W|das Kilo|کیلو
+W|das Gramm|گرم
+W|der Liter|لیتر
+W|das Stück|عدد
+W|die Packung|بسته
+W|die Menge|مقدار
+W|zusammen|روی هم
+P|Ein Kilo kostet vier Franken|یک کیلو چهار فرانک است
+P|Zwei Stück kosten drei Franken|دو عدد سه فرانک است
+P|Wie viel macht das zusammen|روی هم چقدر می‌شود؟
+@unit|4|خوراکی و نوشیدنی|از قهوه‌ی صبح تا فوندوی سوئیسی|🥐|A1
+@day|نوشیدنی‌ها
+N|اسم‌ها همیشه حرف بزرگ دارند: «der Kaffee»، «das Wasser»، «die Milch». آب شیر در سوئیس کاملاً قابل‌نوشیدن است و در رستوران‌ها هم می‌توانی «Hahnenwasser» بخواهی.
+W|der Kaffee|قهوه
+W|der Tee|چای
+W|das Wasser|آب
+W|die Milch|شیر
+W|der Orangensaft|آب پرتقال
+W|das Mineralwasser|آب معدنی
+W|die Limonade|لیموناد
+P|Kaffee oder Tee|قهوه یا چای؟
+P|Ein Mineralwasser bitte|یک آب معدنی لطفاً
+P|Die Milch ist kalt|شیر سرد است
+@day|صبحانه
+N|صبحانه را «das Frühstück» می‌گویند و در سوئیس هم «das Morgenessen» رایج است. صبحانه‌ی سوئیسی معمولاً نان، کره، مربا و پنیر دارد؛ «Müesli» هم محبوب است.
+W|das Frühstück|صبحانه
+W|das Morgenessen|صبحانه (سوئیسی)
+W|das Brot|نان
+W|die Butter|کره
+W|die Marmelade|مربا
+W|das Ei|تخم‌مرغ
+W|der Honig|عسل
+P|Das Frühstück ist fertig|صبحانه آماده است
+P|Brot mit Butter und Marmelade|نان با کره و مربا
+P|Ich esse ein Ei|من یک تخم‌مرغ می‌خورم
+@day|میوه و سبزی
+N|مقاله‌ی نامعین: «der Apfel» می‌شود «ein Apfel»، «die Banane» می‌شود «eine Banane» و «das Ei» می‌شود «ein Ei». «eine» فقط برای مؤنث است.
+W|der Apfel|سیب
+W|die Banane|موز
+W|die Orange|پرتقال
+W|die Tomate|گوجه‌فرنگی
+W|die Kartoffel|سیب‌زمینی
+W|die Gurke|خیار
+W|der Salat|سالاد
+P|Das ist ein Apfel|این یک سیب است
+P|Das ist eine Banane|این یک موز است
+P|Der Salat ist gut|سالاد خوب است
+@day|گوشت، ماهی و غذای اصلی
+N|برای کسی که غذای حلال می‌خورد: در سوئیس «Schweinefleisch» (گوشت خوک) خیلی رایج است. اسم «das Hähnchen» یا «das Rindfleisch» را حفظ کن و همیشه از فروشنده بپرس.
+W|das Fleisch|گوشت
+W|das Hähnchen|مرغ
+W|das Rindfleisch|گوشت گاو
+W|der Fisch|ماهی
+W|der Reis|برنج
+W|das Gemüse|سبزیجات
+W|die Suppe|سوپ
+P|Ich esse Reis mit Gemüse|من برنج با سبزیجات می‌خورم
+P|Der Fisch ist sehr gut|ماهی خیلی خوب است
+P|Die Suppe ist heiss|سوپ داغ است
+@day|فعل‌های essen و trinken
+N|«essen» در «du» و «er» تغییر می‌کند: du isst، er isst. «trinken» منظم است: du trinkst. در حالت مفعولی «der» می‌شود «den» و «ein» می‌شود «einen»: «Ich trinke einen Tee».
+W|essen|خوردن
+W|trinken|نوشیدن
+W|ich esse|من می‌خورم
+W|du isst|تو می‌خوری
+W|ich trinke|من می‌نوشم
+W|du trinkst|تو می‌نوشی
+W|ich nehme|من برمی‌دارم
+P|Ich trinke einen Tee|من یک چای می‌نوشم
+P|Was isst du|تو چه می‌خوری؟
+P|Ich nehme einen Kaffee|من یک قهوه می‌گیرم
+@day|möchten برای خواستن مؤدبانه
+N|«möchten» مؤدبانه‌تر از «wollen» است و در کافه و مغازه همیشه استفاده می‌شود: «Ich möchte einen Kaffee». برای «Sie» می‌گوییم «Möchten Sie noch etwas».
+W|möchten|مایل بودن
+W|ich möchte|من می‌خواهم (مؤدبانه)
+W|du möchtest|تو می‌خواهی
+W|Sie möchten|شما می‌خواهید (رسمی)
+W|noch|هنوز
+W|etwas|چیزی
+W|dazu|همراه آن
+P|Ich möchte einen Kaffee|من یک قهوه می‌خواهم
+P|Möchten Sie noch etwas|چیز دیگری می‌خواهید؟
+P|Möchtest du Brot dazu|نان هم همراهش می‌خواهی؟
+@day|دوست داشتن و مزه
+N|«gern» را بعد از فعل می‌گذاریم و یعنی «با میل»: «Ich esse gern Reis». «mögen» یعنی دوست داشتن و بی‌قاعده است: ich mag، du magst.
+W|mögen|دوست داشتن
+W|ich mag|من دوست دارم
+W|du magst|تو دوست داری
+W|gern|با میل
+W|lecker|خوشمزه
+W|schmecken|مزه دادن
+W|das Lieblingsessen|غذای مورد علاقه
+P|Ich mag Käse|من پنیر را دوست دارم
+P|Das schmeckt sehr lecker|این خیلی خوشمزه است
+P|Ich esse gern Reis|من دوست دارم برنج بخورم
+@day|خوراکی‌های سوئیسی
+N|سوئیس به پنیر و شکلات معروف است. «die Glace» (بستنی) را «گلاس» می‌خوانند. «Rösti» غذای سیب‌زمینی از شمال است و مرز فرهنگی آلمانی‌زبان و فرانسوی‌زبان را «Röstigraben» می‌نامند.
+W|der Käse|پنیر
+W|die Schokolade|شکلات
+W|das Fondue|فوندو
+W|die Rösti|روشتی
+W|das Raclette|راکلت
+W|die Glace|بستنی (سوئیسی)
+W|das Müesli|موزلی
+P|Ich möchte eine Glace|من یک بستنی می‌خواهم
+P|Die Rösti ist aus Kartoffeln|روشتی از سیب‌زمینی است
+P|Ich esse Fondue im Winter|من در زمستان فوندو می‌خورم
+@day|وعده‌های غذا و گرسنگی
+N|وعده‌های اصلی: «das Frühstück»، «das Mittagessen»، «das Abendessen». «Znüni» و «Znacht» لهجه‌ی سوئیسی‌اند و در متن استاندارد نمی‌آیند. با «Hunger» و «Durst» از «haben» استفاده می‌کنیم.
+W|das Essen|غذا
+W|das Getränk|نوشیدنی
+W|der Hunger|گرسنگی
+W|der Durst|تشنگی
+W|das Mittagessen|ناهار
+W|das Abendessen|شام
+W|satt|سیر
+P|Ich habe Hunger|من گرسنه‌ام
+P|Hast du Durst|تشنه‌ای؟
+P|Ich bin satt|من سیر شدم
+@unit|5|خانواده و دوستان|اعضای خانواده، دوست‌ها و ضمیرهای ملکی|👨‍👩‍👧|A1
+@day|اعضای نزدیک خانواده
+N|«die Eltern» همیشه جمع است و یعنی پدر و مادر. جمع بعضی کلمه‌ها شکل ویژه دارد: «der Bruder» می‌شود «die Brüder» و «die Mutter» می‌شود «die Mütter».
+W|die Familie|خانواده
+W|die Mutter|مادر
+W|der Vater|پدر
+W|die Eltern|والدین
+W|der Bruder|برادر
+W|die Schwester|خواهر
+W|das Kind|کودک
+P|Das ist meine Mutter|این مادر من است
+P|Mein Vater heisst Reza|اسم پدرم رضا است
+P|Ich habe einen Bruder|من یک برادر دارم
+@day|خانواده‌ی بزرگ‌تر
+N|آلمانی بین عمو و دایی و بین عمه و خاله فرقی نمی‌گذارد: «der Onkel» و «die Tante». «Grosi» و «Grossvater» در سوئیس هم می‌شنوی، اما استاندارد «Grossmutter» است.
+W|der Sohn|پسر
+W|die Tochter|دختر
+W|die Grossmutter|مادربزرگ
+W|der Grossvater|پدربزرگ
+W|die Grosseltern|پدربزرگ و مادربزرگ
+W|der Onkel|عمو یا دایی
+W|die Tante|عمه یا خاله
+P|Ich habe zwei Töchter|من دو دختر دارم
+P|Meine Grossmutter wohnt in Teheran|مادربزرگم در تهران زندگی می‌کند
+P|Mein Sohn ist acht Jahre alt|پسرم هشت ساله است
+@day|ازدواج و وضعیت تأهل
+N|در فرم‌های سوئیسی به‌جای «Familienstand» اغلب «Zivilstand» می‌بینی. گزینه‌ها: «ledig»، «verheiratet»، «geschieden». «der Mann» هم «مرد» است و هم «شوهر».
+W|der Mann|مرد
+W|die Ehefrau|همسر (زن)
+W|der Ehemann|همسر (مرد)
+W|verheiratet|متأهل
+W|ledig|مجرد
+W|geschieden|طلاق‌گرفته
+W|der Zivilstand|وضعیت تأهل (سوئیسی)
+P|Ich bin verheiratet|من متأهلم
+P|Sind Sie ledig|آیا شما مجردید؟ (رسمی)
+P|Meine Ehefrau heisst Sara|همسرم اسمش سارا است (او زن است)
+@day|ضمیرهای ملکی
+N|ضمیر ملکی مثل «ein» صرف می‌شود: «mein Vater» ولی «meine Mutter». «seine» برای مرد و «ihre» برای زن است: «seine Schwester» (خواهر او-مرد) و «ihre Schwester» (خواهر او-زن).
+W|mein|مال من
+W|dein|مال تو
+W|seine|مال او (مرد)
+W|ihre|مال او (زن)
+W|unser|مال ما
+W|euer|مال شما (جمع)
+W|Ihr|مال شما (رسمی)
+P|Das ist mein Vater|این پدر من است
+P|Wie heisst Ihr Sohn|اسم پسر شما چیست؟ (رسمی)
+P|Seine Schwester heisst Mina|خواهر او (مرد) اسمش مینا است
+@day|دوست‌ها و همسایه‌ها
+N|«der Freund» هم «دوست» است و هم «دوست‌پسر»؛ برای روشن‌شدن اغلب می‌گویند «mein guter Freund». همسایه‌ها در سوئیس مهم‌اند و سلام‌کردن به آنها در راه‌پله عادی است.
+W|der Freund|دوست (مرد)
+W|die Freundin|دوست (زن)
+W|der Nachbar|همسایه (مرد)
+W|die Nachbarin|همسایه (زن)
+W|der Bekannte|آشنا
+W|der Kumpel|رفیق
+W|die Freundschaft|دوستی
+P|Das ist mein Freund Paul|این دوست من پاول است
+P|Meine Nachbarin ist sehr nett|همسایه‌ام (زن) خیلی مهربان است
+P|Wir sind gute Freunde|ما دوست‌های خوبی هستیم
+@day|بچه‌ها و جمع اسم‌ها
+N|جمع اسم‌ها پنج الگو دارد: -e (Tage)، -er (Kinder)، -n یا -en (Schwestern)، -s (Babys) و بدون پسوند مثل «die Mädchen». هر اسم را همراه جمعش یاد بگیر. «das Mädchen» همیشه «das» است.
+W|das Mädchen|دختربچه
+W|der Junge|پسربچه
+W|das Baby|نوزاد
+W|die Geschwister|خواهر و برادرها
+W|die Leute|مردم
+W|die Person|شخص
+W|die Mehrzahl|جمع (دستوری)
+P|Ich habe zwei Geschwister|من دو خواهر یا برادر دارم
+P|Das Mädchen ist fünf Jahre alt|دختربچه پنج ساله است
+P|Wie viele Kinder haben Sie|چند فرزند دارید؟ (رسمی)
+@day|جمع اعضای خانواده
+N|بعضی جمع‌ها تغییر صدا می‌دهند: Bruder - Brüder، Sohn - Söhne، Tochter - Töchter. «die» برای همه‌ی جمع‌ها یکی است، چه مرد باشند چه زن. با اعداد: «zwei Brüder».
+W|die Brüder|برادرها
+W|die Schwestern|خواهرها
+W|die Söhne|پسرها
+W|die Töchter|دخترها
+W|die Kinder|بچه‌ها
+W|die Freunde|دوست‌ها
+W|die Väter|پدرها
+P|Wir sind drei Brüder|ما سه برادریم
+P|Sie hat zwei Söhne|او (زن) دو پسر دارد
+P|Wie viele Brüder hast du|چند برادر داری؟
+@day|فامیل و خانه
+N|در ایران فامیل بزرگ و دورهمی‌های مکرر عادی است؛ در سوئیس خانواده‌ها معمولاً کوچک‌ترند و فاصله‌ی شهرها زیاد. «besuchen» یعنی دیدن و رفتن پیش کسی.
+W|das Einzelkind|تک‌فرزند
+W|der Zwilling|دوقلو
+W|die Verwandten|فامیل
+W|die Grossfamilie|خانواده‌ی پرجمعیت
+W|der Haushalt|خانوار
+W|die Generation|نسل
+W|besuchen|ملاقات کردن
+P|Ich besuche meine Verwandten|من فامیلم را ملاقات می‌کنم
+P|Wir sind eine Grossfamilie|ما یک خانواده‌ی پرجمعیت هستیم
+P|Ich bin ein Einzelkind|من تک‌فرزندم
+@day|آشنا کردن و مرور
+N|«kennen» یعنی کسی یا جایی را شناختن و مفعولی می‌گیرد: «Kennst du meinen Bruder». برای معرفی کردن مؤدبانه می‌گوییم: «Darf ich vorstellen».
+W|vorstellen|معرفی کردن
+W|kennen|شناختن
+W|treffen|دیدن (قرار)
+W|lieben|عاشق بودن
+W|die Beziehung|رابطه
+W|gemeinsam|با هم
+W|die Liebe|عشق
+P|Darf ich meine Schwester vorstellen|اجازه هست خواهرم را معرفی کنم؟
+P|Kennst du meinen Bruder|برادرم را می‌شناسی؟
+P|Ich liebe meine Familie|من عاشق خانواده‌ام هستم
+@unit|6|رنگ‌ها و توصیف|رنگ، ظاهر و شخصیت با صفت‌های ساده|🎨|A1
+@day|رنگ‌های اصلی
+N|رنگ‌ها صفت‌اند و با حرف کوچک نوشته می‌شوند: «rot»، «weiss». پرچم سوئیس «rot und weiss» است. در جمله بعد از «ist» بدون پسوند می‌آیند: «Der Apfel ist rot».
+W|rot|قرمز
+W|blau|آبی
+W|grün|سبز
+W|gelb|زرد
+W|schwarz|سیاه
+W|weiss|سفید
+W|grau|خاکستری
+P|Der Apfel ist rot|سیب قرمز است
+P|Mein Handy ist schwarz|گوشی من سیاه است
+P|Der Himmel ist blau|آسمان آبی است
+@day|رنگ‌های بیشتر
+N|«orange» و «rosa» و «lila» پسوند نمی‌گیرند و ثابت می‌مانند. برای پرسیدن رنگ: «Welche Farbe hat ...». «bunt» یعنی چندرنگ.
+W|braun|قهوه‌ای
+W|orange|نارنجی
+W|rosa|صورتی
+W|lila|بنفش
+W|beige|بژ
+W|die Farbe|رنگ
+W|bunt|رنگارنگ
+P|Welche Farbe hat dein Auto|ماشین تو چه رنگی است؟
+P|Meine Lieblingsfarbe ist grün|رنگ مورد علاقه‌ام سبز است
+P|Die Tasche ist bunt|کیف رنگارنگ است
+@day|اندازه و شکل
+N|«gross» و «klein» ساده‌ترین صفت‌های اندازه‌اند. برای آدم‌ها «gross» یعنی بلندقد. «hoch» برای چیزهایی مثل کوه و ساختمان است. در سوئیس کوه‌ها خیلی مرتفع‌اند.
+W|gross|بزرگ
+W|klein|کوچک
+W|lang|دراز
+W|kurz|کوتاه
+W|dick|ضخیم
+W|dünn|نازک
+W|hoch|مرتفع
+P|Das Haus ist sehr gross|خانه خیلی بزرگ است
+P|Der Tisch ist klein|میز کوچک است
+P|Der Berg ist hoch|کوه مرتفع است
+@day|ظاهر آدم‌ها
+N|آلمانی‌زبان‌ها برای مدح ظاهر کسی کلمه‌های ملایمی می‌گویند: «schön»، «hübsch». «die Haare» و «die Augen» همیشه جمع‌اند. در جمله‌های ساده صفت بعد از «ist» می‌آید.
+W|schön|زیبا
+W|hübsch|ناز
+W|jung|جوان
+W|schlank|لاغر
+W|stark|قوی
+W|die Haare|مو
+W|die Augen|چشم‌ها
+P|Sie hat lange Haare|او (زن) موی بلند دارد
+P|Er hat blaue Augen|او (مرد) چشم‌های آبی دارد
+P|Mein Bruder ist gross und stark|برادرم بلندقد و قوی است
+@day|مو و صورت
+N|«hell» و «dunkel» با رنگ‌ها هم می‌آیند: «dunkle Haare»، «helle Haut». «blond» فقط برای مو است. «die Brille» (عینک) مفرد است ولی در فارسی هم مفرد می‌گوییم.
+W|blond|بلوند
+W|dunkel|تیره
+W|hell|روشن
+W|lockig|فرفری
+W|glatt|صاف
+W|der Bart|ریش
+W|die Brille|عینک
+P|Er hat einen Bart|او (مرد) ریش دارد
+P|Sara hat dunkle Haare|سارا موی تیره دارد
+P|Mein Freund ist blond|دوستم بلوند است
+@day|شخصیت
+N|سوئیسی‌ها معمولاً مؤدب و کمی محتاط‌اند، یعنی «zurückhaltend». «freundlich» یعنی خوش‌برخورد و «ruhig» یعنی آرام. این صفت‌ها در جمله با «sehr» قوی‌تر می‌شوند.
+W|freundlich|خوش‌برخورد
+W|lustig|بامزه
+W|ruhig|آرام
+W|fleissig|کوشا
+W|faul|تنبل
+W|klug|باهوش
+W|schüchtern|خجالتی
+P|Mein Lehrer ist sehr freundlich|معلم من خیلی خوش‌برخورد است
+P|Sie ist klug und fleissig|او (زن) باهوش و کوشا است
+P|Ali ist ein bisschen schüchtern|علی کمی خجالتی است
+@day|sehr و zu و ziemlich
+N|«sehr» یعنی خیلی (مثبت) و «zu» یعنی بیش از حد (منفی): «Der Kaffee ist zu heiss». «ziemlich» یعنی نسبتاً و «ein bisschen» یعنی کمی. این‌ها پیش از صفت می‌آیند.
+W|sehr|خیلی
+W|zu|بیش از حد
+W|ziemlich|نسبتاً
+W|ganz|کاملاً
+W|besonders|مخصوصاً
+W|wirklich|واقعاً
+W|ein bisschen|کمی
+P|Der Kaffee ist zu heiss|قهوه بیش از حد داغ است
+P|Das Essen ist ziemlich gut|غذا نسبتاً خوب است
+P|Ich bin wirklich müde|من واقعاً خسته‌ام
+@day|اما و و یا
+N|«aber»، «und»، «oder»، «denn» و «sondern» ترتیب کلمه‌ها را عوض نمی‌کنند؛ فعل بعد از فاعل می‌ماند. «aber» یعنی «اما» و «sondern» یعنی «بلکه» بعد از جمله‌ی منفی.
+W|aber|اما
+W|und|و
+W|oder|یا
+W|denn|زیرا
+W|auch|هم
+W|sondern|بلکه
+W|dann|سپس
+P|Das Haus ist klein aber schön|خانه کوچک اما زیبا است
+P|Möchtest du Tee oder Kaffee|چای می‌خواهی یا قهوه؟
+P|Mina ist jung und sehr klug|مینا جوان و خیلی باهوش است
+@day|ضدها و مرور
+N|ضدها را جفت یاد بگیر: neu و alt، billig و teuer، leicht و schwer. سوئیس کشوری گران است، برای همین «teuer» را زیاد می‌شنوی و «billig» کم‌تر.
+W|neu|نو
+W|billig|ارزان
+W|teuer|گران
+W|schnell|سریع
+W|leicht|سبک
+W|schwer|سنگین
+W|einfach|ساده
+P|Das Velo ist neu und schnell|دوچرخه نو و سریع است
+P|Das Leben in Zürich ist teuer|زندگی در زوریخ گران است
+P|Der Koffer ist sehr schwer|چمدان خیلی سنگین است
+@unit|7|روزها، ماه‌ها و ساعت|هفته، سال و ساعت به سبک سوئیسی|📅|A1
+@day|روزهای هفته
+N|همه‌ی روزهای هفته «der» دارند و هفته از دوشنبه شروع می‌شود. با روز از «am» استفاده می‌کنیم: «am Montag». در سوئیس یکشنبه روز استراحت است و بیشتر مغازه‌ها بسته‌اند.
+W|der Montag|دوشنبه
+W|der Dienstag|سه‌شنبه
+W|der Mittwoch|چهارشنبه
+W|der Donnerstag|پنجشنبه
+W|der Freitag|جمعه
+W|der Samstag|شنبه
+W|der Sonntag|یکشنبه
+P|Heute ist Montag|امروز دوشنبه است
+P|Morgen ist Dienstag|فردا سه‌شنبه است
+P|Wir haben am Freitag Deutschkurs|ما جمعه کلاس آلمانی داریم
+@day|امروز، فردا، دیروز
+N|«heute» امروز، «morgen» فردا، «gestern» دیروز. دقت کن «der Morgen» (صبح، اسم با حرف بزرگ) با «morgen» (فردا) فرق دارد. «das Wochenende» شنبه و یکشنبه را می‌گیرد.
+W|heute|امروز
+W|morgen|فردا
+W|gestern|دیروز
+W|übermorgen|پس‌فردا
+W|die Woche|هفته
+W|der Tag|روز
+W|das Wochenende|آخر هفته
+P|Die Woche hat sieben Tage|هفته هفت روز دارد
+P|Am Wochenende habe ich frei|آخر هفته من آزادم
+P|Übermorgen ist Donnerstag|پس‌فردا پنجشنبه است
+@day|ماه‌ها (۱)
+N|ماه‌ها در آلمانی نام لاتین دارند و همه «der» هستند. در سوئیس و آلمان «Januar» می‌گوییم؛ «Jänner» فقط در اتریش است. با ماه از «im» استفاده می‌کنیم: «im Mai».
+W|der Januar|ژانویه
+W|der Februar|فوریه
+W|der März|مارس
+W|der April|آوریل
+W|der Mai|مه
+W|der Juni|ژوئن
+W|der Monat|ماه
+P|Ein Monat hat dreissig Tage|یک ماه سی روز دارد
+P|Im Februar ist es kalt|در ماه فوریه هوا سرد است
+P|Im Mai ist es warm|در ماه مه هوا گرم است
+@day|ماه‌ها (۲)
+N|«der Geburtstag» از «Geburt» (تولد) و «Tag» ساخته شده است. پرسش: «Wann hast du Geburtstag». در سوئیس تولد را معمولاً با کیک و دوستان جشن می‌گیرند.
+W|der Juli|ژوئیه
+W|der August|اوت
+W|der September|سپتامبر
+W|der Oktober|اکتبر
+W|der November|نوامبر
+W|der Dezember|دسامبر
+W|der Geburtstag|تولد
+P|Der August ist heiss|ماه اوت داغ است
+P|Weihnachten ist im Dezember|کریسمس در دسامبر است
+P|Wann hast du Geburtstag|تولدت کی است؟
+@day|فصل‌ها
+N|در ایران نوروز آغاز بهار است (۲۰ مارس)؛ در آلمانی هم «der Frühling» با «im» می‌آید: «im Frühling». فصل‌ها همه «der» هستند. در زمستان در سوئیس مردم اسکی می‌کنند.
+W|der Frühling|بهار
+W|der Sommer|تابستان
+W|der Herbst|پاییز
+W|der Winter|زمستان
+W|die Jahreszeit|فصل
+W|der Kalender|تقویم
+W|das Datum|تاریخ
+P|Das Jahr hat vier Jahreszeiten|سال چهار فصل دارد
+P|Der Frühling ist meine Lieblingsjahreszeit|بهار فصل مورد علاقه‌ی من است
+P|Im Winter ist es sehr kalt|در زمستان هوا خیلی سرد است
+@day|تاریخ و عددهای ترتیبی
+N|عددهای ترتیبی با «-te» ساخته می‌شوند: vierte، fünfte. استثنا: erste، dritte، siebte. بعد از «am» پسوند «-en» می‌گیرند: «am dritten Mai». ۱ اوت روز ملی سوئیس است.
+W|erste|اول
+W|zweite|دوم
+W|dritte|سوم
+W|vierte|چهارم
+W|fünfte|پنجم
+W|siebte|هفتم
+W|zwanzigste|بیستم
+P|Heute ist der erste August|امروز اول اوت است
+P|Welches Datum ist heute|امروز چندم است؟
+P|Mein Geburtstag ist am dritten Mai|تولد من سوم مه است
+@day|ساعت چند است؟
+N|سوئیسی‌ها به وقت‌شناسی معروف‌اند: قطار، قرار و کلاس به‌موقع شروع می‌شوند. با «pünktlich» که یعنی سر وقت، همیشه رو‌به‌رو می‌شوی. «Wie spät ist es» یعنی ساعت چند است.
+W|die Uhr|ساعت (وسیله)
+W|die Stunde|ساعت (مدت)
+W|die Minute|دقیقه
+W|die Sekunde|ثانیه
+W|spät|دیر
+W|früh|زود
+W|pünktlich|سر وقت
+P|Wie spät ist es|ساعت چند است؟
+P|Es ist drei Uhr|ساعت سه است
+P|Ich bin immer pünktlich|من همیشه سر وقت هستم
+@day|ربع و نیم
+N|در آلمانی «halb vier» یعنی سه‌ونیم (نیم ساعت مانده به چهار)، نه چهار‌ونیم! «Viertel nach» ربع بعد و «Viertel vor» ربع قبل است. در برنامه‌ی قطارها ساعت ۲۴ ساعته می‌آید.
+W|halb|نیم
+W|nach|بعد از
+W|vor|قبل از
+W|das Viertel|ربع
+W|um|ساعت (در زمان)
+W|der Mittag|ظهر
+W|die Mitternacht|نیمه‌شب
+P|Es ist Viertel nach drei|ساعت سه و ربع است
+P|Es ist halb vier|ساعت سه و نیم است
+P|Es ist zehn vor acht|ساعت ده دقیقه به هشت است
+@day|بخش‌های روز و مرور
+N|«am Morgen»، «am Abend» اما «in der Nacht». «um wie viel Uhr» پرسش از ساعت دقیق است. «jetzt» یعنی الان.
+W|der Morgen|صبح
+W|der Vormittag|پیش از ظهر
+W|der Nachmittag|بعد از ظهر
+W|der Abend|عصر
+W|die Nacht|شب
+W|jetzt|الان
+W|um wie viel Uhr|چه ساعتی
+P|Der Kurs beginnt um neun Uhr|کلاس ساعت نه شروع می‌شود
+P|Um wie viel Uhr beginnt der Kurs|کلاس ساعت چند شروع می‌شود؟
+P|Am Nachmittag habe ich Zeit|بعد از ظهر وقت دارم
+@unit|8|شهر و آدرس|مکان‌های شهر، مسیر پرسیدن و شهرهای سوئیس|🏙|A1
+@day|جاهای مهم شهر
+N|برای پرسیدن جا از «Wo ist ...» استفاده کن و بعدش اسم با مقاله می‌آید: «Wo ist der Bahnhof». در سوئیس بیمارستان را اغلب «das Spital» می‌گویند، ولی در متن استاندارد «das Krankenhaus» است.
+W|der Bahnhof|ایستگاه قطار
+W|die Post|پست‌خانه
+W|die Bank|بانک
+W|das Krankenhaus|بیمارستان
+W|der Supermarkt|سوپرمارکت
+W|die Polizei|پلیس
+W|das Rathaus|شهرداری
+P|Wo ist der Bahnhof|ایستگاه قطار کجاست؟
+P|Die Post ist dort|پست‌خانه آنجا است
+P|Das Krankenhaus ist gross|بیمارستان بزرگ است
+@day|پارک، مسجد و مغازه
+N|در شهرهای بزرگ سوئیس مثل زوریخ و بازل مسجد و مرکز فرهنگی هم هست. «die Bäckerei» نانوایی است و «der Markt» بازار هفتگی؛ در بسیاری از شهرها شنبه‌ها بازار برگزار می‌شود.
+W|der Park|پارک
+W|die Kirche|کلیسا
+W|die Moschee|مسجد
+W|die Bibliothek|کتابخانه
+W|das Kino|سینما
+W|die Bäckerei|نانوایی
+W|der Markt|بازار
+P|Wo ist die Bäckerei|نانوایی کجاست؟
+P|Der Park ist sehr schön|پارک خیلی زیبا است
+P|Ist hier eine Moschee|آیا اینجا مسجدی هست؟
+@day|شهرهای سوئیس
+N|«Bern» پایتخت غیررسمی و رسمی‌اش «Bundesstadt» است. «Zürich» بزرگ‌ترین شهر، «Basel» کنار رود راین، «Genf» (فرانسوی‌زبان) و «Lugano» (ایتالیایی‌زبان) هستند. آلمانی «Genf» می‌گوید نه «Genève».
+W|Zürich|زوریخ
+W|Bern|برن
+W|Basel|بازل
+W|Genf|ژنو
+W|Luzern|لوسرن
+W|Lausanne|لوزان
+W|Lugano|لوگانو
+P|Luzern ist eine schöne Stadt|لوسرن شهر زیبایی است
+P|Die Hauptstadt ist Bern|پایتخت برن است
+P|Genf ist sehr international|ژنو خیلی بین‌المللی است
+@day|در کجا؟ حروف اضافه‌ی مکان
+N|پس از «wo» حروف اضافه‌ی مکان حالت «Dativ» می‌گیرند: «in der Stadt» (مؤنث)، «im Park» (مذکر)، «neben dem Kino» (خنثی). «im» یعنی «in dem». فعلاً عبارت‌ها را کامل حفظ کن.
+W|in|در (داخل)
+W|auf|روی
+W|an|کنار (چسبیده به)
+W|neben|پهلوی
+W|hinter|پشت
+W|zwischen|بین
+W|bei|نزد
+P|Das Café ist neben der Bank|کافه کنار بانک است
+P|Der Bahnhof ist in der Stadt|ایستگاه قطار در شهر است
+P|Das Kino ist hinter dem Park|سینما پشت پارک است
+@day|به کجا می‌روی؟
+N|«wo» برای جای ثابت و «wohin» برای حرکت است. «gehen» پیاده رفتن است و «fahren» با وسیله. «zu Fuss» یعنی پیاده (در سوئیس با دو s می‌نویسیم). بعد از «nach» نام شهر و کشور می‌آید.
+W|gehen|رفتن (پیاده)
+W|fahren|رفتن (با وسیله)
+W|wohin|به کجا
+W|zu Fuss|پیاده
+W|nach Hause|به خانه
+W|der Weg|راه
+W|dorthin|به آنجا
+P|Wohin gehst du|به کجا می‌روی؟
+P|Ich gehe zu Fuss|من پیاده می‌روم
+P|Ich fahre nach Bern|من به برن می‌روم (با وسیله)
+@day|چپ، راست و مستقیم
+N|مسیر را با فعل امری می‌گوییم: «Gehen Sie geradeaus» (رسمی). جهت‌ها: «links»، «rechts»، «geradeaus». «die Strasse» همان خیابان است؛ در سوئیس «ss» می‌نویسند.
+W|links|چپ
+W|rechts|راست
+W|geradeaus|مستقیم
+W|die Strasse|خیابان
+W|die Kreuzung|چهارراه
+W|die Ecke|گوشه
+W|die Ampel|چراغ راهنما
+P|Gehen Sie geradeaus|مستقیم بروید
+P|Gehen Sie nach links|به چپ بروید
+P|Die Post ist an der Ecke|پست‌خانه سر گوشه است
+@day|دور و نزدیک
+N|پیاده‌رو در سوئیس «das Trottoir» نام دارد؛ استانداردش «der Gehweg» است. «die Haltestelle» ایستگاه اتوبوس و تراموا است. «weit» و «nah» پاسخ سؤال «Ist es weit» هستند.
+W|weit|دور
+W|nah|نزدیک
+W|der Platz|میدان
+W|die Brücke|پل
+W|die Haltestelle|ایستگاه (اتوبوس)
+W|der Stadtplan|نقشه‌ی شهر
+W|das Trottoir|پیاده‌رو (سوئیسی)
+P|Ist es weit von hier|از اینجا دور است؟
+P|Die Haltestelle ist ganz nah|ایستگاه خیلی نزدیک است
+P|Gehen Sie über die Brücke|از روی پل بروید
+@day|راه را پرسیدن
+N|ادب مهم است: با «Entschuldigung» شروع کن و «Sie» بگو. «Wie komme ich zum Bahnhof» یعنی چطور به ایستگاه برسم. «zum» یعنی «zu dem»؛ فعلاً کل جمله را حفظ کن.
+W|fragen|پرسیدن
+W|suchen|جستجو کردن
+W|finden|پیدا کردن
+W|helfen|کمک کردن
+W|die Auskunft|اطلاعات
+W|das Ziel|مقصد
+W|ankommen|رسیدن
+P|Wie komme ich zum Bahnhof|چطور به ایستگاه قطار برسم؟
+P|Ich suche die Post|من دنبال پست‌خانه می‌گردم
+P|Können Sie mir bitte helfen|لطفاً می‌توانید کمکم کنید؟
+@day|آدرس و شهر قدیمی
+N|آدرس سوئیسی: نام خیابان و شماره‌ی خانه، بعد کد پستی چهاررقمی و شهر. هر شهر یک «Gemeinde» دارد و چند «Gemeinde» یک «Kanton» می‌سازند؛ سوئیس ۲۶ کانتون دارد.
+W|die Adresse|آدرس
+W|die Postleitzahl|کد پستی
+W|die Hausnummer|شماره‌ی خانه
+W|der Kanton|کانتون
+W|die Gemeinde|شهرداری محل
+W|die Altstadt|شهر قدیمی
+W|der See|دریاچه
+P|Wie ist Ihre Adresse|آدرس شما چیست؟
+P|Meine Hausnummer ist zwölf|شماره‌ی خانه‌ام دوازده است
+P|Ich wohne in der Altstadt|من در شهر قدیمی زندگی می‌کنم
+@unit|9|خانه و اتاق‌ها|اتاق‌ها، وسایل و اجاره‌ی خانه|🏠|A1
+@day|اتاق‌های خانه
+N|در سوئیس اندازه‌ی آپارتمان را با تعداد اتاق می‌گویند، مثلاً «3½-Zimmer-Wohnung» یعنی آپارتمان با سه اتاق و نیم؛ آشپزخانه و حمام شمرده نمی‌شوند.
+W|das Haus|خانه (ویلایی)
+W|die Wohnung|آپارتمان
+W|das Zimmer|اتاق
+W|das Wohnzimmer|اتاق پذیرایی
+W|das Schlafzimmer|اتاق خواب
+W|die Küche|آشپزخانه
+W|das Badezimmer|حمام
+P|Das ist meine neue Wohnung|این آپارتمان جدید من است
+P|Die Küche ist sehr gross|آشپزخانه خیلی بزرگ است
+P|Wir haben drei Zimmer|ما سه اتاق داریم
+@day|مبلمان
+N|«Der Tisch» مذکر، «die Lampe» مؤنث و «das Sofa» خنثی است. جنس اسم‌ها را همراه با حرف تعریف یاد بگیر، نه تنها.
+W|der Tisch|میز
+W|der Stuhl|صندلی
+W|das Sofa|مبل
+W|das Bett|تخت
+W|der Schrank|کمد
+W|das Regal|قفسه
+W|der Teppich|فرش
+P|Der Stuhl steht am Tisch|صندلی کنار میز است
+P|Das Bett ist im Schlafzimmer|تخت در اتاق خواب است
+P|Ich brauche ein neues Regal|من به یک قفسه‌ی جدید نیاز دارم
+@day|در آشپزخانه
+N|«Der Kühlschrank» از «kühl» (خنک) و «Schrank» (کمد) ساخته شده است. در آلمانی کلمه‌های ترکیبی مدام می‌سازند و همیشه جنس کلمه‌ی آخر را می‌گیرند.
+W|der Kühlschrank|یخچال
+W|der Herd|اجاق
+W|der Ofen|فر
+W|der Teller|بشقاب
+W|das Glas|لیوان
+W|der Löffel|قاشق
+W|die Gabel|چنگال
+P|Der Teller steht auf dem Tisch|بشقاب روی میز است
+P|Das Essen ist im Ofen|غذا در فر است
+P|Ich brauche eine Gabel und einen Löffel|من یک چنگال و یک قاشق لازم دارم
+@day|حمام و اتاق خواب
+N|«Das Handtuch» حوله است و «das Kissen» بالش. در سوئیس و آلمان «Duschgel» و «Shampoo» همان‌طور که فرانسوی‌ها می‌گویند به‌کار می‌روند.
+W|die Dusche|دوش
+W|die Seife|صابون
+W|das Handtuch|حوله
+W|der Spiegel|آینه
+W|das Kissen|بالش
+W|die Decke|پتو
+W|der Vorhang|پرده
+P|Das Handtuch hängt im Bad|حوله در حمام آویزان است
+P|Ich nehme eine warme Dusche|من یک دوش گرم می‌گیرم
+P|Der Spiegel ist an der Wand|آینه روی دیوار است
+@day|وسایل برقی
+N|در آلمان «der Aufzug» می‌گویند ولی در سوئیس «der Lift» رایج‌تر است. «Der Schlüssel» هم کلید است و در سوئیس مهم، چون باید قفل‌ها را با دقت ببندی.
+W|der Fernseher|تلویزیون
+W|der Computer|رایانه
+W|die Lampe|چراغ
+W|der Schlüssel|کلید
+W|der Lift|آسانسور
+W|die Waschmaschine|ماشین لباس‌شویی
+W|die Steckdose|پریز
+P|Wo ist mein Schlüssel|کلید من کجاست؟
+P|Der Lift funktioniert nicht|آسانسور کار نمی‌کند
+P|Die Waschmaschine ist im Keller|ماشین لباس‌شویی در زیرزمین است
+@day|اجزای ساختمان
+N|در سوئیس بیشتر ساختمان‌ها یک «Waschküche» مشترک دارند و برای استفاده‌اش جدول زمانی هست. این را از همسایه‌هایت بپرس.
+W|die Tür|در
+W|das Fenster|پنجره
+W|die Wand|دیوار
+W|das Dach|بام
+W|die Treppe|پله
+W|der Balkon|بالکن
+W|die Garage|پارکینگ
+P|Bitte schliess die Tür|لطفاً در را ببند (دوستانه)
+P|Das Fenster ist offen|پنجره باز است
+P|Wir wohnen im dritten Stock|ما در طبقه‌ی سوم زندگی می‌کنیم
+@day|هست و نیست
+N|«Es gibt» همیشه با مفعول (حالت اکوزاتیو) می‌آید: «Es gibt einen Balkon» (مذکر)، «Es gibt eine Küche» (مؤنث)، «Es gibt ein Bad» (خنثی).
+W|es gibt|وجود دارد
+W|nebenan|بغل
+W|oben|بالا
+W|überall|همه‌جا
+W|nirgends|هیچ‌جا
+W|drinnen|داخل
+W|draussen|بیرون
+P|Es gibt einen Balkon|یک بالکن وجود دارد
+P|Es gibt keinen Lift|آسانسور وجود ندارد
+P|Der Schlüssel liegt dort|کلید آنجاست
+@day|اجاره و جابه‌جایی
+N|در سوئیس باید معمولاً سه ماه «Mietkaution» (ودیعه) بپردازی و اجاره‌ی ماهانه را معمولاً «Nettomiete» به اضافه‌ی «Nebenkosten» می‌گویند.
+W|mieten|اجاره کردن
+W|die Miete|اجاره‌بها
+W|der Vermieter|موجر
+W|der Mieter|مستأجر
+W|umziehen|اسباب‌کشی کردن
+W|die Nebenkosten|هزینه‌های جانبی
+W|die Kaution|ودیعه
+P|Ich miete eine Wohnung in Zürich|من در زوریخ یک آپارتمان اجاره می‌کنم
+P|Die Miete ist zu hoch|اجاره خیلی زیاد است
+P|Wir ziehen im Mai um|ما در ماه مه اسباب‌کشی می‌کنیم
+@day|توصیف خانه
+N|«Möbliert» یعنی مبله و «unmöbliert» نامبله. در سوئیس بیشتر آپارتمان‌ها بدون مبل و حتی بدون آشپزخانه‌ی کامل اجاره داده می‌شوند.
+W|bequem|راحت
+W|geräumig|جادار
+W|gemütlich|دنج
+W|laut|پرسروصدا
+W|finster|تاریک (کاملاً)
+W|möbliert|مبله
+W|modern|مدرن
+P|Die Wohnung ist hell und ruhig|آپارتمان روشن و ساکت است
+P|Das Sofa ist sehr bequem|مبل خیلی راحت است
+P|Die Strasse ist ziemlich laut|خیابان نسبتاً پرسروصداست
+@unit|10|فعل‌های منظم|صرف فعل در زمان حال و جمله‌های ساده|✍️|A1
+@day|پایان‌های فعل
+N|فعل منظم را این‌طور صرف کن: ریشه + e، st، t، en، t، en. مثلاً «lernen» ریشه‌اش «lern» است: ich lerne، du lernst، er lernt، wir lernen، ihr lernt، sie lernen.
+W|lernen|یاد گرفتن
+W|ich lerne|من یاد می‌گیرم
+W|du lernst|تو یاد می‌گیری
+W|er lernt|او یاد می‌گیرد
+W|wir lernen|ما یاد می‌گیریم
+W|ihr lernt|شما (جمع) یاد می‌گیرید
+W|sie lernen|آن‌ها یاد می‌گیرند
+P|Ich lerne jeden Tag Deutsch|من هر روز آلمانی یاد می‌گیرم
+P|Du lernst sehr schnell|تو خیلی سریع یاد می‌گیری
+P|Wir lernen zusammen|ما با هم یاد می‌گیریم
+@day|کارهای روزانه
+N|«Sie» با S بزرگ یعنی «شما (رسمی)» و فعل با «sie» (آن‌ها) هم‌شکل است: Sie arbeiten = شما کار می‌کنید یا آن‌ها کار می‌کنند. موقعیت جمله معنی را مشخص می‌کند.
+W|arbeiten|کار کردن
+W|spielen|بازی کردن
+W|kochen|آشپزی کردن
+W|hören|گوش دادن
+W|tanzen|رقصیدن
+W|singen|آواز خواندن
+W|schauen|نگاه کردن
+P|Ich arbeite in einer Bank|من در بانک کار می‌کنم
+P|Sie kocht heute Reis|او (زن) امروز برنج می‌پزد
+P|Wir hören gern Musik|ما دوست داریم موسیقی گوش بدهیم
+@day|جست‌وجو و پیدا کردن
+N|فعل‌های «suchen» و «finden» مفعول مستقیم می‌خواهند و بعدشان حرف اضافه نمی‌آید: Ich suche meinen Schlüssel.
+W|verlieren|گم کردن
+W|zeigen|نشان دادن
+W|kaufen|خریدن
+W|brauchen|نیاز داشتن
+W|holen|رفتن و آوردن
+W|antworten|پاسخ دادن
+W|glauben|باور کردن
+P|Ich suche meinen Schlüssel|من دنبال کلیدم می‌گردم
+P|Er findet ein gutes Restaurant|او یک رستوران خوب پیدا می‌کند
+P|Sie fragt nach dem Weg|او (زن) راه را می‌پرسد
+@day|رفتن و ماندن
+N|«Gehen» برای رفتن پیاده یا کلی است. در پیاده‌روی یا گردش بیشتر «wandern» (کوهپیمایی) می‌گویند که در سوئیس خیلی محبوب است.
+W|lachen|خندیدن
+W|bleiben|ماندن
+W|reisen|سفر کردن
+W|begegnen|برخورد کردن
+W|wandern|کوهپیمایی کردن
+W|schwimmen|شنا کردن
+W|warten|منتظر ماندن
+P|Wir gehen ins Kino|ما به سینما می‌رویم
+P|Er bleibt zu Hause|او در خانه می‌ماند
+P|Ich besuche meine Grossmutter|من مادربزرگم را می‌بینم
+@day|املای ویژه‌ی صرف
+N|اگر ریشه به t یا d ختم شود، قبل از st و t یک e اضافه می‌شود: du arbeitest، er arbeitet، du findest، er findet. این برای تلفظ راحت‌تر است.
+W|du arbeitest|تو کار می‌کنی
+W|er arbeitet|او کار می‌کند
+W|ihr arbeitet|شما (جمع) کار می‌کنید
+W|du findest|تو پیدا می‌کنی
+W|er findet|او پیدا می‌کند
+W|du wartest|تو منتظر می‌مانی
+W|er wartet|او منتظر می‌ماند
+P|Du arbeitest sehr viel|تو خیلی کار می‌کنی
+P|Er wartet auf den Bus|او منتظر اتوبوس است
+P|Ihr findet den Weg|شما (جمع) راه را پیدا می‌کنید
+@day|نفی با nicht و kein
+N|«Nicht» فعل یا صفت را منفی می‌کند و «kein» اسمی را که «ein» دارد یا بدون حرف تعریف است: Ich habe kein Auto (ماشین ندارم).
+W|nicht|نه (نفی فعل)
+W|kein|هیچ (نفی اسم)
+W|nie|هرگز
+W|noch nicht|هنوز نه
+W|gar nicht|اصلاً
+W|nicht mehr|دیگر نه
+W|auch nicht|هم نه
+P|Ich arbeite heute nicht|من امروز کار نمی‌کنم
+P|Er hat kein Auto|او ماشین ندارد
+P|Wir kochen nicht gern|ما دوست نداریم آشپزی کنیم
+@day|سؤال بله و نه
+N|در سؤال بله/نه فعل می‌آید اول جمله: «Lernst du Deutsch» (آیا آلمانی یاد می‌گیری؟). جواب: «Ja ich lerne Deutsch» یا «Nein ich lerne Deutsch nicht».
+W|Lernst du|آیا یاد می‌گیری؟
+W|Kommst du|آیا می‌آیی؟
+W|Arbeitet er|آیا او کار می‌کند؟
+W|Spielt ihr|آیا شما (جمع) بازی می‌کنید؟
+W|Wohnt sie|آیا او (زن) زندگی می‌کند؟
+W|Gehen wir|آیا برویم؟
+W|Hörst du|آیا گوش می‌دهی؟
+P|Spielst du Fussball|آیا فوتبال بازی می‌کنی؟
+P|Kochst du heute Abend|آیا امشب آشپزی می‌کنی؟
+P|Arbeitet sie in Basel|آیا او (زن) در بازل کار می‌کند؟
+@day|ترتیب کلمه‌ها
+N|در جمله‌ی خبری فعل همیشه در جای دوم است. اگر قید زمان را اول بگذاری فاعل بعد از فعل می‌آید: «Zuerst lerne ich», «Dann arbeite ich».
+W|zuerst|اول
+W|danach|بعد از آن
+W|doch|ولی (تأکید)
+W|später|بعداً
+W|nur|فقط
+W|schon|قبلاً
+W|manchmal|گاهی
+P|Zuerst lerne ich Deutsch|اول آلمانی یاد می‌گیرم
+P|Danach gehe ich schlafen|بعد از آن می‌روم بخوابم
+P|Dann arbeite ich bis fünf|سپس تا ساعت پنج کار می‌کنم
+@day|گفتگوهای کوتاه
+N|«Was machst du» بیشتر برای پرسیدن «چه کار می‌کنی؟» است و کلی‌ترین سؤال برای فعالیت. در سوئیس اغلب می‌شنوی: «Was machst du am Wochenende».
+W|Was machst du|چه کار می‌کنی؟
+W|Wo arbeitest du|کجا کار می‌کنی؟
+W|Was kochst du|چه می‌پزی؟
+W|Was spielst du|چه می‌نوازی یا بازی می‌کنی؟
+W|Was hörst du|چه گوش می‌دهی؟
+W|Wohin gehst du|کجا می‌روی؟
+W|Wie lange bleibst du|چه مدت می‌مانی؟
+P|Ich koche heute Reis|من امروز برنج می‌پزم
+P|Wir spielen morgen Tennis|ما فردا تنیس بازی می‌کنیم
+P|Du lernst wirklich schnell|تو واقعاً سریع یاد می‌گیری
+@unit|11|خرید و لباس|لباس، اندازه، پول و پرداخت|🛍|A1
+@day|لباس‌ها
+N|«Das Hemd» پیراهن مردانه و «die Bluse» بلوز زنانه است. «Das Kleid» لباس زنانه‌ی یک‌تکه و «der Rock» دامن است؛ «Rock» با راک موسیقی فرق دارد!
+W|das Hemd|پیراهن
+W|die Hose|شلوار
+W|das Kleid|پیراهن زنانه
+W|der Rock|دامن
+W|der Pullover|پلیور
+W|der Mantel|پالتو
+W|die Jacke|کت
+P|Ich trage ein weisses Hemd|من پیراهن سفید پوشیده‌ام
+P|Sie kauft ein rotes Kleid|او (زن) یک لباس قرمز می‌خرد
+P|Der Mantel ist sehr warm|پالتو خیلی گرم است
+@day|کفش و متعلقات
+N|«Die Schuhe» جمع است و معمولاً جفت می‌خریم. در سوئیس معمولاً کفش را قبل از ورود به خانه در می‌آورند.
+W|der Schuh|کفش
+W|die Socke|جوراب
+W|die Mütze|کلاه
+W|der Schal|شال گردن
+W|der Handschuh|دستکش
+W|der Gürtel|کمربند
+W|die Tasche|کیف
+P|Ich brauche neue Schuhe|من به کفش جدید نیاز دارم
+P|Sie trägt einen grünen Schal|او (زن) شال گردن سبز دارد
+P|Die Tasche ist aus Leder|کیف از چرم است
+@day|اندازه و پرو
+N|«Die Grösse» اندازه‌ی لباس و «die Schuhgrösse» اندازه‌ی کفش است. اروپا اندازه‌ها را با عدد می‌گوید، مثلاً اندازه‌ی ۴۲ برای کفش.
+W|die Grösse|اندازه (لباس)
+W|die Schuhgrösse|اندازه‌ی کفش
+W|anprobieren|امتحان کردن
+W|eng|تنگ
+W|figurbetont|اندامی
+W|die Umkleidekabine|اتاق پرو
+W|das Etikett|برچسب
+P|Welche Grösse haben Sie|شما چه اندازه‌ای هستید؟ (رسمی)
+P|Kann ich diese Jacke anprobieren|می‌توانم این کت را امتحان کنم؟
+P|Die Hose ist zu eng|شلوار خیلی تنگ است
+@day|خرید و فروش
+N|«Der Verkäufer» مرد و «die Verkäuferin» زن است. بیشتر شغل‌ها با «-in» برای زنان ساخته می‌شوند: Lehrer ← Lehrerin.
+W|verkaufen|فروختن
+W|bezahlen|پرداخت کردن
+W|tragen|پوشیدن
+W|ausgeben|خرج کردن
+W|der Verkäufer|فروشنده (مرد)
+W|die Verkäuferin|فروشنده (زن)
+W|der Kunde|مشتری (مرد)
+P|Was kostet dieses Hemd|این پیراهن چقدر است؟
+P|Ich möchte mit Karte bezahlen|می‌خواهم با کارت پرداخت کنم
+P|Die Verkäuferin ist sehr freundlich|فروشنده (زن) خیلی مهربان است
+@day|پول و پرداخت
+N|در سوئیس پرداخت با کارت و «TWINT» (اپلیکیشن موبایلی) خیلی رایج است. «Bargeld» نقد است و پول خرد «Rückgeld» نام دارد.
+W|die Münze|سکه
+W|das Bargeld|پول نقد
+W|die Karte|کارت
+W|das Rückgeld|پول برگشتی
+W|die Quittung|رسید
+W|die Kasse|صندوق
+W|das Portemonnaie|کیف پول
+P|Ich zahle bar|من نقدی پرداخت می‌کنم
+P|Haben Sie Rückgeld|پول برگشتی دارید؟
+P|Die Kasse ist dort links|صندوق آنجا سمت چپ است
+@day|تخفیف و هدیه
+N|«Der Ausverkauf» و «die Aktion» هر دو تخفیف‌اند. در سوئیس «Aktion» یعنی تخفیف هفتگی فروشگاه‌ها مثل Migros و Coop.
+W|der Ausverkauf|حراج
+W|das Angebot|پیشنهاد
+W|der Rabatt|تخفیف
+W|gratis|مجانی
+W|das Geschenk|هدیه
+W|die Kundin|مشتری (زن)
+W|der Gutschein|کوپن
+P|Es gibt zwanzig Prozent Rabatt|بیست درصد تخفیف هست
+P|Das ist ein Geschenk für meine Mutter|این هدیه‌ای برای مادرم است
+P|Die Lieferung ist gratis|ارسال مجانی است
+@day|در فروشگاه
+N|برای درخواست مؤدبانه از «Haben Sie» یا «Könnten Sie» استفاده کن. «Ich suche» هم برای گفتن چیزی که دنبالش هستی خیلی طبیعی است.
+W|ich suche|دنبال ... می‌گردم
+W|haben Sie|آیا دارید؟
+W|kann ich|آیا می‌توانم؟
+W|darf ich|آیا اجازه دارم؟
+W|noch etwas|چیز دیگری
+W|das wäre alles|همین بود
+W|gerne|با کمال میل
+P|Ich suche einen blauen Pullover|دنبال یک پلیور آبی می‌گردم
+P|Haben Sie dieses Kleid in Rot|آیا این لباس را به رنگ قرمز دارید؟
+P|Das wäre alles danke|همین بود ممنون
+@day|پارچه و مد
+N|«Die Wolle» پشم است. «Die Baumwolle» پنبه و «die Seide» ابریشم. روی برچسب لباس‌ها همیشه جنس پارچه نوشته شده است.
+W|die Baumwolle|پنبه
+W|die Wolle|پشم
+W|das Leder|چرم
+W|die Seide|ابریشم
+W|die Mode|مد
+W|der Stil|سبک
+W|die Marke|برند
+P|Dieser Pullover ist aus Wolle|این پلیور از پشم است
+P|Das ist ein bekannter Stil|این سبک معروفی است
+P|Diese Marke ist sehr teuer|این برند خیلی گران است
+@day|این و کدام
+N|«Dieser» برای مذکر، «diese» برای مؤنث و جمع و «dieses» برای خنثی است. «Welcher/welche/welches» هم همان‌طور تغییر می‌کنند و یعنی «کدام».
+W|dieser|این (مذکر)
+W|diese|این (مؤنث و جمع)
+W|dieses|این (خنثی)
+W|welcher|کدام (مذکر)
+W|wessen|مال چه کسی
+W|welches|کدام (خنثی)
+W|der hier|این یکی
+P|Welcher Mantel gefällt dir|کدام پالتو به تو خوش می‌آید؟
+P|Ich nehme dieses Hemd|من این پیراهن را می‌گیرم
+P|Welche Schuhe sind billig|کدام کفش‌ها ارزان‌اند؟
+@unit|12|رستوران و کافه|سفارش، منو، گفتگو با پیشخدمت و صورت‌حساب|🍽|A1
+@day|سر میز
+N|در سوئیس معمولاً تا صورت‌حساب را نخواهی نمی‌آورند. «Zahlen bitte» یا «Die Rechnung bitte» یعنی «صورت‌حساب لطفاً». پیشخدمت را با «Entschuldigung» صدا کن.
+W|der Kellner|پیشخدمت (مرد)
+W|die Kellnerin|پیشخدمت (زن)
+W|die Speisekarte|منو
+W|das Menü|منوی ثابت
+W|die Reservierung|رزرو
+W|reservieren|رزرو کردن
+W|die Rechnung|صورت‌حساب
+P|Einen Tisch für zwei bitte|یک میز دونفره لطفاً
+P|Die Speisekarte bitte|منو لطفاً
+P|Die Rechnung bitte|صورت‌حساب لطفاً
+@day|ترتیب غذا
+N|وعده‌ی کامل: «Vorspeise» پیش‌غذا، «Hauptspeise» یا «Hauptgericht» غذای اصلی و «Dessert» یا «Nachspeise» دسر. «Menü» در سوئیس یعنی غذای ثابت.
+W|die Vorspeise|پیش‌غذا
+W|die Hauptspeise|غذای اصلی
+W|das Dessert|دسر
+W|die Brühe|آب‌گوشت
+W|der Brotkorb|سبد نان
+W|der Kuchen|کیک
+W|die Tagessuppe|سوپ روز
+P|Als Vorspeise nehme ich die Suppe|به‌عنوان پیش‌غذا سوپ می‌گیرم
+P|Was ist das Tagesmenü|منوی امروز چیست؟
+P|Zum Dessert möchte ich einen Kuchen|برای دسر یک کیک می‌خواهم
+@day|غذاهای گرم
+N|«Das Rösti» غذای سنتی سوئیسی از سیب‌زمینی رنده‌شده است. «Die Älplermagronen» ماکارونی سنتی کوهستان است با سیب‌زمینی و پنیر.
+W|der Thunfisch|تن‌ماهی
+W|die Nudeln|ماکارونی
+W|die Pommes|سیب‌زمینی سرخ‌کرده
+W|das Huhn|مرغ
+W|das Kalbfleisch|گوشت گوساله
+W|das Lamm|بره
+W|das Rösti|رشتی (سیب‌زمینی سرخ‌شده‌ی سوئیسی)
+P|Ich nehme das Huhn mit Reis|من مرغ با برنج می‌گیرم
+P|Wir mögen Nudeln|ما ماکارونی دوست داریم
+P|Das Lamm schmeckt hier sehr gut|گوشت بره اینجا خیلی خوشمزه است
+@day|مزه و دما
+N|«Scharf» یعنی تند (فلفلی) ولی در جمله‌ی دیگر یعنی «تیز». سوئیسی‌ها معمولاً غذای خیلی تند نمی‌خورند. اگر خواستی بگو «Nicht so scharf bitte».
+W|salzig|شور
+W|süss|شیرین
+W|scharf|تند
+W|bitter|تلخ
+W|sauer|ترش
+W|frisch|تازه
+W|knusprig|ترد
+P|Die Suppe ist zu salzig|سوپ زیادی شور است
+P|Ich mag keine süssen Sachen|من چیزهای شیرین دوست ندارم
+P|Der Fisch ist ganz frisch|ماهی کاملاً تازه است
+@day|سفارش دادن
+N|«Bestellen» سفارش دادن است و «bringen» آوردن. «Einen Kaffee bitte» برای سفارش کافی است؛ مؤدب‌تر: «Ich hätte gern einen Kaffee».
+W|bestellen|سفارش دادن
+W|bringen|آوردن
+W|probieren|امتحان کردن (مزه کردن)
+W|teilen|تقسیم کردن
+W|empfehlen|توصیه کردن
+W|zahlen|پرداخت کردن (در رستوران)
+W|ich hätte gern|می‌خواهم (مؤدبانه)
+P|Ich hätte gern einen Tee|لطفاً یک چای می‌خواهم
+P|Was können Sie empfehlen|چه چیزی توصیه می‌کنید؟
+P|Können Sie bitte Wasser bringen|می‌توانید لطفاً آب بیاورید؟
+@day|رژیم و حساسیت
+N|«Vegetarisch» یعنی بدون گوشت و «halal» حلال. در بیشتر شهرهای سوئیس رستوران حلال پیدا می‌شود. بپرس: «Ist das halal».
+W|vegetarisch|گیاه‌خوار
+W|halal|حلال
+W|glutenfrei|بدون گلوتن
+W|die Allergie|حساسیت
+W|die Erdnuss|بادام‌زمینی
+W|die Diät|رژیم
+W|die Zutat|ماده‌ی تشکیل‌دهنده
+P|Ist das halal|آیا این حلال است؟
+P|Ich bin Vegetarier und esse kein Fleisch|من گیاه‌خوارم و گوشت نمی‌خورم
+P|Sind Erdnüsse in diesem Gericht|آیا در این غذا بادام‌زمینی هست؟
+@day|وسایل سر میز
+N|«Die Serviette» دستمال سفره است و «das Trinkgeld» انعام. در سوئیس خدمات معمولاً حساب شده و انعام اجباری نیست، ولی گرد کردن حساب مرسوم است.
+W|die Serviette|دستمال سفره
+W|die Flasche|بطری
+W|die Karaffe|پارچ
+W|das Trinkgeld|انعام
+W|das Tablett|سینی
+W|der Strohhalm|نی
+W|die Schüssel|کاسه
+P|Eine Karaffe Wasser bitte|یک پارچ آب لطفاً
+P|Das Trinkgeld ist inbegriffen|انعام حساب شده است
+P|Ich brauche noch eine Serviette|به یک دستمال سفره‌ی دیگر نیاز دارم
+@day|نظر درباره‌ی غذا
+N|«Guten Appetit» بگو پیش از خوردن. سوئیسی‌ها اغلب به لهجه‌ی محلی «En Guete» می‌گویند که همان معنی را دارد.
+W|köstlich|لذیذ
+W|ausgezeichnet|عالی
+W|reichhaltig|پرحجم
+W|fettig|چرب
+W|Guten Appetit|نوش جان
+W|Zum Wohl|به سلامتی
+W|der Appetit|اشتها
+P|Das Essen schmeckt sehr lecker|غذا خیلی خوشمزه است
+P|Das ist ein leichtes Gericht|این غذای سبکی است
+P|Guten Appetit zusammen|نوش جان همگی
+@day|مشکلات و پرداخت
+N|«Getrennt» یعنی جداگانه و «zusammen» یعنی با هم. هنگام پرداخت از پیشخدمت می‌پرسند: «Zusammen oder getrennt».
+W|der Fehler|اشتباه
+W|leider|متأسفانه
+W|getrennt|جداگانه
+W|die Wartezeit|زمان انتظار
+W|flink|چابک
+W|fehlen|کم بودن
+W|hungrig|گرسنه
+P|In der Rechnung ist ein Fehler|در صورت‌حساب اشتباهی هست
+P|Wir zahlen getrennt|ما جداگانه پرداخت می‌کنیم
+P|Leider fehlt ein Getränk|متأسفانه یک نوشیدنی کم است
+@unit|13|بدن و سلامتی|اعضای بدن، درد و رفتن پیش پزشک|🩺|A1
+@day|اعضای بدن
+N|«Der Arm» از شانه تا مچ است و «die Hand» کف دست و انگشتان. «Das Bein» پا از ران تا مچ و «der Fuss» از مچ به پایین است. «Fuss» را در سوئیس با ss می‌نویسیم.
+W|der Kopf|سر
+W|das Gesicht|صورت
+W|der Arm|بازو
+W|die Hand|دست
+W|das Bein|پا (ساق و ران)
+W|der Fuss|پا (کف)
+W|der Rücken|پشت
+P|Mein Kopf tut weh|سرم درد می‌کند
+P|Ich hebe die Hand|من دستم را بالا می‌برم
+P|Mein Fuss ist kalt|پایم سرد است
+@day|صورت
+N|«Das Auge» مفرد و «die Augen» جمع است. «Das Ohr» جمعش «die Ohren» است. در آلمانی بیشتر اسم‌های بدن جنس‌های مختلف دارند، پس حرف تعریف را همراهشان یاد بگیر.
+W|die Nase|بینی
+W|der Mund|دهان
+W|das Ohr|گوش
+W|der Hals|گردن
+W|der Zahn|دندان
+W|die Zunge|زبان (عضو)
+W|die Stirn|پیشانی
+P|Sie hat eine kleine Nase|او (زن) بینی کوچکی دارد
+P|Ich putze mir die Zähne|من دندان‌هایم را مسواک می‌زنم
+P|Mach bitte den Mund auf|لطفاً دهانت را باز کن
+@day|درد دارم
+N|«Weh tun» برای درد است: «Der Kopf tut weh». یا با «-schmerzen» می‌گوییم: «Ich habe Kopfschmerzen» (سردرد دارم)، «Ich habe Bauchschmerzen» (دل‌درد دارم).
+W|weh tun|درد کردن
+W|der Schmerz|درد
+W|der Bauch|شکم
+W|der Magen|معده
+W|das Knie|زانو
+W|die Schulter|شانه
+W|der Finger|انگشت
+P|Ich habe Bauchschmerzen|من دل‌درد دارم
+P|Wo tut es weh|کجایت درد می‌کند؟ (دوستانه)
+P|Mein Knie tut sehr weh|زانویم خیلی درد می‌کند
+@day|بیماری‌های ساده
+N|«Die Erkältung» سرماخوردگی و «die Grippe» آنفلوانزاست. «Krank sein» یعنی بیمار بودن و «gesund» یعنی سالم. آرزوی خوب: «Gute Besserung».
+W|die Erkältung|سرماخوردگی
+W|die Grippe|آنفلوانزا
+W|das Fieber|تب
+W|der Husten|سرفه
+W|krank|بیمار
+W|gesund|سالم
+W|der Schnupfen|آب‌ریزش بینی
+P|Ich habe Fieber und Husten|من تب و سرفه دارم
+P|Er ist seit Montag krank|او از دوشنبه بیمار است
+P|Gute Besserung|زود خوب شوی
+@day|پیش پزشک
+N|در سوئیس اول به «Hausarzt» (پزشک خانواده) مراجعه می‌کنی. «Das Rezept» نسخه است و داروخانه بدون آن بعضی داروها را نمی‌دهد.
+W|der Hausarzt|پزشک خانواده
+W|das Rezept|نسخه
+W|das Medikament|دارو
+W|die Tablette|قرص
+W|der Apotheker|داروساز
+W|der Notfall|اورژانس
+W|die Gesundheit|سلامتی
+P|Ich muss zum Hausarzt gehen|من باید پیش پزشک خانواده بروم
+P|Hier ist Ihr Rezept|این نسخه‌ی شماست
+P|Nehmen Sie die Tablette zweimal am Tag|قرص را دو بار در روز بخورید
+@day|کمک!
+N|شماره‌های اضطراری در سوئیس: ۱۴۴ آمبولانس، ۱۱۷ پلیس، ۱۱۸ آتش‌نشانی و ۱۱۲ شماره‌ی اروپایی. «Hilfe» را فریاد بزن برای کمک.
+W|Hilfe|کمک
+W|anrufen|تماس گرفتن
+W|der Krankenwagen|آمبولانس
+W|die Feuerwehr|آتش‌نشانی
+W|die Gefahr|خطر
+W|dringend|فوری
+W|die Notrufnummer|شماره‌ی اضطراری
+P|Rufen Sie bitte einen Krankenwagen|لطفاً آمبولانس خبر کنید
+P|Das ist ein Notfall|این اورژانس است
+P|Ich brauche dringend Hilfe|من فوراً کمک لازم دارم
+@day|بیمه و وقت
+N|در سوئیس همه باید «Krankenkasse» (بیمه‌ی درمانی) داشته باشند. «Franchise» یعنی مبلغی که اول سال خودت می‌پردازی و «Selbstbehalt» ده درصد باقی‌مانده.
+W|die Krankenkasse|بیمه‌ی درمانی
+W|die Versicherung|بیمه
+W|die Franchise|فرانشیز
+W|der Selbstbehalt|سهم بیمار
+W|die Versichertenkarte|کارت بیمه
+W|der Termin|وقت ملاقات
+W|die Praxis|مطب
+P|Ich habe morgen einen Termin|من فردا وقت ملاقات دارم
+P|Haben Sie Ihre Versichertenkarte dabei|کارت بیمه‌تان همراهتان است؟
+P|Die Praxis ist um acht Uhr offen|مطب ساعت هشت باز است
+@day|حواس
+N|«Sehen» (دیدن)، «hören» (شنیدن)، «riechen» (بو کردن)، «schmecken» (مزه کردن)، «fühlen» (احساس کردن). «Der Geruch» بو و «das Geräusch» صدا است.
+W|sehen|دیدن
+W|riechen|بو کردن
+W|fühlen|حس کردن
+W|berühren|لمس کردن
+W|der Geruch|بو
+W|das Geräusch|صدا
+W|der Geschmack|مزه
+P|Ich sehe nichts|من چیزی نمی‌بینم
+P|Es riecht hier sehr gut|اینجا بوی خیلی خوبی می‌آید
+P|Ich höre ein lautes Geräusch|من صدای بلندی می‌شنوم
+@day|بهداشت شخصی
+N|«Die Zahnbürste» (مسواک) از «Zahn» و «Bürste» ساخته شده. در داروخانه (Apotheke) و دروگری (Drogerie) این‌ها را می‌خری؛ دروگری مثل Müller یا DM است.
+W|die Zahnbürste|مسواک
+W|die Zahnpasta|خمیردندان
+W|das Shampoo|شامپو
+W|der Kamm|شانه‌ی مو
+W|der Rasierer|ریش‌تراش
+W|die Creme|کرم
+W|das Parfüm|عطر
+P|Ich brauche eine neue Zahnbürste|من به یک مسواک جدید نیاز دارم
+P|Wo finde ich Shampoo|شامپو را کجا پیدا کنم؟
+P|Sie benutzt jeden Tag Creme|او (زن) هر روز کرم می‌زند
+@unit|14|برنامه‌ی روزانه|از صبح تا شب و فعل‌های جداشدنی|⏰|A1
+@day|فعل‌های جداشدنی
+N|بعضی فعل‌ها دو بخش دارند: «aufstehen» (بلند شدن). در جمله بخش دوم می‌رود آخر جمله: «Ich stehe um sieben Uhr auf». این‌ها را «trennbare Verben» می‌گویند.
+W|aufstehen|بلند شدن
+W|aufwachen|بیدار شدن
+W|einschlafen|به خواب رفتن
+W|anziehen|پوشیدن
+W|ausziehen|درآوردن
+W|zuziehen|کشیدن (پرده)
+W|abholen|دنبال کسی رفتن
+P|Ich stehe um sieben Uhr auf|من ساعت هفت بلند می‌شوم
+P|Er wacht früh auf|او زود بیدار می‌شود
+P|Sie zieht den Mantel an|او (زن) پالتو را می‌پوشد
+@day|صرف جداشدنی
+N|بخش اول فعل در جای دوم صرف می‌شود و بخش دوم در آخر جمله می‌ماند: «Wir stehen auf», «Du stehst auf». در پرسش هم همین: «Stehst du auf».
+W|ich stehe auf|من بلند می‌شوم
+W|du stehst auf|تو بلند می‌شوی
+W|er steht auf|او بلند می‌شود
+W|wir stehen auf|ما بلند می‌شویم
+W|ihr steht auf|شما (جمع) بلند می‌شوید
+W|sie stehen auf|آن‌ها بلند می‌شوند
+W|ich wache auf|من بیدار می‌شوم
+P|Wann stehst du auf|کی بلند می‌شوی؟
+P|Wir stehen um sechs Uhr auf|ما ساعت شش بلند می‌شویم
+P|Ich wache oft sehr früh auf|من اغلب خیلی زود بیدار می‌شوم
+@day|فعل‌های انعکاسی
+N|فعل‌های انعکاسی ضمیر «sich» دارند: «ich wasche mich», «du wäschst dich», «er wäscht sich». یعنی کار روی خود فاعل انجام می‌شود.
+W|sich waschen|خود را شستن
+W|sich anziehen|لباس پوشیدن
+W|sich duschen|دوش گرفتن
+W|sich rasieren|اصلاح کردن
+W|sich beeilen|عجله کردن
+W|sich kämmen|شانه کردن
+W|sich schminken|آرایش کردن
+P|Ich wasche mich am Morgen|من صبح خودم را می‌شویم
+P|Er rasiert sich jeden Tag|او هر روز اصلاح می‌کند
+P|Wir beeilen uns|ما عجله می‌کنیم
+@day|وعده‌های غذایی
+N|در سوئیس بعد از صبحانه «Znüni» (میان‌وعده‌ی ساعت ۹) و بعد از ناهار «Zvieri» (میان‌وعده‌ی ساعت ۴) رایج است. این کلمه‌ها لهجه‌ی سوئیسی‌اند ولی همه می‌فهمند.
+W|die Mahlzeit|وعده‌ی غذایی
+W|das Znüni|میان‌وعده‌ی صبح (سوئیسی)
+W|das Zvieri|میان‌وعده‌ی عصر (سوئیسی)
+W|die Pause|استراحت
+W|der Imbiss|لقمه‌ی سبک
+W|das Abendbrot|شام ساده
+W|die Kantine|رستوران شرکت
+P|Das Mittagessen ist um zwölf Uhr|ناهار ساعت دوازده است
+P|Wir machen eine kurze Pause|ما یک استراحت کوتاه می‌کنیم
+P|In der Kantine essen wir zusammen|ما در رستوران شرکت با هم غذا می‌خوریم
+@day|روز کاری
+N|«Der Feierabend» یعنی پایان کار روزانه؛ آلمانی‌زبان‌ها آن را خیلی جدی می‌گیرند و بعد از آن دیگر کاری نمی‌کنند. «Schönen Feierabend» بگو به همکار.
+W|die Arbeit|کار
+W|der Arbeitsweg|مسیر رفت‌وآمد
+W|die Sitzung|جلسه
+W|der Stundenplan|برنامه‌ی هفتگی
+W|das Programm|برنامه
+W|die Arbeitszeit|ساعت کاری
+W|der Feierabend|پایان کار روزانه
+P|Mein Arbeitsweg dauert dreissig Minuten|مسیر کارم سی دقیقه طول می‌کشد
+P|Ich habe um zehn Uhr eine Sitzung|من ساعت ده جلسه دارم
+P|Schönen Feierabend|پایان روز کاری خوبی داشته باشی
+@day|کارهای خانه
+N|در سوئیس نظافت خانه و رعایت «Ruhezeiten» (ساعت‌های سکوت) مهم است؛ شب‌ها بعد از ۲۲ و یکشنبه‌ها نباید ماشین لباس‌شویی یا مته کار کند.
+W|putzen|تمیز کردن
+W|aufräumen|مرتب کردن
+W|abwaschen|ظرف شستن
+W|waschen|شستن (لباس)
+W|bügeln|اتو کردن
+W|einkaufen|خرید کردن
+W|staubsaugen|جاروبرقی کشیدن
+P|Am Samstag putze ich die Wohnung|شنبه آپارتمان را تمیز می‌کنم
+P|Er wäscht nach dem Essen ab|او بعد از غذا ظرف می‌شوید
+P|Wir kaufen am Freitag ein|ما جمعه خرید می‌کنیم
+@day|چند بار؟
+N|«Einmal pro Woche» یعنی هفته‌ای یک بار و «zweimal pro Monat» ماهی دو بار. «Immer» همیشه، «oft» اغلب، «selten» به‌ندرت، «meistens» بیشتر وقت‌ها.
+W|immer|همیشه
+W|oft|اغلب
+W|meistens|بیشتر وقت‌ها
+W|selten|به‌ندرت
+W|jeden Tag|هر روز
+W|einmal pro Woche|هفته‌ای یک بار
+W|normalerweise|معمولاً
+P|Normalerweise stehe ich um sieben Uhr auf|معمولاً ساعت هفت بلند می‌شوم
+P|Ich gehe zweimal pro Woche schwimmen|من هفته‌ای دو بار شنا می‌روم
+P|Jeden Morgen trinke ich Kaffee|هر صبح قهوه می‌نوشم
+@day|شب و سرگرمی
+N|«Fernsehen» یعنی تلویزیون تماشا کردن و فعل جداشدنی است: «Ich sehe fern». «Das Spiel» بازی است و «das Buch» کتاب.
+W|der Film|فیلم
+W|die Serie|سریال
+W|das Spiel|بازی
+W|die Musik|موسیقی
+W|fernsehen|تلویزیون تماشا کردن
+W|das Bad|حمام (وان)
+W|das Buch|کتاب
+P|Am Abend sehe ich eine Serie|شب‌ها یک سریال می‌بینم
+P|Ich lese gern vor dem Schlafen|من دوست دارم قبل از خواب بخوانم
+P|Wir spielen ein Kartenspiel|ما یک بازی ورق بازی می‌کنیم
+@day|آخر هفته
+N|«Spazieren gehen» یعنی قدم زدن. «Ausschlafen» یعنی تا دیروقت خوابیدن؛ آخر هفته‌ها آلمانی‌زبان‌ها دوست دارند «ausschlafen».
+W|spazieren|قدم زدن
+W|sich ausruhen|استراحت کردن
+W|sich entspannen|آرامش گرفتن
+W|sich treffen|همدیگر را دیدن
+W|sich amüsieren|خوش گذراندن
+W|sich langweilen|حوصله‌ی کسی سر رفتن
+W|ausschlafen|تا دیروقت خوابیدن
+P|Am Wochenende schlafe ich aus|آخر هفته تا دیروقت می‌خوابم
+P|Die Kinder amüsieren sich im Park|بچه‌ها در پارک خوش می‌گذرانند
+P|Wir treffen uns am Sonntag|ما یکشنبه همدیگر را می‌بینیم
+@unit|15|فعل‌های کمکی و قوی|can، must، will و فعل‌های با تغییر مصوت|🔑|A2
+@day|فعل können
+N|«Können» یعنی توانستن و برای اجازه‌ی غیررسمی هم به‌کار می‌رود. فعل دوم به‌شکل مصدر می‌آید و در آخر جمله: «Ich kann schwimmen».
+W|können|توانستن
+W|ich kann|من می‌توانم
+W|du kannst|تو می‌توانی
+W|er kann|او می‌تواند
+W|wir können|ما می‌توانیم
+W|ihr könnt|شما (جمع) می‌توانید
+W|sie können|آن‌ها می‌توانند
+P|Ich kann gut schwimmen|من خوب شنا می‌کنم
+P|Kannst du mir bitte helfen|می‌توانی لطفاً به من کمک کنی؟
+P|Wir können morgen kommen|ما فردا می‌توانیم بیاییم
+@day|فعل müssen
+N|«Müssen» یعنی باید (اجبار). «Nicht müssen» یعنی لازم نیست، نه «نباید»! برای «نباید» از «nicht dürfen» استفاده می‌کنیم.
+W|müssen|باید
+W|ich muss|من باید
+W|du musst|تو باید
+W|er muss|او باید
+W|wir müssen|ما باید
+W|ihr müsst|شما (جمع) باید
+W|sie müssen|آن‌ها باید
+P|Ich muss heute arbeiten|من امروز باید کار کنم
+P|Du musst nicht kommen|لازم نیست بیایی
+P|Wir müssen früh aufstehen|ما باید زود بلند شویم
+@day|فعل wollen
+N|«Wollen» یعنی خواستن و قاطع‌تر از «möchten» است. برای مؤدب بودن «ich möchte» بهتر است. «Wollen» بیشتر بین دوستان به‌کار می‌رود.
+W|wollen|خواستن
+W|ich will|من می‌خواهم
+W|du willst|تو می‌خواهی
+W|er will|او می‌خواهد
+W|wir wollen|ما می‌خواهیم
+W|ihr wollt|شما (جمع) می‌خواهید
+W|sie wollen|آن‌ها می‌خواهند
+P|Ich will Deutsch lernen|من می‌خواهم آلمانی یاد بگیرم
+P|Willst du einen Kaffee|آیا قهوه می‌خواهی؟
+P|Sie wollen in die Schweiz ziehen|آن‌ها می‌خواهند به سوئیس نقل مکان کنند
+@day|فعل‌های dürfen و sollen
+N|«Dürfen» یعنی اجازه داشتن و «sollen» یعنی باید (توصیه یا دستور دیگران). «Du sollst» مثل «تو باید» که کس دیگری گفته است.
+W|dürfen|اجازه داشتن
+W|du darfst|تو اجازه داری
+W|er darf|او اجازه دارد
+W|sollen|باید (توصیه)
+W|ich soll|من باید (که گفته‌اند)
+W|du sollst|تو باید (که گفته‌اند)
+W|wir sollen|ما باید (که گفته‌اند)
+P|Hier darf man nicht rauchen|اینجا نباید سیگار کشید
+P|Du sollst mehr Wasser trinken|تو باید آب بیشتری بنوشی
+P|Darf ich hier sitzen|اجازه هست اینجا بنشینم؟
+@day|فعل‌های a به ä
+N|بعضی فعل‌ها در «du» و «er» مصوت «a» را به «ä» تبدیل می‌کنند: «fahren» ← «du fährst»، «er fährt». «Schlafen» ← «du schläfst».
+W|ich fahre|من می‌روم (با وسیله)
+W|du fährst|تو می‌روی (با وسیله)
+W|er fährt|او می‌رود (با وسیله)
+W|schlafen|خوابیدن
+W|du schläfst|تو می‌خوابی
+W|er schläft|او می‌خوابد
+W|du trägst|تو می‌پوشی
+P|Ich fahre mit dem Zug nach Bern|من با قطار به برن می‌روم
+P|Er schläft noch tief|او هنوز عمیق خواب است
+P|Du fährst sehr vorsichtig|تو خیلی با احتیاط رانندگی می‌کنی
+@day|فعل‌های e به i
+N|«Geben» ← «du gibst، er gibt»؛ «nehmen» ← «du nimmst، er nimmt». توجه: در «nehmen» حرف «h» هم حذف می‌شود و «mm» می‌شود.
+W|geben|دادن
+W|du gibst|تو می‌دهی
+W|er gibt|او می‌دهد
+W|nehmen|گرفتن
+W|du nimmst|تو می‌گیری
+W|er nimmt|او می‌گیرد
+W|du sprichst|تو صحبت می‌کنی
+P|Er gibt mir ein Buch|او یک کتاب به من می‌دهد
+P|Du nimmst immer den Bus|تو همیشه اتوبوس می‌گیری
+P|Sprichst du Italienisch|آیا ایتالیایی صحبت می‌کنی؟
+@day|فعل‌های e به ie
+N|«Sehen» ← «du siehst، er sieht»؛ «lesen» ← «du liest، er liest». «Empfehlen» هم همین‌طور: «du empfiehlst».
+W|du siehst|تو می‌بینی
+W|er sieht|او می‌بیند
+W|lesen|خواندن
+W|du liest|تو می‌خوانی
+W|er liest|او می‌خواند
+W|du empfiehlst|تو توصیه می‌کنی
+W|er empfiehlt|او توصیه می‌کند
+P|Du siehst müde aus|تو خسته به نظر می‌رسی
+P|Er liest jeden Abend ein Buch|او هر شب یک کتاب می‌خواند
+P|Was empfiehlst du mir|چه چیزی به من توصیه می‌کنی؟
+@day|فعل کمکی و مصدر
+N|فعل کمکی صرف می‌شود و فعل اصلی به شکل مصدر در آخر جمله می‌آید: «Ich will morgen früh aufstehen». برای فعل‌های جداشدنی هم همین.
+W|mitkommen|همراه آمدن
+W|mitbringen|با خود آوردن
+W|einladen|دعوت کردن
+W|zumachen|بستن
+W|aufmachen|باز کردن
+W|mitnehmen|با خود بردن
+W|ausgehen|بیرون رفتن
+P|Willst du morgen mitkommen|می‌خواهی فردا همراه بیایی؟
+P|Ich muss noch Brot mitbringen|من هنوز باید نان بیاورم
+P|Darf ich das Fenster aufmachen|اجازه هست پنجره را باز کنم؟
+@day|گفتگوهای کوتاه
+N|برای درخواست مؤدبانه: «Könnten Sie mir helfen» (شما می‌توانید به من کمک کنید؟). در محاوره‌ی دوستانه: «Kannst du mir helfen».
+W|Kannst du mir helfen|می‌توانی به من کمک کنی؟
+W|Muss ich bezahlen|آیا باید پرداخت کنم؟
+W|Willst du mitkommen|می‌خواهی همراه بیایی؟
+W|Soll ich helfen|آیا کمک کنم؟
+W|Darf ich hereinkommen|اجازه هست داخل بیایم؟
+W|Was willst du|چه می‌خواهی؟
+W|Musst du arbeiten|آیا باید کار کنی؟
+P|Kannst du bitte das Fenster schliessen|لطفاً می‌توانی پنجره را ببندی؟
+P|Ich muss leider schon gehen|متأسفانه باید همین الان بروم
+P|Möchtest du etwas trinken|آیا چیزی می‌نوشی؟
+@unit|16|حمل‌ونقل و سفر|قطار، هواپیما، ماشین و ایستگاه|🚆|A2
+@day|ایستگاه قطار
+N|در سوئیس «das Billett» (بلیت) و «der Perron» (سکو) را می‌شنوی؛ در آلمان می‌گویند «die Fahrkarte» و «das Gleis». «SBB» نام راه‌آهن سوئیس است و بسیار دقیق است.
+W|der Zug|قطار
+W|das Gleis|ریل / سکو
+W|der Perron|سکو (سوئیسی)
+W|das Billett|بلیت (سوئیسی)
+W|die Fahrkarte|بلیت
+W|der Fahrplan|جدول زمانی
+W|der Schalter|باجه
+P|Wann fährt der Zug nach Luzern|قطار لوسرن کی حرکت می‌کند؟
+P|Der Zug fährt auf Gleis vier ab|قطار از سکوی چهار حرکت می‌کند
+P|Ich möchte ein Billett nach Bern|من یک بلیت به برن می‌خواهم
+@day|انواع بلیت
+N|«Einfach» یعنی یک‌طرفه و «retour» یعنی رفت‌وبرگشت (در سوئیس). «Halbtax» کارتی است که نصف قیمت بلیت می‌دهد و «GA» (Generalabonnement) سفر نامحدود.
+W|die einfache Fahrt|سفر یک‌طرفه
+W|retour|رفت و برگشت
+W|das Halbtax|کارت نیم‌قیمت
+W|das Generalabonnement|اشتراک عمومی
+W|die Klasse|درجه
+W|der Fahrkartenautomat|دستگاه بلیت
+W|die Gültigkeit|اعتبار
+P|Einmal einfach nach Zürich bitte|یک بلیت یک‌طرفه به زوریخ لطفاً
+P|Ich habe ein Halbtax|من کارت نیم‌قیمت دارم
+P|Ein Retourbillett nach Genf bitte|یک بلیت رفت و برگشت به ژنو لطفاً
+@day|حمل‌ونقل عمومی
+N|«Das Tram» تراموا و «das Postauto» اتوبوس زرد پست در مناطق کوهستانی است. «Die S-Bahn» قطار شهری است و «die Linie» شماره‌ی خط.
+W|das Tram|تراموا
+W|der Bus|اتوبوس
+W|die S-Bahn|قطار شهری
+W|die Fähre|کشتی
+W|das Postauto|اتوبوس پستی
+W|der Fahrgast|مسافر
+W|die Linie|خط
+P|Die Linie fünf fährt zum Bahnhof|خط پنج به ایستگاه می‌رود
+P|Wir nehmen das Tram zum Zentrum|ما تراموا را تا مرکز می‌گیریم
+P|Die Fähre fährt über den See|کشتی از روی دریاچه می‌رود
+@day|فرودگاه
+N|در فرودگاه «Check-in» می‌کنی و بعد «Passkontrolle». «Der Koffer» چمدان بزرگ است و «das Handgepäck» بار دستی.
+W|das Flugzeug|هواپیما
+W|der Flug|پرواز
+W|der Flughafen|فرودگاه
+W|der Pass|گذرنامه
+W|der Koffer|چمدان
+W|die Passkontrolle|کنترل گذرنامه
+W|der Abflug|پرواز (حرکت)
+P|Mein Flug geht um zehn Uhr|پرواز من ساعت ده است
+P|Wo ist die Passkontrolle|کنترل گذرنامه کجاست؟
+P|Ich habe meinen Koffer verloren|من چمدانم را گم کرده‌ام
+@day|رانندگی
+N|در سوئیس برای رانندگی در اتوبان باید «Vignette» (برچسب سالانه) داشته باشی. «Der Stau» یعنی راه‌بندان. حد مجاز سرعت اتوبان ۱۲۰ است.
+W|das Auto|ماشین
+W|das Benzin|بنزین
+W|der Parkplatz|پارکینگ
+W|der Führerschein|گواهینامه
+W|der Stau|راه‌بندان
+W|die Autobahn|اتوبان
+W|die Vignette|ویگنت (برچسب اتوبان)
+P|Ich habe keinen Führerschein|من گواهینامه ندارم
+P|Auf der Autobahn gibt es einen Stau|در اتوبان راه‌بندان هست
+P|Wo kann ich parken|کجا می‌توانم پارک کنم؟
+@day|تأخیر و حرکت
+N|«Die Verspätung» تأخیر است. در سوئیس قطارها خیلی وقت‌شناس‌اند و تأخیر ۳ دقیقه هم می‌تواند خبرساز باشد. «Anschluss» یعنی اتصال به قطار بعدی.
+W|die Verspätung|تأخیر
+W|die Abfahrt|حرکت
+W|die Ankunft|رسیدن
+W|ausfallen|لغو شدن
+W|umsteigen|تعویض کردن (وسیله)
+W|der Anschluss|اتصال (به وسیله‌ی بعدی)
+W|die Durchsage|اطلاعیه
+P|Der Zug hat zehn Minuten Verspätung|قطار ده دقیقه تأخیر دارد
+P|Ich muss in Olten umsteigen|من باید در اولتن عوض کنم
+P|Der Flug fällt leider aus|متأسفانه پرواز لغو می‌شود
+@day|پیاده و دوچرخه
+N|در سوئیس «Velo» (دوچرخه) را همه می‌گویند. «Der Fussgängerstreifen» خط عابر پیاده و «das Trottoir» پیاده‌رو است.
+W|das Velo|دوچرخه
+W|das Fahrrad|دوچرخه (استاندارد)
+W|der Helm|کلاه ایمنی
+W|der Fussgänger|عابر پیاده
+W|der Fussgängerstreifen|خط عابر پیاده
+W|der Veloweg|مسیر دوچرخه
+W|das Motorrad|موتورسیکلت
+P|Ich fahre jeden Tag mit dem Velo|من هر روز با دوچرخه می‌روم
+P|Man muss einen Helm tragen|باید کلاه ایمنی پوشید
+P|Der Fussgänger geht über die Strasse|عابر پیاده از خیابان رد می‌شود
+@day|فعل‌های سفر
+N|«Einsteigen» سوار شدن و «aussteigen» پیاده شدن است و هر دو جداشدنی‌اند: «Ich steige in Bern aus». «Anschnallen» یعنی کمربند بستن.
+W|einsteigen|سوار شدن
+W|aussteigen|پیاده شدن
+W|abfahren|حرکت کردن
+W|landen|فرود آمدن
+W|starten|بلند شدن (هواپیما)
+W|sich anschnallen|کمربند بستن
+W|weiterfahren|ادامه دادن (سفر)
+P|Ich steige in Bern aus|من در برن پیاده می‌شوم
+P|Das Flugzeug landet um acht Uhr|هواپیما ساعت هشت فرود می‌آید
+P|Bitte schnallen Sie sich an|لطفاً کمربندتان را ببندید
+@day|مشکلات سفر
+N|«Der Streik» اعتصاب است ولی در سوئیس خیلی نادر است. «Die Störung» اختلال فنی و «gesperrt» یعنی مسدود است.
+W|die Panne|خرابی
+W|der Unfall|تصادف
+W|der Streik|اعتصاب
+W|gesperrt|مسدود
+W|besetzt|پر (جا)
+W|verloren|گم‌شده
+W|die Störung|اختلال
+P|Unser Auto hat eine Panne|ماشین ما خراب شده است
+P|Es gab einen Unfall auf der Autobahn|در اتوبان تصادفی رخ داد
+P|Die Strasse ist gesperrt|خیابان مسدود است
+@unit|17|هتل و گردشگری|از رزرو اتاق تا دیدن موزه‌ها و کوه‌های سوئیس|🏨|A2
+@day|رزرو اتاق
+N|برای رزرو بگو «Ich möchte ein Zimmer buchen». اسم‌های مرکب جنسیت بخش آخر را می‌گیرند: چون «das Zimmer» خنثی است، «das Einzelzimmer» و «das Doppelzimmer» هم خنثی‌اند. قیمت در سوئیس معمولاً برای هر شب است (pro Nacht).
+W|das Einzelzimmer|اتاق یک‌نفره
+W|das Doppelzimmer|اتاق دونفره
+W|die Buchung|رزرو (هتل)
+W|die Übernachtung|یک شب اقامت
+W|die Rezeption|پذیرش هتل
+W|der Gast|مهمان
+W|buchen|رزرو کردن (اتاق، بلیت)
+P|Ich möchte ein Zimmer für zwei Nächte buchen|می‌خواهم یک اتاق برای دو شب رزرو کنم
+P|Haben Sie noch ein Doppelzimmer frei|آیا هنوز اتاق دونفره‌ی خالی دارید؟
+P|Ich habe eine Reservierung auf den Namen Keller|من یک رزرو به نام کلر دارم
+@day|ورود به هتل
+N|«einchecken» و «auschecken» فعل‌های جداشدنی‌اند: «Ich checke um drei Uhr ein.» موقع ورود معمولاً کارت شناسایی یا پاسپورت می‌خواهند و در مناطق گردشگری سوئیس گاهی «Kurtaxe» (عوارض اقامت) هم حساب می‌کنند.
+W|einchecken|چک‌این کردن
+W|auschecken|چک‌اوت کردن
+W|die Schlüsselkarte|کارت کلید
+W|das Gepäck|چمدان‌ها و بار
+W|der Ausweis|کارت شناسایی
+W|das Formular|فرم
+W|unterschreiben|امضا کردن
+P|Ich möchte jetzt einchecken|می‌خواهم الان چک‌این کنم
+P|Wo kann ich mein Gepäck lassen|بارم را کجا می‌توانم بگذارم؟
+P|Bitte unterschreiben Sie hier|لطفاً اینجا را امضا کنید
+@day|وسایل اتاق
+N|«Föhn» هم سشوار است و هم باد گرم و خشکی که از آلپ می‌وزد؛ در سوئیس هر دو معنی را می‌شنوی. «Steckdose» پریز برق است و سوئیس پریز مخصوص خودش (نوع J) را دارد، پس شاید آداپتور لازم شود.
+W|die Klimaanlage|تهویه‌ی مطبوع
+W|das Badetuch|حوله‌ی بزرگ
+W|der Tresor|گاوصندوق
+W|der Föhn|سشوار
+W|das Kopfkissen|بالش
+W|der Adapter|مبدل برق
+W|die Fernbedienung|کنترل از راه دور
+P|Ich brauche noch ein Handtuch|یک حوله‌ی دیگر لازم دارم
+P|Wo ist der Tresor im Zimmer|گاوصندوق در اتاق کجاست؟
+P|Haben Sie noch ein Kopfkissen|آیا یک بالش دیگر دارید؟
+@day|خدمات هتل
+N|در سوئیس بیشتر «Lift» می‌گویند (در آلمان «Aufzug») و «parkieren» به‌جای «parken» رایج است. «Halbpension» یعنی صبحانه و شام در قیمت اتاق هست.
+W|das Frühstücksbuffet|بوفه‌ی صبحانه
+W|die Halbpension|نیم‌پانسیون
+W|der Zimmerservice|سرویس اتاق
+W|der Weckruf|تماس بیدارباش
+W|der Fahrstuhl|آسانسور
+W|inklusive|شامل (در قیمت)
+W|parkieren|پارک کردن
+P|Ist das Frühstück im Preis inklusive|آیا صبحانه جزو قیمت است؟
+P|Wo kann ich mein Auto parkieren|ماشینم را کجا می‌توانم پارک کنم؟
+P|Ich möchte morgen um sechs Uhr einen Weckruf|فردا ساعت شش تماس بیدارباش می‌خواهم
+@day|گشت شهری
+N|شهر قدیمی برن (die Altstadt) در فهرست میراث جهانی یونسکو است و برج ساعت معروفش «Zytglogge» نماد شهر است. در دفتر اطلاعات گردشگری معمولاً نقشه‌ی شهر را رایگان می‌دهند.
+W|die Sehenswürdigkeit|جاذبه‌ی دیدنی
+W|der Stadtführer|راهنمای شهر
+W|die Stadtführung|تور شهری
+W|der Reiseführer|کتاب راهنمای سفر
+W|das Zentrum|مرکز
+W|das Wahrzeichen|نماد شهر
+W|besichtigen|بازدید کردن
+P|Wir besichtigen morgen die Altstadt|فردا از شهر قدیمی بازدید می‌کنیم
+P|Haben Sie einen Stadtplan|نقشه‌ی شهر دارید؟
+P|Die Stadtführung beginnt um zehn Uhr|تور شهری ساعت ده شروع می‌شود
+@day|در موزه
+N|بسیاری از موزه‌های سوئیس دوشنبه‌ها تعطیل‌اند («montags geschlossen») و برای بچه‌ها ورودی رایگان یا ارزان دارند. پسوند -s روزها یعنی «هر بار»: dienstags یعنی هر سه‌شنبه.
+W|das Kunstmuseum|موزه‌ی هنر
+W|die Ausstellung|نمایشگاه
+W|der Eintritt|ورودیه
+W|die Öffnungszeiten|ساعت‌های کار
+W|das Gemälde|تابلوی نقاشی
+W|die Skulptur|مجسمه
+W|die Führung|بازدید با راهنما
+P|Das Museum ist montags geschlossen|موزه دوشنبه‌ها تعطیل است
+P|Wie viel kostet der Eintritt für Erwachsene|ورودی برای بزرگسالان چقدر است؟
+P|Gibt es eine Führung auf Englisch|آیا بازدید با راهنما به انگلیسی هست؟
+@day|شکایت مؤدبانه
+N|برای شکایت مؤدبانه از «leider»، «bitte» و «Können Sie ...» کمک بگیر. «Die Dusche funktioniert leider nicht» نرم‌تر از «Die Dusche ist kaputt» است. در سوئیس لحن آرام و محترمانه بیشتر نتیجه می‌دهد.
+W|die Beschwerde|شکایت
+W|kaputt|خراب
+W|schmutzig|کثیف
+W|lärmig|پرسروصدا (سوئیسی)
+W|funktionieren|کار کردن (دستگاه)
+W|reparieren|تعمیر کردن
+W|schade|حیف
+P|Die Dusche funktioniert leider nicht|متأسفانه دوش کار نمی‌کند
+P|Können Sie das bitte reparieren|لطفاً می‌توانید این را تعمیر کنید؟
+P|Ich möchte mich über den Lärm beschweren|می‌خواهم درباره‌ی سروصدا شکایت کنم
+@day|کوه و دریاچه
+N|در سوئیس با «Zahnradbahn» (قطار دنده‌ای) تا بالای کوه‌ها می‌روند، مثلاً تا Jungfraujoch، و «Seilbahn» تله‌کابین است. کارت «Halbtax» و «Swiss Travel Pass» سفر را ارزان‌تر می‌کنند. «Schifffahrt» سه تا f دارد (Schiff + Fahrt).
+W|die Zahnradbahn|قطار دنده‌ای کوهستانی
+W|die Seilbahn|تله‌کابین
+W|die Gondel|گوندولا
+W|die Talstation|ایستگاه پایین
+W|die Bergstation|ایستگاه بالا
+W|die Aussicht|منظره
+W|die Schifffahrt|گردش با کشتی
+P|Wir fahren mit der Seilbahn auf den Berg|با تله‌کابین به بالای کوه می‌رویم
+P|Die Aussicht von oben ist wunderschön|منظره از بالا فوق‌العاده زیباست
+P|Die Schifffahrt auf dem See dauert eine Stunde|گردش با کشتی روی دریاچه یک ساعت طول می‌کشد
+@day|اطلاعات گردشگری
+N|در دفتر اطلاعات گردشگری («Touristeninformation» یا «Tourist Info») درباره‌ی برنامه‌ی روز، حمل‌ونقل و بلیت‌ها می‌پرسی. «Geheimtipp» جایی است که توریست‌ها هنوز کم می‌شناسند.
+W|die Touristeninformation|دفتر اطلاعات گردشگری
+W|die Broschüre|بروشور
+W|die Empfehlung|توصیه
+W|der Geheimtipp|مکان خوبِ کمتر شناخته‌شده
+W|die Umgebung|اطراف
+W|das Souvenir|سوغاتی
+W|der Ausflug|گشت یک‌روزه
+P|Guten Tag ich suche die Touristeninformation|روز بخیر، دنبال دفتر اطلاعات گردشگری می‌گردم
+P|Was kann man in der Umgebung machen|در اطراف چه کارهایی می‌شود کرد؟
+P|Ich suche ein Souvenir für meine Mutter|برای مادرم یک سوغاتی می‌خواهم
+@unit|18|آب‌وهوا و طبیعت|از باران و برف تا گاوها و گل‌های آلپ|⛅|A2
+@day|هوا
+N|برای آب‌وهوا فاعل «es» می‌آید: «Es regnet» و «Es schneit». در زمستان در دشت میانی سوئیس (Mittelland) اغلب «Hochnebel» هست، یعنی مه غلیظ و بالا، در حالی که در کوه‌ها آفتاب است.
+W|das Wetter|آب‌وهوا
+W|die Sonne|خورشید
+W|der Regen|باران
+W|der Wind|باد
+W|die Wolke|ابر
+W|der Schnee|برف
+W|der Nebel|مه
+P|Heute scheint die Sonne|امروز آفتاب است
+P|Wie ist das Wetter in Zürich|هوا در زوریخ چطور است؟
+P|Im Winter gibt es viel Schnee in den Bergen|در زمستان در کوه‌ها برف زیادی هست
+@day|توصیف هوا
+N|برای توصیف هوا از صفت یا فعل بی‌فاعل استفاده می‌کنیم: «Es ist sonnig» یا «Es regnet». در تابستان در کوه‌های سوئیس رعدوبرق (Gewitter) زیاد است؛ پیش از رفتن به کوه حتماً هوا را چک کن.
+W|sonnig|آفتابی
+W|bewölkt|ابری
+W|windig|بادی
+W|regnerisch|بارانی
+W|regnen|باران آمدن
+W|schneien|برف آمدن
+W|das Gewitter|رعدوبرق
+P|Morgen ist es bewölkt und windig|فردا هوا ابری و بادی است
+P|Im Herbst ist es oft regnerisch|در پاییز هوا اغلب بارانی است
+P|In den Bergen schneit es fast jeden Tag|در کوه‌ها تقریباً هر روز برف می‌بارد
+@day|دما
+N|سوئیس هم مثل ایران درجه‌ی سانتی‌گراد دارد: «zwanzig Grad». زیر صفر می‌شود «minus fünf Grad». «schwül» یعنی گرم و شرجی؛ این هوا پیش از رعدوبرق تابستانی زیاد پیش می‌آید.
+W|die Temperatur|دما
+W|der Grad|درجه
+W|die Hitze|گرمای شدید
+W|die Kälte|سرما
+W|kühl|خنک
+W|schwül|شرجی
+W|eisig|یخ‌زده و سرد
+P|Heute sind es zwanzig Grad|امروز بیست درجه است
+P|Am Abend wird es kühl|عصر هوا خنک می‌شود
+P|Im Januar ist es oft eisig kalt|در ژانویه هوا اغلب سرد و یخ‌زده است
+@day|پیش‌بینی هوا
+N|«Der Wetterbericht» گزارش هواشناسی است و «laut Vorhersage» یعنی «طبق پیش‌بینی». در کوه‌ها هشدار طوفان و بهمن را جدی بگیر؛ هوای کوهستان خیلی سریع عوض می‌شود.
+W|der Wetterbericht|گزارش هواشناسی
+W|die Vorhersage|پیش‌بینی
+W|der Sturm|طوفان
+W|der Hagel|تگرگ
+W|das Glatteis|یخ‌زدگی جاده
+W|das Hochwasser|سیلاب
+W|die Warnung|هشدار
+P|Laut Vorhersage scheint morgen die Sonne|طبق پیش‌بینی فردا آفتاب است
+P|Am Wochenende kommt ein Sturm|آخر هفته طوفان می‌آید
+P|Es gibt eine Warnung vor Glatteis|هشدار یخ‌زدگی جاده وجود دارد
+@day|فصل‌ها و فعالیت‌ها
+N|در سوئیس «grillieren» رایج‌تر از «grillen» است. در تابستان کنار رودخانه و دریاچه کباب می‌پزند و شنا می‌کنند، و در زمستان همه‌چیز دور اسکی و سورتمه می‌چرخد.
+W|das Skigebiet|منطقه‌ی اسکی
+W|der Schlitten|سورتمه
+W|der Schneemann|آدم برفی
+W|die Sonnencreme|کرم ضدآفتاب
+W|der Sonnenbrand|آفتاب‌سوختگی
+W|das Picknick|پیک‌نیک
+W|grillieren|کباب کردن (سوئیسی)
+P|Im Sommer grillieren wir am See|در تابستان کنار دریاچه کباب درست می‌کنیم
+P|Ich brauche Sonnencreme gegen den Sonnenbrand|برای جلوگیری از آفتاب‌سوختگی کرم ضدآفتاب لازم دارم
+P|Die Kinder bauen einen Schneemann|بچه‌ها یک آدم برفی می‌سازند
+@day|آلپ و کوهستان
+N|«die Alp» در سوئیس مرتع کوهستانی تابستانی است، نه رشته‌کوه؛ رشته‌کوه «die Alpen» است و فقط جمع دارد. بلندترین قله‌ی سوئیس Dufourspitze است و Aletschgletscher بزرگ‌ترین یخچال آلپ.
+W|der Gipfel|قله
+W|das Tal|دره
+W|der Gletscher|یخچال طبیعی
+W|die Lawine|بهمن
+W|der Wasserfall|آبشار
+W|die Schlucht|تنگه
+W|die Alp|مرتع کوهستانی
+P|Das Matterhorn ist über viertausend Meter hoch|ماترهورن بیش از چهار هزار متر ارتفاع دارد
+P|Im Tal liegt noch kein Schnee|در دره هنوز برفی نیست
+P|Hinter dem Dorf gibt es einen Wasserfall|پشت روستا یک آبشار هست
+@day|در دل طبیعت
+N|در سوئیس قدم زدن در جنگل (der Wald) برای همه آزاد است. «spazieren» یعنی برای تفریح قدم زدن. «Landschaft» منظره‌ی طبیعی یک منطقه است و سوئیسی‌ها به طبیعتشان افتخار می‌کنند.
+W|der Wald|جنگل
+W|die Wiese|چمنزار
+W|der Fluss|رودخانه
+W|der Hügel|تپه
+W|das Feld|مزرعه
+W|das Ufer|کناره‌ی رود یا دریاچه
+W|die Landschaft|چشم‌انداز طبیعی
+P|Wir spazieren durch den Wald|ما در جنگل قدم می‌زنیم
+P|Am Ufer des Flusses steht ein Haus|کنار رودخانه یک خانه قرار دارد
+P|Die Landschaft in der Schweiz ist wunderschön|منظره‌ی طبیعی سوئیس بسیار زیباست
+@day|حیوانات
+N|گاوهای سوئیسی با زنگ بزرگ (Kuhglocke) به مرتع می‌روند. در پاییز «Alpabzug» برگزار می‌شود؛ بازگشت دام‌ها از مرتع با گاوهای تزئین‌شده. «Murmeltier» همان مارموت، موش کوهی آلپ، است.
+W|die Kuh|گاو
+W|das Schaf|گوسفند
+W|die Ziege|بز
+W|das Murmeltier|مارموت
+W|der Steinbock|بزکوهی
+W|der Adler|عقاب
+W|der Fuchs|روباه
+P|Die Kühe stehen auf der Wiese|گاوها روی چمنزار ایستاده‌اند
+P|Im Wald lebt ein Fuchs|در جنگل یک روباه زندگی می‌کند
+P|Auf der Alp sehen wir Schafe und Ziegen|در مرتع کوهستانی گوسفند و بز می‌بینیم
+@day|گل و گیاه
+N|«Edelweiss» گل سفید و کرک‌دار آلپ و نماد سوئیس است. آرتیکل گیاه‌ها را با خودشان یاد بگیر: der Baum، die Blume، das Blatt. جمع «Blatt» می‌شود «Blätter».
+W|die Blume|گل
+W|der Baum|درخت
+W|die Pflanze|گیاه
+W|das Gras|علف
+W|das Blatt|برگ
+W|die Tanne|صنوبر
+W|das Edelweiss|ادلوایس
+P|Welche Blume ist das|این چه گلی است؟
+P|Im Herbst fallen die Blätter von den Bäumen|در پاییز برگ‌ها از درخت‌ها می‌افتند
+P|Das Edelweiss wächst hoch in den Bergen|ادلوایس در ارتفاعات کوهستان رشد می‌کند
+@unit|19|کار و شغل|شغل‌ها، محل کار، استخدام و تلفن|💼|A2
+@day|شغل‌های بیشتر
+N|بیشتر شغل‌ها برای زنان با پسوند «-in» ساخته می‌شوند: der Ingenieur ← die Ingenieurin. «Der Pfleger» پرستار مرد و «die Krankenschwester» پرستار زن است.
+W|der Ingenieur|مهندس
+W|der Anwalt|وکیل
+W|die Krankenschwester|پرستار (زن)
+W|der Pfleger|پرستار (مرد)
+W|der Klempner|لوله‌کش
+W|der Elektriker|برق‌کار
+W|der Bäcker|نانوا
+P|Mein Vater ist Ingenieur|پدرم مهندس است
+P|Meine Schwester ist Krankenschwester|خواهرم پرستار است
+P|Der Elektriker kommt morgen|برق‌کار فردا می‌آید
+@day|محل کار
+N|«Die Firma» در سوئیس خیلی رایج است. «Das Unternehmen» رسمی‌تر است. «Das Büro» دفتر کار. «Der Chef» رئیس و «die Chefin» رئیس زن.
+W|das Unternehmen|شرکت (رسمی)
+W|die Firma|شرکت
+W|die Fabrik|کارخانه
+W|die Werkstatt|کارگاه
+W|das Büro|دفتر کار
+W|die Baustelle|کارگاه ساختمانی
+W|der Chef|رئیس
+P|Er arbeitet in einer grossen Firma|او در یک شرکت بزرگ کار می‌کند
+P|Die Fabrik liegt ausserhalb der Stadt|کارخانه بیرون شهر است
+P|Unser Team ist sehr nett|تیم ما خیلی خوب است
+@day|پیدا کردن کار
+N|در سوئیس حقوق را «der Lohn» می‌گویند و در آلمان «das Gehalt». «Das Vorstellungsgespräch» مصاحبه‌ی کاری است و «der Lebenslauf» رزومه.
+W|der Lebenslauf|رزومه
+W|das Bewerbungsschreiben|نامه‌ی درخواست کار
+W|das Vorstellungsgespräch|مصاحبه‌ی کاری
+W|die Stelle|شغل (موقعیت)
+W|der Lohn|حقوق
+W|der Vertrag|قرارداد
+W|das Stelleninserat|آگهی استخدام
+P|Ich schicke morgen meinen Lebenslauf|من فردا رزومه‌ام را می‌فرستم
+P|Ich habe am Montag ein Vorstellungsgespräch|من دوشنبه مصاحبه‌ی کاری دارم
+P|Ich suche eine Stelle als Koch|من دنبال کار آشپزی هستم
+@day|مدیر و همکار
+N|«Der Kollege» همکار مرد و «die Kollegin» همکار زن است. «Der Praktikant» کارآموز و «der Angestellte» کارمند است.
+W|der Direktor|مدیر (مرد)
+W|die Direktorin|مدیر (زن)
+W|der Vorgesetzte|مافوق
+W|der Praktikant|کارآموز
+W|der Angestellte|کارمند
+W|der Kollege|همکار (مرد)
+W|die Kollegin|همکار (زن)
+P|Der Direktor ist in einer Sitzung|مدیر در جلسه است
+P|Meine Kollegin spricht vier Sprachen|همکارم (زن) چهار زبان صحبت می‌کند
+P|Er ist Praktikant in unserer Firma|او در شرکت ما کارآموز است
+@day|وظایف
+N|«Leiten» یعنی اداره کردن و «prüfen» بررسی کردن. «Schicken» یعنی فرستادن و در سوئیس «senden» رسمی‌تر است.
+W|leiten|اداره کردن
+W|prüfen|بررسی کردن
+W|schicken|فرستادن
+W|beantworten|پاسخ دادن (به سؤال)
+W|drucken|چاپ کردن
+W|ausfüllen|پر کردن
+W|planen|برنامه‌ریزی کردن
+P|Ich muss dieses Dokument prüfen|من باید این سند را بررسی کنم
+P|Können Sie die E-Mail heute schicken|می‌توانید ایمیل را امروز بفرستید؟
+P|Sie leitet ein Team von zehn Personen|او (زن) یک تیم ده‌نفره را اداره می‌کند
+@day|لوازم اداری
+N|«Der Bildschirm» صفحه‌نمایش و «die Tastatur» صفحه‌کلید است. «Der Ordner» پوشه‌ی کاغذی یا دیجیتال است.
+W|der Drucker|چاپگر
+W|die Akte|پرونده
+W|das Dokument|سند
+W|der Bildschirm|صفحه‌نمایش
+W|die Tastatur|صفحه‌کلید
+W|der Ordner|پوشه
+W|der Terminkalender|دفتر قرارها
+P|Der Drucker funktioniert nicht|چاپگر کار نمی‌کند
+P|Die Akte liegt auf meinem Schreibtisch|پرونده روی میز کار من است
+P|Ich schaue in meinen Terminkalender|به دفتر قرارهایم نگاه می‌کنم
+@day|ساعت و مرخصی
+N|در سوئیس مرخصی را «Ferien» می‌گویند و در آلمان «Urlaub». معمولاً چهار تا پنج هفته مرخصی سالانه هست. «Pensionierung» یعنی بازنشستگی.
+W|die Vollzeit|تمام‌وقت
+W|die Teilzeit|نیمه‌وقت
+W|die Ferien|تعطیلات (سوئیسی)
+W|der Urlaub|مرخصی
+W|die Pensionierung|بازنشستگی
+W|die Arbeitslosigkeit|بیکاری
+W|die Überstunde|اضافه‌کاری
+P|Ich arbeite in Teilzeit|من نیمه‌وقت کار می‌کنم
+P|Nächste Woche habe ich Ferien|هفته‌ی بعد تعطیلات دارم
+P|Mein Vater geht bald in Pension|پدرم به‌زودی بازنشسته می‌شود
+@day|تلفن اداری
+N|«Abheben» یعنی گوشی را برداشتن و «auflegen» یعنی قطع کردن. «Grüezi, hier ist ...» شروع معمول تماس در سوئیس است.
+W|abheben|گوشی را برداشتن
+W|auflegen|قطع کردن
+W|die Leitung|خط
+W|die Nachricht|پیام
+W|zurückrufen|دوباره زنگ زدن
+W|verbinden|وصل کردن
+W|der Anrufbeantworter|پیام‌گیر
+P|Ich rufe Sie morgen zurück|فردا به شما زنگ می‌زنم (رسمی)
+P|Einen Moment bitte ich verbinde Sie|یک لحظه لطفاً وصل می‌کنم
+P|Können Sie eine Nachricht hinterlassen|می‌توانید پیام بگذارید؟
+@day|مهارت‌ها
+N|«Die Erfahrung» تجربه و «die Fähigkeit» توانایی است. «Die Weiterbildung» یعنی آموزش ضمن کار که در سوئیس خیلی رایج است.
+W|die Fähigkeit|توانایی
+W|die Erfahrung|تجربه
+W|das Diplom|مدرک
+W|die Weiterbildung|آموزش تکمیلی
+W|motiviert|با انگیزه
+W|zuverlässig|قابل اعتماد
+W|kompetent|شایسته
+P|Ich habe drei Jahre Erfahrung|من سه سال تجربه دارم
+P|Sie ist sehr zuverlässig|او (زن) خیلی قابل اعتماد است
+P|Er hat ein Diplom als Ingenieur|او مدرک مهندسی دارد
+@unit|20|درس و دانشگاه|مدرسه، کارآموزی، امتحان و کتابخانه|🎓|A2
+@day|مدرسه و دانشگاه
+N|در سوئیس مدرسه‌ی ابتدایی «Primarschule» و بعد «Sekundarschule» و سپس «Gymnasium» یا «Berufsschule» است. «ETH» دانشگاه فنی معروف زوریخ است.
+W|die Universität|دانشگاه
+W|die Primarschule|دبستان
+W|die Sekundarschule|راهنمایی
+W|das Gymnasium|دبیرستان دانشگاهی
+W|die Fachhochschule|دانشکده‌ی کاربردی
+W|die ETH|دانشگاه فنی زوریخ
+W|der Campus|محوطه‌ی دانشگاه
+P|Sie studiert an der Universität Bern|او (زن) در دانشگاه برن درس می‌خواند
+P|Mein Bruder geht ins Gymnasium|برادرم به دبیرستان می‌رود
+P|Die ETH ist sehr bekannt|ای‌تی‌اچ خیلی معروف است
+@day|درس‌ها (۱)
+N|نام درس‌ها معمولاً با حرف تعریف مؤنث «die» می‌آیند: die Mathematik، die Physik، die Chemie. «Die Geschichte» هم تاریخ است و هم داستان!
+W|die Mathematik|ریاضیات
+W|die Geschichte|تاریخ
+W|die Geografie|جغرافیا
+W|die Physik|فیزیک
+W|die Chemie|شیمی
+W|die Biologie|زیست‌شناسی
+W|die Philosophie|فلسفه
+P|Ich mag Mathematik sehr|من ریاضی را خیلی دوست دارم
+P|Sie studiert Chemie an der Universität|او (زن) در دانشگاه شیمی می‌خواند
+P|Geschichte finde ich spannend|تاریخ را جذاب می‌دانم
+@day|درس‌ها (۲)
+N|«Die Informatik» علوم کامپیوتر است و «die Wirtschaft» اقتصاد. «Das Recht» حقوق (به‌عنوان رشته‌ی دانشگاهی) است.
+W|die Literatur|ادبیات
+W|die Informatik|علوم کامپیوتر
+W|die Wirtschaft|اقتصاد
+W|das Recht|حقوق
+W|die Medizin|پزشکی
+W|die Kunst|هنر
+W|der Sport|ورزش
+P|Ich möchte Informatik studieren|می‌خواهم علوم کامپیوتر بخوانم
+P|Persische Literatur ist berühmt|ادبیات فارسی معروف است
+P|Er studiert Recht in Zürich|او در زوریخ حقوق می‌خواند
+@day|کارآموزی و حرفه‌آموزی
+N|در سوئیس بیش از نصف جوانان بعد از مدرسه «Lehre» (کارآموزی حرفه‌ای) می‌کنند: سه یا چهار سال کار در شرکت و یک تا دو روز در هفته مدرسه.
+W|die Lehre|دوره‌ی کارآموزی
+W|der Lehrling|کارآموز
+W|die Berufsschule|مدرسه‌ی حرفه‌ای
+W|die Matura|دیپلم دبیرستان
+W|das Praktikum|کارورزی
+W|die Ausbildung|آموزش حرفه‌ای
+W|der Abschluss|مدرک پایان
+P|Er macht eine Lehre als Koch|او دوره‌ی آشپزی را می‌گذراند
+P|Nach der Schule beginnt sie ein Praktikum|بعد از مدرسه او (زن) کارورزی را شروع می‌کند
+P|Die Ausbildung dauert drei Jahre|آموزش سه سال طول می‌کشد
+@day|در کلاس
+N|«Die Tafel» تخته است و «der Radiergummi» پاک‌کن. «Der Rucksack» کوله‌پشتی که بچه‌ها در سوئیس به مدرسه می‌برند و معمولاً بسیار رنگی است.
+W|die Tafel|تخته
+W|die Kreide|گچ
+W|der Rucksack|کوله‌پشتی
+W|das Lineal|خط‌کش
+W|der Bleistift|مداد
+W|der Radiergummi|پاک‌کن
+W|der Taschenrechner|ماشین‌حساب
+P|Der Lehrer schreibt an die Tafel|معلم روی تخته می‌نویسد
+P|Ich habe keinen Bleistift|من مداد ندارم
+P|Kannst du mir einen Radiergummi leihen|می‌توانی یک پاک‌کن به من قرض بدهی؟
+@day|امتحان
+N|در سوئیس نمره از ۱ تا ۶ است و ۶ بهترین و ۴ حداقل قبولی است؛ برعکس آلمان که ۱ بهترین است! «Bestehen» یعنی قبول شدن.
+W|die Prüfung|امتحان
+W|die Note|نمره
+W|bestehen|قبول شدن
+W|durchfallen|رد شدن
+W|das Ergebnis|نتیجه
+W|die Hausaufgabe|تکلیف
+W|der Test|آزمون
+P|Ich habe morgen eine Prüfung|من فردا امتحان دارم
+P|Sie hat die Prüfung bestanden|او (زن) امتحان را قبول شد
+P|Er hat in Mathe eine Fünf|او در ریاضی نمره‌ی پنج دارد
+@day|یادگیری
+N|«Üben» تمرین کردن و «sich merken» به خاطر سپردن است. «Auswendig lernen» یعنی از بر کردن. «Nachschlagen» یعنی در فرهنگ لغت یا کتاب نگاه کردن.
+W|üben|تمرین کردن
+W|sich merken|به خاطر سپردن
+W|erklären|توضیح دادن
+W|korrigieren|تصحیح کردن
+W|übersetzen|ترجمه کردن
+W|nachschlagen|جست‌وجو کردن (در کتاب)
+W|auswendig lernen|از بر کردن
+P|Ich übe jeden Tag zehn Minuten|من هر روز ده دقیقه تمرین می‌کنم
+P|Können Sie diesen Satz erklären|می‌توانید این جمله را توضیح دهید؟
+P|Ich schlage das Wort nach|من کلمه را جست‌وجو می‌کنم
+@day|زبان‌آموزی
+N|«Die Grammatik» دستور زبان و «der Wortschatz» دایره‌ی لغات است. «Das Substantiv» اسم و «das Adjektiv» صفت است. «Die Lektion» درس هر فصل کتاب.
+W|die Grammatik|دستور زبان
+W|der Wortschatz|دایره‌ی لغات
+W|die Rechtschreibung|املا
+W|das Verb|فعل
+W|das Substantiv|اسم
+W|das Adjektiv|صفت
+W|die Lektion|درس
+P|Die deutsche Grammatik ist schwer|دستور زبان آلمانی سخت است
+P|Ich möchte meinen Wortschatz verbessern|می‌خواهم دایره‌ی لغاتم را بهتر کنم
+P|Wie schreibt man das Wort|این کلمه را چطور می‌نویسند؟
+@day|کتابخانه
+N|«Ausleihen» یعنی قرض گرفتن از کتابخانه و «zurückgeben» پس دادن. در کتابخانه‌ی سوئیس معمولاً با «Bibliothekskarte» کتاب می‌گیری و هزینه‌ی تأخیر را باید بپردازی.
+W|ausleihen|قرض گرفتن
+W|zurückgeben|پس دادن
+W|die Recherche|پژوهش
+W|der Artikel|مقاله
+W|die Zeitschrift|مجله
+W|das Wörterbuch|فرهنگ لغت
+W|der Lesesaal|سالن مطالعه
+P|Ich leihe zwei Bücher aus|من دو کتاب قرض می‌گیرم
+P|Man muss das Buch am Montag zurückgeben|باید کتاب را دوشنبه پس داد
+P|Ich suche ein Wörterbuch Deutsch Persisch|دنبال یک فرهنگ لغت آلمانی فارسی می‌گردم
+@unit|21|گذشته‌ی نقلی با haben|حرف زدن درباره‌ی دیروز و هفته‌ی پیش|⏪|A2
+@day|ساختن Perfekt
+N|Perfekt = haben + Partizip II در آخر جمله. فعل‌های منظم: ge + ریشه + t، مثلاً «lernen ← gelernt». «Ich habe Deutsch gelernt».
+W|das Partizip|اسم مفعول
+W|ich habe gelernt|یاد گرفتم
+W|du hast gesagt|گفتی
+W|er hat gekauft|او خرید
+W|wir haben gespielt|ما بازی کردیم
+W|ihr habt gearbeitet|شما (جمع) کار کردید
+W|sie haben gemacht|آن‌ها انجام دادند
+P|Ich habe gestern Deutsch gelernt|دیروز آلمانی یاد گرفتم
+P|Wir haben Fussball gespielt|ما فوتبال بازی کردیم
+P|Er hat ein Auto gekauft|او یک ماشین خرید
+@day|اسم مفعول بی‌قاعده (۱)
+N|فعل‌های قوی اسم مفعول‌شان را با «ge-» و «-en» می‌سازند و گاهی مصوت عوض می‌شود: essen ← gegessen، trinken ← getrunken، sehen ← gesehen.
+W|ich habe gegessen|خوردم
+W|ich habe getrunken|نوشیدم
+W|ich habe gesehen|دیدم
+W|ich habe gelesen|خواندم
+W|ich habe geschrieben|نوشتم
+W|ich habe genommen|گرفتم
+W|ich habe gegeben|دادم
+P|Ich habe einen Film gesehen|من یک فیلم دیدم
+P|Wir haben Tee getrunken|ما چای نوشیدیم
+P|Sie hat einen Brief geschrieben|او (زن) یک نامه نوشت
+@day|اسم مفعول بی‌قاعده (۲)
+N|باز هم فعل‌هایی که باید حفظ کنی: finden ← gefunden، singen ← gesungen، schlafen ← geschlafen، sprechen ← gesprochen، helfen ← geholfen.
+W|ich habe gefunden|پیدا کردم
+W|ich habe gesungen|خواندم (آواز)
+W|ich habe geschlafen|خوابیدم
+W|ich habe gesprochen|صحبت کردم
+W|ich habe getragen|پوشیدم
+W|ich habe geholfen|کمک کردم
+W|ich habe getroffen|ملاقات کردم
+P|Ich habe meinen Schlüssel gefunden|من کلیدم را پیدا کردم
+P|Gestern habe ich lange geschlafen|دیروز مدت زیادی خوابیدم
+P|Wir haben mit dem Chef gesprochen|ما با رئیس صحبت کردیم
+@day|بدون ge-
+N|فعل‌هایی که با «be-، ver-، er-، ent-، zer-» شروع می‌شوند در اسم مفعول «ge-» نمی‌گیرند: bestellen ← bestellt، verstehen ← verstanden، erklären ← erklärt.
+W|ich habe bestellt|سفارش دادم
+W|ich habe besucht|دیدم (دیدار)
+W|ich habe verstanden|فهمیدم
+W|ich habe vergessen|فراموش کردم
+W|ich habe erzählt|تعریف کردم
+W|ich habe verkauft|فروختم
+W|ich habe erklärt|توضیح دادم
+P|Ich habe einen Kaffee bestellt|من یک قهوه سفارش دادم
+P|Er hat das nicht verstanden|او این را نفهمید
+P|Wir haben unsere Grosseltern besucht|ما پدربزرگ و مادربزرگمان را دیدیم
+@day|فعل‌های جداشدنی در گذشته
+N|برای فعل‌های جداشدنی «ge» وسط می‌آید: einkaufen ← eingekauft، aufräumen ← aufgeräumt، anrufen ← angerufen، mitbringen ← mitgebracht.
+W|ich habe eingekauft|خرید کردم
+W|ich habe aufgeräumt|مرتب کردم
+W|ich habe angerufen|تلفن زدم
+W|ich habe ausgemacht|خاموش کردم
+W|ich habe mitgebracht|با خود آوردم
+W|ich habe abgeholt|دنبالش رفتم
+W|ich habe eingeladen|دعوت کردم
+P|Ich habe gestern im Supermarkt eingekauft|دیروز در سوپرمارکت خرید کردم
+P|Sie hat ihre Mutter angerufen|او (زن) به مادرش زنگ زد
+P|Wir haben unsere Freunde eingeladen|ما دوستانمان را دعوت کردیم
+@day|تجربه و نفی
+N|«Schon einmal» یعنی تا به حال و «noch nie» یعنی هرگز. «Nichts» یعنی هیچ‌چیز و «niemand» یعنی هیچ‌کس. جمله با «nichts» منفی دوباره نمی‌خواهد.
+W|noch nie|هرگز
+W|schon einmal|یک بار قبلاً
+W|schon oft|بارها
+W|bisher|تا اکنون
+W|nichts|هیچ‌چیز
+W|niemand|هیچ‌کس
+W|überhaupt nicht|اصلاً
+P|Ich habe noch nie Fondue gegessen|من تا حالا فوندو نخورده‌ام
+P|Hast du schon einmal Ski gefahren|آیا تا به حال اسکی کرده‌ای؟
+P|Ich habe nichts gehört|من چیزی نشنیدم
+@day|زمان گذشته
+N|«Vor zwei Tagen» یعنی دو روز پیش. «Letzte Woche» هفته‌ی پیش و «letzten Monat» ماه پیش. «Vorhin» یعنی چند لحظه پیش.
+W|letzte Woche|هفته‌ی پیش
+W|letzten Monat|ماه پیش
+W|letztes Jahr|سال پیش
+W|heute Morgen|امروز صبح
+W|vor zwei Tagen|دو روز پیش
+W|vorhin|چند لحظه پیش
+W|kürzlich|به‌تازگی
+P|Letzte Woche waren wir in Luzern|هفته‌ی پیش ما در لوسرن بودیم
+P|Vor zwei Tagen habe ich dich gesehen|دو روز پیش تو را دیدم
+P|Ich habe heute Morgen früh gefrühstückt|امروز صبح زود صبحانه خوردم
+@day|سفر و تجربه
+N|«Besichtigen» یعنی بازدید کردن از چیزی مثل موزه یا کلیسا. «Entdecken» کشف کردن. «Buchen» یعنی رزرو کردن (بلیت و هتل).
+W|ich habe besichtigt|بازدید کردم
+W|ich habe gebucht|رزرو کردم
+W|ich habe fotografiert|عکس گرفتم
+W|ich habe entdeckt|کشف کردم
+W|ich habe gewandert|کوه‌پیمایی کردم
+W|ich habe gefeiert|جشن گرفتم
+W|ich habe gemietet|اجاره کردم
+P|Wir haben ein Auto gemietet|ما یک ماشین اجاره کردیم
+P|Ich habe viele Fotos gemacht|من عکس‌های زیادی گرفتم
+P|Wir haben das Schloss besichtigt|ما قصر را بازدید کردیم
+@day|روایت کردن
+N|برای ماجرا از این واژه‌ها استفاده کن: «am Anfang» (در آغاز)، «anschliessend» (سپس)، «schliesslich» (سرانجام)، «inzwischen» (در این میان).
+W|am Anfang|در آغاز
+W|anschliessend|پس از آن
+W|schliesslich|سرانجام
+W|ausserdem|به‌علاوه
+W|inzwischen|در این میان
+W|währenddessen|در همان حین
+W|zum Schluss|در پایان
+P|Am Anfang war es schwierig|در آغاز سخت بود
+P|Zum Schluss haben wir Kaffee getrunken|در پایان قهوه خوردیم
+P|Anschliessend sind wir nach Hause gegangen|پس از آن به خانه رفتیم
+@unit|22|گذشته‌ی نقلی با sein|فعل‌های حرکتی و انعکاسی|🧳|A2
+@day|فعل‌های حرکتی (۱)
+N|فعل‌های حرکت یا تغییر مکان با «sein» ساخته می‌شوند: «Ich bin nach Bern gefahren». در سوئیس و جنوب آلمان حتی «ich bin gesessen» و «ich bin gestanden» هم می‌شنوی.
+W|ich bin gegangen|رفتم
+W|ich bin gekommen|آمدم
+W|ich bin gefahren|رفتم (با وسیله)
+W|ich bin geblieben|ماندم
+W|ich bin geflogen|پرواز کردم
+W|ich bin gelaufen|دویدم
+W|ich bin gereist|سفر کردم
+P|Ich bin nach Bern gefahren|من به برن رفتم
+P|Er ist zu Hause geblieben|او در خانه ماند
+P|Wir sind zusammen gelaufen|ما با هم دویدیم
+@day|فعل‌های حرکتی (۲)
+N|فعل‌های جداشدنی که حرکت دارند هم با «sein» ساخته می‌شوند: aufstehen ← aufgestanden، ankommen ← angekommen، einsteigen ← eingestiegen.
+W|ich bin aufgestanden|بلند شدم
+W|ich bin eingestiegen|سوار شدم
+W|ich bin ausgestiegen|پیاده شدم
+W|ich bin angekommen|رسیدم
+W|ich bin abgefahren|حرکت کردم
+W|ich bin umgezogen|اسباب‌کشی کردم
+W|ich bin zurückgekommen|برگشتم
+P|Ich bin um sechs Uhr aufgestanden|من ساعت شش بلند شدم
+P|Wir sind in Zürich angekommen|ما در زوریخ رسیدیم
+P|Sie ist letztes Jahr umgezogen|او (زن) پارسال اسباب‌کشی کرد
+@day|تغییر وضعیت
+N|فعل‌های تغییر وضعیت هم با «sein»اند: einschlafen، aufwachen، werden. «Es ist passiert» یعنی اتفاق افتاد. «Ich bin gewesen» گذشته‌ی «sein» است.
+W|ich bin gewesen|بودم
+W|ich bin geworden|شدم
+W|es ist passiert|اتفاق افتاد
+W|ich bin eingeschlafen|به خواب رفتم
+W|ich bin aufgewacht|بیدار شدم
+W|ich bin gefallen|افتادم
+W|ich bin geboren|به دنیا آمده‌ام
+P|Ich bin in Teheran geboren|من در تهران به دنیا آمده‌ام
+P|Er ist müde eingeschlafen|او خسته به خواب رفت
+P|Was ist passiert|چه اتفاقی افتاد؟
+@day|haben یا sein؟
+N|قاعده‌ی ساده: حرکت از جایی به جایی یا تغییر وضعیت = «sein». بقیه = «haben». استثناها: «bleiben» و «sein» با «sein» ساخته می‌شوند.
+W|das Hilfsverb|فعل کمکی
+W|die Bewegung|حرکت
+W|die Veränderung|تغییر
+W|der Zustand|وضعیت
+W|die Regel|قاعده
+W|die Ausnahme|استثنا
+W|die Endung|پایان (فعل)
+P|Das Hilfsverb ist hier sein|فعل کمکی اینجا sein است
+P|Es gibt viele Ausnahmen|استثناهای زیادی هست
+P|Welche Regel gilt hier|کدام قاعده اینجا صدق می‌کند؟
+@day|فعل‌های انعکاسی در گذشته
+N|فعل‌های انعکاسی همیشه با «haben» ساخته می‌شوند: «Ich habe mich gewaschen». ضمیر انعکاسی بعد از فعل کمکی می‌آید.
+W|ich habe mich gewaschen|خودم را شستم
+W|du hast dich angezogen|لباس پوشیدی
+W|er hat sich beeilt|او عجله کرد
+W|wir haben uns getroffen|ما همدیگر را دیدیم
+W|ihr habt euch gefreut|شما (جمع) خوشحال شدید
+W|sie haben sich gestritten|آن‌ها دعوا کردند
+W|ich habe mich erinnert|به یاد آوردم
+P|Ich habe mich schnell angezogen|من سریع لباس پوشیدم
+P|Wir haben uns lange nicht gesehen|ما مدت‌هاست همدیگر را ندیده‌ایم
+P|Sie haben sich sehr gefreut|آن‌ها خیلی خوشحال شدند
+@day|ساده‌ی گذشته‌ی sein و haben
+N|برای «sein» و «haben» در گذشته معمولاً «Präteritum» به جای «Perfekt» استفاده می‌کنیم: «ich war» و «ich hatte». ساده‌تر و خیلی رایج‌اند.
+W|ich war|من بودم (گذشته‌ی ساده)
+W|du warst|بودی
+W|er war|او بود
+W|wir waren|ما بودیم
+W|ihr wart|شما (جمع) بودید
+W|ich hatte|داشتم
+W|du hattest|داشتی
+P|Gestern war ich zu Hause|دیروز من در خانه بودم
+P|Wir hatten kein Glück|ما شانس نداشتیم
+P|Wo warst du letzte Woche|هفته‌ی پیش کجا بودی؟
+@day|فعل‌های کمکی در گذشته
+N|فعل‌های کمکی هم در گذشته «Präteritum» می‌شوند: «ich konnte»، «ich musste»، «ich wollte». این‌ها معمولاً به‌جای Perfekt به‌کار می‌روند.
+W|ich konnte|توانستم
+W|ich musste|مجبور شدم
+W|ich wollte|خواستم
+W|ich durfte|اجازه داشتم
+W|ich sollte|باید می‌کردم
+W|wir konnten|ما توانستیم
+W|wir mussten|ما مجبور شدیم
+P|Ich konnte nicht kommen|من نتوانستم بیایم
+P|Wir mussten lange warten|ما مجبور شدیم مدت زیادی صبر کنیم
+P|Er wollte nach Hause gehen|او می‌خواست به خانه برود
+@day|زمان دقیق گذشته
+N|«Gestern Abend» یعنی دیشب و «letzten Samstag» یعنی شنبه‌ی پیش. «Dieses Wochenende» اگر به گذشته گفته شود یعنی همین آخر هفته.
+W|gestern Abend|دیشب
+W|gestern Morgen|دیروز صبح
+W|letzten Samstag|شنبه‌ی پیش
+W|letzten Sonntag|یکشنبه‌ی پیش
+W|letzten Sommer|تابستان پیش
+W|letzten Winter|زمستان پیش
+W|dieses Wochenende|این آخر هفته
+P|Gestern Abend sind wir ausgegangen|دیشب ما بیرون رفتیم
+P|Letzten Samstag war ich in Genf|شنبه‌ی پیش در ژنو بودم
+P|Letzten Sommer sind wir nach Italien gereist|تابستان پیش به ایتالیا سفر کردیم
+@day|تعطیلات و طبیعت
+N|«Die Wanderung» کوه‌پیمایی و «das Zelt» چادر است. در سوئیس «campieren» یعنی چادر زدن. «Der Schlafsack» کیسه‌ی خواب.
+W|die Wanderung|کوه‌پیمایی
+W|die Kreuzfahrt|سفر دریایی
+W|der Campingplatz|اردوگاه
+W|das Zelt|چادر
+W|der Schlafsack|کیسه‌ی خواب
+W|das Lagerfeuer|آتش اردو
+W|die Rundreise|گشت دور
+P|Wir haben eine schöne Wanderung gemacht|ما یک کوه‌پیمایی زیبا کردیم
+P|Sie haben im Zelt geschlafen|آن‌ها در چادر خوابیدند
+P|Die Rundreise war wunderbar|گشت دور فوق‌العاده بود
+@unit|23|آینده|برنامه‌ها، آرزوها، پیش‌بینی و شرط|🔮|A2
+@day|زمان آینده
+N|در آلمانی برای آینده بیشتر از «Präsens» همراه قید زمان استفاده می‌کنند: «Morgen fahre ich nach Bern». لازم نیست حتماً «werden» بیاوری.
+W|bald|به‌زودی
+W|nächste Woche|هفته‌ی بعد
+W|nächsten Monat|ماه بعد
+W|nächstes Jahr|سال بعد
+W|in einer Stunde|یک ساعت دیگر
+W|in zwei Tagen|دو روز دیگر
+W|demnächst|در آینده‌ی نزدیک
+P|Morgen fahre ich nach Bern|فردا به برن می‌روم
+P|Nächste Woche beginnt der Kurs|هفته‌ی بعد کلاس شروع می‌شود
+P|Der Zug kommt in einer Stunde an|قطار یک ساعت دیگر می‌رسد
+@day|فعل werden
+N|«Werden» سه معنی دارد: شدن، آینده، و مجهول. در آینده «werden + مصدر» می‌آید: «Ich werde kommen». مصدر در آخر جمله می‌رود.
+W|werden|شدن / خواهد
+W|ich werde|من خواهم
+W|du wirst|تو خواهی
+W|er wird|او خواهد
+W|wir werden|ما خواهیم
+W|ihr werdet|شما (جمع) خواهید
+W|sie werden|آن‌ها خواهند
+P|Ich werde Arzt|من پزشک می‌شوم
+P|Es wird kalt|هوا سرد می‌شود
+P|Wir werden bald fertig sein|ما به‌زودی تمام می‌کنیم
+@day|آینده‌ی ساده
+N|«Futur I» = werden + مصدر در آخر جمله. برای وعده، پیش‌بینی و حدس استفاده می‌شود: «Es wird regnen» (باران خواهد آمد).
+W|ich werde kommen|خواهم آمد
+W|du wirst gehen|خواهی رفت
+W|er wird arbeiten|او کار خواهد کرد
+W|wir werden fahren|خواهیم رفت (با وسیله)
+W|ihr werdet lernen|شما (جمع) یاد خواهید گرفت
+W|sie werden schlafen|آن‌ها خواهند خوابید
+W|es wird regnen|باران خواهد بارید
+P|Morgen wird es regnen|فردا باران خواهد بارید
+P|Ich werde dich nicht vergessen|من تو را فراموش نخواهم کرد
+P|Er wird sicher kommen|او حتماً خواهد آمد
+@day|برنامه و آرزو
+N|«Vorhaben» یعنی قصد داشتن و فعل جداشدنی است: «Ich habe vor, nach Zürich zu ziehen». «Hoffen» امید داشتن و «wünschen» آرزو کردن.
+W|der Plan|برنامه
+W|der Traum|رؤیا
+W|die Absicht|قصد
+W|vorhaben|قصد داشتن
+W|hoffen|امیدوار بودن
+W|wünschen|آرزو کردن
+W|die Zukunft|آینده
+P|Mein Traum ist ein eigenes Haus|رؤیای من یک خانه‌ی شخصی است
+P|Ich hoffe die Prüfung zu bestehen|امیدوارم امتحان را قبول شوم
+P|Was sind deine Pläne für die Zukunft|برنامه‌هایت برای آینده چیست؟
+@day|شاید و حتماً
+N|«Wahrscheinlich» یعنی به احتمال زیاد و «sicher» یعنی مطمئناً. «Hoffentlich» یعنی «امیدوارم». این‌ها قیدند و جای فعل را عوض می‌کنند.
+W|wahrscheinlich|احتمالاً
+W|vermutlich|به‌گمان
+W|sicher|مطمئناً
+W|bestimmt|حتماً
+W|möglicherweise|شاید (ممکن)
+W|eventuell|احیاناً
+W|hoffentlich|امیدوارم
+P|Es wird wahrscheinlich regnen|احتمالاً باران می‌بارد
+P|Er kommt bestimmt später|او حتماً بعداً می‌آید
+P|Hoffentlich bestehe ich die Prüfung|امیدوارم در امتحان موفق شوم
+@day|اگر و وقتی
+N|«Wenn» یعنی اگر / وقتی که و فعل را به آخر جمله می‌فرستد: «Wenn es regnet, bleibe ich zu Hause». در نوشتن بین دو بخش یک ویرگول می‌گذارند (اینجا نمی‌نویسیم).
+W|wenn|اگر / وقتی که
+W|falls|در صورتی که
+W|sobald|به‌محض اینکه
+W|bevor|پیش از اینکه
+W|solange|مادامی که
+W|bis|تا (حرف ربط)
+W|während|در حالی که
+P|Wenn es regnet bleibe ich zu Hause|اگر باران ببارد در خانه می‌مانم
+P|Sobald ich ankomme rufe ich dich an|به‌محض رسیدن به تو زنگ می‌زنم
+P|Ich lese während du kochst|من می‌خوانم در حالی که تو آشپزی می‌کنی
+@day|تصمیم گرفتن
+N|«Sich entscheiden» یعنی تصمیم گرفتن. «Zusagen» پذیرفتن دعوت و «absagen» رد کردن دعوت (جداشدنی). «Verschieben» یعنی به بعد موکول کردن.
+W|entscheiden|تصمیم گرفتن
+W|wählen|انتخاب کردن
+W|zögern|دودل بودن
+W|bestätigen|تأیید کردن
+W|verschieben|موکول کردن
+W|absagen|لغو کردن
+W|zusagen|قبول کردن (دعوت)
+P|Ich habe mich für Zürich entschieden|من برای زوریخ تصمیم گرفتم
+P|Wir müssen das Treffen verschieben|ما باید قرار را موکول کنیم
+P|Er hat die Einladung abgesagt|او دعوت را رد کرد
+@day|قرار و مهمانی
+N|«Die Verabredung» قرار ملاقات است. «Die Vorfreude» یعنی لذت پیش از رویداد و کلمه‌ای است که معادل دقیق در فارسی ندارد.
+W|die Verabredung|قرار
+W|die Einladung|دعوت‌نامه
+W|die Party|مهمانی
+W|das Treffen|ملاقات
+W|die Reise|سفر
+W|die Vorfreude|شوق انتظار
+W|die Überraschung|شگفتی
+P|Am Samstag habe ich eine Verabredung|شنبه قرار دارم
+P|Ich freue mich auf die Party|من مشتاق مهمانی هستم
+P|Das wird eine schöne Überraschung|این شگفتی خوبی خواهد بود
+@day|آرزوهای خوب
+N|«Alles Gute» برای هر مناسبتی است. «Herzlichen Glückwunsch» برای تبریک تولد یا موفقیت. «Viel Glück» برای موفقیت پیش از امتحان یا کار مهم.
+W|Viel Glück|موفق باشی
+W|Herzlichen Glückwunsch|تبریک
+W|Gute Reise|سفر بخیر
+W|Frohe Weihnachten|کریسمس مبارک
+W|Frohes neues Jahr|سال نو مبارک
+W|Alles Gute|بهترین‌ها را برایت آرزو می‌کنم
+W|Herzlich willkommen|خوش آمدید (صمیمانه)
+P|Viel Glück für die Prüfung|برای امتحان موفق باشی
+P|Herzlichen Glückwunsch zum Geburtstag|تولدت مبارک
+P|Gute Reise und bis bald|سفر بخیر و به‌زودی می‌بینمت
+@unit|24|صفت‌ها و مقایسه|بزرگ‌تر، بهتر، بهترین و پایان‌های صفت|⚖|A2
+@day|صفت تفضیلی
+N|تفضیلی با «-er» ساخته می‌شود: schnell ← schneller. بیشتر صفت‌های کوتاه اُملاوت می‌گیرند: alt ← älter، gross ← grösser، jung ← jünger. بعد از آن «als» می‌آید.
+W|älter|مسن‌تر
+W|jünger|جوان‌تر
+W|grösser|بزرگ‌تر
+W|kleiner|کوچک‌تر
+W|länger|درازتر
+W|kürzer|کوتاه‌تر
+W|schneller|سریع‌تر
+P|Mein Bruder ist älter als ich|برادرم از من بزرگ‌تر است
+P|Zürich ist grösser als Bern|زوریخ از برن بزرگ‌تر است
+P|Der Zug ist schneller als der Bus|قطار از اتوبوس سریع‌تر است
+@day|تفضیلی بی‌قاعده
+N|«Gut ← besser ← am besten»، «gern ← lieber ← am liebsten»، «viel ← mehr ← am meisten». این‌ها را باید از بر کرد.
+W|besser|بهتر
+W|lieber|ترجیحاً
+W|mehr|بیشتر
+W|weniger|کمتر
+W|höher|بالاتر
+W|näher|نزدیک‌تر
+W|teurer|گران‌تر
+P|Ich trinke lieber Tee als Kaffee|من چای را بیشتر از قهوه دوست دارم
+P|Das Essen ist heute besser|غذا امروز بهتر است
+P|Die Wohnung ist teurer als die andere|آپارتمان گران‌تر از آن یکی است
+@day|صفت عالی
+N|صفت عالی را با «am + -sten» می‌سازیم: schnell ← am schnellsten. وقتی قبل از اسم بیاید: «der schnellste Zug» (سریع‌ترین قطار).
+W|am besten|بهترین
+W|am liebsten|بیشتر از همه دوست دارم
+W|am meisten|بیشترین
+W|am wenigsten|کمترین
+W|am grössten|بزرگ‌ترین
+W|am schnellsten|سریع‌ترین
+W|am schönsten|زیباترین
+P|Ich esse am liebsten Pizza|بیشتر از همه پیتزا دوست دارم
+P|Das ist am schönsten im Sommer|این در تابستان از همه زیباتر است
+P|Wer spricht am besten Deutsch|چه کسی از همه بهتر آلمانی صحبت می‌کند؟
+@day|مثل هم و فرق‌ها
+N|«So ... wie» یعنی «به‌اندازه‌ی» (برابری): «Er ist so gross wie ich». برای تفاوت: «Er ist grösser als ich». حواست باشد: «als» برای تفاوت، «wie» برای برابری.
+W|so wie|به‌اندازه‌ی
+W|als|از (مقایسه)
+W|genauso|درست همان‌طور
+W|ähnlich|مشابه
+W|anders|متفاوت
+W|gleich|یکسان
+W|verschieden|گوناگون
+P|Er ist so gross wie sein Vater|او به‌اندازه‌ی پدرش بلند است
+P|Das Wetter ist anders als gestern|هوا با دیروز فرق دارد
+P|Wir haben das gleiche Auto|ما ماشین یکسانی داریم
+@day|صفت‌های متضاد
+N|بسیاری از صفت‌ها جفت‌اند: schwach / stark، breit / schmal، tief / flach، nass / trocken. این‌ها را جفتی یاد بگیر.
+W|schwach|ضعیف
+W|breit|پهن
+W|schmal|باریک
+W|tief|عمیق
+W|flach|مسطح
+W|nass|خیس
+W|trocken|خشک
+P|Der Fluss ist breit und tief|رودخانه پهن و عمیق است
+P|Meine Hose ist ganz nass|شلوارم کاملاً خیس است
+P|Die Strasse ist sehr schmal|خیابان خیلی باریک است
+@day|پایان صفت (حالت فاعلی)
+N|بعد از «ein/eine» صفت پایان‌های خاصی می‌گیرد: «ein grosser Tisch» (مذکر)، «eine grosse Wohnung» (مؤنث)، «ein grosses Haus» (خنثی).
+W|ein grosser Tisch|یک میز بزرگ
+W|eine grosse Wohnung|یک آپارتمان بزرگ
+W|ein grosses Haus|یک خانه‌ی بزرگ
+W|der neue Lehrer|معلم جدید (مرد)
+W|die neue Lehrerin|معلم جدید (زن)
+W|das neue Auto|ماشین جدید
+W|die neuen Schuhe|کفش‌های جدید
+P|Das ist ein kleines Café|این یک کافه‌ی کوچک است
+P|Die neue Lehrerin ist nett|معلم جدید (زن) مهربان است
+P|Er hat ein schönes Haus|او خانه‌ی زیبایی دارد
+@day|پایان صفت (حالت مفعولی)
+N|در حالت مفعولی فقط مذکر عوض می‌شود: «Ich kaufe einen grossen Tisch» (مذکر: -en). مؤنث و خنثی مثل حالت فاعلی می‌مانند.
+W|einen grossen Tisch|یک میز بزرگ (مفعول)
+W|eine neue Jacke|یک کت جدید
+W|ein gutes Buch|یک کتاب خوب
+W|den neuen Mantel|پالتوی جدید (مفعول)
+W|die alte Stadt|شهر قدیمی
+W|das schöne Wetter|هوای زیبا
+W|die netten Leute|آدم‌های خوب
+P|Ich kaufe einen neuen Mantel|من یک پالتوی جدید می‌خرم
+P|Er liest ein spannendes Buch|او یک کتاب جذاب می‌خواند
+P|Wir besuchen die alte Stadt|ما شهر قدیمی را می‌بینیم
+@day|مقدار
+N|«Viel» با اسم‌های بی‌شمار می‌آید: viel Wasser. «Viele» با اسم‌های شمارش‌پذیر جمع: viele Leute. «Wenig» و «wenige» هم همین‌طورند.
+W|viel|زیاد
+W|viele|بسیاری
+W|wenig|کم
+W|einige|چند
+W|alle|همه
+W|genug|کافی
+W|die Hälfte|نیمی
+P|Es gibt viele Touristen in Luzern|در لوسرن توریست‌های زیادی هست
+P|Ich habe wenig Zeit|من وقت کمی دارم
+P|Haben wir genug Brot|آیا نان کافی داریم؟
+@day|کشورها و مردم
+N|«Die Hauptstadt» پایتخت است. پایتخت سوئیس «Bern» است و نه زوریخ! «Der Einwohner» ساکن و «die Bevölkerung» جمعیت.
+W|die Bevölkerung|جمعیت
+W|der Einwohner|ساکن
+W|die Hauptstadt|پایتخت
+W|die Region|منطقه
+W|das Gebiet|محدوده
+W|der Kontinent|قاره
+W|die Welt|جهان
+P|Bern ist die Hauptstadt der Schweiz|برن پایتخت سوئیس است
+P|Zürich hat mehr Einwohner als Bern|زوریخ ساکنان بیشتری از برن دارد
+P|Das ist das grösste Land Europas|این بزرگ‌ترین کشور اروپاست
+@unit|25|حالت‌های مفعولی و رایی|ضمیرها، حرف اضافه و دستور|🧩|A2
+@day|مفعول مستقیم
+N|ضمیرهای مفعولی (حالت Akkusativ): mich، dich، ihn، sie، es، uns، euch، sie/Sie. «Ich sehe ihn» یعنی او (مرد) را می‌بینم.
+W|ich sehe ihn|او (مرد) را می‌بینم
+W|ich sehe sie|او (زن) را می‌بینم
+W|ich sehe es|آن را می‌بینم
+W|er sieht mich|او مرا می‌بیند
+W|sie sieht dich|او (زن) تو را می‌بیند
+W|er sieht uns|او ما را می‌بیند
+W|ich sehe euch|شما (جمع) را می‌بینم
+P|Ich kenne ihn schon lange|من او را (مرد) از قدیم می‌شناسم
+P|Siehst du mich|آیا مرا می‌بینی؟
+P|Wir besuchen sie am Sonntag|ما یکشنبه به دیدن آن‌ها می‌رویم
+@day|مفعول غیرمستقیم
+N|ضمیرهای رایی (حالت Dativ): mir، dir، ihm، ihr، uns، euch، ihnen. بعد از «helfen، danken، gefallen، gehören» همیشه Dativ می‌آید.
+W|ich helfe ihm|به او (مرد) کمک می‌کنم
+W|ich helfe ihr|به او (زن) کمک می‌کنم
+W|ich danke dir|از تو تشکر می‌کنم
+W|er gibt mir|او به من می‌دهد
+W|sie zeigt uns|او (زن) به ما نشان می‌دهد
+W|wir schreiben euch|ما به شما (جمع) می‌نویسیم
+W|ich glaube ihnen|به آن‌ها باور دارم
+P|Kannst du mir kurz helfen|می‌شود یک لحظه کمکم کنی؟
+P|Ich gebe ihm das Buch|من کتاب را به او می‌دهم
+P|Das Kleid gefällt ihr|لباس به او (زن) خوش می‌آید
+@day|حرف‌های اضافه با Dativ
+N|حرف‌های اضافه‌ی همیشه با Dativ: mit، bei، von، zu، aus، nach، seit. با ترکیب‌های ساده: zum (zu dem)، zur (zu der)، vom، beim.
+W|mit dem Bus|با اتوبوس
+W|zum Arzt|پیش پزشک
+W|zur Schule|به مدرسه
+W|vom Bahnhof|از ایستگاه
+W|beim Bäcker|نزد نانوا
+W|seit einem Jahr|از یک سال پیش
+W|nach dem Essen|بعد از غذا
+P|Ich fahre mit dem Zug zur Arbeit|من با قطار سر کار می‌روم
+P|Wir kommen gerade vom Bahnhof|ما همین الان از ایستگاه می‌آییم
+P|Seit einem Jahr lerne ich Deutsch|یک سال است آلمانی یاد می‌گیرم
+@day|حرف‌های اضافه با Akkusativ
+N|حرف‌های اضافه‌ی همیشه با Akkusativ: für، ohne، durch، gegen، um، bis، entlang. مثال: «für dich»، «ohne mich»، «durch die Stadt».
+W|für dich|برای تو
+W|ohne ihn|بدون او
+W|durch die Stadt|از میان شهر
+W|gegen den Baum|به درخت (برخورد)
+W|um den See|دور دریاچه
+W|den Fluss entlang|در امتداد رودخانه
+W|bis Montag|تا دوشنبه
+P|Das Geschenk ist für dich|این هدیه برای توست
+P|Wir gehen durch den Park|ما از میان پارک می‌رویم
+P|Er geht ohne seine Jacke aus|او بدون کتش بیرون می‌رود
+@day|حرف‌های اضافه‌ی دوحالتی
+N|«In، an، auf، über، unter، vor، hinter، neben، zwischen» با Dativ (جا: wo؟) یا Akkusativ (جهت: wohin؟) می‌آیند. «Das Buch liegt auf dem Tisch» (کجا؟)، «Ich lege das Buch auf den Tisch» (به کجا؟).
+W|auf dem Tisch|روی میز (کجا)
+W|auf den Tisch|روی میز (به کجا)
+W|im Zimmer|در اتاق
+W|ins Zimmer|به اتاق
+W|an der Wand|روی دیوار (کجا)
+W|an die Wand|روی دیوار (به کجا)
+W|hinter dem Haus|پشت خانه
+P|Das Buch liegt auf dem Tisch|کتاب روی میز است
+P|Ich lege das Buch auf den Tisch|من کتاب را روی میز می‌گذارم
+P|Er geht ins Zimmer|او به اتاق می‌رود
+@day|فعل‌های قرار دادن
+N|«Legen، stellen، hängen، setzen» حرکت‌اند (Akkusativ) و «liegen، stehen، hängen، sitzen» وضعیت (Dativ). «Hängen» هر دو دارد.
+W|legen|گذاشتن (افقی)
+W|stellen|گذاشتن (عمودی)
+W|hängen|آویزان کردن
+W|setzen|نشاندن
+W|liegen|افتاده بودن
+W|stehen|ایستاده بودن
+W|sitzen|نشسته بودن
+P|Ich stelle die Flasche auf den Tisch|من بطری را روی میز می‌گذارم
+P|Die Jacke hängt im Schrank|کت در کمد آویزان است
+P|Der Hund liegt unter dem Tisch|سگ زیر میز خوابیده است
+@day|امر (دوستانه)
+N|امر برای «du»: ریشه‌ی فعل بدون «st»: «Komm!»، «Geh!»، «Warte!». با فعل جداشدنی: «Hör zu!». برای «sein»: «Sei ruhig!».
+W|Komm|بیا (دوستانه)
+W|Geh|برو (دوستانه)
+W|Warte|صبر کن (دوستانه)
+W|Hör zu|گوش کن (دوستانه)
+W|Nimm|بگیر (دوستانه)
+W|Sei ruhig|ساکت باش (دوستانه)
+W|Hilf mir|به من کمک کن (دوستانه)
+P|Komm bitte schnell|لطفاً زود بیا (دوستانه)
+P|Warte einen Moment|یک لحظه صبر کن (دوستانه)
+P|Sei bitte nicht böse|لطفاً دلخور نباش (دوستانه)
+@day|امر (رسمی و جمع)
+N|امر رسمی: فعل + Sie: «Kommen Sie!»، «Gehen Sie!». برای «ihr» (جمع دوستانه): «Kommt!»، «Geht!». در امر رسمی «Sie» بعد از فعل می‌آید.
+W|Kommen Sie|بیایید (رسمی)
+W|Gehen Sie|بروید (رسمی)
+W|Warten Sie|صبر کنید (رسمی)
+W|Nehmen Sie|بگیرید (رسمی)
+W|Seien Sie|باشید (رسمی)
+W|Kommt|بیایید (جمع دوستانه)
+W|Geht|بروید (جمع دوستانه)
+P|Kommen Sie bitte herein|لطفاً بفرمایید داخل
+P|Nehmen Sie Platz|بنشینید لطفاً (رسمی)
+P|Geht bitte nach Hause|لطفاً به خانه بروید (جمع دوستانه)
+@day|پرسش از حالت‌ها
+N|«Wen» پرسش از مفعول مستقیم (چه کسی را) و «wem» از مفعول غیرمستقیم (به چه کسی). «Womit» یعنی با چه چیز و «woran» یعنی به چه چیز.
+W|wen|چه کسی را
+W|wem|به چه کسی
+W|womit|با چه چیزی
+W|wofür|برای چه چیزی
+W|woran|به چه چیزی
+W|worauf|روی چه چیزی
+W|wovon|از چه چیزی
+P|Wen besuchst du am Wochenende|آخر هفته چه کسی را می‌بینی؟
+P|Wem gehört dieses Buch|این کتاب مال کیست؟
+P|Womit fährst du zur Arbeit|با چه چیزی سر کار می‌روی؟
+@unit|26|سرگرمی و ورزش|ورزش، موسیقی، هنر و اوقات فراغت|⚽|A2
+@day|ورزش‌ها
+N|در سوئیس بیشتر مردم اسکی و کوه‌پیمایی دوست دارند. «Das Skifahren» اسکی، «das Radfahren» دوچرخه‌سواری و «das Joggen» دویدن ملایم است.
+W|der Fussball|فوتبال
+W|das Tennis|تنیس
+W|der Basketball|بسکتبال
+W|das Skifahren|اسکی
+W|das Radfahren|دوچرخه‌سواری
+W|das Joggen|دویدن
+W|das Eishockey|هاکی روی یخ
+P|Mein Bruder liebt Fussball|برادرم فوتبال را دوست دارد
+P|Im Winter gehen wir Ski fahren|در زمستان به اسکی می‌رویم
+P|Eishockey ist in der Schweiz beliebt|هاکی روی یخ در سوئیس محبوب است
+@day|فعل‌های ورزشی
+N|«Rad fahren» و «Ski fahren» دو کلمه‌ای نوشته می‌شوند و فعل جدا دارند. «Schlittschuh laufen» یعنی اسکیت روی یخ کردن.
+W|Ski fahren|اسکی کردن
+W|Rad fahren|دوچرخه‌سواری کردن
+W|joggen|جاگینگ کردن
+W|klettern|کوه‌نوردی کردن
+W|segeln|قایق‌رانی بادبانی کردن
+W|angeln|ماهی‌گیری کردن
+W|Schlittschuh laufen|اسکیت روی یخ کردن
+P|Ich gehe zweimal pro Woche joggen|من هفته‌ای دو بار می‌دوم
+P|Am Wochenende fahren wir Rad|آخر هفته دوچرخه‌سواری می‌کنیم
+P|Er kann sehr gut klettern|او خیلی خوب کوه‌نوردی می‌کند
+@day|فوتبال
+N|«Der Schiedsrichter» داور و «der Fan» هوادار است. «Die Nati» نام تیم ملی فوتبال سوئیس است که سوئیسی‌ها خیلی دوست دارند.
+W|der Ball|توپ
+W|der Spieler|بازیکن
+W|das Stadion|ورزشگاه
+W|der Schiedsrichter|داور
+W|der Fan|هوادار
+W|der Sieg|پیروزی
+W|die Niederlage|شکست
+P|Der Spieler schiesst ein Tor|بازیکن گل می‌زند
+P|Das Stadion ist heute voll|ورزشگاه امروز پر است
+P|Unser Team hat das Spiel gewonnen|تیم ما بازی را برد
+@day|موسیقی
+N|«Das Alphorn» ساز بلند سنتی کوهستان سوئیس است. «Jodeln» آواز سنتی کوهستانی با صدای بلند و تغییر ناگهانی نت است.
+W|die Gitarre|گیتار
+W|das Klavier|پیانو
+W|die Geige|ویولن
+W|das Lied|آهنگ
+W|der Sänger|خواننده (مرد)
+W|die Sängerin|خواننده (زن)
+W|das Instrument|ساز
+P|Ich spiele Gitarre|من گیتار می‌نوازم
+P|Dieses Lied kenne ich gut|این آهنگ را خوب می‌شناسم
+P|Sie ist eine bekannte Sängerin|او (زن) خواننده‌ی معروفی است
+@day|هنر
+N|«Zeichnen» طراحی، «malen» نقاشی با رنگ، «fotografieren» عکاسی. «Das Theater» تئاتر است و در سوئیس هر شهر بزرگ تئاتر خوبی دارد.
+W|das Zeichnen|طراحی
+W|das Malen|نقاشی
+W|die Fotografie|عکاسی
+W|das Theater|تئاتر
+W|die Oper|اپرا
+W|der Tanz|رقص
+W|der Maler|نقاش
+P|Ich male gern Landschaften|من دوست دارم منظره نقاشی کنم
+P|Heute Abend gehen wir ins Theater|امشب به تئاتر می‌رویم
+P|Der Maler stellt seine Bilder aus|نقاش تابلوهایش را به نمایش می‌گذارد
+@day|کتاب و بازی
+N|«Jassen» بازی ورق ملی سوئیسی‌هاست و تقریباً همه می‌دانند. «Das Schach» شطرنج است و «das Puzzle» پازل.
+W|der Roman|رمان
+W|der Comic|کمیک
+W|das Gedicht|شعر
+W|das Videospiel|بازی ویدیویی
+W|das Schach|شطرنج
+W|der Jass|جاس (بازی ورق سوئیسی)
+W|das Puzzle|پازل
+P|Ich lese einen spannenden Roman|من یک رمان هیجان‌انگیز می‌خوانم
+P|Mein Sohn spielt gern Schach|پسرم شطرنج بازی کردن را دوست دارد
+P|Am Abend jassen wir zusammen|شب‌ها با هم جاس بازی می‌کنیم
+@day|طبیعت و باشگاه
+N|«Der Verein» یعنی انجمن یا باشگاه؛ در سوئیس تقریباً هر شهر و روستا ده‌ها «Verein» دارد (ورزش، موسیقی، آواز) و عضویت راهی عالی برای آشنایی است.
+W|das Gärtnern|باغبانی
+W|der Spaziergang|پیاده‌روی
+W|das Schwimmbad|استخر
+W|der Skilift|بالابر اسکی
+W|die Piste|مسیر اسکی
+W|das Fitnessstudio|باشگاه بدنسازی
+W|der Verein|انجمن
+P|Ich gehe jede Woche ins Schwimmbad|من هر هفته به استخر می‌روم
+P|Mein Vater macht gern einen Spaziergang|پدرم دوست دارد پیاده‌روی کند
+P|Ich bin Mitglied in einem Verein|من عضو یک انجمن هستم
+@day|نظر درباره‌ی فعالیت‌ها
+N|«Spannend» هیجان‌انگیز، «langweilig» کسل‌کننده، «anstrengend» خسته‌کننده، «entspannend» آرام‌بخش. اگر چیزی جالب باشد بگو «Das ist interessant».
+W|spannend|هیجان‌انگیز
+W|langweilig|کسل‌کننده
+W|interessant|جالب
+W|anstrengend|طاقت‌فرسا
+W|entspannend|آرام‌بخش
+W|gefährlich|خطرناک
+W|toll|عالی
+P|Der Film war sehr spannend|فیلم خیلی هیجان‌انگیز بود
+P|Skifahren ist ein bisschen gefährlich|اسکی کمی خطرناک است
+P|Wandern ist entspannend|کوه‌پیمایی آرام‌بخش است
+@day|دعوت و جواب
+N|«Hast du Lust ...» یعنی «حوصله‌اش را داری؟». «Wie wäre es mit ...» یعنی «چطور است ...؟». «Abgemacht» یعنی «قرار شد».
+W|Lust haben|حوصله داشتن
+W|Zeit haben|وقت داشتن
+W|wie wäre es|چطور است
+W|abmachen|قرار گذاشتن
+W|vorschlagen|پیشنهاد کردن
+W|mitmachen|همراهی کردن
+W|abgemacht|قرار شد
+P|Hast du Lust auf Kino|حوصله‌ی سینما داری؟
+P|Wie wäre es mit einem Spaziergang|چطور است قدم بزنیم؟
+P|Am Samstag habe ich leider keine Zeit|شنبه متأسفانه وقت ندارم
+@unit|27|فناوری و ارتباطات|گوشی، اینترنت، ایمیل و شبکه‌های اجتماعی|📱|A2
+@day|دستگاه‌ها
+N|در سوئیس «das Handy» را همه می‌گویند و گاهی «das Natel» (قدیمی). «Der Akku» باتری قابل شارژ و «das Ladegerät» شارژر است.
+W|das Smartphone|گوشی هوشمند
+W|das Tablet|تبلت
+W|die Maus|ماوس
+W|das Ladegerät|شارژر
+W|der Akku|باتری
+W|der Laptop|لپ‌تاپ
+W|die Kopfhörer|هدفون
+P|Mein Handy hat keinen Akku mehr|گوشی من دیگر شارژ ندارد
+P|Wo ist mein Ladegerät|شارژر من کجاست؟
+P|Ich brauche neue Kopfhörer|من به هدفون جدید نیاز دارم
+@day|اینترنت
+N|«Das Internet» جنس خنثی دارد. «Die Webseite» صفحه‌ی وب و «der Link» پیوند است. «Googeln» یعنی در گوگل جست‌وجو کردن و فعل منظم است.
+W|das Internet|اینترنت
+W|die Webseite|وب‌سایت
+W|die Seite|صفحه
+W|der Link|لینک
+W|der Browser|مرورگر
+W|das Netzwerk|شبکه
+W|die Suchmaschine|موتور جست‌وجو
+P|Ich suche im Internet|من در اینترنت جست‌وجو می‌کنم
+P|Klicken Sie auf diesen Link|روی این لینک کلیک کنید
+P|Die Webseite ist sehr langsam|وب‌سایت خیلی کند است
+@day|ایمیل و پیام
+N|«Die E-Mail» مؤنث است. «Der Anhang» فایل پیوست. «Der Posteingang» صندوق ورودی و «der Spam» هرزنامه. در سوئیس ایمیل رسمی همیشه «Sehr geehrte...» دارد.
+W|die SMS|پیامک
+W|die E-Mail|ایمیل
+W|der Anhang|پیوست
+W|der Empfänger|گیرنده
+W|der Entwurf|پیش‌نویس
+W|der Posteingang|صندوق ورودی
+W|der Spam|هرزنامه
+P|Ich habe deine E-Mail bekommen|ایمیلت را دریافت کردم
+P|Ich schicke dir den Anhang|فایل پیوست را برایت می‌فرستم
+P|Die Nachricht ist im Spam|پیام در هرزنامه است
+@day|شبکه‌های اجتماعی
+N|«Der Follower» دنبال‌کننده و «der Beitrag» پست است. «Teilen» یعنی به اشتراک گذاشتن و «liken» یعنی لایک کردن.
+W|das soziale Netzwerk|شبکه‌ی اجتماعی
+W|das Konto|حساب
+W|das Profil|پروفایل
+W|der Follower|دنبال‌کننده
+W|der Beitrag|پست
+W|der Kommentar|نظر
+W|das Video|ویدیو
+P|Sie hat viele Follower|او (زن) دنبال‌کننده‌ی زیادی دارد
+P|Ich veröffentliche jede Woche ein Video|من هر هفته یک ویدیو منتشر می‌کنم
+P|Er schreibt einen Kommentar|او یک نظر می‌نویسد
+@day|فعل‌های دیجیتال
+N|«Herunterladen» دانلود کردن، «hochladen» آپلود کردن و «sich anmelden» وارد شدن به حساب. فعل‌های جداشدنی‌اند: «Ich lade die Datei herunter».
+W|klicken|کلیک کردن
+W|tippen|تایپ کردن
+W|herunterladen|دانلود کردن
+W|installieren|نصب کردن
+W|sich anmelden|وارد شدن
+W|sich abmelden|خارج شدن
+W|speichern|ذخیره کردن
+P|Ich muss die App herunterladen|من باید برنامه را دانلود کنم
+P|Bitte tippen Sie Ihr Passwort ein|لطفاً رمز عبورتان را تایپ کنید
+P|Vergiss nicht die Datei zu speichern|فراموش نکن فایل را ذخیره کنی
+@day|مشکل فنی
+N|«Neu starten» یعنی راه‌اندازی مجدد. «Aktualisieren» به‌روزرسانی. «Die Verbindung» اتصال. «Der Benutzername» نام کاربری.
+W|die Verbindung|اتصال
+W|der Benutzername|نام کاربری
+W|neu starten|راه‌اندازی مجدد
+W|aktualisieren|به‌روزرسانی کردن
+W|sperren|مسدود کردن
+W|offline|آفلاین
+W|online|آنلاین
+P|Meine Internetverbindung ist langsam|اتصال اینترنت من کند است
+P|Du musst den Computer neu starten|باید رایانه را دوباره راه‌اندازی کنی
+P|Seit heute Morgen bin ich offline|از صبح امروز آفلاین هستم
+@day|تماس تصویری
+N|«Der Videoanruf» تماس تصویری و «das Mikrofon» میکروفون است. در جلسه‌های آنلاین معمولاً می‌گویند: «Können Sie mich hören».
+W|der Anruf|تماس
+W|der Videoanruf|تماس تصویری
+W|das Mikrofon|میکروفون
+W|die Kamera|دوربین
+W|das Headset|هدست
+W|der Lautsprecher|بلندگو
+W|die App|برنامه
+P|Mein Mikrofon funktioniert nicht|میکروفون من کار نمی‌کند
+P|Wir haben um zehn Uhr einen Videoanruf|ما ساعت ده تماس تصویری داریم
+P|Können Sie mich hören|می‌توانید صدایم را بشنوید؟
+@day|خرید آنلاین
+N|«Der Warenkorb» سبد خرید و «das Paket» بسته. «Die Rückerstattung» یعنی بازپرداخت پول. در سوئیس معمولاً پس دادن کالا تا ۱۴ روز مجاز است.
+W|die Bestellung|سفارش
+W|der Warenkorb|سبد خرید
+W|das Paket|بسته
+W|die Zahlung|پرداخت
+W|die Rückerstattung|بازپرداخت
+W|die Garantie|ضمانت
+W|zurückschicken|پس فرستادن
+P|Ich habe online eine Bestellung aufgegeben|من آنلاین سفارش داده‌ام
+P|Mein Paket kommt morgen|بسته‌ام فردا می‌رسد
+P|Ich möchte das Produkt zurückschicken|می‌خواهم کالا را پس بفرستم
+@day|امنیت و داده
+N|«Der Datenschutz» یعنی حفاظت از داده‌ها و در سوئیس و اروپا بسیار جدی است. «Das Passwort» نباید با کسی به اشتراک گذاشته شود.
+W|die Sicherheit|امنیت
+W|der Datenschutz|حفاظت از داده
+W|geschützt|محافظت‌شده
+W|der Hacker|هکر
+W|die Daten|داده‌ها
+W|die Datei|فایل
+W|der Download|دانلود
+P|Datenschutz ist sehr wichtig|حفاظت از داده خیلی مهم است
+P|Diese Datei ist mit einem Passwort geschützt|این فایل با رمز عبور محافظت شده است
+P|Ich schütze meine persönlichen Daten|من داده‌های شخصی‌ام را محافظت می‌کنم
+@unit|28|جشن‌ها و فرهنگ|سوئیس و ایران: جشن‌ها، غذا و رسم‌ها|🎉|A2
+@day|جشن‌های سوئیسی
+N|«Der 1. August» جشن ملی سوئیس است با آتش‌بازی و آتش اردو. «Fasnacht» کارناوال زمستانی (مخصوصاً در بازل) و «Chlaus» همان بابانوئل (سوئیسی).
+W|Weihnachten|کریسمس
+W|Ostern|عید پاک
+W|Silvester|شب سال نو
+W|der Nationalfeiertag|روز ملی
+W|die Fasnacht|کارناوال سوئیسی
+W|der Feiertag|روز تعطیل
+W|der Chlaus|بابانوئل سوئیسی
+P|Der erste August ist der Nationalfeiertag|اول اوت روز ملی است
+P|An Weihnachten essen wir zusammen|در کریسمس با هم غذا می‌خوریم
+P|Die Fasnacht in Basel ist berühmt|کارناوال بازل معروف است
+@day|جشن‌های ایرانی
+N|«Nowruz» اول بهار است (حدود ۲۰ مارس) و «Yalda» بلندترین شب سال. «Haft-Sin» سفره‌ی هفت‌سین با هفت چیز که با «س» شروع می‌شوند.
+W|Nowruz|نوروز
+W|Yalda|یلدا
+W|Haft-Sin|هفت‌سین
+W|das Neujahrsfest|جشن سال نو
+W|der Granatapfel|انار
+W|die Wassermelone|هندوانه
+W|das Fest|جشن
+P|Nowruz ist das persische Neujahrsfest|نوروز سال نو ایرانی است
+P|An Yalda essen wir Wassermelone|در یلدا هندوانه می‌خوریم
+P|Wir decken den Haft-Sin Tisch|ما سفره‌ی هفت‌سین را می‌چینیم
+@day|مناسبت‌های دینی
+N|«Das Fasten» روزه است. «Das Zuckerfest» عید فطر و «das Opferfest» عید قربان. در سوئیس صدها هزار مسلمان زندگی می‌کنند.
+W|Ramadan|رمضان
+W|das Opferfest|عید قربان
+W|das Zuckerfest|عید فطر
+W|das Gebet|نماز
+W|das Fasten|روزه
+W|der Koran|قرآن
+W|die Tradition|سنت
+P|Ramadan ist der Monat des Fastens|رمضان ماه روزه است
+P|Wir feiern das Zuckerfest mit der Familie|ما عید فطر را با خانواده جشن می‌گیریم
+P|Die ganze Familie betet zusammen|تمام خانواده با هم نماز می‌خوانند
+@day|غذاهای سوئیسی
+N|«Der Zopf» نان یکشنبه‌ی سوئیسی است. «Der Gruyère» و «der Emmentaler» دو پنیر معروف. «Geschnetzeltes» یعنی گوشت ریز و سس خامه‌ای.
+W|die Bratwurst|سوسیس کبابی
+W|der Zopf|نان بافته (سوئیسی)
+W|der Emmentaler|پنیر امنتال
+W|der Gruyère|پنیر گرویر
+W|das Geschnetzelte|گوشت ریزشده با سس
+W|der Lebkuchen|نان زنجبیلی
+W|die Rüeblitorte|کیک هویج
+P|Am Sonntag essen wir Zopf|یکشنبه‌ها نان بافته می‌خوریم
+P|Der Käse hier ist ausgezeichnet|پنیر اینجا فوق‌العاده است
+P|Ich liebe Schweizer Schokolade|من شکلات سوئیسی را دوست دارم
+@day|غذاهای ایرانی
+N|«Das Tahdig» برنج ته‌دیگی است. «Der Safran» زعفران که در آلمانی «Safran» نوشته می‌شود. «Die Dattel» خرما و «die Pistazie» پسته.
+W|das Tahdig|ته‌دیگ
+W|das Ghormeh Sabzi|قورمه‌سبزی
+W|der Safran|زعفران
+W|das Fladenbrot|نان تخت
+W|die Dattel|خرما
+W|die Pistazie|پسته
+W|der Schwarztee|چای سیاه
+P|Tahdig ist der knusprige Reis|ته‌دیگ برنج ترد است
+P|Ich gebe Safran in den Reis|من زعفران در برنج می‌ریزم
+P|Die Iraner trinken viel Tee|ایرانی‌ها چای زیاد می‌نوشند
+@day|فرهنگ و سنت
+N|«Der Brauch» یعنی رسم و «das Erbe» میراث. «Jodeln» و «Alphorn» از سنت‌های موسیقی کوهستانی سوئیس‌اند.
+W|die Kultur|فرهنگ
+W|der Brauch|رسم
+W|das Erbe|میراث
+W|die Volksmusik|موسیقی محلی
+W|das Festival|جشنواره
+W|die Feier|مراسم
+W|das Jodeln|آواز کوهستانی سوئیسی
+P|Jedes Land hat seine eigene Kultur|هر کشور فرهنگ خودش را دارد
+P|Das ist ein alter Brauch|این یک رسم قدیمی است
+P|Das Festival zieht viele Touristen an|جشنواره گردشگران زیادی جذب می‌کند
+@day|هنر و ادبیات
+N|«Der Dichter» شاعر است. حافظ و سعدی در جهان آلمانی‌زبان شناخته‌شده‌اند؛ گوته به «دیوان غربی-شرقی» از حافظ الهام گرفت.
+W|der Schriftsteller|نویسنده
+W|der Dichter|شاعر
+W|der Komponist|آهنگساز
+W|das Meisterwerk|شاهکار
+W|das Werk|اثر
+W|der Künstler|هنرمند
+W|die Erzählung|داستان کوتاه
+P|Hafis ist ein grosser persischer Dichter|حافظ شاعر بزرگ ایرانی است
+P|Dieser Roman ist ein Meisterwerk|این رمان یک شاهکار است
+P|Der Künstler ist auf der ganzen Welt bekannt|این هنرمند در سراسر جهان معروف است
+@day|آداب معاشرت
+N|در سوئیس بین دوستان سه بوسه روی گونه («Küsschen») رایج است و با غریبه‌ها دست دادن. «Pünktlichkeit» (وقت‌شناسی) مهم‌ترین ادب است.
+W|das Küsschen|بوسه‌ی دوستانه
+W|der Händedruck|دست دادن
+W|die Höflichkeit|ادب
+W|die Pünktlichkeit|وقت‌شناسی
+W|die Ruhe|سکوت
+W|die Sauberkeit|پاکیزگی
+W|der Respekt|احترام
+P|In der Schweiz gibt man drei Küsschen|در سوئیس سه بوسه می‌دهند
+P|Pünktlichkeit ist hier sehr wichtig|وقت‌شناسی اینجا خیلی مهم است
+P|Man begrüsst sich mit einem Händedruck|با دست دادن احوال‌پرسی می‌کنند
+@day|مهمان‌نوازی
+N|تعارف ایرانی در سوئیس عجیب است: اگر کسی بگوید «Nein danke» واقعاً یعنی نه. «Annehmen» پذیرفتن و «ablehnen» رد کردن است.
+W|die Gastfreundschaft|مهمان‌نوازی
+W|anbieten|تعارف کردن
+W|ablehnen|رد کردن
+W|annehmen|پذیرفتن
+W|das Taarof|تعارف ایرانی
+W|danken|سپاسگزاری کردن
+W|die Freundlichkeit|مهربانی
+P|Vielen Dank für Ihre Gastfreundschaft|از مهمان‌نوازی شما بسیار سپاسگزارم
+P|Ich biete Ihnen einen Tee an|من به شما چای تعارف می‌کنم
+P|Er lehnt höflich ab|او مؤدبانه رد می‌کند
+@unit|29|گذشته‌ی ساده|Präteritum، خاطرات کودکی و توصیف در گذشته|📖|B1
+@day|Präteritum فعل‌های کمکی
+N|«Sein» و «haben» و فعل‌های وجهی معمولاً در گفتار هم با Präteritum به‌کار می‌روند: «Ich war müde»، «Ich hatte Zeit». این‌ها را اول یاد بگیر.
+W|es war nie|هرگز نبود
+W|sie war|او (زن) بود
+W|sie waren|آن‌ها بودند
+W|wir hatten|ما داشتیم
+W|ihr hattet|شما (جمع) داشتید
+W|sie hatte|او (زن) داشت
+W|sie hatten|آن‌ها داشتند
+P|Gestern war ich sehr müde|دیروز خیلی خسته بودم
+P|Wir hatten gestern keine Zeit|ما دیروز وقت نداشتیم
+P|Das Wetter war letzte Woche schön|هوا هفته‌ی پیش زیبا بود
+@day|Präteritum فعل‌های وجهی
+N|فعل وجهی در Präteritum اُملاوت را می‌اندازد: können ← konnte، müssen ← musste، wollen ← wollte، dürfen ← durfte. پایان‌ها مثل «war/hatte» است.
+W|du konntest|تو می‌توانستی
+W|du musstest|تو مجبور بودی
+W|du wolltest|تو می‌خواستی
+W|du durftest|تو اجازه داشتی
+W|er sollte|او قرار بود
+W|ihr musstet|شما (جمع) مجبور بودید
+W|sie konnten|آن‌ها می‌توانستند
+P|Als Kind konnte ich nicht schwimmen|در کودکی شنا بلد نبودم
+P|Ich musste früh aufstehen|مجبور بودم زود بیدار شوم
+P|Sie wollte früher nach Hause gehen|او (زن) می‌خواست زودتر به خانه برود
+@day|Präteritum فعل‌های منظم
+N|فعل منظم: ریشه + «-te»: machen ← machte، lernen ← lernte، spielen ← spielte. با «du»: «du machtest»؛ با «wir»: «wir machten».
+W|ich machte|انجام دادم
+W|ich lernte|یاد گرفتم
+W|er spielte|او بازی کرد
+W|sie wohnte|او (زن) ساکن بود
+W|wir arbeiteten|ما کار می‌کردیم
+W|ihr kauftet|شما (جمع) خریدید
+W|sie sagten|آن‌ها گفتند
+P|Früher wohnte ich in einem Dorf|قبلاً در یک روستا زندگی می‌کردم
+P|Sie spielte jeden Tag Klavier|او (زن) هر روز پیانو می‌نواخت
+P|Wir lernten damals Englisch|ما آن موقع انگلیسی یاد می‌گرفتیم
+@day|Präteritum فعل‌های قوی
+N|فعل‌های قوی بدون «-te» و با تغییر مصوت: gehen ← ging، sehen ← sah، kommen ← kam، schreiben ← schrieb. باید از بر باشند.
+W|ich ging|رفتم
+W|ich sah|دیدم
+W|ich kam|آمدم
+W|ich schrieb|نوشتم
+W|ich las|خواندم
+W|ich ass|خوردم
+W|ich trank|نوشیدم
+P|Gestern ging ich ins Kino|دیروز به سینما رفتم
+P|Ich sah einen guten Film|یک فیلم خوب دیدم
+P|Er schrieb mir einen langen Brief|او برایم نامه‌ی درازی نوشت
+@day|فعل‌های قوی بیشتر
+N|بقیه‌ی فعل‌های مهم: finden ← fand، nehmen ← nahm، geben ← gab، sprechen ← sprach، fahren ← fuhr، schlafen ← schlief. همه را با هم بخوان.
+W|ich fand|پیدا کردم
+W|ich nahm|گرفتم
+W|ich gab|دادم
+W|ich sprach|صحبت کردم
+W|ich fuhr|رفتم (با وسیله)
+W|ich schlief|خوابیدم
+W|ich stand|ایستادم
+P|Ich fand mein Handy nicht|گوشی‌ام را پیدا نکردم
+P|Wir fuhren mit dem Zug nach Basel|ما با قطار به بازل رفتیم
+P|Er sprach sehr leise|او خیلی آرام صحبت کرد
+@day|کودکی من
+N|«Früher» یعنی قدیم‌ها و کلید داستان‌های گذشته است. «Als Kind» یعنی در کودکی. «Damals» یعنی آن زمان.
+W|früher|قدیم‌ها
+W|damals|آن زمان
+W|als Kind|در کودکی
+W|die Kindheit|کودکی
+W|die Jugend|نوجوانی
+W|die Erinnerung|خاطره
+W|aufwachsen|بزرگ شدن
+P|Als Kind wuchs ich in Teheran auf|در کودکی در تهران بزرگ شدم
+P|Damals hatten wir kein Internet|آن زمان اینترنت نداشتیم
+P|An meine Kindheit erinnere ich mich gern|کودکی‌ام را با خوشی به یاد می‌آورم
+@day|توصیف در گذشته
+N|Präteritum برای توصیف حالت‌ها و عادت‌ها عالی است: «Es war warm»، «Die Strassen waren leer»، «Wir spielten oft draussen».
+W|es gab|وجود داشت
+W|es war|بود
+W|häufig|غالباً
+W|gelegentlich|گاهگاهی
+W|jeden Sommer|هر تابستان
+W|immer wieder|دوباره و دوباره
+W|nur ganz selten|بسیار به‌ندرت
+P|Es gab damals nur ein Kino|آن زمان فقط یک سینما بود
+P|Jeden Sommer fuhren wir ans Meer|هر تابستان به دریا می‌رفتیم
+P|Manchmal regnete es den ganzen Tag|گاهی تمام روز باران می‌بارید
+@day|خاطره‌های سفر
+N|برای تعریف سفر: «Wir reisten»، «Wir besichtigten»، «Wir übernachteten». «Unvergesslich» یعنی فراموش‌نشدنی.
+W|erkunden|کاوش کردن
+W|übernachten|شب ماندن
+W|verreisen|به سفر رفتن
+W|eintreffen|وارد شدن
+W|losfahren|راه افتادن
+W|unvergesslich|فراموش‌نشدنی
+W|ermüdend|خسته‌کننده
+P|Wir besichtigten die Altstadt von Luzern|ما شهر قدیمی لوسرن را دیدیم
+P|Wir übernachteten in einem kleinen Hotel|در یک هتل کوچک شب ماندیم
+P|Es war eine unvergessliche Reise|سفر فراموش‌نشدنی بود
+@day|تاریخ زندگی
+N|«Ich wurde 1990 geboren» یعنی در ۱۹۹۰ متولد شدم (مجهول گذشته). «Ich zog um» یعنی اسباب‌کشی کردم.
+W|geboren werden|متولد شدن
+W|den Wohnort wechseln|تغییر محل سکونت
+W|heiraten|ازدواج کردن
+W|sich scheiden lassen|طلاق گرفتن
+W|studieren|در دانشگاه درس خواندن
+W|auswandern|مهاجرت کردن
+W|ein Kind bekommen|بچه‌دار شدن
+P|Ich wurde in Isfahan geboren|من در اصفهان متولد شدم
+P|Vor fünf Jahren zog ich in die Schweiz|پنج سال پیش به سوئیس اسباب‌کشی کردم
+P|Er studierte drei Jahre in Zürich|او سه سال در زوریخ درس خواند
+@unit|30|روایت گذشته|Perfekt یا Präteritum، Plusquamperfekt و داستان‌گویی|🕰|B1
+@day|Perfekt یا Präteritum
+N|در گفتار (به‌ویژه در سوئیس) بیشتر Perfekt می‌شنوی و در نوشتن رسمی و داستان‌ها Präteritum. فعل‌های «sein»، «haben» و وجهی استثنا هستند و در گفتار هم Präteritum می‌گیرند.
+W|der Austausch|تبادل
+W|die Handlung|طرح داستان
+W|erzählen|تعریف کردن
+W|der Bericht|گزارش
+W|die Zeitform|زمان دستوری
+W|mündlich|شفاهی
+W|schriftlich|کتبی
+P|Im Gespräch benutzt man oft das Perfekt|در گفت‌وگو بیشتر از Perfekt استفاده می‌شود
+P|In Büchern liest man meistens das Präteritum|در کتاب‌ها بیشتر Präteritum می‌خوانیم
+P|Er erzählt eine spannende Geschichte|او داستان هیجان‌انگیزی تعریف می‌کند
+@day|گذشته‌ی کامل
+N|«Plusquamperfekt» = hatte/war + اسم مفعول. برای کاری که قبل از کار گذشته‌ی دیگری اتفاق افتاده: «Nachdem ich gegessen hatte, ging ich»...
+W|ich hatte gegessen|خورده بودم
+W|ich war gegangen|رفته بودم
+W|er hatte gesehen|او دیده بود
+W|wir waren angekommen|ما رسیده بودیم
+W|sie hatten gewartet|آن‌ها منتظر مانده بودند
+W|nachdem|بعد از اینکه
+W|vorher|قبلاً
+P|Nachdem ich gegessen hatte ging ich spazieren|بعد از اینکه غذا خورده بودم قدم زدم
+P|Wir waren schon abgefahren|ما قبلاً حرکت کرده بودیم
+P|Er hatte den Schlüssel vergessen|او کلید را فراموش کرده بود
+@day|ربط‌دهنده‌های داستان
+N|کلمات ربط داستان: «dann» (بعد)، «danach» (پس از آن)، «plötzlich» (ناگهان)، «schliesslich» (سرانجام). با «plötzlich» داستان هیجان می‌گیرد.
+W|anfangs|در آغاز
+W|hierauf|بعد از این
+W|im Anschluss|به‌دنبال آن
+W|plötzlich|ناگهان
+W|letztlich|در نهایت
+W|am Ende|در پایان
+W|unterdessen|در همین حین
+P|Zuerst assen wir dann gingen wir spazieren|اول غذا خوردیم و سپس قدم زدیم
+P|Plötzlich klingelte das Telefon|ناگهان تلفن زنگ زد
+P|Am Ende waren alle müde|در پایان همه خسته بودند
+@day|زمان‌ها در داستان
+N|«Als» برای یک رویداد در گذشته: «Als ich ankam, regnete es». «Wenn» برای تکرار: «Immer wenn es regnete, blieb ich zu Hause».
+W|ehe|پیش از آنکه
+W|immer wenn|هر وقت که
+W|seitdem|از آن وقت
+W|seit|از (زمان)
+W|sooft|هر بار که
+W|kaum|به‌سختی
+W|einmal|یک‌بار
+P|Als ich ankam war niemand zu Hause|وقتی رسیدم کسی در خانه نبود
+P|Immer wenn es regnete blieben wir drinnen|هر وقت باران می‌آمد داخل می‌ماندیم
+P|Seitdem wohne ich in Bern|از آن موقع در برن زندگی می‌کنم
+@day|داستان‌های قدیمی
+N|«Es war einmal» شروع همه‌ی قصه‌های آلمانی است، یعنی «روزی روزگاری». «Das Märchen» قصه‌ی پریان است. برادران گریم قصه‌های معروفی از آلمان دارند.
+W|das Märchen|قصه‌ی پریان
+W|der König|پادشاه
+W|die Königin|ملکه
+W|die Prinzessin|شاهزاده‌خانم
+W|der Drache|اژدها
+W|der Zauber|جادو
+W|glücklich|خوشحال
+P|Es war einmal ein König|روزی روزگاری پادشاهی بود
+P|Die Prinzessin lebte im Schloss|شاهزاده‌خانم در قصر زندگی می‌کرد
+P|Und sie lebten glücklich bis ans Ende|و تا آخر عمر در خوشی زندگی کردند
+@day|حادثه و اتفاق
+N|«Passieren» یعنی اتفاق افتادن و با «sein» ساخته می‌شود: «Was ist passiert». «Der Unfall» حادثه است.
+W|passieren|اتفاق افتادن
+W|geschehen|رخ دادن
+W|das Missgeschick|بدشانسی
+W|zum Glück|خوشبختانه
+W|bedauerlicherweise|متأسفانه
+W|zufällig|اتفاقی
+W|sich ereignen|روی دادن
+P|Was ist gestern passiert|دیروز چه اتفاقی افتاد؟
+P|Zum Glück wurde niemand verletzt|خوشبختانه کسی زخمی نشد
+P|Ich habe ihn zufällig getroffen|او را اتفاقی دیدم
+@day|گفتگوی داستانی
+N|برای نقل گفته‌ها: «Er sagte, dass...» یا «Sie fragte, ob...». «Antworten» پاسخ دادن و «flüstern» نجوا کردن.
+W|nachfragen|پی‌گیری کردن
+W|erwidern|پاسخ دادن (تند)
+W|flüstern|نجوا کردن
+W|rufen|صدا زدن
+W|schreien|فریاد زدن
+W|kichern|خنده‌ی ریز کردن
+W|weinen|گریه کردن
+P|Er fragte mich ob ich Hunger hätte|او از من پرسید که گرسنه‌ام هست یا نه
+P|Sie antwortete nicht|او (زن) جواب نداد
+P|Alle lachten laut|همه بلند خندیدند
+@day|مکان و زمان در داستان
+N|برای صحنه‌پردازی: «An einem Abend»، «In der Nacht»، «Am nächsten Morgen». «Plötzlich» و «dann» جمله را به هم می‌پیوندند.
+W|eines Abends|یک شب
+W|in der Nacht|در شب
+W|am nächsten Morgen|صبح روز بعد
+W|im selben Moment|در همان لحظه
+W|kurz darauf|اندکی بعد
+W|lange her|مدت‌ها پیش
+W|vor Jahren|سال‌ها پیش
+P|Eines Abends hörte ich ein Geräusch|یک شب صدایی شنیدم
+P|Am nächsten Morgen war alles anders|صبح روز بعد همه‌چیز فرق کرده بود
+P|Kurz darauf kam die Polizei|اندکی بعد پلیس آمد
+@day|داستان خودت
+N|بسیار خوب! حالا یک داستان کوتاه از خودت بنویس: اول (zuerst)، بعد (dann)، در پایان (am Ende). تمرین روزانه همین است.
+W|das Abenteuer|ماجرا
+W|der Zufall|تصادف
+W|die Wendung|چرخش داستان
+W|der Höhepunkt|اوج
+W|der Schluss|پایان
+W|die Moral|پیام اخلاقی
+W|das Ereignis|رویداد
+P|Das war ein grosses Abenteuer|این ماجرای بزرگی بود
+P|Am Schluss lernten wir viel daraus|در پایان از آن چیزهای زیادی یاد گرفتیم
+P|Ich werde diesen Tag nie vergessen|هرگز این روز را فراموش نخواهم کرد
+@unit|31|وجه شرطی|Konjunktiv II: آرزو، ادب و فرض|💭|B1
+@day|اگر داشتم
+N|«Hätte» (اگر داشتم) و «wäre» (اگر بودم) شکل Konjunktiv II هستند: «Wenn ich Zeit hätte, würde ich reisen».
+W|ich hätte|داشتم (فرضی)
+W|ich wäre|می‌بودم (فرضی)
+W|du hättest|داشتی (فرضی)
+W|du wärst|می‌بودی (فرضی)
+W|wir hätten|داشتیم (فرضی)
+W|wir wären|می‌بودیم (فرضی)
+W|sie wären|می‌بودند (فرضی)
+P|Wenn ich Zeit hätte würde ich reisen|اگر وقت داشتم سفر می‌کردم
+P|Ich wäre gern reich|دوست داشتم ثروتمند باشم
+P|Wenn wir mehr Geld hätten kauften wir ein Haus|اگر پول بیشتری داشتیم خانه می‌خریدیم
+@day|ساخت با würde
+N|«Würde + مصدر» ساده‌ترین راه ساخت Konjunktiv II است: «Ich würde gern reisen». فقط برای «sein»، «haben» و فعل‌های وجهی از شکل خودشان استفاده کن.
+W|ich würde|می‌کردم (فرضی)
+W|du würdest|می‌کردی (فرضی)
+W|er würde|او می‌کرد (فرضی)
+W|wir würden|می‌کردیم (فرضی)
+W|ich würde kommen|می‌آمدم
+W|ich würde gehen|می‌رفتم
+W|ich würde machen|انجام می‌دادم
+P|Ich würde gern nach Japan reisen|دوست دارم به ژاپن سفر کنم
+P|An deiner Stelle würde ich nicht gehen|جای تو بودم نمی‌رفتم
+P|Würdest du mir helfen|حاضری به من کمک کنی؟
+@day|درخواست مؤدبانه
+N|«Könnten Sie ...» و «Würden Sie ...» رسمی‌ترین و مؤدبانه‌ترین شکل درخواست‌اند. «Ich hätte gern» برای سفارش در رستوران عالی است.
+W|ich nähme|می‌گرفتم (مؤدبانه)
+W|ich würde gern|دوست دارم (مؤدبانه)
+W|könnten Sie|می‌توانستید (مؤدبانه)
+W|würden Sie|ممکن است شما (مؤدبانه)
+W|dürfte ich|ممکن است من (مؤدبانه)
+W|wäre es möglich|آیا ممکن است
+W|wären Sie so nett|لطف می‌کنید
+P|Könnten Sie mir bitte helfen|ممکن است لطفاً به من کمک کنید؟
+P|Ich hätte gern einen Kaffee|یک قهوه می‌خواستم
+P|Dürfte ich das Fenster öffnen|ممکن است پنجره را باز کنم؟
+@day|توصیه
+N|برای توصیه: «Ich würde dir raten...»، «An deiner Stelle würde ich...»، «Du solltest...». «Sollte» هم شکل نرم‌تر توصیه است.
+W|ich würde raten|توصیه می‌کنم
+W|du solltest|تو باید (توصیه)
+W|an deiner Stelle|جای تو
+W|ich empfehle|پیشنهاد می‌کنم
+W|an deiner Stelle würde ich|اگر جای تو بودم
+W|der Rat|توصیه
+W|der Tipp|نکته
+P|Du solltest mehr schlafen|باید بیشتر بخوابی
+P|Ich würde dir einen Arzt empfehlen|به تو دکتر را توصیه می‌کنم
+P|Ich gebe dir einen guten Tipp|یک نکته‌ی خوب به تو می‌گویم
+@day|آرزو
+N|«Ich wünschte, ...» و «Wenn doch ...» آرزوی غیرممکن را می‌گویند: «Wenn ich doch nur Zeit hätte!». «Doch nur» حس آرزو را قوی‌تر می‌کند.
+W|ich wünschte|آرزو داشتم
+W|wenn doch|کاش
+W|doch nur|فقط ای کاش
+W|leider nicht|متأسفانه نه
+W|bedauerlich|تأسف‌بار
+W|sehnsüchtig|مشتاقانه
+W|der Wunsch|آرزو
+P|Ich wünschte ich könnte fliegen|کاش می‌توانستم پرواز کنم
+P|Wenn ich doch nur mehr Zeit hätte|کاش وقت بیشتری داشتم
+P|Es wäre schön wenn du kämst|خوب می‌شد اگر می‌آمدی
+@day|فرضیه‌ها
+N|«Was wäre, wenn...» یعنی «چه می‌شد اگر...». برای فرضیه‌های غیرواقعی استفاده می‌شود و یک نوع بازی ذهنی است.
+W|was wäre wenn|چه می‌شد اگر
+W|angenommen|فرض کنیم
+W|stell dir vor|تصور کن
+W|womöglich|شاید (ادبی)
+W|gesetzt den Fall|فرض کنید که
+W|andernfalls|وگرنه
+W|sonst|وگرنه (محاوره)
+P|Was wäre wenn wir nach Spanien zögen|چه می‌شد اگر به اسپانیا می‌رفتیم؟
+P|Stell dir vor wir gewännen im Lotto|تصور کن در لاتاری برنده شویم
+P|Angenommen du hättest eine Million|فرض کن یک میلیون داشتی
+@day|ادب و احترام
+N|«Entschuldigen Sie» برای جلب توجه یا عذرخواهی. «Verzeihung» رسمی‌تر. «Es tut mir leid» برای ابراز تأسف عمیق‌تر.
+W|Pardon|پوزش (محاوره)
+W|Verzeihung|پوزش
+W|es tut mir leid|متأسفم
+W|keine Ursache|قابل نداشت
+W|nichts zu danken|چیزی نیست
+W|ich bedauere|تأسف می‌خورم
+W|mit Verlaub|با اجازه‌ی شما
+P|Es tut mir wirklich leid|واقعاً متأسفم
+P|Entschuldigen Sie die Verspätung|دیر رسیدن را ببخشید
+P|Vielen Dank das ist sehr nett von Ihnen|بسیار ممنون این از شما خیلی لطف است
+@day|شرط‌های غیرواقعی
+N|ساختار کامل: «Wenn + Konjunktiv II, würde + مصدر». مثال: «Wenn ich reich wäre, würde ich ein Boot kaufen». در بخش «wenn» فعل به آخر می‌رود.
+W|reich|ثروتمند
+W|arm|فقیر
+W|das Boot|قایق
+W|die Million|میلیون
+W|der Lotto-Gewinn|برد لاتاری
+W|spenden|بخشش کردن
+W|die Weltreise|سفر دور دنیا
+P|Wenn ich reich wäre würde ich die Welt bereisen|اگر ثروتمند بودم دنیا را سفر می‌کردم
+P|Ich würde viel Geld spenden|پول زیادی ایثار می‌کردم
+P|Was würdest du machen wenn du frei hättest|اگر وقت آزاد داشتی چه می‌کردی؟
+@day|گذشته‌ی فرضی
+N|برای گذشته: «Wenn ich gewusst hätte, wäre ich gekommen» یعنی اگر می‌دانستم می‌آمدم. «Hätte/wäre + اسم مفعول».
+W|ich hätte gewusst|می‌دانستم (فرضی)
+W|ich wäre gekommen|می‌آمدم (فرضی)
+W|ich hätte gemacht|انجام می‌دادم (فرضی)
+W|er wäre gefahren|او می‌رفت (فرضی)
+W|wir hätten gesehen|می‌دیدیم (فرضی)
+W|leider zu spät|متأسفانه خیلی دیر
+W|verpasst|از دست رفته
+P|Wenn ich es gewusst hätte wäre ich gekommen|اگر می‌دانستم می‌آمدم
+P|Ich hätte den Zug fast verpasst|نزدیک بود قطار را از دست بدهم
+P|Wir wären gern länger geblieben|دوست داشتیم بیشتر می‌ماندیم
+@unit|32|جمله‌های وابسته|weil، dass، obwohl، damit و فعل در آخر جمله|⚡|B1
+@day|weil و denn
+N|«Weil» یعنی «چون» و فعل را به آخر می‌فرستد: «Ich bleibe zu Hause, weil ich krank bin». «Denn» هم یعنی «چون» ولی ترتیب جمله را عوض نمی‌کند.
+W|weil|چون (فعل آخر)
+W|da|از آنجا که
+W|deshalb|به همین دلیل
+W|darum|برای همین
+W|der Grund|دلیل
+W|aus diesem Grund|به این دلیل
+W|wegen|به‌خاطر
+P|Ich bleibe zu Hause weil ich krank bin|در خانه می‌مانم چون بیمارم
+P|Er kommt nicht denn er hat keine Zeit|او نمی‌آید چون وقت ندارد
+P|Wegen des Regens bleiben wir drinnen|به‌خاطر باران داخل می‌مانیم
+@day|حرف ربط dass
+N|«Dass» (با دو s) یعنی «که» و بعد از فعل‌هایی مثل «sagen، glauben، wissen، hoffen» می‌آید. فعل در آخر جمله‌ی وابسته است.
+W|dass|که
+W|ich weiss dass|می‌دانم که
+W|ich glaube dass|فکر می‌کنم که
+W|ich denke dass|گمان می‌کنم که
+W|ich finde dass|به نظرم که
+W|ich sage dass|می‌گویم که
+W|es ist wichtig dass|مهم است که
+P|Ich weiss dass er heute kommt|می‌دانم که او امروز می‌آید
+P|Ich finde dass die Stadt schön ist|به نظرم شهر زیباست
+P|Es ist wichtig dass du pünktlich bist|مهم است که وقت‌شناس باشی
+@day|حرف ربط obwohl
+N|«Obwohl» یعنی «با اینکه» و مثل «weil» فعل را به آخر می‌برد. «Trotzdem» یعنی «با این حال» و ترتیب عادی دارد.
+W|obwohl|با اینکه
+W|trotzdem|با این حال
+W|dennoch|با این همه
+W|zwar|درست است که
+W|hingegen|در مقابل
+W|indessen|در این میان
+W|jedoch|هرچند
+P|Obwohl es regnet gehen wir spazieren|با اینکه باران می‌بارد قدم می‌زنیم
+P|Er ist müde trotzdem arbeitet er weiter|او خسته است با این حال به کار ادامه می‌دهد
+P|Es ist teuer aber es ist gut|گران است ولی خوب است
+@day|damit و um zu
+N|«Damit» یعنی «تا» و فاعل جمله‌ی وابسته می‌تواند فرق کند. «Um ... zu + مصدر» وقتی فاعل یکی است: «Ich lerne Deutsch, um in Zürich zu arbeiten».
+W|damit|تا اینکه
+W|um zu|برای اینکه
+W|der Vorsatz|عزم
+W|der Zweck|منظور
+W|deswegen|از این رو
+W|so dass|به‌طوری که
+W|dafür|برای آن
+P|Ich lerne Deutsch um in der Schweiz zu arbeiten|آلمانی یاد می‌گیرم تا در سوئیس کار کنم
+P|Ich spare Geld damit wir reisen können|پول پس‌انداز می‌کنم تا بتوانیم سفر کنیم
+P|Er geht früh ins Bett um fit zu sein|او زود می‌خوابد تا سرحال باشد
+@day|حرف ربط ob
+N|«Ob» یعنی «آیا» در جمله‌ی وابسته و برای پرسش بله/نه: «Ich weiss nicht, ob er kommt». فعل به آخر می‌رود.
+W|ob|آیا (وابسته)
+W|ich weiss nicht ob|نمی‌دانم که آیا
+W|ich frage mich ob|از خودم می‌پرسم که آیا
+W|ich bin nicht sicher ob|مطمئن نیستم که آیا
+W|wissen Sie ob|می‌دانید که آیا
+W|es kommt darauf an ob|بستگی دارد که آیا
+W|ich möchte wissen ob|می‌خواهم بدانم که آیا
+P|Ich weiss nicht ob er Zeit hat|نمی‌دانم که او وقت دارد یا نه
+P|Können Sie mir sagen ob der Zug Verspätung hat|می‌توانید بگویید که آیا قطار تأخیر دارد؟
+P|Ich frage mich ob das stimmt|از خودم می‌پرسم که آیا این درست است
+@day|پرسش‌های وابسته
+N|کلمات پرسشی در جمله‌ی وابسته هم فعل را به آخر می‌فرستند: «Ich weiss nicht, wann der Zug kommt». ترتیب جمله‌ی اصلی بدون تغییر.
+W|ich weiss nicht wann|نمی‌دانم کی
+W|ich weiss nicht wo|نمی‌دانم کجا
+W|ich weiss nicht wie|نمی‌دانم چطور
+W|ich weiss nicht warum|نمی‌دانم چرا
+W|ich weiss nicht was|نمی‌دانم چه
+W|ich weiss nicht wer|نمی‌دانم چه کسی
+W|ich weiss nicht wohin|نمی‌دانم کجا (به کجا)
+P|Ich weiss nicht wann der Zug kommt|نمی‌دانم قطار کی می‌رسد
+P|Kannst du mir sagen wo das Café ist|می‌توانی بگویی کافه کجاست؟
+P|Ich verstehe nicht warum er so wütend ist|نمی‌فهمم چرا او این‌قدر عصبانی است
+@day|جمله‌ی وابسته مقدم
+N|وقتی جمله‌ی وابسته اول می‌آید، فعل جمله‌ی اصلی بلافاصله بعد از ویرگول می‌آید: «Wenn es regnet, bleibe ich zu Hause» (فعل در جایگاه اول).
+W|wenn es regnet|اگر باران ببارد
+W|weil es kalt ist|چون هوا سرد است
+W|obwohl er müde ist|با اینکه او خسته است
+W|damit alles klappt|تا همه‌چیز درست شود
+W|dass du kommst|که تو می‌آیی
+W|wie du weisst|همان‌طور که می‌دانی
+W|soweit ich weiss|تا آنجا که می‌دانم
+P|Weil es kalt ist bleibe ich zu Hause|چون هوا سرد است در خانه می‌مانم
+P|Obwohl er müde ist arbeitet er weiter|با اینکه او خسته است به کارش ادامه می‌دهد
+P|Wenn du Zeit hast komm doch vorbei|اگر وقت داری سر بزن
+@day|فعل‌های جداشدنی در جمله‌ی وابسته
+N|در جمله‌ی وابسته فعل جداشدنی دوباره یکی می‌شود: «..., weil er früh aufsteht». «Aufstehen» در جمله‌ی عادی «Er steht auf» است.
+W|weil er aufsteht|چون او بیدار می‌شود
+W|weil ich einkaufe|چون خرید می‌کنم
+W|dass wir ankommen|که ما می‌رسیم
+W|obwohl sie anruft|با اینکه او (زن) تلفن می‌کند
+W|damit du mitkommst|تا تو همراه بیایی
+W|wenn er zurückkommt|وقتی او برمی‌گردد
+W|dass ihr abfahrt|که شما حرکت می‌کنید
+P|Ich bin müde weil ich früh aufstehe|خسته‌ام چون زود بیدار می‌شوم
+P|Ich hoffe dass du bald zurückkommst|امیدوارم زود برگردی
+P|Sie ruft an damit wir nicht warten|او (زن) تلفن می‌زند که منتظر نمانیم
+@day|وابسته با فعل وجهی
+N|در جمله‌ی وابسته با فعل وجهی، فعل وجهی آخر از همه می‌آید: «..., weil ich arbeiten muss». ترتیب: مصدر + فعل وجهی.
+W|weil ich arbeiten muss|چون باید کار کنم
+W|dass er kommen kann|که او می‌تواند بیاید
+W|obwohl wir lernen müssen|با اینکه باید یاد بگیریم
+W|weil sie nicht gehen darf|چون او (زن) اجازه‌ی رفتن ندارد
+W|dass ich helfen will|که می‌خواهم کمک کنم
+W|damit wir reden können|تا بتوانیم صحبت کنیم
+W|wenn du mitkommen willst|اگر می‌خواهی همراه بیایی
+P|Ich bleibe weil ich noch arbeiten muss|می‌مانم چون هنوز باید کار کنم
+P|Ich weiss dass du mir helfen kannst|می‌دانم که می‌توانی به من کمک کنی
+P|Sie ist traurig weil sie nicht kommen darf|او (زن) غمگین است چون اجازه‌ی آمدن ندارد
+@unit|33|جمله‌های موصولی|ضمیر موصولی، zu + مصدر و ترکیب جمله|🔗|B1
+@day|ضمیر موصولی فاعلی
+N|ضمیر موصولی (Relativpronomen) جنس و تعداد را از اسم قبلی می‌گیرد: «der Mann, der dort steht». «Der» برای مذکر، «die» مؤنث، «das» خنثی.
+W|der Mann der|مردی که
+W|die Frau die|زنی که
+W|das Kind das|کودکی که
+W|die Leute die|مردمی که
+W|das Haus das|خانه‌ای که
+W|der Zug der|قطاری که
+W|die Stadt die|شهری که
+P|Der Mann der dort steht ist mein Lehrer|مردی که آنجا ایستاده معلم من است
+P|Das ist die Frau die ich kenne|این زنی است که می‌شناسم
+P|Das Haus das ich suche ist rot|خانه‌ای که دنبالش هستم قرمز است
+@day|ضمیر موصولی مفعولی
+N|در حالت مفعولی فقط مذکر عوض می‌شود: «den». «Der Mann, den ich sehe». مؤنث و خنثی مثل قبل: die و das.
+W|den ich sehe|که می‌بینم (مذکر)
+W|den ich kenne|که می‌شناسم (مذکر)
+W|den wir brauchen|که نیاز داریم (مذکر)
+W|die ich mag|که دوست دارم (مؤنث)
+W|das ich lese|که می‌خوانم (خنثی)
+W|die ich kaufe|که می‌خرم (جمع)
+W|das ich suche|که دنبالش هستم
+P|Das ist der Film den ich gestern gesehen habe|این فیلمی است که دیروز دیدم
+P|Die Tasche die ich kaufte war teuer|کیفی که خریدم گران بود
+P|Das Buch das ich lese ist spannend|کتابی که می‌خوانم جذاب است
+@day|ضمیر موصولی رایی
+N|در Dativ: «dem» (مذکر و خنثی)، «der» (مؤنث)، «denen» (جمع). «Die Frau, der ich helfe». «Der Mann, dem das Auto gehört».
+W|dem ich helfe|که کمکش می‌کنم (مذکر)
+W|der ich helfe|که کمکش می‌کنم (مؤنث)
+W|denen ich danke|که از آن‌ها تشکر می‌کنم
+W|dem das Auto gehört|که ماشین مال اوست
+W|mit dem ich spreche|که با او صحبت می‌کنم
+W|mit der ich arbeite|که با او (زن) کار می‌کنم
+W|bei dem ich wohne|که نزد او زندگی می‌کنم
+P|Das ist der Mann dem das Haus gehört|این مردی است که خانه مال اوست
+P|Die Frau mit der ich arbeite ist nett|زنی که با او کار می‌کنم مهربان است
+P|Das sind die Freunde denen ich helfe|این‌ها دوستانی هستند که به آن‌ها کمک می‌کنم
+@day|موصولی با حرف اضافه
+N|حرف اضافه قبل از ضمیر موصولی می‌آید: «Das ist die Stadt, in der ich wohne». حرف اضافه حالتی را که ضمیر می‌گیرد، تعیین می‌کند.
+W|in der ich wohne|که در آن زندگی می‌کنم
+W|auf den ich warte|که منتظرش هستم
+W|an die ich denke|که به او فکر می‌کنم
+W|von dem ich spreche|که درباره‌اش صحبت می‌کنم
+W|für den ich arbeite|که برایش کار می‌کنم
+W|über das ich lache|که به آن می‌خندم
+W|durch den wir fahren|که از آن عبور می‌کنیم
+P|Das ist die Stadt in der ich wohne|این شهری است که در آن زندگی می‌کنم
+P|Der Zug auf den ich warte hat Verspätung|قطاری که منتظرش هستم تأخیر دارد
+P|Das ist der Chef für den ich arbeite|این رئیسی است که برایش کار می‌کنم
+@day|مصدر با zu
+N|«Zu + مصدر» بعد از بسیاری از فعل‌ها و صفت‌ها: «Ich versuche, Deutsch zu lernen». با فعل جداشدنی zu وسط می‌آید: «aufzustehen».
+W|zu lernen|یاد گرفتن
+W|zu arbeiten|کار کردن
+W|zu schlafen|خوابیدن
+W|aufzustehen|بیدار شدن
+W|anzurufen|تلفن زدن
+W|mitzukommen|همراه آمدن
+W|einzukaufen|خرید کردن
+P|Ich versuche jeden Tag Deutsch zu lernen|هر روز تلاش می‌کنم آلمانی یاد بگیرم
+P|Es ist schwer früh aufzustehen|بیدار شدن زود سخت است
+P|Vergiss nicht mich anzurufen|فراموش نکن به من زنگ بزنی
+@day|فعل‌های با zu
+N|بعد از «anfangen، aufhören، versuchen، vergessen، beginnen، Lust haben، Zeit haben» همیشه zu + مصدر می‌آید.
+W|anfangen|شروع کردن
+W|aufhören|دست کشیدن
+W|versuchen|سعی کردن
+W|vergessen|فراموش کردن
+W|beginnen|آغاز کردن
+W|Spass machen|لذت‌بخش بودن
+W|wichtig sein|مهم بودن
+P|Ich fange an Gitarre zu spielen|شروع می‌کنم به گیتار زدن
+P|Er hört auf zu rauchen|او سیگار را ترک می‌کند
+P|Es macht Spass Neues zu lernen|یاد گرفتن چیزهای تازه لذت‌بخش است
+@day|um zu و ohne zu
+N|«Um ... zu» یعنی «برای»، «ohne ... zu» یعنی «بدون اینکه»، «statt ... zu» یعنی «به‌جای اینکه». هر کدام یک مصدر با zu می‌گیرند.
+W|um zu helfen|برای کمک کردن
+W|ohne zu fragen|بدون پرسیدن
+W|statt zu schlafen|به‌جای خوابیدن
+W|ohne ein Wort zu sagen|بدون گفتن حرفی
+W|um Geld zu sparen|برای پس‌انداز پول
+W|statt zu arbeiten|به‌جای کار کردن
+W|um pünktlich zu sein|برای وقت‌شناس بودن
+P|Er ging weg ohne ein Wort zu sagen|او رفت بدون اینکه کلمه‌ای بگوید
+P|Ich nehme das Velo um Geld zu sparen|دوچرخه می‌گیرم تا پول پس‌انداز کنم
+P|Statt zu lernen schaut er fern|به‌جای درس خواندن تلویزیون تماشا می‌کند
+@day|قید ضمیری
+N|«Darauf، davon، dafür، damit، daran» جایگزین «حرف اضافه + چیز» می‌شوند: «Ich warte auf den Bus ← Ich warte darauf».
+W|darauf|بر آن
+W|davon|از آن
+W|dagegen|در برابر آن
+W|dabei|در آن حین
+W|daran|به آن
+W|darüber|درباره‌ی آن
+W|darin|در آن
+P|Ich freue mich darauf|من مشتاق آن هستم
+P|Wir sprechen morgen darüber|فردا درباره‌ی آن صحبت می‌کنیم
+P|Daran habe ich nicht gedacht|به آن فکر نکرده بودم
+@day|ترکیب جمله‌ها
+N|با موصولی‌ها و zu می‌توانی جمله‌ها را ترکیب کنی: «Das ist das Buch, das ich dir empfehlen wollte, um besser zu lernen». تمرین کن!
+W|überdies|افزون بر این
+W|ausserdem noch|به‌علاوه
+W|ebenfalls|همچنین
+W|sowohl als auch|هم ... هم
+W|weder noch|نه ... نه
+W|entweder oder|یا ... یا
+W|nicht nur sondern auch|نه‌تنها بلکه
+P|Er spricht sowohl Deutsch als auch Englisch|او هم آلمانی هم انگلیسی صحبت می‌کند
+P|Ich trinke weder Kaffee noch Tee|من نه قهوه می‌خورم نه چای
+P|Entweder gehen wir ins Kino oder wir bleiben hier|یا به سینما می‌رویم یا اینجا می‌مانیم
+@unit|34|نظر و بحث|نظر دادن، موافقت، مخالفت و استدلال|🗣|B1
+@day|نظر دادن
+N|برای نظر: «Meiner Meinung nach»، «Ich bin der Ansicht, dass»، «Ich finde, dass». «Meiner Meinung nach» (به نظر من) رسمی و رایج است.
+W|meiner Meinung nach|به نظر من
+W|ich bin der Meinung|من بر این عقیده‌ام
+W|aus meiner Sicht|از دید من
+W|ich bin überzeugt|مطمئن هستم
+W|ich halte es für|من آن را ... می‌دانم
+W|mir scheint|به نظرم می‌رسد
+W|persönlich|شخصاً
+P|Meiner Meinung nach ist das richtig|به نظر من این درست است
+P|Ich bin der Meinung dass wir mehr sparen sollten|من معتقدم باید بیشتر پس‌انداز کنیم
+P|Aus meiner Sicht ist das ein Fehler|از دید من این اشتباه است
+@day|موافقت
+N|برای موافقت: «Da stimme ich dir zu»، «Genau»، «Das sehe ich auch so». «Zustimmen» جداشدنی است و با Dativ می‌آید: «Ich stimme dir zu».
+W|zustimmen|موافقت کردن
+W|das sehe ich auch so|من هم همین‌طور فکر می‌کنم
+W|exakt|درست
+W|da hast du recht|حق با توست
+W|einverstanden|موافقم
+W|selbstverständlich|بدیهی است
+W|ohne Zweifel|بی‌گمان
+P|Da stimme ich dir völlig zu|در آن کاملاً با تو موافقم
+P|Das sehe ich genauso|من هم دقیقاً همین‌طور می‌بینم
+P|Ja genau das meine ich auch|بله دقیقاً من هم همین را می‌گویم
+@day|مخالفت
+N|برای مخالفت مؤدبانه: «Da bin ich anderer Meinung»، «Das sehe ich anders». لحن نرم: «Ich verstehe dich aber...».
+W|widersprechen|مخالفت کردن
+W|ich bin anderer Meinung|نظر دیگری دارم
+W|das sehe ich anders|من این را متفاوت می‌بینم
+W|ich bin dagegen|من مخالفم
+W|keineswegs|به‌هیچ‌وجه
+W|im Gegenteil|برعکس
+W|das stimmt nicht|این درست نیست
+P|Da bin ich leider anderer Meinung|متأسفانه من نظر دیگری دارم
+P|Das sehe ich ganz anders|من این را کاملاً متفاوت می‌بینم
+P|Im Gegenteil es ist viel schwieriger|برعکس خیلی سخت‌تر است
+@day|پیوندهای استدلال
+N|«Einerseits ... andererseits» یعنی «از یک طرف ... از طرف دیگر». «Ausserdem» یعنی «به‌علاوه» و «allerdings» یعنی «ولی».
+W|einerseits|از یک طرف
+W|andererseits|از طرف دیگر
+W|allerdings|البته ولی
+W|zudem|به‌علاوه‌ی آن
+W|erstens|اول اینکه
+W|zweitens|دوم اینکه
+W|abschliessend|در پایان
+P|Einerseits ist es teuer andererseits ist es gut|از یک طرف گران است و از طرف دیگر خوب است
+P|Erstens habe ich keine Zeit zweitens habe ich kein Geld|اول اینکه وقت ندارم دوم اینکه پول ندارم
+P|Allerdings muss ich noch nachdenken|البته هنوز باید فکر کنم
+@day|دلیل و نتیجه
+N|«Deshalb» یعنی «به همین دلیل» و نتیجه را می‌گوید. «Folglich» رسمی‌تر. «Daher» هم «از این رو». فعل بعد از آن‌ها بلافاصله می‌آید.
+W|folglich|در نتیجه
+W|daher|از این رو
+W|somit|بدین ترتیب
+W|infolgedessen|به‌تبع آن
+W|aufgrund|بر اساس
+W|dank|به‌لطف
+W|angesichts|با توجه به
+P|Es regnete daher blieben wir zu Hause|باران می‌بارید از این رو در خانه ماندیم
+P|Dank deiner Hilfe habe ich es geschafft|به‌لطف کمک تو موفق شدم
+P|Aufgrund der Situation müssen wir warten|به‌خاطر وضعیت باید صبر کنیم
+@day|مثال و توضیح
+N|«Zum Beispiel» برای مثال. «Das heisst» یعنی «یعنی». «Mit anderen Worten» یعنی «به عبارت دیگر». این‌ها در بحث خیلی کاربرد دارند.
+W|zum Beispiel|برای مثال
+W|das heisst|یعنی
+W|mit anderen Worten|به عبارت دیگر
+W|beispielsweise|به‌طور مثال
+W|nämlich|یعنی (توضیحی)
+W|genauer gesagt|دقیق‌تر بگویم
+W|vor allem|به‌ویژه
+P|Viele Länder zum Beispiel die Schweiz sind teuer|بسیاری از کشورها مثلاً سوئیس گران هستند
+P|Das heisst wir müssen sparen|یعنی باید صرفه‌جویی کنیم
+P|Es gibt viele Gründe vor allem das Geld|دلایل زیادی هست به‌ویژه پول
+@day|پیشنهاد و راه‌حل
+N|«Vorschlag» یعنی پیشنهاد و «Lösung» راه‌حل. «Ich schlage vor, dass...» یعنی «پیشنهاد می‌کنم که...». «Ein Kompromiss» یعنی سازش.
+W|der Vorschlag|پیشنهاد
+W|die Lösung|راه‌حل
+W|der Kompromiss|سازش
+W|das Problem|مشکل
+W|die Alternative|جایگزین
+W|die Entscheidung|تصمیم
+W|ich schlage vor|پیشنهاد می‌کنم
+P|Ich habe einen guten Vorschlag|من یک پیشنهاد خوب دارم
+P|Wir müssen einen Kompromiss finden|باید سازشی پیدا کنیم
+P|Das ist eine gute Lösung für alle|این راه‌حل خوبی برای همه است
+@day|مناظره
+N|«Das Argument» دلیل و برهان است. «Die Debatte» مناظره. «Überzeugen» یعنی قانع کردن. «Widerlegen» یعنی رد کردن یک دلیل.
+W|das Argument|استدلال
+W|die Debatte|مناظره
+W|überzeugen|قانع کردن
+W|widerlegen|رد کردن (برهان)
+W|die These|فرضیه
+W|der Beweis|دلیل اثبات‌کننده
+W|die Behauptung|ادعا
+P|Dein Argument überzeugt mich nicht|استدلال تو مرا قانع نمی‌کند
+P|Die Debatte war sehr lebhaft|مناظره بسیار پرشور بود
+P|Das ist nur eine Behauptung|این فقط یک ادعاست
+@day|بحث مؤدبانه
+N|برای قطع کردن مؤدبانه: «Darf ich kurz etwas sagen». «Ausreden lassen» یعنی بگذار حرفش را تمام کند. در سوئیس بحث آرام و منطقی مهم است.
+W|ausreden lassen|اجازه‌ی تمام کردن دادن
+W|unterbrechen|حرف را قطع کردن
+W|zuhören|گوش دادن
+W|respektieren|احترام گذاشتن
+W|sachlich|منطقی
+W|höflich|مؤدب
+W|ruhig bleiben|آرام ماندن
+P|Darf ich kurz etwas sagen|اجازه هست کوتاه چیزی بگویم؟
+P|Bitte lass mich ausreden|لطفاً بگذار حرفم را تمام کنم
+P|Bleiben wir bitte sachlich|لطفاً منطقی بمانیم
+@unit|35|اخبار و جامعه|رسانه، سیاست سوئیس، اقتصاد و جمله‌ی مجهول|📰|B1
+@day|رسانه‌ها
+N|«Die Zeitung» روزنامه، «die Nachrichten» اخبار (همیشه جمع)، «die Tagesschau» برنامه‌ی خبری رایج. در سوئیس «SRF» تلویزیون و رادیوی عمومی آلمانی‌زبان است.
+W|die Zeitung|روزنامه
+W|die Nachrichten|اخبار
+W|die Schlagzeile|تیتر
+W|der Journalist|روزنامه‌نگار
+W|die Presse|مطبوعات
+W|das Fernsehen|تلویزیون
+W|das Radio|رادیو
+P|Ich lese jeden Morgen die Zeitung|هر صبح روزنامه می‌خوانم
+P|Die Nachrichten laufen um acht Uhr|اخبار ساعت هشت پخش می‌شود
+P|Die Schlagzeile war überraschend|تیتر غافلگیرکننده بود
+@day|خواندن خبر
+N|«Der Artikel» مقاله، «die Meldung» خبر کوتاه، «der Kommentar» تفسیر. «Berichten über» یعنی گزارش دادن درباره‌ی چیزی.
+W|der Leitartikel|سرمقاله
+W|die Meldung|خبر کوتاه
+W|berichten|گزارش دادن
+W|veröffentlichen|منتشر کردن
+W|aktuell|به‌روز
+W|die Quelle|منبع
+W|glaubwürdig|معتبر
+P|Die Zeitung berichtet über die Wahl|روزنامه درباره‌ی انتخابات گزارش می‌دهد
+P|Diese Quelle ist nicht glaubwürdig|این منبع معتبر نیست
+P|Der Artikel erscheint morgen|مقاله فردا منتشر می‌شود
+@day|دموکراسی سوئیسی
+N|سوئیس «direkte Demokratie» دارد: مردم چند بار در سال در «Volksabstimmung» رأی می‌دهند. «Die Initiative» پیشنهاد مردمی و «das Referendum» رأی‌گیری درباره‌ی قانون.
+W|die Volksabstimmung|همه‌پرسی
+W|die Initiative|ابتکار مردمی
+W|das Referendum|رفراندوم
+W|die Wahl|انتخابات
+W|abstimmen|رأی دادن
+W|der Stimmzettel|برگه‌ی رأی
+W|die Mehrheit|اکثریت
+P|In der Schweiz stimmt das Volk oft ab|در سوئیس مردم اغلب رأی می‌دهند
+P|Die Mehrheit hat Ja gesagt|اکثریت بله گفتند
+P|Heute ist Abstimmungssonntag|امروز یکشنبه‌ی رأی‌گیری است
+@day|ساختار سیاسی
+N|سوئیس ۲۶ «Kanton» (ایالت) دارد. هر «Gemeinde» (شهرداری) هم خودمختاری دارد. «Der Bundesrat» دولت فدرال با هفت عضو است.
+W|der Bundesstaat|ایالت فدرال
+W|das Gemeindehaus|ساختمان شهرداری
+W|der Bundesrat|شورای فدرال
+W|das Parlament|پارلمان
+W|die Regierung|دولت
+W|der Bund|فدراسیون
+W|das Gesetz|قانون
+P|Die Schweiz hat sechsundzwanzig Kantone|سوئیس بیست‌وشش ایالت دارد
+P|Die Gemeinde entscheidet über die Steuern|شهرداری درباره‌ی مالیات تصمیم می‌گیرد
+P|Der Bundesrat besteht aus sieben Mitgliedern|شورای فدرال از هفت عضو تشکیل شده است
+@day|مجهول حال
+N|مجهول (Passiv) = werden + اسم مفعول: «Das Haus wird gebaut». فاعل مهم نیست و اهمیت با خود کار است.
+W|es wird gebaut|ساخته می‌شود
+W|es wird gemacht|انجام می‌شود
+W|es wird gesagt|گفته می‌شود
+W|es wird gelesen|خوانده می‌شود
+W|es wird gesucht|جست‌وجو می‌شود
+W|hier wird geraucht|اینجا سیگار کشیده می‌شود
+W|Deutsch wird gesprochen|آلمانی صحبت می‌شود
+P|In der Schweiz wird viel Käse gegessen|در سوئیس پنیر زیاد خورده می‌شود
+P|Hier wird nicht geraucht|اینجا سیگار کشیده نمی‌شود
+P|Das Auto wird repariert|ماشین تعمیر می‌شود
+@day|مجهول گذشته
+N|مجهول گذشته = wurde + اسم مفعول: «Das Haus wurde gebaut». برای گزارش‌ها و داستان‌ها در گذشته.
+W|es wurde gebaut|ساخته شد
+W|es wurde gefunden|پیدا شد
+W|es wurde gesagt|گفته شد
+W|er wurde gewählt|او انتخاب شد
+W|sie wurden eingeladen|آن‌ها دعوت شدند
+W|das Gesetz wurde geändert|قانون تغییر کرد
+W|der Brief wurde geschrieben|نامه نوشته شد
+P|Die Brücke wurde im Jahr zweitausend gebaut|پل در سال دو هزار ساخته شد
+P|Der Dieb wurde gestern verhaftet|دزد دیروز دستگیر شد
+P|Das Gesetz wurde geändert|قانون تغییر داده شد
+@day|اقتصاد
+N|«Die Wirtschaft» اقتصاد، «der Markt» بازار، «die Inflation» تورم. سوئیس بانک‌ها، ساعت‌سازی و داروسازی معروف است.
+W|die Konjunktur|رونق اقتصادی
+W|die Börse|بورس
+W|die Inflation|تورم
+W|die Zentralbank|بانک مرکزی
+W|der Wechselkurs|نرخ ارز
+W|die Steuer|مالیات
+W|der Export|صادرات
+P|Die Schweizer Wirtschaft ist stark|اقتصاد سوئیس قوی است
+P|Die Preise steigen seit Monaten|قیمت‌ها از ماه‌ها پیش بالا می‌روند
+P|Die Schweiz exportiert Uhren und Medikamente|سوئیس ساعت و دارو صادر می‌کند
+@day|جامعه
+N|«Die Gesellschaft» یعنی جامعه. «Die Integration» ادغام اجتماعی و در سوئیس موضوع مهمی است. «Der Ausländer» خارجی و «der Schweizer» سوئیسی.
+W|die Gesellschaft|جامعه
+W|die Integration|ادغام
+W|die Gleichberechtigung|برابری حقوق
+W|die Minderheit|اقلیت
+W|der Zuwanderer|مهاجر تازه‌وارد
+W|die Staatsbürgerschaft|تابعیت
+W|die Herausforderung|چالش
+P|Die Integration braucht Zeit|ادغام اجتماعی به زمان نیاز دارد
+P|Viele Menschen aus verschiedenen Ländern leben hier|بسیاری از مردم از کشورهای مختلف اینجا زندگی می‌کنند
+P|Gleichberechtigung ist ein wichtiges Thema|برابری حقوق موضوع مهمی است
+@day|شغل و بیکاری
+N|«Die Arbeitslosigkeit» بیکاری. در سوئیس نرخ بیکاری پایین است. «Der Arbeitsmarkt» بازار کار و «die Stelle» جایگاه شغلی.
+W|die Erwerbslosigkeit|بی‌کاری (رسمی)
+W|der Arbeitsmarkt|بازار کار
+W|der Mindestlohn|حداقل دستمزد
+W|die Gewerkschaft|اتحادیه‌ی کارگری
+W|der Arbeitskampf|مبارزه‌ی کارگری
+W|die Rente|بازنشستگی
+W|die Krise|بحران
+P|Die Arbeitslosigkeit ist in der Schweiz niedrig|بیکاری در سوئیس پایین است
+P|Die Arbeiter streiken für höhere Löhne|کارگران برای دستمزد بالاتر اعتصاب می‌کنند
+P|Mit sechsundsechzig geht man in Rente|در شصت‌وشش‌سالگی بازنشسته می‌شوند
+@unit|36|محیط‌زیست و شهر|اقلیم، بازیافت و مشکلات شهر|🌍|B1
+@day|محیط‌زیست
+N|«Die Umwelt» محیط‌زیست و «der Umweltschutz» حفاظت از محیط است. سوئیسی‌ها به طبیعت و کوه‌ها بسیار اهمیت می‌دهند.
+W|die Umwelt|محیط‌زیست
+W|der Umweltschutz|حفاظت از محیط
+W|die Natur|طبیعت
+W|die Verschmutzung|آلودگی
+W|schützen|محافظت کردن
+W|die Luft|هوا
+W|sauber|پاکیزه
+P|Der Umweltschutz ist uns wichtig|حفاظت از محیط‌زیست برای ما مهم است
+P|Die Luft in den Bergen ist sehr sauber|هوای کوهستان بسیار پاکیزه است
+P|Wir müssen die Natur schützen|باید از طبیعت محافظت کنیم
+@day|تغییرات اقلیمی
+N|«Der Klimawandel» تغییر اقلیم و «die Erwärmung» گرم شدن. یخچال‌های سوئیس در حال آب شدن‌اند و این موضوع در رسانه‌ها زیاد مطرح است.
+W|der Klimawandel|تغییر اقلیم
+W|die Erwärmung|گرم شدن
+W|das Eis|یخ
+W|schmelzen|آب شدن
+W|die Dürre|خشکسالی
+W|die Überschwemmung|آب‌گرفتگی
+W|der Meeresspiegel|سطح دریا
+P|Die Gletscher schmelzen immer schneller|یخچال‌ها هرچه سریع‌تر آب می‌شوند
+P|Der Klimawandel ist ein grosses Problem|تغییر اقلیم مشکل بزرگی است
+P|Letzten Sommer gab es eine lange Dürre|تابستان گذشته خشکسالی درازی بود
+@day|انرژی
+N|«Die Energie» انرژی، «erneuerbar» تجدیدپذیر. در سوئیس برق بیشتر از آب (Wasserkraft) تولید می‌شود. «Die Solaranlage» نیروگاه خورشیدی.
+W|die Energie|انرژی
+W|die Wasserkraft|برق‌آبی
+W|die Sonnenenergie|انرژی خورشیدی
+W|erneuerbar|تجدیدپذیر
+W|der Strom|برق
+W|die Solaranlage|پنل خورشیدی
+W|das Kraftwerk|نیروگاه
+P|Die Schweiz nutzt viel Wasserkraft|سوئیس از برق‌آبی زیاد استفاده می‌کند
+P|Auf dem Dach haben wir eine Solaranlage|روی پشت‌بام پنل خورشیدی داریم
+P|Erneuerbare Energien sind die Zukunft|انرژی‌های تجدیدپذیر آینده‌اند
+@day|بازیافت
+N|بازیافت در سوئیس بسیار جدی است. «Der Müll» زباله، «das Recycling» بازیافت. «Der Güsel» یعنی زباله در گویش سوئیسی.
+W|der Müll|زباله
+W|das Recycling|بازیافت
+W|das Altglas|شیشه‌ی کهنه
+W|das Altpapier|کاغذ باطله
+W|der Abfallsack|کیسه‌ی زباله‌ی رسمی
+W|die Mülltrennung|تفکیک زباله
+W|die Deponie|محل دفن زباله
+P|In der Schweiz trennt man den Müll genau|در سوئیس زباله را دقیق تفکیک می‌کنند
+P|Das Altglas bringe ich zum Container|شیشه‌ی کهنه را به کانتینر می‌برم
+P|Für den Müll braucht man spezielle Säcke|برای زباله به کیسه‌ی مخصوص نیاز دارند
+@day|حمل‌ونقل سبز
+N|«Der öffentliche Verkehr» حمل‌ونقل عمومی. سوئیس شبکه‌ی عالی قطار و اتوبوس دارد و بسیاری از مردم ماشین ندارند. «Das Generalabonnement» (GA) بلیط سالانه‌ی کل کشور است.
+W|der öffentliche Verkehr|حمل‌ونقل عمومی
+W|das Abonnement|اشتراک
+W|die Mehrfahrtenkarte|کارت چندسفره
+W|das Elektroauto|ماشین برقی
+W|das E-Bike|دوچرخه‌ی برقی
+W|der Radweg|مسیر دوچرخه
+W|die Strassenbahn|تراموا
+P|Viele Schweizer haben kein Auto|بسیاری از سوئیسی‌ها ماشین ندارند
+P|Mit dem Generalabonnement fährt man überall|با GA همه‌جا می‌شود رفت
+P|Das Elektroauto wird immer beliebter|ماشین برقی هرچه محبوب‌تر می‌شود
+@day|مشکلات شهر
+N|«Der Lärm» سروصدا، «der Stau» ترافیک و «die Wohnungsnot» کمبود مسکن. در شهرهای بزرگ سوئیس مسکن بسیار گران است.
+W|der Lärm|سروصدا
+W|die Rushhour|ساعت شلوغی
+W|die Wohnungsnot|کمبود مسکن
+W|der Mietzins|اجاره‌بها
+W|die Kriminalität|جرم
+W|die Armut|فقر
+W|die Obdachlosigkeit|بی‌خانمانی
+P|In Zürich sind die Mieten sehr hoch|در زوریخ اجاره‌ها خیلی بالاست
+P|Der Lärm in der Stadt stört mich|سروصدای شهر مزاحم من است
+P|Im Stau stehe ich jeden Morgen|هر صبح در ترافیک می‌مانم
+@day|زندگی در شهر یا روستا
+N|«Auf dem Land» در روستا و «in der Stadt» در شهر. «Die Ruhe» آرامش روستا و «das Angebot» امکانات شهر.
+W|das Bauernhaus|خانه‌ی روستایی
+W|die Grossstadt|کلان‌شهر
+W|die Auswahl|گزینه‌ها
+W|der Vorteil|مزیت
+W|der Nachteil|عیب
+W|das Panorama|دورنما
+W|der Bauer|کشاورز
+P|Auf dem Land ist es ruhig|در روستا آرام است
+P|In der Stadt gibt es viele Angebote|در شهر امکانات زیادی هست
+P|Der Vorteil ist die Nähe zur Natur|مزیت آن نزدیکی به طبیعت است
+@day|کارهای شخصی برای محیط
+N|هر کس می‌تواند کمک کند: «Wasser sparen»، «Strom sparen»، «den Müll trennen». «Nachhaltig» یعنی پایدار.
+W|sparen|صرفه‌جویی کردن
+W|verbrauchen|مصرف کردن
+W|nachhaltig|پایدار
+W|wiederverwenden|دوباره استفاده کردن
+W|vermeiden|اجتناب کردن
+W|der Verbrauch|مصرف
+W|der Fussabdruck|ردپا
+P|Ich versuche Wasser zu sparen|سعی می‌کنم آب صرفه‌جویی کنم
+P|Wir leben möglichst nachhaltig|ما تا حد امکان پایدار زندگی می‌کنیم
+P|Plastik sollte man vermeiden|باید از پلاستیک پرهیز کرد
+@day|اقدام اجتماعی
+N|«Die Demonstration» تظاهرات، «die Petition» طومار، «sich engagieren» فعالانه همکاری کردن. سوئیسی‌ها با رأی دادن هم مؤثر هستند.
+W|die Demonstration|تظاهرات
+W|die Petition|طومار
+W|sich engagieren|فعال بودن
+W|der Freiwillige|داوطلب
+W|Geld sammeln|پول جمع کردن
+W|unterzeichnen|امضا کردن (رسمی)
+W|die Organisation|سازمان
+P|Ich habe die Petition unterschrieben|من طومار را امضا کرده‌ام
+P|Viele Freiwillige helfen bei der Aktion|بسیاری از داوطلبان در این اقدام کمک می‌کنند
+P|Wir engagieren uns für saubere Seen|ما برای دریاچه‌های پاک فعالیت می‌کنیم
+@unit|37|احساسات و روابط|حس‌ها، دوستی، عشق و فعل‌های بازتابی|❤|B1
+@day|احساسات مثبت
+N|«Sich freuen» یعنی خوشحال بودن و بازتابی است. «Ich freue mich auf...» یعنی مشتاق چیزی در آینده‌ام و «ich freue mich über...» یعنی از چیزی که شده شادم.
+W|sich freuen|شاد بودن
+W|beglückt|شادمان
+W|zufrieden|راضی
+W|begeistert|مشتاق
+W|dankbar|سپاسگزار
+W|stolz|مفتخر
+W|erleichtert|آسوده
+P|Ich freue mich auf den Urlaub|من مشتاق تعطیلاتم
+P|Ich bin sehr stolz auf dich|من به تو خیلی افتخار می‌کنم
+P|Wir sind mit dem Ergebnis zufrieden|ما از نتیجه راضی هستیم
+@day|احساسات منفی
+N|«Sich ärgern über» یعنی عصبانی شدن از چیزی. «Sich Sorgen machen» یعنی نگران بودن. «Enttäuscht sein» یعنی دلسرد شدن.
+W|traurig|غمگین
+W|wütend|عصبانی
+W|enttäuscht|ناامید
+W|besorgt|نگران
+W|nervös|عصبی
+W|einsam|تنها
+W|eifersüchtig|حسود
+P|Ich ärgere mich über den Lärm|از سروصدا عصبانی می‌شوم
+P|Sie ist enttäuscht von dem Ergebnis|او (زن) از نتیجه ناامید است
+P|Ich mache mir Sorgen um dich|برایت نگران هستم
+@day|فعل‌های بازتابی
+N|فعل بازتابی یک ضمیر بازتابی دارد: mich، dich، sich، uns، euch. «Ich wasche mich» یعنی خودم را می‌شویم.
+W|sich verirren|گم شدن
+W|sich erholen|بازیابی کردن
+W|sich erinnern|به یاد آوردن
+W|sich beruhigen|آرام شدن
+W|sich setzen|نشستن
+W|sich verabreden|قرار گذاشتن
+W|sich verabschieden|خداحافظی کردن
+P|Ich muss mich beeilen|باید عجله کنم
+P|Entspann dich ein bisschen|کمی آرام بگیر
+P|Wir treffen uns um acht Uhr|ساعت هشت همدیگر را می‌بینیم
+@day|دوستی
+N|«Der Freund» دوست پسر یا دوست مرد و «die Freundin» دوست دختر یا دوست زن. «Der beste Freund» بهترین دوست. «Befreundet sein» یعنی با هم دوست بودن.
+W|der Gefährte|همراه
+W|die Kameradin|رفیق (زن)
+W|der beste Freund|بهترین دوست
+W|die Verbundenheit|پیوند
+W|vertrauen|اعتماد کردن
+W|befreundet sein|دوست بودن
+W|der Kontakt|ارتباط
+P|Er ist mein bester Freund|او بهترین دوست من است
+P|Echte Freundschaft ist selten|دوستی واقعی کمیاب است
+P|Wir haben seit Jahren Kontakt|سال‌هاست با هم در ارتباطیم
+@day|عشق و ازدواج
+N|«Verliebt sein» یعنی عاشق بودن. «Der Partner» همسر یا شریک زندگی. در سوئیس خیلی‌ها پیش از ازدواج با هم زندگی می‌کنند.
+W|verliebt|عاشق
+W|die Zuneigung|محبت
+W|der Partner|شریک زندگی
+W|die Hochzeit|عروسی
+W|verlobt|نامزد
+W|das Paar|زوج
+W|die Partnerschaft|زندگی مشترک
+P|Sie sind seit zwei Jahren ein Paar|آن‌ها دو سال است که زوج هستند
+P|Die Hochzeit findet im Mai statt|عروسی در ماه مه برگزار می‌شود
+P|Eine gute Beziehung braucht Vertrauen|رابطه‌ی خوب به اعتماد نیاز دارد
+@day|اختلاف و آشتی
+N|«Der Streit» دعوا و «die Versöhnung» آشتی. «Sich entschuldigen» یعنی عذرخواهی کردن. «Verzeihen» یعنی بخشیدن.
+W|der Streit|دعوا
+W|streiten|دعوا کردن
+W|sich entschuldigen|عذرخواهی کردن
+W|verzeihen|بخشیدن
+W|sich versöhnen|آشتی کردن
+W|das Missverständnis|سوءتفاهم
+W|beleidigen|توهین کردن
+P|Wir hatten gestern einen Streit|دیروز با هم دعوا کردیم
+P|Ich möchte mich bei dir entschuldigen|می‌خواهم از تو عذرخواهی کنم
+P|Es war nur ein Missverständnis|فقط یک سوءتفاهم بود
+@day|خانواده و نسل‌ها
+N|«Die Generation» نسل. «Die Grosseltern» پدربزرگ و مادربزرگ. «Aufziehen» بزرگ کردن بچه. در فرهنگ ایرانی خانواده نقش بزرگی دارد.
+W|die Altersgruppe|گروه سنی
+W|der Angehörige|عضو خانواده
+W|der Neffe|برادرزاده (پسر)
+W|die Nichte|برادرزاده (دختر)
+W|der Cousin|پسرعمو
+W|die Cousine|دخترعمو
+W|der Schwager|برادرزن
+P|Meine Verwandten leben im Iran|خویشاوندانم در ایران زندگی می‌کنند
+P|Mein Cousin besucht uns im Sommer|پسرعمویم تابستان به دیدن ما می‌آید
+P|Familie ist für mich sehr wichtig|خانواده برای من خیلی مهم است
+@day|دلداری و تسلی
+N|«Trösten» یعنی دلداری دادن. «Mitgefühl» همدردی. «Das tut mir leid für dich» یعنی «برایت متأسفم». چنین جمله‌ها در لحظه‌های سخت مهم‌اند.
+W|trösten|دلداری دادن
+W|das Mitgefühl|همدردی
+W|die Hilfe|کمک
+W|die Unterstützung|پشتیبانی
+W|das Verständnis|درک
+W|beruhigen|آرام کردن
+W|umarmen|در آغوش گرفتن
+P|Ich bin immer für dich da|من همیشه برای تو هستم
+P|Das tut mir wirklich leid für dich|واقعاً برایت متأسفم
+P|Mach dir keine Sorgen es wird gut|نگران نباش درست می‌شود
+@day|گفت‌وگوی عاطفی
+N|برای ابراز احساسات از «Ich fühle mich...» استفاده کن: «Ich fühle mich einsam». «Mir geht es ...» هم برای حال: «Mir geht es gut».
+W|ich fühle mich|احساس می‌کنم
+W|mir geht es gut|حالم خوب است
+W|mir geht es schlecht|حالم بد است
+W|es geht mir besser|حالم بهتر است
+W|ich vermisse dich|دلتنگت هستم
+W|ich liebe dich|دوستت دارم
+W|ich vertraue dir|به تو اعتماد دارم
+P|Ich fühle mich heute sehr müde|امروز احساس خستگی زیادی می‌کنم
+P|Ich vermisse meine Familie|دلتنگ خانواده‌ام هستم
+P|Mir geht es heute viel besser|امروز حالم خیلی بهتر است
+@unit|38|سلامت و سبک زندگی|تغذیه، خواب، استرس، بیمه و نوبت پزشک|🏃|B1
+@day|تغذیه‌ی سالم
+N|«Ausgewogen» یعنی متعادل. «Die Ernährung» تغذیه است. توصیه‌ی رایج در سوئیس: «fünf Portionen Obst und Gemüse am Tag» (پنج وعده میوه و سبزی در روز).
+W|die Ernährung|تغذیه
+W|ausgewogen|متعادل
+W|die Portion|وعده
+W|die Vitamine|ویتامین‌ها
+W|der Zucker|شکر
+W|das Fett|چربی
+W|die Ballaststoffe|فیبر غذایی
+P|Eine ausgewogene Ernährung ist wichtig|تغذیه‌ی متعادل مهم است
+P|Ich esse täglich fünf Portionen Gemüse|هر روز پنج وعده سبزی می‌خورم
+P|Zu viel Zucker ist ungesund|شکر زیاد ناسالم است
+@day|رژیم و عادت‌ها
+N|«Abnehmen» لاغر شدن و «zunehmen» چاق شدن (فعل‌های جداشدنی). «Die Gewohnheit» یعنی عادت و «sich gewöhnen an» یعنی عادت کردن به.
+W|abnehmen|وزن کم کردن
+W|zunehmen|وزن اضافه کردن
+W|die Schlankheitskur|رژیم لاغری
+W|die Gewohnheit|عادت
+W|fasten|روزه گرفتن
+W|das Gewicht|وزن
+W|übergewichtig|دارای اضافه‌وزن
+P|Ich möchte fünf Kilo abnehmen|می‌خواهم پنج کیلو وزن کم کنم
+P|Gesunde Gewohnheiten brauchen Zeit|عادت‌های سالم به زمان نیاز دارند
+P|Er achtet auf sein Gewicht|او مراقب وزنش است
+@day|ورزش و تناسب
+N|«Die Kondition» توان بدنی و «der Muskel» ماهیچه. سوئیسی‌ها اغلب آخر هفته به کوه می‌روند و این فعالیتی عالی برای تناسب اندام است.
+W|die Kondition|آمادگی جسمانی
+W|der Muskel|ماهیچه
+W|das Training|تمرین
+W|die Ausdauer|استقامت
+W|dehnen|کشش دادن
+W|trainieren|تمرین کردن
+W|fit|سرحال
+P|Ich trainiere dreimal pro Woche|هفته‌ای سه بار تمرین می‌کنم
+P|Wandern verbessert die Kondition|کوه‌پیمایی آمادگی جسمانی را بهتر می‌کند
+P|Nach dem Training dehne ich mich|بعد از تمرین کشش می‌دهم
+@day|خواب
+N|«Der Schlaf» خواب، «einschlafen» به خواب رفتن، «durchschlafen» یک‌سره خوابیدن. بزرگسالان معمولاً به هفت تا نه ساعت خواب نیاز دارند.
+W|der Schlaf|خواب
+W|eindösen|چرت زدن
+W|durchschlafen|یک‌سره خوابیدن
+W|die Schlaflosigkeit|بی‌خوابی
+W|der Albtraum|کابوس
+W|die Bettdecke|لحاف
+W|ausgeschlafen|خوب‌خوابیده
+P|Ich kann abends nicht einschlafen|شب‌ها نمی‌توانم بخوابم
+P|Gestern habe ich gut durchgeschlafen|دیشب خوب و یک‌سره خوابیدم
+P|Heute bin ich völlig ausgeschlafen|امروز کاملاً خوب‌خوابیده‌ام
+@day|استرس
+N|«Der Stress» استرس. «Entspannung» آرامش. «Das Burnout» فرسودگی شغلی. «Abschalten» یعنی ذهن را خاموش کردن (جداشدنی).
+W|der Stress|استرس
+W|abschalten|ذهن را آرام کردن
+W|die Entspannung|آرامش
+W|das Burnout|فرسودگی شغلی
+W|überfordert|ناتوان از پس‌برآمدن
+W|die Belastung|فشار
+W|die Meditation|مدیتیشن
+P|Bei der Arbeit habe ich viel Stress|سر کار استرس زیادی دارم
+P|Am Wochenende kann ich gut abschalten|آخر هفته خوب می‌توانم ذهنم را آرام کنم
+P|Eine Pause tut dir sicher gut|یک استراحت قطعاً به تو خوب است
+@day|بیمه‌ی درمانی
+N|در سوئیس بیمه‌ی درمانی (Krankenkasse) اجباری است و هر شهروند خودش آن را می‌خرد. «Die Franchise» مبلغ اولیه‌ای است که خودت می‌پردازی. «Die Prämie» حق بیمه ماهانه.
+W|die Grundversicherung|بیمه‌ی پایه
+W|die Prämie|حق بیمه
+W|die Zusatzversicherung|بیمه‌ی مکمل
+W|die Kostenbeteiligung|مشارکت در هزینه
+W|der Versicherte|بیمه‌شده
+W|die Police|بیمه‌نامه
+W|die Rückerstattung der Kasse|بازپرداخت بیمه
+P|In der Schweiz ist die Krankenkasse obligatorisch|در سوئیس بیمه‌ی درمانی اجباری است
+P|Die Prämie steigt jedes Jahr|حق بیمه هر سال بالا می‌رود
+P|Wie hoch ist Ihre Franchise|مبلغ مشارکت اولیه‌ی شما چقدر است؟
+@day|نوبت و درمانگاه
+N|«Der Hausarzt» پزشک خانوادگی و «der Facharzt» متخصص. «Einen Termin vereinbaren» یعنی نوبت گرفتن. «Die Apotheke» داروخانه و «das Rezept» نسخه.
+W|der Allgemeinmediziner|پزشک عمومی (رسمی)
+W|der Facharzt|متخصص
+W|einen Termin vereinbaren|نوبت گرفتن
+W|die Verordnung|دستور درمان
+W|die Überweisung|ارجاع
+W|die Sprechstunde|ساعت پذیرش
+W|das Wartezimmer|اتاق انتظار
+P|Ich möchte einen Termin beim Hausarzt vereinbaren|می‌خواهم از پزشک خانوادگی نوبت بگیرم
+P|Der Arzt gab mir ein Rezept|پزشک به من نسخه داد
+P|Im Wartezimmer sassen viele Patienten|در اتاق انتظار بیماران زیادی نشسته بودند
+@day|توضیح علائم
+N|برای توصیف درد: «Ich habe Schmerzen im...» (درد در...). «Seit wann?» یعنی از کی؟. «Wie lange?» یعنی تا کی؟. پزشک این‌ها را می‌پرسد.
+W|das Stechen|درد نیش‌زننده
+W|die Mandelentzündung|التهاب لوزه
+W|die Heiserkeit|گرفتگی صدا
+W|der Ausschlag|جوش‌ها
+W|die Übelkeit|تهوع
+W|der Schwindel|سرگیجه
+W|geschwollen|ورم‌کرده
+P|Ich habe seit drei Tagen Fieber|سه روز است که تب دارم
+P|Mir ist schwindlig und übel|سرگیجه و تهوع دارم
+P|Die Schmerzen sind sehr stark|دردها خیلی شدیدند
+@day|درمان و بهبود
+N|«Die Behandlung» درمان و «die Besserung» بهبود. «Gute Besserung!» یعنی «زود خوب شوی». «Sich erholen» یعنی بهبود یافتن.
+W|die Behandlung|درمان
+W|die Besserung|بهبود
+W|die Kapsel|کپسول
+W|die Salbe|پماد
+W|die Spritze|آمپول
+W|der Verband|باندپیچی
+W|die Genesung|شفا
+P|Gute Besserung und erhol dich gut|زود خوب شوی و خوب بهبود یابی
+P|Nehmen Sie die Tabletten dreimal täglich|قرص‌ها را سه بار در روز بخورید
+P|Die Genesung dauert ein paar Wochen|بهبودی چند هفته طول می‌کشد
+@unit|39|آلمانی حرفه‌ای|رزومه، مصاحبه، ایمیل رسمی و مذاکره|📝|B1
+@day|رزومه
+N|«Der Lebenslauf» رزومه است و در سوئیس معمولاً عکس و تاریخ تولد هم دارد. «Die Berufserfahrung» تجربه‌ی کاری و «die Ausbildung» آموزش حرفه‌ای.
+W|das Curriculum Vitae|سابقه‌ی تحصیلی و کاری
+W|die Berufserfahrung|تجربه‌ی کاری
+W|der Fortbildungskurs|دوره‌ی تکمیلی
+W|die Qualifikation|صلاحیت
+W|die Referenz|معرف
+W|die Kenntnisse|مهارت‌ها
+W|die Muttersprache|زبان مادری
+P|Mein Lebenslauf ist auf dem neuesten Stand|رزومه‌ام به‌روز است
+P|Ich habe fünf Jahre Berufserfahrung|من پنج سال تجربه‌ی کاری دارم
+P|Meine Muttersprache ist Persisch|زبان مادری‌ام فارسی است
+@day|درخواست کار
+N|«Die Bewerbung» درخواست استخدام و «das Motivationsschreiben» نامه‌ی انگیزه. شروع نامه‌ی رسمی: «Sehr geehrte Damen und Herren». پایان: «Mit freundlichen Grüssen».
+W|die Bewerbung|درخواست استخدام
+W|das Motivationsschreiben|نامه‌ی انگیزه
+W|sich bewerben|درخواست دادن
+W|die Stellenanzeige|آگهی استخدام
+W|die Unterlagen|مدارک
+W|beilegen|پیوست کردن
+W|die Bewerbungsfrist|مهلت درخواست
+P|Ich bewerbe mich um die Stelle als Informatiker|برای شغل برنامه‌نویس درخواست می‌دهم
+P|Anbei finden Sie meine Unterlagen|پیوست مدارکم را مشاهده می‌کنید
+P|Mit freundlichen Grüssen|با احترام
+@day|مصاحبه‌ی شغلی
+N|«Das Vorstellungsgespräch» مصاحبه است. معمول است که بپرسند: «Erzählen Sie etwas über sich». دقیق و صادق باش و وقت‌شناس.
+W|das Bewerbungsgespräch|مصاحبه‌ی استخدام
+W|die Stärke|نقطه‌ی قوت
+W|die Schwäche|نقطه‌ی ضعف
+W|das Gehalt|حقوق
+W|die Probezeit|دوره‌ی آزمایشی
+W|das Team|تیم
+W|die Aufgabe|وظیفه
+P|Erzählen Sie etwas über sich|کمی از خودتان بگویید
+P|Meine Stärke ist die Zuverlässigkeit|نقطه‌ی قوتم قابل اعتماد بودن است
+P|Warum möchten Sie bei uns arbeiten|چرا می‌خواهید نزد ما کار کنید؟
+@day|ایمیل رسمی
+N|ایمیل رسمی: «Sehr geehrte Frau Müller»، متن، «Freundliche Grüsse». در سوئیس «Freundliche Grüsse» رایج‌تر از «Mit freundlichen Grüssen» است.
+W|sehr geehrte|بسیار محترم
+W|betreffend|در خصوص
+W|bezüglich|با اشاره به
+W|anbei|پیوست
+W|freundliche Grüsse|با احترام (سوئیسی)
+W|Ihre Antwort|پاسخ شما
+W|ich freue mich auf|مشتاق هستم
+P|Sehr geehrter Herr Meier ich schreibe Ihnen bezüglich Ihrer Anzeige|جناب آقای مایر درباره‌ی آگهی شما برایتان می‌نویسم
+P|Ich freue mich auf Ihre Antwort|منتظر پاسخ شما هستم
+P|Bei Fragen stehe ich gerne zur Verfügung|برای هر سؤالی در خدمت هستم
+@day|جلسه
+N|«Die Sitzung» یا «das Meeting» جلسه. «Das Protokoll» صورت‌جلسه و «die Tagesordnung» دستور کار. «Traktandum» در سوئیس به‌جای «Tagesordnungspunkt» می‌گویند.
+W|die Besprechung|نشست
+W|die Tagesordnung|دستور جلسه
+W|das Protokoll|صورت‌جلسه
+W|das Traktandum|بند دستور (سوئیسی)
+W|der Vorsitz|ریاست
+W|der Beschluss|مصوبه
+W|der Zeitpunkt|زمان‌بندی
+P|Die Sitzung beginnt um neun Uhr|جلسه ساعت نه شروع می‌شود
+P|Wir haben drei Traktanden|ما سه بند دستور داریم
+P|Wer führt das Protokoll|چه کسی صورت‌جلسه را می‌نویسد؟
+@day|مذاکره
+N|«Verhandeln» مذاکره کردن. «Ein Angebot machen» یعنی پیشنهاد دادن و «ablehnen» رد کردن. «Entgegenkommen» یعنی ملایمت نشان دادن.
+W|verhandeln|مذاکره کردن
+W|das Angebot machen|پیشنهاد دادن
+W|einwilligen|رضایت دادن
+W|entgegenkommen|مدارا کردن
+W|die Vereinbarung|توافق
+W|die Klausel|بند قرارداد
+W|die Bedingung|شرط
+P|Wir müssen noch über den Preis verhandeln|باید هنوز درباره‌ی قیمت مذاکره کنیم
+P|Der Vertrag wird nächste Woche unterschrieben|قرارداد هفته‌ی بعد امضا می‌شود
+P|Unter dieser Bedingung bin ich einverstanden|با این شرط موافقم
+@day|مهارت‌های حرفه‌ای
+N|«Teamfähig» یعنی توانایی کار تیمی. «Belastbar» یعنی مقاوم در برابر فشار. «Flexibel» انعطاف‌پذیر. این‌ها در آگهی‌ها زیاد می‌آیند.
+W|teamfähig|توانا در کار گروهی
+W|belastbar|مقاوم در برابر فشار
+W|flexibel|انعطاف‌پذیر
+W|gewissenhaft|وظیفه‌شناس
+W|selbstständig|مستقل
+W|engagiert|پرتلاش
+W|kommunikativ|اهل ارتباط
+P|Ich arbeite gerne im Team|دوست دارم در تیم کار کنم
+P|Er ist sehr zuverlässig und selbstständig|او خیلی قابل اعتماد و مستقل است
+P|Wir suchen eine motivierte Mitarbeiterin|ما دنبال همکاری باانگیزه (زن) هستیم
+@day|پایان کار
+N|«Kündigen» یعنی استعفا دادن یا اخراج کردن. «Die Kündigungsfrist» مهلت اعلام که معمولاً سه ماه است. «Das Arbeitszeugnis» گواهی کار.
+W|kündigen|استعفا دادن
+W|die Kündigungsfrist|مهلت اعلام
+W|das Arbeitszeugnis|گواهی کار
+W|die Abfindung|غرامت پایان کار
+W|der Nachfolger|جانشین
+W|übergeben|تحویل دادن
+W|der Abschied|وداع
+P|Ich habe meine Stelle gekündigt|من از کارم استعفا دادم
+P|Die Kündigungsfrist beträgt drei Monate|مهلت اعلام سه ماه است
+P|Zum Abschied gab es ein kleines Fest|برای خداحافظی جشن کوچکی بود
+@day|تماس تلفنی کاری
+N|در تماس تلفنی رسمی اول خودت را معرفی کن: «Hier spricht Maria Keller». اگر مسئول نبود بگو: «Könnten Sie mich bitte verbinden». «Die Durchwahl» شماره‌ی داخلی است.
+W|das Telefonat|مکالمه‌ی تلفنی
+W|weiterverbinden|وصل کردن (تلفن)
+W|rückmelden|خبر دادن
+W|die Durchwahl|شماره‌ی داخلی
+W|die Zentrale|مرکز تلفن
+W|nicht erreichbar|در دسترس نیست
+W|die Mailbox|پیام‌گیر
+P|Einen Moment bitte ich verbinde Sie weiter|یک لحظه لطفاً شما را وصل می‌کنم
+P|Könnten Sie mich bitte später zurückrufen|ممکن است لطفاً بعداً با من تماس بگیرید؟
+P|Ich rufe wegen der Stelle an|درباره‌ی شغل تماس می‌گیرم
+@unit|40|اصطلاحات و جمع‌بندی|ضرب‌المثل، لغات سوئیسی و مرور نهایی|🏁|B1
+@day|ضرب‌المثل‌های آلمانی
+N|«Übung macht den Meister» یعنی تمرین استاد می‌سازد. «Aller Anfang ist schwer» یعنی هر آغازی سخت است. «Ohne Fleiss kein Preis» یعنی بدون زحمت پاداشی نیست.
+W|das Sprichwort|ضرب‌المثل
+W|Übung macht den Meister|تمرین استاد می‌سازد
+W|aller Anfang ist schwer|هر آغازی سخت است
+W|ohne Fleiss kein Preis|بدون کوشش پاداشی نیست
+W|Zeit ist Geld|وقت طلاست
+W|Probieren geht über Studieren|آزمودن بهتر از مطالعه است
+W|in der Kürze liegt die Würze|کوتاهی چاشنی است
+P|Übung macht den Meister|تمرین استاد می‌سازد
+P|Aller Anfang ist schwer aber gib nicht auf|هر آغازی سخت است ولی تسلیم نشو
+P|Das ist ein altes Sprichwort|این یک ضرب‌المثل قدیمی است
+@day|اصطلاحات رایج
+N|«Daumen drücken» یعنی برای کسی آرزوی موفقیت کردن (انگشت شست را فشار می‌دهیم). «Schwein haben» یعنی خوش‌شانس بودن. «Tomaten auf den Augen haben» یعنی چیزی را ندیدن.
+W|Daumen drücken|برای کسی آرزوی موفقیت کردن
+W|Schwein haben|خوش‌شانس بودن
+W|Tomaten auf den Augen haben|متوجه نشدن
+W|auf dem Schlauch stehen|گیج بودن
+W|Bahnhof verstehen|چیزی نفهمیدن
+W|jemandem auf die Nerven gehen|رو اعصاب رفتن
+W|den Nagel auf den Kopf treffen|دقیقاً درست گفتن
+P|Ich drücke dir die Daumen|برایت آرزوی موفقیت می‌کنم
+P|Da habe ich echt Schwein gehabt|واقعاً خوش‌شانس بودم
+P|Du hast den Nagel auf den Kopf getroffen|دقیقاً درست گفتی
+@day|اصطلاحات بدن
+N|بسیاری از اصطلاحات با بدن‌اند: «Ich bin ganz Ohr» یعنی کاملاً گوش می‌دهم. «Die Nase voll haben» یعنی خسته و سیر شدن. «Mir fällt ein Stein vom Herzen» یعنی آسوده شدم.
+W|ganz Ohr sein|کاملاً گوش دادن
+W|die Nase voll haben|سیر شدن (خسته)
+W|ein Stein fällt vom Herzen|دل آسوده شدن
+W|ins Auge fassen|در نظر گرفتن
+W|Hals über Kopf|با عجله
+W|jemanden auf Händen tragen|سر دست بردن
+W|von Kopf bis Fuss|سراپا
+P|Erzähl mir alles ich bin ganz Ohr|همه‌چیز را برایم بگو من کاملاً گوشم
+P|Ich habe die Nase voll von diesem Wetter|از این هوا خسته شده‌ام
+P|Mir fiel ein Stein vom Herzen|دلم آسوده شد
+@day|لغات سوئیسی
+N|سوئیسی‌ها در Hochdeutsch کلمه‌های خاصی دارند (Helvetismen): «das Rüebli» هویج، «das Poulet» مرغ، «das Glace» بستنی، «der Coiffeur» آرایشگر، «das Zmittag» ناهار، «das Spital» بیمارستان. قبلاً Velo، Billett و Perron را هم دیدی.
+W|das Rüebli|هویج (سوئیسی)
+W|das Poulet|مرغ (سوئیسی)
+W|das Glace|بستنی (سوئیسی)
+W|der Coiffeur|آرایشگر (سوئیسی)
+W|das Zmittag|ناهار (سوئیسی)
+W|das Spital|بیمارستان (سوئیسی)
+W|der Kehricht|زباله (سوئیسی)
+P|Ich fahre mit dem Velo zur Arbeit|با دوچرخه سر کار می‌روم
+P|Das Billett kostet vier Franken|بلیط چهار فرانک است
+P|Der Zug fährt auf Perron drei ab|قطار از سکوی سه حرکت می‌کند
+@day|لغات سوئیسی بیشتر
+N|«Adieu» خداحافظی سوئیسی است (از فرانسوی). «Danke vielmal» یعنی خیلی ممنون در گویش. «Grüezi» و «Merci» و «Uf Wiederluege» را هم در سوئیس زیاد می‌شنوی. این‌ها گویش (Mundart) هستند.
+W|Adieu|خداحافظ (سوئیسی)
+W|Danke vielmal|ممنون خیلی (گویشی)
+W|Uf Wiederluege|خداحافظ (گویشی)
+W|Ciao|سلام یا خداحافظ
+W|das Sackgeld|پول‌توجیبی (سوئیسی)
+W|der Rank|پیچ (سوئیسی)
+W|der Zmorge|صبحانه (سوئیسی)
+P|Grüezi mitenand|سلام به همگی
+P|Merci vielmal für alles|برای همه‌چیز خیلی ممنون
+P|Wir gehen zum Zmorge ins Café|برای صبحانه به کافه می‌رویم
+@day|هوخ‌دویچ و گویش
+N|«Hochdeutsch» آلمانی معیار است و «Schweizerdeutsch» مجموعه‌ی گویش‌هاست. سوئیسی‌ها در مدرسه Hochdeutsch می‌نویسند ولی در گفتار همیشه گویش خودشان را به‌کار می‌برند.
+W|das Hochdeutsch|آلمانی معیار
+W|das Schweizerdeutsch|آلمانی سوئیسی
+W|der Dialekt|گویش
+W|die Mundart|گویش بومی
+W|der Akzent|لهجه
+W|die Schriftsprache|زبان نوشتاری
+W|begreifen|درک کردن
+P|In der Schweiz spricht man Dialekt|در سوئیس گویش صحبت می‌کنند
+P|Können Sie bitte Hochdeutsch sprechen|ممکن است لطفاً آلمانی معیار صحبت کنید؟
+P|Dieser Akzent ist schwer zu verstehen|فهمیدن این لهجه سخت است
+@day|گفتگوی سفر
+N|این روز مرور سفر است: «Ich war in...»، «Wir haben besucht...»، «Es hat mir gefallen». سفر تعریف کردن بهترین تمرین ترکیبی است.
+W|die Reiseerinnerung|خاطره‌ی سفر
+W|die Besichtigungstour|تور بازدید
+W|das Mitbringsel|سوغاتی
+W|das Städtchen|شهر کوچک
+W|empfehlenswert|قابل توصیه
+W|das Fotoalbum|آلبوم عکس
+W|der Reisebericht|سفرنامه
+P|Letztes Jahr haben wir einen Ausflug ins Tessin gemacht|سال گذشته به تسینو سفر کوتاه کردیم
+P|Diese Stadt ist sehr empfehlenswert|این شهر بسیار توصیه می‌شود
+P|Ich habe ein Souvenir für dich mitgebracht|برایت یک سوغات آورده‌ام
+@day|فرهنگ همنشینی سوئیسی
+N|در سوئیس بعد از کار «Apéro» رایج است: نوشیدنی سبک و تنقلات. «Der Stammtisch» میز ثابت دوستان در رستوران و «der Feierabend» پایان کار روز.
+W|der Apéro|آپریتیف
+W|der Arbeitsschluss|پایان ساعت کاری
+W|der Stammtisch|گردهمایی ثابت
+W|der Fondueabend|شب فوندو
+W|die Raclette|راکلت
+W|der Umtrunk|دورهمی نوشیدنی
+W|der Brunch|برانچ
+P|Nach der Arbeit gehen wir an den Apéro|بعد از کار به آپریتیف می‌رویم
+P|Im Winter essen wir gern Fondue|در زمستان دوست داریم فوندو بخوریم
+P|Am Sonntag gibt es einen Brunch|یکشنبه برانچ داریم
+@day|مرور نهایی
+N|مبارک! ۴۰۰ روز آلمانی خواندی. حالا می‌توانی بخوانی، بنویسی و با مردم سوئیس صحبت کنی. ادامه بده: کتاب بخوان، اخبار SRF ببین و با آدم‌ها حرف بزن.
+W|der Fortschritt|پیشرفت
+W|die Bilanz|حاصل کار
+W|die Geduld|صبر
+W|die Ausdauer des Lernens|پشتکار یادگیری
+W|das Selbstvertrauen|اعتمادبه‌نفس
+W|der Erfolg|موفقیت
+W|weitermachen|ادامه دادن
+P|Ich habe viel Deutsch gelernt|من آلمانی زیادی یاد گرفته‌ام
+P|Jetzt spreche ich mit mehr Selbstvertrauen|حالا با اعتمادبه‌نفس بیشتر صحبت می‌کنم
+P|Ich mache auf jeden Fall weiter|در هر صورت ادامه می‌دهم

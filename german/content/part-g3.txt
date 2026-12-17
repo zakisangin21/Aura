@@ -1,0 +1,218 @@
+@unit|17|هتل و گردشگری|از رزرو اتاق تا دیدن موزه‌ها و کوه‌های سوئیس|🏨|A2
+@day|رزرو اتاق
+N|برای رزرو بگو «Ich möchte ein Zimmer buchen». اسم‌های مرکب جنسیت بخش آخر را می‌گیرند: چون «das Zimmer» خنثی است، «das Einzelzimmer» و «das Doppelzimmer» هم خنثی‌اند. قیمت در سوئیس معمولاً برای هر شب است (pro Nacht).
+W|das Einzelzimmer|اتاق یک‌نفره
+W|das Doppelzimmer|اتاق دونفره
+W|die Buchung|رزرو (هتل)
+W|die Übernachtung|یک شب اقامت
+W|die Rezeption|پذیرش هتل
+W|der Gast|مهمان
+W|buchen|رزرو کردن (اتاق، بلیت)
+P|Ich möchte ein Zimmer für zwei Nächte buchen|می‌خواهم یک اتاق برای دو شب رزرو کنم
+P|Haben Sie noch ein Doppelzimmer frei|آیا هنوز اتاق دونفره‌ی خالی دارید؟
+P|Ich habe eine Reservierung auf den Namen Keller|من یک رزرو به نام کلر دارم
+@day|ورود به هتل
+N|«einchecken» و «auschecken» فعل‌های جداشدنی‌اند: «Ich checke um drei Uhr ein.» موقع ورود معمولاً کارت شناسایی یا پاسپورت می‌خواهند و در مناطق گردشگری سوئیس گاهی «Kurtaxe» (عوارض اقامت) هم حساب می‌کنند.
+W|einchecken|چک‌این کردن
+W|auschecken|چک‌اوت کردن
+W|die Schlüsselkarte|کارت کلید
+W|das Gepäck|چمدان‌ها و بار
+W|der Ausweis|کارت شناسایی
+W|das Formular|فرم
+W|unterschreiben|امضا کردن
+P|Ich möchte jetzt einchecken|می‌خواهم الان چک‌این کنم
+P|Wo kann ich mein Gepäck lassen|بارم را کجا می‌توانم بگذارم؟
+P|Bitte unterschreiben Sie hier|لطفاً اینجا را امضا کنید
+@day|وسایل اتاق
+N|«Föhn» هم سشوار است و هم باد گرم و خشکی که از آلپ می‌وزد؛ در سوئیس هر دو معنی را می‌شنوی. «Steckdose» پریز برق است و سوئیس پریز مخصوص خودش (نوع J) را دارد، پس شاید آداپتور لازم شود.
+W|die Klimaanlage|تهویه‌ی مطبوع
+W|das Badetuch|حوله‌ی بزرگ
+W|der Tresor|گاوصندوق
+W|der Föhn|سشوار
+W|das Kopfkissen|بالش
+W|der Adapter|مبدل برق
+W|die Fernbedienung|کنترل از راه دور
+P|Ich brauche noch ein Handtuch|یک حوله‌ی دیگر لازم دارم
+P|Wo ist der Tresor im Zimmer|گاوصندوق در اتاق کجاست؟
+P|Haben Sie noch ein Kopfkissen|آیا یک بالش دیگر دارید؟
+@day|خدمات هتل
+N|در سوئیس بیشتر «Lift» می‌گویند (در آلمان «Aufzug») و «parkieren» به‌جای «parken» رایج است. «Halbpension» یعنی صبحانه و شام در قیمت اتاق هست.
+W|das Frühstücksbuffet|بوفه‌ی صبحانه
+W|die Halbpension|نیم‌پانسیون
+W|der Zimmerservice|سرویس اتاق
+W|der Weckruf|تماس بیدارباش
+W|der Fahrstuhl|آسانسور
+W|inklusive|شامل (در قیمت)
+W|parkieren|پارک کردن
+P|Ist das Frühstück im Preis inklusive|آیا صبحانه جزو قیمت است؟
+P|Wo kann ich mein Auto parkieren|ماشینم را کجا می‌توانم پارک کنم؟
+P|Ich möchte morgen um sechs Uhr einen Weckruf|فردا ساعت شش تماس بیدارباش می‌خواهم
+@day|گشت شهری
+N|شهر قدیمی برن (die Altstadt) در فهرست میراث جهانی یونسکو است و برج ساعت معروفش «Zytglogge» نماد شهر است. در دفتر اطلاعات گردشگری معمولاً نقشه‌ی شهر را رایگان می‌دهند.
+W|die Sehenswürdigkeit|جاذبه‌ی دیدنی
+W|der Stadtführer|راهنمای شهر
+W|die Stadtführung|تور شهری
+W|der Reiseführer|کتاب راهنمای سفر
+W|das Zentrum|مرکز
+W|das Wahrzeichen|نماد شهر
+W|besichtigen|بازدید کردن
+P|Wir besichtigen morgen die Altstadt|فردا از شهر قدیمی بازدید می‌کنیم
+P|Haben Sie einen Stadtplan|نقشه‌ی شهر دارید؟
+P|Die Stadtführung beginnt um zehn Uhr|تور شهری ساعت ده شروع می‌شود
+@day|در موزه
+N|بسیاری از موزه‌های سوئیس دوشنبه‌ها تعطیل‌اند («montags geschlossen») و برای بچه‌ها ورودی رایگان یا ارزان دارند. پسوند -s روزها یعنی «هر بار»: dienstags یعنی هر سه‌شنبه.
+W|das Kunstmuseum|موزه‌ی هنر
+W|die Ausstellung|نمایشگاه
+W|der Eintritt|ورودیه
+W|die Öffnungszeiten|ساعت‌های کار
+W|das Gemälde|تابلوی نقاشی
+W|die Skulptur|مجسمه
+W|die Führung|بازدید با راهنما
+P|Das Museum ist montags geschlossen|موزه دوشنبه‌ها تعطیل است
+P|Wie viel kostet der Eintritt für Erwachsene|ورودی برای بزرگسالان چقدر است؟
+P|Gibt es eine Führung auf Englisch|آیا بازدید با راهنما به انگلیسی هست؟
+@day|شکایت مؤدبانه
+N|برای شکایت مؤدبانه از «leider»، «bitte» و «Können Sie ...» کمک بگیر. «Die Dusche funktioniert leider nicht» نرم‌تر از «Die Dusche ist kaputt» است. در سوئیس لحن آرام و محترمانه بیشتر نتیجه می‌دهد.
+W|die Beschwerde|شکایت
+W|kaputt|خراب
+W|schmutzig|کثیف
+W|lärmig|پرسروصدا (سوئیسی)
+W|funktionieren|کار کردن (دستگاه)
+W|reparieren|تعمیر کردن
+W|schade|حیف
+P|Die Dusche funktioniert leider nicht|متأسفانه دوش کار نمی‌کند
+P|Können Sie das bitte reparieren|لطفاً می‌توانید این را تعمیر کنید؟
+P|Ich möchte mich über den Lärm beschweren|می‌خواهم درباره‌ی سروصدا شکایت کنم
+@day|کوه و دریاچه
+N|در سوئیس با «Zahnradbahn» (قطار دنده‌ای) تا بالای کوه‌ها می‌روند، مثلاً تا Jungfraujoch، و «Seilbahn» تله‌کابین است. کارت «Halbtax» و «Swiss Travel Pass» سفر را ارزان‌تر می‌کنند. «Schifffahrt» سه تا f دارد (Schiff + Fahrt).
+W|die Zahnradbahn|قطار دنده‌ای کوهستانی
+W|die Seilbahn|تله‌کابین
+W|die Gondel|گوندولا
+W|die Talstation|ایستگاه پایین
+W|die Bergstation|ایستگاه بالا
+W|die Aussicht|منظره
+W|die Schifffahrt|گردش با کشتی
+P|Wir fahren mit der Seilbahn auf den Berg|با تله‌کابین به بالای کوه می‌رویم
+P|Die Aussicht von oben ist wunderschön|منظره از بالا فوق‌العاده زیباست
+P|Die Schifffahrt auf dem See dauert eine Stunde|گردش با کشتی روی دریاچه یک ساعت طول می‌کشد
+@day|اطلاعات گردشگری
+N|در دفتر اطلاعات گردشگری («Touristeninformation» یا «Tourist Info») درباره‌ی برنامه‌ی روز، حمل‌ونقل و بلیت‌ها می‌پرسی. «Geheimtipp» جایی است که توریست‌ها هنوز کم می‌شناسند.
+W|die Touristeninformation|دفتر اطلاعات گردشگری
+W|die Broschüre|بروشور
+W|die Empfehlung|توصیه
+W|der Geheimtipp|مکان خوبِ کمتر شناخته‌شده
+W|die Umgebung|اطراف
+W|das Souvenir|سوغاتی
+W|der Ausflug|گشت یک‌روزه
+P|Guten Tag ich suche die Touristeninformation|روز بخیر، دنبال دفتر اطلاعات گردشگری می‌گردم
+P|Was kann man in der Umgebung machen|در اطراف چه کارهایی می‌شود کرد؟
+P|Ich suche ein Souvenir für meine Mutter|برای مادرم یک سوغاتی می‌خواهم
+@unit|18|آب‌وهوا و طبیعت|از باران و برف تا گاوها و گل‌های آلپ|⛅|A2
+@day|هوا
+N|برای آب‌وهوا فاعل «es» می‌آید: «Es regnet» و «Es schneit». در زمستان در دشت میانی سوئیس (Mittelland) اغلب «Hochnebel» هست، یعنی مه غلیظ و بالا، در حالی که در کوه‌ها آفتاب است.
+W|das Wetter|آب‌وهوا
+W|die Sonne|خورشید
+W|der Regen|باران
+W|der Wind|باد
+W|die Wolke|ابر
+W|der Schnee|برف
+W|der Nebel|مه
+P|Heute scheint die Sonne|امروز آفتاب است
+P|Wie ist das Wetter in Zürich|هوا در زوریخ چطور است؟
+P|Im Winter gibt es viel Schnee in den Bergen|در زمستان در کوه‌ها برف زیادی هست
+@day|توصیف هوا
+N|برای توصیف هوا از صفت یا فعل بی‌فاعل استفاده می‌کنیم: «Es ist sonnig» یا «Es regnet». در تابستان در کوه‌های سوئیس رعدوبرق (Gewitter) زیاد است؛ پیش از رفتن به کوه حتماً هوا را چک کن.
+W|sonnig|آفتابی
+W|bewölkt|ابری
+W|windig|بادی
+W|regnerisch|بارانی
+W|regnen|باران آمدن
+W|schneien|برف آمدن
+W|das Gewitter|رعدوبرق
+P|Morgen ist es bewölkt und windig|فردا هوا ابری و بادی است
+P|Im Herbst ist es oft regnerisch|در پاییز هوا اغلب بارانی است
+P|In den Bergen schneit es fast jeden Tag|در کوه‌ها تقریباً هر روز برف می‌بارد
+@day|دما
+N|سوئیس هم مثل ایران درجه‌ی سانتی‌گراد دارد: «zwanzig Grad». زیر صفر می‌شود «minus fünf Grad». «schwül» یعنی گرم و شرجی؛ این هوا پیش از رعدوبرق تابستانی زیاد پیش می‌آید.
+W|die Temperatur|دما
+W|der Grad|درجه
+W|die Hitze|گرمای شدید
+W|die Kälte|سرما
+W|kühl|خنک
+W|schwül|شرجی
+W|eisig|یخ‌زده و سرد
+P|Heute sind es zwanzig Grad|امروز بیست درجه است
+P|Am Abend wird es kühl|عصر هوا خنک می‌شود
+P|Im Januar ist es oft eisig kalt|در ژانویه هوا اغلب سرد و یخ‌زده است
+@day|پیش‌بینی هوا
+N|«Der Wetterbericht» گزارش هواشناسی است و «laut Vorhersage» یعنی «طبق پیش‌بینی». در کوه‌ها هشدار طوفان و بهمن را جدی بگیر؛ هوای کوهستان خیلی سریع عوض می‌شود.
+W|der Wetterbericht|گزارش هواشناسی
+W|die Vorhersage|پیش‌بینی
+W|der Sturm|طوفان
+W|der Hagel|تگرگ
+W|das Glatteis|یخ‌زدگی جاده
+W|das Hochwasser|سیلاب
+W|die Warnung|هشدار
+P|Laut Vorhersage scheint morgen die Sonne|طبق پیش‌بینی فردا آفتاب است
+P|Am Wochenende kommt ein Sturm|آخر هفته طوفان می‌آید
+P|Es gibt eine Warnung vor Glatteis|هشدار یخ‌زدگی جاده وجود دارد
+@day|فصل‌ها و فعالیت‌ها
+N|در سوئیس «grillieren» رایج‌تر از «grillen» است. در تابستان کنار رودخانه و دریاچه کباب می‌پزند و شنا می‌کنند، و در زمستان همه‌چیز دور اسکی و سورتمه می‌چرخد.
+W|das Skigebiet|منطقه‌ی اسکی
+W|der Schlitten|سورتمه
+W|der Schneemann|آدم برفی
+W|die Sonnencreme|کرم ضدآفتاب
+W|der Sonnenbrand|آفتاب‌سوختگی
+W|das Picknick|پیک‌نیک
+W|grillieren|کباب کردن (سوئیسی)
+P|Im Sommer grillieren wir am See|در تابستان کنار دریاچه کباب درست می‌کنیم
+P|Ich brauche Sonnencreme gegen den Sonnenbrand|برای جلوگیری از آفتاب‌سوختگی کرم ضدآفتاب لازم دارم
+P|Die Kinder bauen einen Schneemann|بچه‌ها یک آدم برفی می‌سازند
+@day|آلپ و کوهستان
+N|«die Alp» در سوئیس مرتع کوهستانی تابستانی است، نه رشته‌کوه؛ رشته‌کوه «die Alpen» است و فقط جمع دارد. بلندترین قله‌ی سوئیس Dufourspitze است و Aletschgletscher بزرگ‌ترین یخچال آلپ.
+W|der Gipfel|قله
+W|das Tal|دره
+W|der Gletscher|یخچال طبیعی
+W|die Lawine|بهمن
+W|der Wasserfall|آبشار
+W|die Schlucht|تنگه
+W|die Alp|مرتع کوهستانی
+P|Das Matterhorn ist über viertausend Meter hoch|ماترهورن بیش از چهار هزار متر ارتفاع دارد
+P|Im Tal liegt noch kein Schnee|در دره هنوز برفی نیست
+P|Hinter dem Dorf gibt es einen Wasserfall|پشت روستا یک آبشار هست
+@day|در دل طبیعت
+N|در سوئیس قدم زدن در جنگل (der Wald) برای همه آزاد است. «spazieren» یعنی برای تفریح قدم زدن. «Landschaft» منظره‌ی طبیعی یک منطقه است و سوئیسی‌ها به طبیعتشان افتخار می‌کنند.
+W|der Wald|جنگل
+W|die Wiese|چمنزار
+W|der Fluss|رودخانه
+W|der Hügel|تپه
+W|das Feld|مزرعه
+W|das Ufer|کناره‌ی رود یا دریاچه
+W|die Landschaft|چشم‌انداز طبیعی
+P|Wir spazieren durch den Wald|ما در جنگل قدم می‌زنیم
+P|Am Ufer des Flusses steht ein Haus|کنار رودخانه یک خانه قرار دارد
+P|Die Landschaft in der Schweiz ist wunderschön|منظره‌ی طبیعی سوئیس بسیار زیباست
+@day|حیوانات
+N|گاوهای سوئیسی با زنگ بزرگ (Kuhglocke) به مرتع می‌روند. در پاییز «Alpabzug» برگزار می‌شود؛ بازگشت دام‌ها از مرتع با گاوهای تزئین‌شده. «Murmeltier» همان مارموت، موش کوهی آلپ، است.
+W|die Kuh|گاو
+W|das Schaf|گوسفند
+W|die Ziege|بز
+W|das Murmeltier|مارموت
+W|der Steinbock|بزکوهی
+W|der Adler|عقاب
+W|der Fuchs|روباه
+P|Die Kühe stehen auf der Wiese|گاوها روی چمنزار ایستاده‌اند
+P|Im Wald lebt ein Fuchs|در جنگل یک روباه زندگی می‌کند
+P|Auf der Alp sehen wir Schafe und Ziegen|در مرتع کوهستانی گوسفند و بز می‌بینیم
+@day|گل و گیاه
+N|«Edelweiss» گل سفید و کرک‌دار آلپ و نماد سوئیس است. آرتیکل گیاه‌ها را با خودشان یاد بگیر: der Baum، die Blume، das Blatt. جمع «Blatt» می‌شود «Blätter».
+W|die Blume|گل
+W|der Baum|درخت
+W|die Pflanze|گیاه
+W|das Gras|علف
+W|das Blatt|برگ
+W|die Tanne|صنوبر
+W|das Edelweiss|ادلوایس
+P|Welche Blume ist das|این چه گلی است؟
+P|Im Herbst fallen die Blätter von den Bäumen|در پاییز برگ‌ها از درخت‌ها می‌افتند
+P|Das Edelweiss wächst hoch in den Bergen|ادلوایس در ارتفاعات کوهستان رشد می‌کند
